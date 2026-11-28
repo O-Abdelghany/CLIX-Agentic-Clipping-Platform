@@ -7,7 +7,7 @@ Graduation project: team of 6 students, no budget. Use only free or open-source 
 
 - Stage 1 (video analysis) is delivered by the Stage 1 team. Its output format is fixed by `MDs/CLIX What Stage 1 must deliver.md`.
 - We are building Stage 2, then 3, then 4, then the rest, one small step at a time.
-- Current step: Stage 2, step 2 (build the short and full text lines, count tokens). Step 1 (load and check Stage 1 files) is done. Update this line when a step is done.
+- Current step: Stage 2, steps 4–5 (answer key, then Pass 1), after the model discussion. Steps 1–3 are done: load and check Stage 1 files, text lines with a rough token estimate, pass output formats with ID checks. Update this line when a step is done.
 
 ## How decisions change
 
@@ -93,6 +93,7 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 
 - Run all tests: `python -m unittest discover tests`
 - Check a Stage 1 delivery (checks 1–11): `python -m app.stage2.prep data/episodes/<episode_id>` (exit code 1 on errors). Try it on the synthetic fixture: `python -m app.stage2.prep tests/fixtures/synthetic_001`
+- Estimated Pass 1 size of an episode (rough until a model is chosen): `python -m app.stage2.lines data/episodes/<episode_id>`
 - Run Stage 2 on the sample episode: add the command here once it exists.
 
 ## How to work
