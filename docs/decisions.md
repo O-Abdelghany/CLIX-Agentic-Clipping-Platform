@@ -46,6 +46,10 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 31. **The merge step never joins an ad segment with a content segment.**
 32. **Retries can stack:** the model gateway retries once when the answer is not valid JSON, and each pass retries once when IDs are wrong, so one window or segment can take up to 4 requests in the worst case.
 
+33. **Local backup model `gemma4:e4b` through Ollama** (small Gemma 4, about 6–7 GB download; fits an 8 GB laptop GPU with some CPU help). Claude's call: same family as the main model, so answers stay consistent when it takes over. `qwen3.5:4b` is a fine alternative. Change: `CLIX_OLLAMA_MODEL`.
+34. **Takeover rule:** when Gemini says the daily free quota is used up, the rest of the run goes to Ollama (one console line says so). For a temporary "busy" that does not clear after the waits, only that request goes to Ollama. If Ollama is not reachable either, the job stops with a "quota" error.
+35. **Every saved output is labelled with the model that made it** (`model` on segments, segment files, moments and clips; `models_used` in stage2/index.json; `model` per clip in stage3/index.json). Stage 4 can use this to make sure it judges with a different model.
+
 ## Code
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.

@@ -65,4 +65,5 @@ class Clip(_M):
     flags: list[str] = []  # e.g. context too far back to include
     notes_for_stage4: str | None = None
     round: int = 1
+    model: str | None = None  # the model that scored the clip and wrote the title
     status: Literal["pass", "fail"]

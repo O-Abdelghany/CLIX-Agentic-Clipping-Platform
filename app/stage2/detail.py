@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 from app.config import PASS2_CONTEXT_SENTENCES, PASS2_WORKERS
-from app.llm import LLMError, LLMRateLimitError, call_model
+from app.llm import LLMError, LLMRateLimitError, call_model, last_model
 from app.schemas.stage2 import (Entity, Moment, Parts, Pass2Output, Question, SegmentDetail,
                                 Skeleton, StageError, StoredMoment, StoredReaction)
 from app.stage2 import prompts
@@ -32,6 +32,8 @@ class Draft:
     moments: list[Moment] = field(default_factory=list)
     references: list = field(default_factory=list)
     repaired: set = field(default_factory=set)  # id() of moments made by edge repair
+    model: str | None = None  # the model that described this segment
+    moment_models: dict = field(default_factory=dict)  # id(moment) -> model (edge repair)
 
 
 class DetailContext:
@@ -45,6 +47,7 @@ class DetailContext:
         self.signals = SignalIndex(data)
         self.skeleton_text = "\n".join(f"{s.id} [{s.kind}] {s.thread or '-'} | {s.title}"
                                        for s in skeleton.segments)
+        self.labels: dict[str, str | None] = {}  # describe() label -> model that answered
         self.entities_text = "\n".join(f"- {e.name} ({e.first_mention_id}): {e.intro}"
                                        for e in entities) or "- none"
 
@@ -124,6 +127,7 @@ class DetailContext:
         for _ in range(2):
             try:
                 out = self.ask(prompt, Pass2Output, system=prompts.COMMON)
+                self.labels[label] = last_model()  # same thread as the call
             except LLMRateLimitError:
                 raise  # out of quota: stop the job instead of failing every segment
             except LLMError as exc:
@@ -161,8 +165,10 @@ class DetailContext:
             stored.append(StoredMoment(**m.model_dump(exclude={"reactions"}), reactions=reactions,
                                        id=f"{segment_id}-M{n:02d}", segment_id=segment_id,
                                        start=start, end=end, energy=self.signals.energy(start, end),
-                                       repaired=id(m) in draft.repaired))
-        return SegmentDetail(segment_id=segment_id, ad=draft.ad, questions=draft.questions,
+                                       repaired=id(m) in draft.repaired,
+                                       model=draft.moment_models.get(id(m), draft.model)))
+        return SegmentDetail(segment_id=segment_id, ad=draft.ad, model=draft.model,
+                             questions=draft.questions,
                              moments=stored, unresolved_references=draft.references)
 
 
@@ -180,7 +186,7 @@ def run_pass2(data: Stage1Data, skeleton: Skeleton, entities: list[Entity], ask=
     for seg, (out, errs) in zip(segments, results):
         errors.extend(errs)
         ad = seg.kind == "ad" or bool(out and out.ad)
-        drafts.append(Draft(ad=ad, questions=out.questions if out else [],
+        drafts.append(Draft(ad=ad, model=ctx.labels.get(seg.id), questions=out.questions if out else [],
                             moments=list(out.moments) if out else [],
                             references=out.unresolved_references if out else []))
     errors.extend(repair_edges(ctx, segments, drafts))

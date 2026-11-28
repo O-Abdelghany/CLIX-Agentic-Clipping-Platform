@@ -34,7 +34,7 @@ def run_stage2(episode_dir, ask=call_model) -> tuple[Path, list[StageError]]:
     try:
         skeleton, entities, errors = run_pass1(data, ask=ask)
         details, errors2 = run_pass2(data, skeleton, entities, ask=ask)
-        links, details, errors3 = run_pass3(data, skeleton, entities, details, ask=ask)
+        links, details, errors3, pass3_model = run_pass3(data, skeleton, entities, details, ask=ask)
     except LLMRateLimitError as exc:
         # Out of free quota: stop instead of sending more requests that will fail.
         errors = [StageError(step="quota", message=f"stopped: {exc}. Run again when the quota resets.")]
@@ -43,7 +43,7 @@ def run_stage2(episode_dir, ask=call_model) -> tuple[Path, list[StageError]]:
             json.dumps([e.model_dump() for e in errors], ensure_ascii=False, indent=1), encoding="utf-8")
         return out, errors
     errors = errors + errors2 + errors3
-    write_stage2(episode_dir, skeleton, entities, links, details, errors)
+    write_stage2(episode_dir, skeleton, entities, links, details, errors, pass3_model)
     return out, errors
 
 
@@ -55,6 +55,10 @@ def main(argv: list[str]) -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     folder, errors = run_stage2(argv[0])
     print(f"Stage 2 written to {folder} with {len(errors)} problem(s).")
+    index = folder / "index.json"
+    if index.is_file():
+        used = json.loads(index.read_text(encoding="utf-8")).get("models_used", [])
+        print(f"Models used: {', '.join(used) or 'none'}")
     for e in errors:
         print(f"  {e.step}: {e.message}")
     return 0

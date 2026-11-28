@@ -15,7 +15,11 @@ What call_model does for every call:
   3. On a rate limit or a temporary server error (HTTP 429, 500, 502, 503, 504) waits
      and tries again; after `max_waits` waits (or at once when the daily quota is used
      up), switches to Ollama if CLIX_LLM_FALLBACK=ollama, else LLMRateLimitError.
-     Once it has switched, the rest of that call stays on Ollama.
+     Once it has switched, the rest of that call stays on Ollama. When the daily quota
+     is used up, the rest of the whole run goes straight to Ollama, and a line on the
+     console says so.
+  4. Remembers which model answered (`last_model()`, e.g. "ollama/gemma4:e4b") so each
+     stage can save that label with its output.
 All errors are LLMError, so a stage can catch one type and record a stage error
 instead of crashing the whole job. The API key is never put in URLs, logs or errors.
 
@@ -28,6 +32,7 @@ import math
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -253,12 +258,48 @@ def _retry_delay(err: HTTPStatusError, waits_so_far: int) -> float:
     return min(max(hint, 0.0), 60.0)
 
 
+# ---------------- which model answered ----------------
+
+_local = threading.local()  # per thread: Pass 2 workers each have their own label
+_state_lock = threading.Lock()
+_exhausted: set[str] = set()  # providers whose daily quota ran out during this run
+
+
+def label(cfg: LLMConfig) -> str:
+    return f"{cfg.provider}/{cfg.gemini_model if cfg.provider == 'gemini' else cfg.ollama_model}"
+
+
+def set_last_model(name: str | None) -> None:
+    _local.label = name
+
+
+def last_model() -> str | None:
+    """The model that produced the last successful call_model answer in this thread."""
+    return getattr(_local, "label", None)
+
+
+def _announce(message: str) -> None:
+    print(f"[CLIX model] {message}", file=sys.stderr, flush=True)
+
+
+def _fall_back(prompt, system, cfg, why: str):
+    backup = _as_ollama(cfg)
+    try:
+        return _send(prompt, system, backup)
+    except LLMOutputError:
+        raise
+    except LLMError as exc:
+        raise LLMRateLimitError(f"{cfg.provider}: {why}, and the Ollama backup failed: {exc}") from None
+
+
 def _send(prompt: str, system: str | None, cfg: LLMConfig) -> tuple[str, LLMConfig]:
     """Send with waits on rate limits, then fall back to Ollama if configured.
 
     Returns the answer and the config that produced it, so a retry can stay on
     Ollama after a fallback instead of waiting for Gemini all over again.
     """
+    if cfg.provider in _exhausted and cfg.fallback == "ollama":
+        return _fall_back(prompt, system, cfg, "the daily free quota is used up")
     waits = 0
     while True:
         try:
@@ -272,9 +313,18 @@ def _send(prompt: str, system: str | None, cfg: LLMConfig) -> tuple[str, LLMConf
                 _sleep(_retry_delay(err, waits))
                 waits += 1
                 continue
-            if cfg.fallback == "ollama" and cfg.provider != "ollama":
-                return _send(prompt, system, _as_ollama(cfg))
             why = "the daily free quota is used up" if daily else f"still failing after {waits} waits"
+            if cfg.fallback == "ollama" and cfg.provider != "ollama":
+                with _state_lock:
+                    first_time = daily and cfg.provider not in _exhausted
+                    if daily:
+                        _exhausted.add(cfg.provider)
+                if first_time:
+                    _announce(f"{label(cfg)}: {why}. Switching to {label(_as_ollama(cfg))} "
+                              "for the rest of this run.")
+                elif not daily:
+                    _announce(f"{label(cfg)}: {why}. Using {label(_as_ollama(cfg))} for this request.")
+                return _fall_back(prompt, system, cfg, why)
             raise LLMRateLimitError(f"{cfg.provider}: {why} (HTTP {err.status})") from None
 
 
@@ -304,7 +354,9 @@ def call_model(prompt: str, schema: type[T], *, system: str | None = None,
     for _ in range(2):
         try:
             text, cfg = _send(attempt_prompt, system, cfg)  # stays on Ollama after a fallback
-            return schema.model_validate_json(_json_part(text))
+            result = schema.model_validate_json(_json_part(text))
+            set_last_model(label(cfg))
+            return result
         except ValidationError as exc:
             last_error = str(exc)
         except LLMOutputError as exc:
@@ -348,13 +400,23 @@ def main(argv: list[str]) -> int:
         sys.stdout.reconfigure(encoding="utf-8")
     try:
         cfg = LLMConfig.from_env()
-        model = cfg.gemini_model if cfg.provider == "gemini" else cfg.ollama_model
-        call_model('Reply with exactly this JSON: {"ok": true}', _Ping, config=cfg)
     except LLMError as exc:
         print(f"FAILED: {exc}")
         return 1
-    print(f"OK: {cfg.provider} / {model} answered in the right format.")
-    return 0
+    checks = [("main", LLMConfig(**{**cfg.__dict__, "fallback": "none"}))]
+    if cfg.fallback == "ollama" and cfg.provider != "ollama":
+        checks.append(("backup", _as_ollama(cfg)))
+    failed = False
+    for role, c in checks:
+        try:
+            call_model('Reply with exactly this JSON: {"ok": true}', _Ping, config=c)
+            print(f"OK ({role}): {label(c)} answered in the right format.")
+        except LLMError as exc:
+            print(f"FAILED ({role}): {label(c)}: {exc}")
+            failed = True
+    if len(checks) == 1:
+        print("No backup model set (CLIX_LLM_FALLBACK=none).")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":

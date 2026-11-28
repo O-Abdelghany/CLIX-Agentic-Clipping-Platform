@@ -46,4 +46,5 @@ def repair_edges(ctx, segments, drafts) -> list[StageError]:
             d.moments = [m for m in d.moments if pos[m.end_id] < lo or pos[m.start_id] > hi]
         a.moments.append(new)
         a.repaired.add(id(new))
+        a.moment_models[id(new)] = ctx.labels.get(label)
     return errors

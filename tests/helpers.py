@@ -79,4 +79,6 @@ class FakeModel:
             reply = reply(prompt)
         if isinstance(reply, Exception):
             raise reply
+        from app.llm import set_last_model
+        set_last_model("fake/test-model")
         return schema.model_validate(reply)

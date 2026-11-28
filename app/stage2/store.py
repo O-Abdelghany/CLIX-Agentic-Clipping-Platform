@@ -29,7 +29,8 @@ def _dump(items) -> list:
 
 
 def write_stage2(episode_dir, skeleton: Skeleton, entities: list[Entity], links: list[Link],
-                 details: list[SegmentDetail], errors: list[StageError]) -> Path:
+                 details: list[SegmentDetail], errors: list[StageError],
+                 pass3_model: str | None = None) -> Path:
     out = Path(episode_dir) / "stage2"
     detail_by_id = {d.segment_id: d for d in details}
     index = []
@@ -41,8 +42,11 @@ def write_stage2(episode_dir, skeleton: Skeleton, entities: list[Entity], links:
         index.append(IndexEntry(id=s.id, start=s.start, end=s.end, title=s.title, thread=s.thread,
                                 kind=s.kind, ad=bool(d and d.ad) or s.kind == "ad",
                                 moments=[m.id for m in d.moments] if d else [], file=file))
+    used = {s.model for s in skeleton.segments} | {d.model for d in details} | {pass3_model}
+    used |= {m.model for d in details for m in d.moments}
     _write(out / "index.json", {"episode_id": skeleton.episode_id, "segments": _dump(index),
-                                "error_count": len(errors)})
+                                "models_used": sorted(u for u in used if u),
+                                "pass3_model": pass3_model, "error_count": len(errors)})
     _write(out / "skeleton.json", skeleton.model_dump(mode="json"))
     _write(out / "entities.json", _dump(entities))
     _write(out / "links.json", _dump(links))

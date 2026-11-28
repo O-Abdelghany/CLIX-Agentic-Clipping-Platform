@@ -47,7 +47,9 @@ class LinkTests(unittest.TestCase):
             {"type": "refers_to", "source_id": sid(3), "target_id": sid(22), "confidence": 0.5},  # wrong way
         ]}
         fake = FakeModel({"Pass3Output": [reply, reply]})
-        links, details, errors = run_pass3(self.data, self.skeleton, self.entities, self.details, ask=fake)
+        links, details, errors, model = run_pass3(self.data, self.skeleton, self.entities, self.details,
+                                                  ask=fake)
+        self.assertEqual(model, "fake/test-model")
         prompt = fake.prompts[0][1]
         self.assertIn("SEG03-R1", prompt)
         self.assertIn("SEG01 -> SEG03", prompt)  # same-thread candidate
@@ -61,7 +63,7 @@ class LinkTests(unittest.TestCase):
         skeleton = self.skeleton.model_copy(update={"segments": [s.model_copy(update={"thread": None})
                                                                  for s in self.skeleton.segments]})
         fake = FakeModel({})
-        links, _, errors = run_pass3(self.data, skeleton, [], details, ask=fake)
+        links, _, errors, _ = run_pass3(self.data, skeleton, [], details, ask=fake)
         self.assertEqual((links, errors, fake.prompts), ([], [], []))
 
 

@@ -50,7 +50,8 @@ def _save(episode_dir: Path, clips: list[Clip], errors: list[StageError]) -> Pat
     ranked = sorted(clips, key=lambda c: (c.status != "pass", -c.total))
     _write(out / "index.json", [{"clip_id": c.clip_id, "title": c.title, "status": c.status,
                                  "total": c.total, "duration": c.duration, "moment_id": c.moment_id,
-                                 "round": c.round, "file": f"clips/{c.clip_id}.json"} for c in ranked])
+                                 "round": c.round, "model": c.model,
+                                 "file": f"clips/{c.clip_id}.json"} for c in ranked])
     _write(out / "errors.json", [e.model_dump() for e in errors])
     return out
 
@@ -129,7 +130,7 @@ def main(argv: list[str]) -> int:
     print(f"Stage 3 written to {folder}: {sum(c.status == 'pass' for c in clips)} passing clip(s), "
           f"{len(clips)} scored, {len(errors)} rejected or failed.")
     for c in sorted(clips, key=lambda c: (c.status != "pass", -c.total))[:10]:
-        print(f"  {c.clip_id} [{c.status}] total {c.total}, {c.duration:.0f}s: {c.title}")
+        print(f"  {c.clip_id} [{c.status}] total {c.total}, {c.duration:.0f}s, by {c.model}: {c.title}")
     return 0
 
 

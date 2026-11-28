@@ -28,7 +28,7 @@ class PipelineState(TypedDict, total=False):
 
 def build_graph(ask=call_model):
     def stage2(state: PipelineState) -> PipelineState:
-        _, errors = run_stage2(state["episode_dir"], ask=ask)
+        folder, errors = run_stage2(state["episode_dir"], ask=ask)
         stopped = any(e.step in ("stage1 checks", "quota") for e in errors)
         return {"stage2_errors": [f"{e.step}: {e.message}" for e in errors], "stopped": stopped}
 

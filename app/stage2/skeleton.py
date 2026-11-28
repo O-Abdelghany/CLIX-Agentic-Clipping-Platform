@@ -12,7 +12,7 @@ Never raises on bad model output: problems become StageError records.
 from typing import Callable
 
 from app.config import LONG_TOPIC_FRACTION, PASS1_WINDOW_TOKENS
-from app.llm import LLMError, LLMRateLimitError, call_model
+from app.llm import LLMError, LLMRateLimitError, call_model, last_model
 from app.schemas.stage2 import (Entity, MergeOutput, Pass1Output, Segment, Skeleton,
                                 SkeletonSegment, StageError)
 from app.stage2 import prompts
@@ -146,6 +146,7 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
     errors: list[StageError] = []
     summary = None
     start, window_no, succeeded = 0, 0, 0
+    seg_models: dict[str, str | None] = {}  # segment start_id -> model that made it
     while start < len(ids):
         window_no += 1
         last = window_end(lines, start, window_tokens, count)
@@ -157,6 +158,8 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
             start = last + 1
             continue
         succeeded += 1
+        for s in out.segments:
+            seg_models[s.start_id] = last_model()
         summary = out.episode_summary or summary
         seen = {e.name.casefold() for e in entities}
         for e in out.entities:
@@ -193,7 +196,8 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
     by_id = {s.sentence_id: s for s in data.sentences}
     final = [Segment(id=f"SEG{n:02d}", start_id=s.start_id, end_id=s.end_id,
                      start=by_id[s.start_id].start, end=by_id[s.end_id].end, title=s.title,
-                     summary=s.summary, thread=s.thread, kind=s.kind)
+                     summary=s.summary, thread=s.thread, kind=s.kind,
+                     model=seg_models.get(s.start_id))
              for n, s in enumerate(segs, start=1)]
     skeleton = Skeleton(episode_id=data.episode.episode_id, episode_summary=summary, segments=final)
     return skeleton, entities, errors

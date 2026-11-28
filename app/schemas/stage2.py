@@ -174,6 +174,7 @@ class Segment(_Out):
     summary: str
     thread: str | None = None
     kind: Literal["main", "tangent", "ad", "intro", "outro", "other"]
+    model: str | None = None  # which model produced it, e.g. "ollama/gemma4:e4b"
 
 
 class Skeleton(_Out):
@@ -203,11 +204,13 @@ class StoredMoment(Moment):
     energy: Energy = Energy()
     reactions: list[StoredReaction] = []
     repaired: bool = False  # True when edge repair joined two halves
+    model: str | None = None  # which model produced it, e.g. "ollama/gemma4:e4b"
 
 
 class SegmentDetail(_Out):
     segment_id: str
     ad: bool
+    model: str | None = None  # which model produced it, e.g. "ollama/gemma4:e4b"
     questions: list[Question] = []
     moments: list[StoredMoment] = []
     unresolved_references: list[UnresolvedReference] = []

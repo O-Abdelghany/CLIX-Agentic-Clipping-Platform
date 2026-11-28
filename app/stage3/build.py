@@ -13,7 +13,7 @@ Process (MDs/CLIX clip discovery plan and checkpoint.md, section 6):
 """
 
 from app.config import CORE_PASS_MARK, REACTIONS_WEIGHT
-from app.llm import LLMError, LLMRateLimitError
+from app.llm import LLMError, LLMRateLimitError, last_model
 from app.schemas.stage2 import StoredMoment
 from app.schemas.stage3 import BOOSTERS, CORE, Clip, Piece, ScoringOutput
 from app.stage2.lines import CONTEXT_PREFIX, pass2_lines
@@ -122,4 +122,4 @@ def build_clip(moment: StoredMoment, ctx: Stage3Context, segment, episode_id: st
                 segment_id=moment.segment_id, moment_type=moment.type, pieces=pieces,
                 title=out.title, edits=window.edits, scores=scores, core_pass=core_pass, total=total,
                 duration=round(duration, 3), flags=flags, notes_for_stage4=out.notes_for_stage4,
-                round=round_no, status="pass" if core_pass else "fail"), None
+                round=round_no, model=last_model(), status="pass" if core_pass else "fail"), None
