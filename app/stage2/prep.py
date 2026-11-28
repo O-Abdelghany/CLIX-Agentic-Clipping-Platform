@@ -113,6 +113,8 @@ def main(argv: list[str]) -> int:
         print("usage: python -m app.stage2.prep <episode folder>")
         return 2
     _, report = load_stage1(argv[0])
+    # Messages may quote Arabic words; a Windows console may not default to UTF-8.
+    sys.stdout.reconfigure(encoding="utf-8")
     print(report.summary())
     return 0 if report.ok else 1
 

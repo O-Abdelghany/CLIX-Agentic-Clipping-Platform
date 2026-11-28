@@ -11,6 +11,7 @@ from statistics import median
 
 from app.schemas.stage1 import EVENT_TYPES, LANGUAGES
 from app.stage2.report import CheckReport
+from app.text import normalize
 
 VOICE_UNITS = ("loudness", "speaking_speed", "pitch_variation")
 VOICE_STEP_RANGE = (0.5, 2.0)  # seconds; points should come "about every second"
@@ -26,6 +27,8 @@ def run_checks(data, report: CheckReport) -> None:
     check_word_times(data, report)
     check_untimed_words(data, report)
     check_voice(data, report)
+    check_sentences_at_edges(data, report)
+    check_events_at_edges(data, report)
 
 
 def check_allowed_values(data, report: CheckReport) -> None:
@@ -148,3 +151,40 @@ def check_voice(data, report: CheckReport) -> None:
         if steps and not low <= median(steps) <= high:
             report.add(9, "warning",
                        f"voice points are {median(steps):.2f} s apart (expected about 1 s)", spk)
+
+
+EDGE_TOLERANCE = 0.3  # seconds; how close to a chunk edge counts as "at the edge"
+
+
+def _pairs_at_edges(items, edges):
+    """Yield (edge, a, b) for consecutive items whose gap contains a chunk edge (± tolerance)."""
+    for a, b in zip(items, items[1:]):
+        for edge in edges:
+            if a.end - EDGE_TOLERANCE <= edge <= b.start + EDGE_TOLERANCE:
+                yield edge, a, b
+
+
+def check_sentences_at_edges(data, report: CheckReport) -> None:
+    """Check 10 (code part): no sentence is repeated or broken at a chunk edge."""
+    for edge, a, b in _pairs_at_edges(data.sentences, data.episode.chunk_edges):
+        if normalize(a.text) == normalize(b.text):
+            report.add(10, "warning",
+                       f"same text as {a.sentence_id} at chunk edge {edge}: repeated?", b.sentence_id)
+        elif a.speaker_id == b.speaker_id and b.start - a.end <= EDGE_TOLERANCE:
+            report.add(10, "warning",
+                       f"follows {a.sentence_id} (same speaker) with no pause at chunk edge {edge}: "
+                       "one sentence broken in two?", b.sentence_id)
+
+
+def check_events_at_edges(data, report: CheckReport) -> None:
+    """Check 11: no event is split at a chunk edge."""
+    groups = defaultdict(list)
+    for e in data.events:
+        groups[(e.type, e.speaker_id)].append(e)
+    for events in groups.values():
+        events.sort(key=lambda e: e.start)
+        for edge, a, b in _pairs_at_edges(events, data.episode.chunk_edges):
+            if b.start - a.end <= EDGE_TOLERANCE:
+                report.add(11, "warning",
+                           f"continues {a.event_id} across chunk edge {edge}: one event split in two?",
+                           b.event_id)
