@@ -1,0 +1,10 @@
+{
+ "episode_id": "synthetic_001",
+ "duration": 60.0,
+ "tools": {
+  "transcription": "synthetic fixture"
+ },
+ "chunk_edges": [
+  30.0
+ ]
+}
