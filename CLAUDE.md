@@ -149,7 +149,7 @@ Use a skill when it materially helps the current task. Each task follows one wor
 ## Decided (2026-11-28; change through a proposal)
 
 - Provider for Stages 2–3: Google Gemini API free tier by default, so the whole team gets the same results without a GPU. Local Ollama is the backup (the only GPU is an RTX 4070 laptop, 8 GB, which fits only small models). Free-tier limits are per project and change often: code must wait and retry on HTTP 429, never crash.
-- Starting model: Gemma 4 through the Gemini API (in our candidate list, open, and a small Gemma 4 runs on Ollama as the backup). Easy to change: it is a setting. Stage 4 must still use a different model or prompt.
+- Starting model: Gemma 4 (`gemma-4-26b-a4b-it`; the 31B model was overloaded on the free tier) through the Gemini API (in our candidate list, open, and a small Gemma 4 runs on Ollama as the backup). Easy to change: it is a setting. Stage 4 must still use a different model or prompt.
 - Pass 1 runs in window mode: a full episode does not fit in one context.
 
 ## Open decisions (ask; do not decide silently)

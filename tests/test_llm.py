@@ -31,9 +31,9 @@ def rate_limited(delay="3s"):
     return llm.HTTPStatusError(429, json.dumps(body), {})
 
 
-GEMINI = LLMConfig(provider="gemini", gemini_api_key="test-key", gemini_model="gemma-4-31b-it")
+GEMINI = LLMConfig(provider="gemini", gemini_api_key="test-key", gemini_model="gemma-4-26b-a4b-it")
 WITH_FALLBACK = LLMConfig(provider="gemini", gemini_api_key="test-key",
-                          gemini_model="gemma-4-31b-it", fallback="ollama", ollama_model="small")
+                          gemini_model="gemma-4-26b-a4b-it", fallback="ollama", ollama_model="small")
 
 
 class CallModelTests(unittest.TestCase):
@@ -47,7 +47,7 @@ class CallModelTests(unittest.TestCase):
         out = call_model("prompt", Answer, system="Answer in JSON.", config=GEMINI)
         self.assertEqual(out, Answer(title="قصة توصيل", ids=["S0411"]))
         url, payload, headers, _ = self.post.call_args.args
-        self.assertIn("models/gemma-4-31b-it:generateContent", url)
+        self.assertIn("models/gemma-4-26b-a4b-it:generateContent", url)
         self.assertEqual(headers["x-goog-api-key"], "test-key")
         self.assertNotIn("test-key", url)
         text = payload["contents"][0]["parts"][0]["text"]
@@ -158,7 +158,7 @@ class ConfigTests(unittest.TestCase):
             cfg = LLMConfig.from_env()
         self.assertEqual((cfg.provider, cfg.ollama_model, cfg.ollama_num_ctx), ("ollama", "m", 4096))
         self.assertTrue(cfg.gemini_json_mode)
-        self.assertEqual(cfg.gemini_model, "gemma-4-31b-it")
+        self.assertEqual(cfg.gemini_model, "gemma-4-26b-a4b-it")
 
     def test_defaults(self):
         with mock.patch.dict("os.environ", {}, clear=True):

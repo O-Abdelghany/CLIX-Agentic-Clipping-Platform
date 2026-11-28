@@ -96,7 +96,7 @@ def _flag(value: str | None) -> bool:
 class LLMConfig:
     provider: str = "gemini"
     gemini_api_key: str | None = field(default=None, repr=False)  # never printed
-    gemini_model: str = "gemma-4-31b-it"
+    gemini_model: str = "gemma-4-26b-a4b-it"
     gemini_json_mode: bool = False  # Gemma on the Gemini API may not support JSON mode
     ollama_url: str = "http://localhost:11434"
     ollama_model: str | None = None  # the tag depends on what each person pulled

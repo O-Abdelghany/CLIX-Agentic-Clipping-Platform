@@ -8,7 +8,7 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 ## Provider and model
 
 1. **Gemini API free tier by default, Ollama backup.** Decided by ammar. Alternatives: Groq (8K tokens/min too small for a window), OpenRouter (50 free requests/day), Cerebras (free tier ended). Change: `.env`.
-2. **Starting model `gemma-4-31b-it`.** Claude's call. In the candidate list, open, runs small on Ollama. Final pick after the answer-key test. Change: `CLIX_GEMINI_MODEL` in `.env`.
+2. **Starting model `gemma-4-26b-a4b-it` (Gemma 4, 26B mixture-of-experts).** Claude's call. First choice was `gemma-4-31b-it`, but on 2026-11-28 the free tier answered "high demand" (HTTP 503) to every request bigger than a few lines, while the 26B model answered. Same family, open, in the candidate list. `gemini-3.5-flash-lite` also worked; `gemini-3.8-flash` was busy too. Final pick after the answer-key test. Change: `CLIX_GEMINI_MODEL` in `.env`.
 3. **Plain HTTP with the standard library, no SDK.** Claude's call. Two POST requests do not need two new packages.
 
 ## Stage 2
