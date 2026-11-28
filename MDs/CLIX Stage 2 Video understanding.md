@@ -437,9 +437,9 @@ Stage 2 needs plain Python with a few libraries, a local model and JSON files. A
 
 ## Open decisions
 
-- [ ] Which GPU and how much memory? This decides which models we can test.
-- [ ] Which model: Gemma 4, Jais 3 or Qwen3.8? Decide after the answer-key test.
-- [ ] Does a full episode fit in one Pass 1 call, or do we need window mode? Count tokens first.
+- [x] Which GPU and how much memory? RTX 4070 laptop, 8 GB: small models only, so the Google Gemini API free tier is the default and local Ollama the backup (decided 2026-11-28).
+- [ ] Which model: Gemma 4, Jais 3 or Qwen3.8? Decide after the answer-key test. Start with Gemma 4 through the Gemini API (2026-11-28); Gemini Flash is also a candidate.
+- [x] Does a full episode fit in one Pass 1 call, or do we need window mode? Window mode (decided 2026-11-28).
 - [ ] Window size and the long-topic rule ("about half a window" is a starting guess).
 - [ ] How close must a topic boundary be to count as correct? ±3 sentences is a starting guess.
 - [ ] Resolve references for every moment, or only those Stage 3 considers (lazy option)?

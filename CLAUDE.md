@@ -17,7 +17,7 @@ Everything in this file and the design docs is the **current plan**: build on it
 2. Raise a proposal on its own when it would change the current task's work; otherwise collect small ideas and list them at the end of the task.
 3. Wait for my approval. After approval, update this file and the affected design doc in the same change, and record the decision with mattpocock-skills:domain-modeling.
 
-Current stack: Python, Pydantic, LangGraph, a local model through Ollama or a free API, FFmpeg.
+Current stack: Python, Pydantic, LangGraph, the Google Gemini API free tier (default; each teammate uses their own free AI Studio key) with local Ollama as a backup, FFmpeg.
 
 ## Pipeline (current plan; stages may be added, removed or merged through a proposal)
 
@@ -145,11 +145,16 @@ Use a skill when it materially helps the current task. Each task follows one wor
 - Never transliterate or "fix" Arabic or mixed-language text.
 - When comparing text, normalize first (punctuation, Arabic diacritics), but store the original.
 
+## Decided (2026-11-28; change through a proposal)
+
+- Provider for Stages 2–3: Google Gemini API free tier by default, so the whole team gets the same results without a GPU. Local Ollama is the backup (the only GPU is an RTX 4070 laptop, 8 GB, which fits only small models). Free-tier limits are per project and change often: code must wait and retry on HTTP 429, never crash.
+- Starting model: Gemma 4 through the Gemini API (in our candidate list, open, and a small Gemma 4 runs on Ollama as the backup). Easy to change: it is a setting. Stage 4 must still use a different model or prompt.
+- Pass 1 runs in window mode: a full episode does not fit in one context.
+
 ## Open decisions (ask; do not decide silently)
 
-- GPU, and which model (Gemma 4, Jais 3 or Qwen3.8), after the answer-key test
-- Local Ollama or a free API provider for Stages 2–3; Stage 4 must use a different model or prompt
-- Pass 1 in one call or window mode (count tokens on a real episode first)
+- Final model (Gemma 4, Gemini Flash, Jais 3 or Qwen3.8) after the answer-key test
+- Window size and the long-topic rule (start around 15–20K tokens per window)
 - Stage 3 rubric v3: pass mark, silence threshold, Reactions weight, cold open on every clip or weak openings only, goal and audience fit, meaning check, context inserts
 - Stage 4 design details (marked [Proposed, not confirmed] in `MDs/CLIX clip discovery plan and checkpoint.md`) and its reliability tests
 - A small test set of 3–5 episodes to run through the whole pipeline ([Proposed])
