@@ -17,6 +17,9 @@ from app.schemas.stage1 import Episode, Event, Sentence, Turn, VoiceFile
 from app.stage2.checks import run_checks
 from app.stage2.report import CheckReport
 
+# Marks a file that could not be read (JSON null is a real value, so None cannot be used).
+_MISSING = object()
+
 FILES = ("episode.json", "transcript.json", "speakers.json", "voice.json", "events.json")
 
 
@@ -34,16 +37,16 @@ def _stage1_folder(folder: Path) -> Path:
 
 
 def _read_json(path: Path, report: CheckReport):
-    """Check 1: the file exists and is valid JSON. Returns None on failure."""
+    """Check 1: the file exists and is valid JSON. Returns _MISSING on failure."""
     if not path.is_file():
         report.add(1, "error", "file is missing", path.name)
-        return None
+        return _MISSING
     try:
         # utf-8-sig also accepts files saved with a byte-order mark.
         return json.loads(path.read_text(encoding="utf-8-sig"))
     except (json.JSONDecodeError, UnicodeDecodeError) as exc:
         report.add(1, "error", f"not valid UTF-8 JSON: {exc}", path.name)
-        return None
+        return _MISSING
 
 
 def _short(exc: ValidationError) -> str:
@@ -81,7 +84,10 @@ def load_stage1(folder: str | Path) -> tuple[Stage1Data | None, CheckReport]:
     """Load a Stage 1 delivery and run the code checks.
 
     `folder` is the episode folder or its stage1/ subfolder. Never raises on bad
-    input: problems go into the report. Data is None when checks 1-2 fail.
+    input: problems go into the report. Data is None when a file is missing, is not
+    valid JSON, or a record lacks a field or has the wrong type. Wrong values
+    (bad times, unknown language, ...) are reported with the data still returned;
+    use `report.ok` to decide whether Stage 2 may continue.
     """
     report = CheckReport()
     base = _stage1_folder(Path(folder))
@@ -89,15 +95,15 @@ def load_stage1(folder: str | Path) -> tuple[Stage1Data | None, CheckReport]:
 
     # Parse every file that did load, so all check 1-2 problems show at once.
     parsed = {
-        "episode": raw["episode.json"] is not None
+        "episode": raw["episode.json"] is not _MISSING
         and _parse_one(Episode, raw["episode.json"], "episode.json", report),
-        "sentences": raw["transcript.json"] is not None
+        "sentences": raw["transcript.json"] is not _MISSING
         and _parse_list(Sentence, raw["transcript.json"], "transcript.json", "sentence_id", report),
-        "turns": raw["speakers.json"] is not None
+        "turns": raw["speakers.json"] is not _MISSING
         and _parse_list(Turn, raw["speakers.json"], "speakers.json", "turn_id", report),
-        "voice": raw["voice.json"] is not None
+        "voice": raw["voice.json"] is not _MISSING
         and _parse_one(VoiceFile, raw["voice.json"], "voice.json", report),
-        "events": raw["events.json"] is not None
+        "events": raw["events.json"] is not _MISSING
         and _parse_list(Event, raw["events.json"], "events.json", "event_id", report),
     }
     if not report.ok:

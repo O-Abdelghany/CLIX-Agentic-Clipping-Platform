@@ -34,6 +34,21 @@ class RuleCheckTests(unittest.TestCase):
         _, found = self.problems()
         self.assertIn((3, "error", "E0003"), found)
 
+    def test_half_timed_word(self):
+        self.edit("transcript.json", lambda s: s[0]["words"][0].update(start=99.0, end=None))
+        report, found = self.problems()
+        self.assertIn((3, "error", "S0001"), found)
+
+    def test_bad_duration(self):
+        for bad in ("Infinity", "0", "NaN"):
+            with self.subTest(duration=bad):
+                (self.fx.stage1 / "episode.json").write_text(
+                    '{"episode_id": "x", "duration": %s, "chunk_edges": [30.0]}' % bad,
+                    encoding="utf-8")
+                report, found = self.problems()
+                self.assertEqual([p.item_id for p in report.errors], ["episode.json"])
+                self.assertEqual(report.errors[0].check, 3)
+
     def test_duplicate_sentence_id(self):
         self.edit("transcript.json", lambda s: s[4].update(sentence_id="S0004"))
         _, found = self.problems()

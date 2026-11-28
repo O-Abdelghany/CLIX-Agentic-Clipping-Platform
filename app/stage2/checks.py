@@ -59,6 +59,16 @@ def _timed_items(data):
 def check_times(data, report: CheckReport) -> None:
     """Check 3: times are inside the episode, and each end is after its start."""
     duration = data.episode.duration
+    if not (math.isfinite(duration) and duration > 0):
+        # One clear error instead of one per item.
+        report.add(3, "error", f"episode duration {duration} is not a positive number",
+                   "episode.json")
+        return
+    for s in data.sentences:
+        for w in s.words:
+            if (w.start is None) != (w.end is None):
+                report.add(3, "error", f"word {w.text!r} has only one of start/end",
+                           s.sentence_id)
     for item_id, start, end in _timed_items(data):
         if not (0 <= start < end <= duration):
             # Report word problems under their sentence ID, so they are easy to find.

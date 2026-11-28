@@ -60,6 +60,14 @@ class LoaderTests(unittest.TestCase):
         self.assertIsNone(data)
         self.assertIn((2, "transcript.json"), checks(report))
 
+    def test_json_null_file(self):
+        for name in ("transcript.json", "episode.json", "voice.json"):
+            (self.fx.stage1 / name).write_text("null", encoding="utf-8")
+        data, report = load_stage1(self.fx.episode)
+        self.assertIsNone(data)
+        for name in ("transcript.json", "episode.json", "voice.json"):
+            self.assertIn((2, name), checks(report))
+
     def test_arabic_text_kept(self):
         original = self.fx.read("transcript.json")[1]["text"]
         raw = (self.fx.stage1 / "transcript.json").read_bytes()
