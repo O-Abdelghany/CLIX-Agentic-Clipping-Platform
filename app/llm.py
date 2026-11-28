@@ -10,17 +10,22 @@ What call_model does for every call:
   1. Sends the prompt and reads the text answer.
   2. Checks it against the Pydantic schema. If it does not fit, asks once more
      and shows the model the error. Still wrong -> LLMOutputError.
-  3. On a rate limit (HTTP 429/503) waits and tries again; after `max_waits`
-     waits, switches to Ollama if CLIX_LLM_FALLBACK=ollama, else LLMRateLimitError.
+  3. On a rate limit or a temporary server error (HTTP 429, 500, 502, 503, 504) waits
+     and tries again; after `max_waits` waits (or at once when the daily quota is used
+     up), switches to Ollama if CLIX_LLM_FALLBACK=ollama, else LLMRateLimitError.
+     Once it has switched, the rest of that call stays on Ollama.
 All errors are LLMError, so a stage can catch one type and record a stage error
 instead of crashing the whole job. The API key is never put in URLs, logs or errors.
 
 Uses only the Python standard library for HTTP (no extra packages).
 """
 
+import http.client
 import json
+import math
 import os
 import re
+import sys
 import time
 import urllib.error
 import urllib.request
@@ -33,6 +38,7 @@ T = TypeVar("T", bound=BaseModel)
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models"
 PROVIDERS = ("gemini", "ollama")
+RETRY_STATUSES = (429, 500, 502, 503, 504)  # rate limit or temporary server trouble
 
 
 # ---------------- errors ----------------
@@ -77,6 +83,16 @@ class LLMConfig:
     @classmethod
     def from_env(cls) -> "LLMConfig":
         env = os.environ.get
+
+        def number(name, kind, default):
+            raw = env(name)
+            if raw is None:
+                return default
+            try:
+                return kind(raw)
+            except ValueError:
+                raise LLMError(f"{name} must be a number, got {raw!r}") from None
+
         cfg = cls(
             provider=env("CLIX_LLM_PROVIDER", "gemini").strip().lower(),
             gemini_api_key=env("GEMINI_API_KEY") or None,
@@ -84,15 +100,17 @@ class LLMConfig:
             gemini_json_mode=_flag(env("CLIX_GEMINI_JSON_MODE")),
             ollama_url=env("CLIX_OLLAMA_URL", cls.ollama_url).rstrip("/"),
             ollama_model=env("CLIX_OLLAMA_MODEL") or None,
-            ollama_num_ctx=int(env("CLIX_OLLAMA_NUM_CTX", cls.ollama_num_ctx)),
+            ollama_num_ctx=number("CLIX_OLLAMA_NUM_CTX", int, cls.ollama_num_ctx),
             fallback=env("CLIX_LLM_FALLBACK", "none").strip().lower(),
-            max_waits=int(env("CLIX_LLM_MAX_WAITS", cls.max_waits)),
-            timeout=float(env("CLIX_LLM_TIMEOUT", cls.timeout)),
+            max_waits=number("CLIX_LLM_MAX_WAITS", int, cls.max_waits),
+            timeout=number("CLIX_LLM_TIMEOUT", float, cls.timeout),
         )
         if cfg.provider not in PROVIDERS:
             raise LLMError(f"CLIX_LLM_PROVIDER must be one of {PROVIDERS}, got {cfg.provider!r}")
         if cfg.fallback not in ("ollama", "none"):
             raise LLMError(f"CLIX_LLM_FALLBACK must be 'ollama' or 'none', got {cfg.fallback!r}")
+        if cfg.fallback == "ollama" and not cfg.ollama_model:
+            raise LLMError("CLIX_LLM_FALLBACK=ollama needs CLIX_OLLAMA_MODEL (a model you pulled)")
         return cfg
 
 
@@ -100,19 +118,21 @@ class LLMConfig:
 
 def _post_json(url: str, payload: dict, headers: dict, timeout: float) -> dict:
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-    request = urllib.request.Request(
-        url, data=data, headers={"Content-Type": "application/json", **headers}, method="POST")
     try:
+        request = urllib.request.Request(
+            url, data=data, headers={"Content-Type": "application/json", **headers}, method="POST")
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", "replace")
-        raise HTTPStatusError(exc.code, body, dict(exc.headers or {})) from None
-    except (urllib.error.URLError, TimeoutError, OSError) as exc:
-        host = url.split("/")[2] if "//" in url else url
-        raise LLMError(f"could not reach {host}: {exc}") from None
-    except json.JSONDecodeError as exc:
+        # Lower-case header names so Retry-After is found whatever its case.
+        headers_out = {k.lower(): v for k, v in (exc.headers or {}).items()}
+        raise HTTPStatusError(exc.code, body, headers_out) from None
+    except (json.JSONDecodeError, UnicodeDecodeError) as exc:
         raise LLMError(f"provider sent a reply that is not JSON: {exc}") from None
+    except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError,
+            ValueError) as exc:
+        raise LLMError(f"could not reach the model server ({url}): {exc}") from None
 
 
 def _sleep(seconds: float) -> None:
@@ -133,13 +153,17 @@ def _gemini_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
         payload["generationConfig"]["responseMimeType"] = "application/json"
     reply = _post_json(f"{GEMINI_URL}/{cfg.gemini_model}:generateContent", payload,
                        {"x-goog-api-key": cfg.gemini_api_key}, cfg.timeout)
-    candidates = reply.get("candidates") or []
-    parts = (candidates[0].get("content") or {}).get("parts") or [] if candidates else []
-    # Skip "thought" parts some models return; keep the answer text.
-    answer = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-    if not answer.strip():
+    try:
+        candidates = reply.get("candidates") or []
+        first = candidates[0] if candidates else {}
+        parts = (first.get("content") or {}).get("parts") or []
+        # Skip "thought" parts some models return; keep the answer text.
+        answer = "".join(p.get("text") or "" for p in parts if not p.get("thought"))
         reason = (reply.get("promptFeedback") or {}).get("blockReason") or (
-            candidates[0].get("finishReason") if candidates else "no candidates")
+            first.get("finishReason") or "no candidates")
+    except (AttributeError, TypeError, KeyError, IndexError) as exc:
+        raise LLMOutputError(f"Gemini reply has an unexpected shape: {exc}") from None
+    if not answer.strip():
         raise LLMOutputError(f"Gemini returned no text ({reason})")
     return answer
 
@@ -152,8 +176,11 @@ def _ollama_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
     payload = {"model": cfg.ollama_model, "messages": messages, "stream": False, "format": "json",
                "options": {"num_ctx": cfg.ollama_num_ctx, "temperature": 0}}
     reply = _post_json(f"{cfg.ollama_url}/api/chat", payload, {}, cfg.timeout)
-    answer = (reply.get("message") or {}).get("content", "")
-    if not answer.strip():
+    try:
+        answer = (reply.get("message") or {}).get("content") or ""
+    except AttributeError as exc:
+        raise LLMOutputError(f"Ollama reply has an unexpected shape: {exc}") from None
+    if not isinstance(answer, str) or not answer.strip():
         raise LLMOutputError("Ollama returned no text")
     return answer
 
@@ -161,41 +188,66 @@ def _ollama_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
 _SENDERS = {"gemini": _gemini_text, "ollama": _ollama_text}
 
 
+def _details(err: HTTPStatusError) -> list:
+    try:
+        details = json.loads(err.body).get("error", {}).get("details", [])
+        return details if isinstance(details, list) else []
+    except (ValueError, AttributeError, TypeError):
+        return []
+
+
+def _daily_quota_used_up(err: HTTPStatusError) -> bool:
+    """Gemini says which quota was hit; waiting a minute will not fix a per-day quota."""
+    for d in _details(err):
+        violations = d.get("violations") if isinstance(d, dict) else None
+        for v in violations if isinstance(violations, list) else []:
+            if isinstance(v, dict) and "PerDay" in str(v.get("quotaId", "")):
+                return True
+    return False
+
+
 def _retry_delay(err: HTTPStatusError, waits_so_far: int) -> float:
     """Use the provider's hint (Gemini retryDelay or Retry-After), else 2, 4, 8 ... s; max 60."""
     hint = None
-    try:
-        for detail in json.loads(err.body).get("error", {}).get("details", []):
-            if "retryDelay" in detail:
-                hint = float(str(detail["retryDelay"]).rstrip("s"))
-    except (ValueError, AttributeError, TypeError):
-        pass
+    for d in _details(err):
+        if isinstance(d, dict) and "retryDelay" in d:
+            try:
+                hint = float(str(d["retryDelay"]).rstrip("s"))
+            except ValueError:
+                pass
     if hint is None:
         try:
-            hint = float(err.headers.get("Retry-After"))
+            hint = float((err.headers or {}).get("retry-after"))
         except (TypeError, ValueError):
-            hint = 2.0 * 2 ** waits_so_far
+            hint = None
+    if hint is None or not math.isfinite(hint):
+        hint = 2.0 * 2 ** waits_so_far
     return min(max(hint, 0.0), 60.0)
 
 
-def _send(prompt: str, system: str | None, cfg: LLMConfig) -> str:
-    """Send with rate-limit waits, then fall back to Ollama if configured."""
+def _send(prompt: str, system: str | None, cfg: LLMConfig) -> tuple[str, LLMConfig]:
+    """Send with waits on rate limits, then fall back to Ollama if configured.
+
+    Returns the answer and the config that produced it, so a retry can stay on
+    Ollama after a fallback instead of waiting for Gemini all over again.
+    """
     waits = 0
     while True:
         try:
-            return _SENDERS[cfg.provider](prompt, system, cfg)
+            return _SENDERS[cfg.provider](prompt, system, cfg), cfg
         except HTTPStatusError as err:
-            if err.status not in (429, 503):
+            if err.status not in RETRY_STATUSES:
                 raise LLMError(f"{cfg.provider} request failed: HTTP {err.status}: "
                                f"{err.body[:300]}") from None
-            if waits < cfg.max_waits:
+            daily = err.status == 429 and _daily_quota_used_up(err)
+            if not daily and waits < cfg.max_waits:
                 _sleep(_retry_delay(err, waits))
                 waits += 1
                 continue
             if cfg.fallback == "ollama" and cfg.provider != "ollama":
                 return _send(prompt, system, _as_ollama(cfg))
-            raise LLMRateLimitError(
-                f"{cfg.provider} is still rate-limited after {waits} waits") from None
+            why = "the daily free quota is used up" if daily else f"still failing after {waits} waits"
+            raise LLMRateLimitError(f"{cfg.provider}: {why} (HTTP {err.status})") from None
 
 
 def _as_ollama(cfg: LLMConfig) -> LLMConfig:
@@ -223,7 +275,7 @@ def call_model(prompt: str, schema: type[T], *, system: str | None = None,
     attempt_prompt, last_error = prompt, ""
     for _ in range(2):
         try:
-            text = _send(attempt_prompt, system, cfg)
+            text, cfg = _send(attempt_prompt, system, cfg)  # stays on Ollama after a fallback
             return schema.model_validate_json(_json_part(text))
         except ValidationError as exc:
             last_error = str(exc)
@@ -246,7 +298,11 @@ def count_tokens(text: str, config: LLMConfig | None = None) -> int:
     reply = _post_json(f"{GEMINI_URL}/{cfg.gemini_model}:countTokens",
                        {"contents": [{"role": "user", "parts": [{"text": text}]}]},
                        {"x-goog-api-key": cfg.gemini_api_key}, cfg.timeout)
-    return int(reply["totalTokens"])
+    try:
+        # proto3 JSON leaves out zero values, so an empty text gives {}.
+        return int(reply.get("totalTokens", 0))
+    except (AttributeError, TypeError, ValueError) as exc:
+        raise LLMError(f"unexpected countTokens reply: {exc}") from None
 
 
 # ---------------- command line: check your setup ----------------
@@ -260,6 +316,8 @@ def main(argv: list[str]) -> int:
     if argv != ["check"]:
         print("usage: python -m app.llm check")
         return 2
+    if getattr(sys.stdout, "reconfigure", None):
+        sys.stdout.reconfigure(encoding="utf-8")
     try:
         cfg = LLMConfig.from_env()
         model = cfg.gemini_model if cfg.provider == "gemini" else cfg.ollama_model
@@ -272,5 +330,4 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    import sys
     sys.exit(main(sys.argv[1:]))

@@ -176,9 +176,6 @@ class ConfigTests(unittest.TestCase):
         self.assertNotIn("test-key", repr(GEMINI))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class CheckCommandTests(unittest.TestCase):
     def test_check_command_ok(self):
@@ -189,3 +186,90 @@ class CheckCommandTests(unittest.TestCase):
     def test_check_command_reports_error(self):
         with mock.patch.dict("os.environ", {}, clear=True):
             self.assertEqual(llm.main(["check"]), 1)
+
+
+class RobustnessTests(unittest.TestCase):
+    """Odd replies, bad settings and network problems must become LLMError, never a crash."""
+
+    def setUp(self):
+        self.post = mock.patch.object(llm, "_post_json").start()
+        self.sleep = mock.patch.object(llm, "_sleep").start()
+        self.addCleanup(mock.patch.stopall)
+
+    def test_odd_gemini_replies(self):
+        for reply in ([], {"candidates": [None]}, {"candidates": [{"content": {"parts": [{"text": None}]}}]},
+                      {"candidates": "x"}):
+            with self.subTest(reply=reply):
+                self.post.return_value = reply
+                with self.assertRaises(LLMOutputError):
+                    call_model("p", Answer, config=GEMINI)
+
+    def test_odd_ollama_reply(self):
+        self.post.return_value = {"message": {"content": None}}
+        with self.assertRaises(LLMOutputError):
+            call_model("p", Answer, config=LLMConfig(provider="ollama", ollama_model="m"))
+
+    def test_count_tokens_empty_reply_is_zero(self):
+        self.post.return_value = {}
+        self.assertEqual(count_tokens("", config=GEMINI), 0)
+
+    def test_bad_number_in_env(self):
+        for name, value in (("CLIX_OLLAMA_NUM_CTX", "16k"), ("CLIX_LLM_TIMEOUT", "")):
+            with self.subTest(name=name), mock.patch.dict("os.environ", {name: value}, clear=True):
+                with self.assertRaisesRegex(LLMError, name):
+                    LLMConfig.from_env()
+
+    def test_fallback_without_ollama_model(self):
+        env = {"CLIX_LLM_FALLBACK": "ollama"}
+        with mock.patch.dict("os.environ", env, clear=True):
+            with self.assertRaisesRegex(LLMError, "CLIX_OLLAMA_MODEL"):
+                LLMConfig.from_env()
+
+    def test_check_command_bad_env_no_traceback(self):
+        with mock.patch.dict("os.environ", {"CLIX_LLM_TIMEOUT": "soon"}, clear=True):
+            self.assertEqual(llm.main(["check"]), 1)
+
+    def test_fallback_is_sticky_for_the_retry(self):
+        calls = []
+        def fake(url, payload, headers, timeout):
+            calls.append(url)
+            if "generativelanguage" in url:
+                raise rate_limited("1s")
+            return ollama_reply('{"bad": 1}') if len(calls) <= WITH_FALLBACK.max_waits + 2                 else ollama_reply('{"title": "ok"}')
+        self.post.side_effect = fake
+        self.assertEqual(call_model("p", Answer, config=WITH_FALLBACK).title, "ok")
+        self.assertEqual(sum("generativelanguage" in u for u in calls), WITH_FALLBACK.max_waits + 1)
+
+    def test_daily_quota_skips_waits(self):
+        body = {"error": {"code": 429, "details": [
+            {"@type": "type.googleapis.com/google.rpc.QuotaFailure",
+             "violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}]},
+            {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "40s"}]}}
+        self.post.side_effect = llm.HTTPStatusError(429, json.dumps(body), {})
+        with self.assertRaisesRegex(LLMRateLimitError, "daily"):
+            call_model("p", Answer, config=GEMINI)
+        self.sleep.assert_not_called()
+
+    def test_retry_after_header_any_case_and_nan(self):
+        err = llm.HTTPStatusError(429, "", {"retry-after": "30"})
+        self.assertEqual(llm._retry_delay(err, 0), 30.0)
+        err = llm.HTTPStatusError(429, "", {"Retry-After": "nan"})
+        self.assertEqual(llm._retry_delay(err, 1), 4.0)
+
+    def test_server_errors_500_504_are_retried(self):
+        self.post.side_effect = [llm.HTTPStatusError(500, "oops", {}),
+                                 llm.HTTPStatusError(504, "deadline", {}),
+                                 gemini_reply('{"title": "ok"}')]
+        self.assertEqual(call_model("p", Answer, config=GEMINI).title, "ok")
+
+
+class PostJsonTests(unittest.TestCase):
+    def test_bad_url_is_llm_error(self):
+        for url in ("http//localhost:11434/api/chat", "http://local host:11434/api/chat"):
+            with self.subTest(url=url):
+                with self.assertRaises(LLMError):
+                    llm._post_json(url, {}, {}, 1)
+
+
+if __name__ == "__main__":
+    unittest.main()

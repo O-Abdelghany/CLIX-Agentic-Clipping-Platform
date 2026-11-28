@@ -19,7 +19,7 @@ CLAUDE.md: one place calls models; provider and model come from config or enviro
   - `CLIX_LLM_FALLBACK` = `ollama` | `none` (default `none`)
   - `CLIX_LLM_MAX_WAITS` default 5 rate-limit waits; `CLIX_LLM_TIMEOUT` default 300 s
 - `call_model(prompt, schema, *, system=None, config=None) -> T` (T = the Pydantic schema). Steps: send; extract text; strip ```json fences; `schema.model_validate_json`. On invalid JSON or validation error: one retry with the error appended to the prompt. Still invalid → `LLMOutputError`.
-- Rate limits: HTTP 429 or 503 → wait (Gemini `retryDelay` / `Retry-After` if given, else 2, 4, 8 … s, capped 60 s) and retry, up to `max_waits`. Still limited → fall back to Ollama if configured, else `LLMRateLimitError`.
+- Rate limits and temporary server errors: HTTP 429, 500, 502, 503 or 504 → wait (no waiting when Gemini says the per-day quota is used up; after a fallback the rest of the call stays on Ollama). Wait (Gemini `retryDelay` / `Retry-After` if given, else 2, 4, 8 … s, capped 60 s) and retry, up to `max_waits`. Still limited → fall back to Ollama if configured, else `LLMRateLimitError`.
 - Other HTTP or network errors → `LLMError` with status and a short message (no key in it).
 - `count_tokens(text, config=None) -> int`: Gemini `countTokens` endpoint; Ollama has none, so it raises `LLMError` there (callers fall back to the estimate in `app/stage2/lines.py`).
 - All errors subclass `LLMError`, so a pass can catch one type and record a stage error.
