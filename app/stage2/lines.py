@@ -13,6 +13,7 @@ import sys
 from collections import defaultdict
 from typing import Callable
 
+from app.config import CHARS_PER_TOKEN
 from app.schemas.stage1 import Event, Sentence
 from app.stage2.prep import Stage1Data, load_stage1
 
@@ -78,8 +79,9 @@ def pass2_lines(data: Stage1Data, start_id: str, end_id: str, context: int = 3) 
 
 
 def estimate_tokens(text: str) -> int:
-    """ROUGH estimate (about 3 characters per token). Replace with the chosen model's tokenizer."""
-    return math.ceil(len(text) / 3)
+    """Rough estimate: CHARS_PER_TOKEN characters per token (measured on mixed Arabic/English
+    with Gemma). For an exact number use app.llm.count_tokens."""
+    return math.ceil(len(text) / CHARS_PER_TOKEN)
 
 
 def describe_pass1_size(data: Stage1Data,

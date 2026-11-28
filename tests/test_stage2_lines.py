@@ -71,7 +71,7 @@ class LinesTests(unittest.TestCase):
     def test_estimate_tokens(self):
         self.assertEqual(estimate_tokens(""), 0)
         self.assertEqual(estimate_tokens("abcd"), 2)
-        self.assertEqual(estimate_tokens("abcdef"), 2)
+        self.assertEqual(estimate_tokens("abcdef"), 3)  # 2 characters per token
 
     def test_cli_prints_estimate(self):
         r = subprocess.run([sys.executable, "-m", "app.stage2.lines", str(FIXTURE_EPISODE)],

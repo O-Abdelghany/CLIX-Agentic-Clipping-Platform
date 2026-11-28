@@ -1,0 +1,44 @@
+# CLIX decision log
+
+Decisions made while building, for the team to review. ammar asked (2026-11-28) to "choose the best" for open decisions and discuss afterwards.
+Each entry: the decision, the alternatives, why, and where to change it. Numbers live in `app/config.py` unless noted, so changing one is a one-line edit.
+
+Status: **Decided by ammar** or **Claude's call (to review)**.
+
+## Provider and model
+
+1. **Gemini API free tier by default, Ollama backup.** Decided by ammar. Alternatives: Groq (8K tokens/min too small for a window), OpenRouter (50 free requests/day), Cerebras (free tier ended). Change: `.env`.
+2. **Starting model `gemma-4-31b-it`.** Claude's call. In the candidate list, open, runs small on Ollama. Final pick after the answer-key test. Change: `CLIX_GEMINI_MODEL` in `.env`.
+3. **Plain HTTP with the standard library, no SDK.** Claude's call. Two POST requests do not need two new packages.
+
+## Stage 2
+
+4. **Pass 1 in window mode.** Decided by ammar.
+5. **Token estimate = characters ÷ 2.** Claude's call. Measured on the test episode: the real Gemma count was 127 tokens for 266 characters (2.1 characters per token); the first guess (÷3) undercounted by 40%. Mixed Arabic is token-heavy. Change: `CHARS_PER_TOKEN`.
+6. **Window size 16,000 tokens of transcript.** Claude's call. The design doc says start at 15–20K; Gemma 4's context is far larger, but smaller windows give better segment boundaries and stay under free-tier tokens-per-minute limits. Change: `PASS1_WINDOW_TOKENS`.
+7. **Long-topic rule: half a window.** From the design doc. If the unfinished segment is longer than half a window, it is closed at the window edge so the loop always moves forward. Change: `LONG_TOPIC_FRACTION`.
+8. **Merge step returns three small lists** (neighbor segments to join, thread name aliases, entity aliases) and code applies them. Claude's call: the model never rewrites the segment list itself, so it cannot lose or invent sentences.
+9. **Pass 2 context: 3 sentences before and after a segment.** Claude's call ("a few" in the doc). Change: `PASS2_CONTEXT_SENTENCES`.
+10. **Pass 2 workers: 2 at a time.** Claude's call. Free-tier per-minute limits are low; more workers mostly cause waits. Change: `PASS2_WORKERS`.
+11. **When a model answer has IDs that do not exist or break order rules:** ask once more, showing the problems; if still wrong, drop only the broken items and record a stage error. Claude's call. Follows "retry once, then record a stage error, never crash".
+12. **Energy = percentile against the speaker's own voice points** (loudness and speaking speed averaged). The moment's main speaker is the one with the most speaking time in it. Peak = the highest single point. Claude's call; the doc fixes the idea (percentiles vs the speaker's usual voice) but not the formula.
+13. **Reaction strength = percentile of this reaction's length among the same speaker's reactions of the same type**; `null` when the speaker has fewer than 3 such events. Claude's call: "compared with the speaker's usual behaviour" without inventing a number when there is too little data.
+14. **Edge repair** re-runs Pass 2 on the joined sentences of the two halves (plus context) and keeps the new moment that covers the cut. If only one side marked the cut, the repair uses the flagged moment plus the neighboring segment. From the design doc.
+15. **Pass 3 resolves every reference, not lazily.** Claude's call: about 1–2 calls per episode; lazy mode saves little and complicates Stage 3.
+
+## Stage 3
+
+16. **Pre-ranking in code, then the model scores at most 20 candidates per episode.** Claude's call. Scoring every moment (often 100+) would use the whole free daily quota. The code pre-score uses only Stage 2 hints: complete, landing present, a usable hook candidate, value present, reactions count, energy peak. Change: `STAGE3_MAX_CANDIDATES`.
+17. **Silence and music trim: anything longer than 1.0 s is cut down to 0.3 s.** Claude's call (open decision "silence threshold"). Keeps short pauses for joke timing; cuts dead air. Change: `TRIM_MIN_SECONDS`, `TRIM_KEEP_SECONDS`.
+18. **Context extension: follow `needs_context` links back at most 20 s.** Claude's call. Farther back would make a different clip; the Self-contained score and the title must handle it instead (matches the worked example). Change: `MAX_CONTEXT_EXTENSION_SECONDS`.
+19. **Ads: a candidate that overlaps an ad segment is shrunk to the side without the ad if the moment still fits; otherwise rejected.** Claude's call; window rule A3 says "no ad reads".
+20. **Pass mark: every core criterion ≥ 3 out of 5.** Claude's call (open decision). A clip with one weak core area fails, matching "the clip fails if these score low".
+21. **Reactions count double.** From the rubric ("a starting guess"). Total = 4 core + energy + 2 × reactions (max 35). Change: `REACTIONS_WEIGHT`.
+22. **Cold open only when the natural opening is weak** (the model's opening hook score < 3) **and** a hook candidate exists that makes sense alone and does not give away the answer. Claude's call, following the rubric's suggestion.
+23. **Scoring is one model call per candidate** that returns the six scores with evidence, the title, and the cold-open choice. Claude's call: fewer calls on the free tier; code checks every ID and the cold-open rules.
+24. **Stage 3 keeps every clip it scored**, marked pass or fail, sorted by total. Stage 4 does the final ranking. Revision with Stage 4 feedback is supported (`feedback` argument) but Stage 4 itself is not built yet.
+
+## Code
+
+25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.
+26. **Every pass takes an `ask` function** (default: `app.llm.call_model`), so tests use a fake model and never touch the network.

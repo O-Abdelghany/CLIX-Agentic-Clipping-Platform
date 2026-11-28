@@ -1,0 +1,2 @@
+pydantic>=2.13
+langgraph>=1.2

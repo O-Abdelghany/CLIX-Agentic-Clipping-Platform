@@ -145,3 +145,86 @@ class Link(_Out):
 
 class Pass3Output(_Out):
     links: list[Link] = []
+
+
+# ---------- Pass 1 merge step (window mode) ----------
+
+class Alias(_Out):
+    alias: str
+    canonical: str
+
+
+class MergeOutput(_Out):
+    """The merge step never rewrites segments; it only says what to join (code applies it)."""
+    merge_with_next: list[int] = []  # 1-based segment numbers to join with the next one
+    thread_aliases: list[Alias] = []  # "the delivery app" -> "Tawseel"
+    entity_aliases: list[Alias] = []  # "my brother" -> "Ahmed"
+    episode_summary: str | None = None
+
+
+# ---------- What Stage 2 stores (written by code, read by Stage 3) ----------
+
+class Segment(_Out):
+    id: str  # SEG01
+    start_id: str
+    end_id: str
+    start: float
+    end: float
+    title: str
+    summary: str
+    thread: str | None = None
+    kind: Literal["main", "tangent", "ad", "intro", "outro", "other"]
+
+
+class Skeleton(_Out):
+    episode_id: str
+    episode_summary: str | None = None
+    segments: list[Segment] = []
+
+
+class Energy(_Out):
+    speaker_id: str | None = None
+    average_percentile: float | None = None  # 0-100 vs the speaker's own voice points
+    peak_percentile: float | None = None
+    peak_time: float | None = None
+
+
+class StoredReaction(Reaction):
+    start: float | None = None
+    end: float | None = None
+    strength: float | None = None  # 0-100 percentile vs the speaker's usual reactions; None if too little data
+
+
+class StoredMoment(Moment):
+    id: str  # SEG11-M01
+    segment_id: str
+    start: float
+    end: float
+    energy: Energy = Energy()
+    reactions: list[StoredReaction] = []
+    repaired: bool = False  # True when edge repair joined two halves
+
+
+class SegmentDetail(_Out):
+    segment_id: str
+    ad: bool
+    questions: list[Question] = []
+    moments: list[StoredMoment] = []
+    unresolved_references: list[UnresolvedReference] = []
+
+
+class IndexEntry(_Out):
+    id: str
+    start: float
+    end: float
+    title: str
+    thread: str | None = None
+    kind: str
+    ad: bool = False
+    moments: list[str] = []
+    file: str
+
+
+class StageError(_Out):
+    step: str  # e.g. "pass1 window 2", "pass2 SEG04"
+    message: str
