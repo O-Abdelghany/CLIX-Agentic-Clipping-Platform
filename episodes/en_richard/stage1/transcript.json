@@ -1,0 +1,4136 @@
+[
+ {
+  "sentence_id": "S0001",
+  "speaker_id": "SPK1",
+  "start": 25.02,
+  "end": 28.8,
+  "text": "This is really a two-hour presentation I give to high school students, cut down to three",
+  "language": "en",
+  "confidence": 0.7807,
+  "words": [
+   {
+    "text": "This",
+    "start": 25.02,
+    "end": 25.04,
+    "confidence": null
+   },
+   {
+    "text": "is",
+    "start": 25.04,
+    "end": 25.16,
+    "confidence": null
+   },
+   {
+    "text": "really",
+    "start": 25.16,
+    "end": 25.46,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 25.46,
+    "end": 25.72,
+    "confidence": null
+   },
+   {
+    "text": "two-hour",
+    "start": 25.72,
+    "end": 26.18,
+    "confidence": null
+   },
+   {
+    "text": "presentation",
+    "start": 26.18,
+    "end": 26.64,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 26.64,
+    "end": 26.92,
+    "confidence": null
+   },
+   {
+    "text": "give",
+    "start": 26.92,
+    "end": 27.02,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 27.02,
+    "end": 27.14,
+    "confidence": null
+   },
+   {
+    "text": "high",
+    "start": 27.14,
+    "end": 27.28,
+    "confidence": null
+   },
+   {
+    "text": "school",
+    "start": 27.28,
+    "end": 27.52,
+    "confidence": null
+   },
+   {
+    "text": "students,",
+    "start": 27.52,
+    "end": 28.22,
+    "confidence": null
+   },
+   {
+    "text": "cut",
+    "start": 28.22,
+    "end": 28.3,
+    "confidence": null
+   },
+   {
+    "text": "down",
+    "start": 28.3,
+    "end": 28.5,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 28.5,
+    "end": 28.62,
+    "confidence": null
+   },
+   {
+    "text": "three",
+    "start": 28.62,
+    "end": 28.8,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0002",
+  "speaker_id": "SPK1",
+  "start": 28.84,
+  "end": 29.7,
+  "text": "minutes.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "minutes.",
+    "start": 28.84,
+    "end": 29.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0003",
+  "speaker_id": "SPK1",
+  "start": 29.7,
+  "end": 33.54,
+  "text": "And it all started one day on a plane on my way to TED seven years ago.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "And",
+    "start": 29.7,
+    "end": 29.74,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 29.74,
+    "end": 29.84,
+    "confidence": null
+   },
+   {
+    "text": "all",
+    "start": 29.84,
+    "end": 29.98,
+    "confidence": null
+   },
+   {
+    "text": "started",
+    "start": 29.98,
+    "end": 30.26,
+    "confidence": null
+   },
+   {
+    "text": "one",
+    "start": 30.26,
+    "end": 30.5,
+    "confidence": null
+   },
+   {
+    "text": "day",
+    "start": 30.5,
+    "end": 30.66,
+    "confidence": null
+   },
+   {
+    "text": "on",
+    "start": 30.66,
+    "end": 30.8,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 30.8,
+    "end": 30.94,
+    "confidence": null
+   },
+   {
+    "text": "plane",
+    "start": 30.94,
+    "end": 31.12,
+    "confidence": null
+   },
+   {
+    "text": "on",
+    "start": 31.12,
+    "end": 31.28,
+    "confidence": null
+   },
+   {
+    "text": "my",
+    "start": 31.28,
+    "end": 31.42,
+    "confidence": null
+   },
+   {
+    "text": "way",
+    "start": 31.42,
+    "end": 31.54,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 31.54,
+    "end": 31.72,
+    "confidence": null
+   },
+   {
+    "text": "TED",
+    "start": 31.72,
+    "end": 31.94,
+    "confidence": null
+   },
+   {
+    "text": "seven",
+    "start": 31.94,
+    "end": 32.28,
+    "confidence": null
+   },
+   {
+    "text": "years",
+    "start": 32.28,
+    "end": 32.6,
+    "confidence": null
+   },
+   {
+    "text": "ago.",
+    "start": 32.6,
+    "end": 33.54,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0004",
+  "speaker_id": "SPK1",
+  "start": 33.54,
+  "end": 39.7,
+  "text": "And in the seat next to me was a high school student, a teenager, and she came from a really poor family.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "And",
+    "start": 33.54,
+    "end": 33.62,
+    "confidence": null
+   },
+   {
+    "text": "in",
+    "start": 33.62,
+    "end": 33.8,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 33.8,
+    "end": 33.92,
+    "confidence": null
+   },
+   {
+    "text": "seat",
+    "start": 33.92,
+    "end": 34.08,
+    "confidence": null
+   },
+   {
+    "text": "next",
+    "start": 33.9,
+    "end": 34.38,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 34.38,
+    "end": 34.48,
+    "confidence": null
+   },
+   {
+    "text": "me",
+    "start": 34.48,
+    "end": 34.58,
+    "confidence": null
+   },
+   {
+    "text": "was",
+    "start": 34.58,
+    "end": 34.76,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 34.76,
+    "end": 35.16,
+    "confidence": null
+   },
+   {
+    "text": "high",
+    "start": 35.16,
+    "end": 36.46,
+    "confidence": null
+   },
+   {
+    "text": "school",
+    "start": 36.46,
+    "end": 36.7,
+    "confidence": null
+   },
+   {
+    "text": "student,",
+    "start": 36.7,
+    "end": 37.1,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 37.1,
+    "end": 37.18,
+    "confidence": null
+   },
+   {
+    "text": "teenager,",
+    "start": 37.18,
+    "end": 37.78,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 37.78,
+    "end": 38.18,
+    "confidence": null
+   },
+   {
+    "text": "she",
+    "start": 38.18,
+    "end": 38.28,
+    "confidence": null
+   },
+   {
+    "text": "came",
+    "start": 38.28,
+    "end": 38.48,
+    "confidence": null
+   },
+   {
+    "text": "from",
+    "start": 38.48,
+    "end": 38.64,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 38.64,
+    "end": 38.78,
+    "confidence": null
+   },
+   {
+    "text": "really",
+    "start": 38.78,
+    "end": 38.96,
+    "confidence": null
+   },
+   {
+    "text": "poor",
+    "start": 38.96,
+    "end": 39.22,
+    "confidence": null
+   },
+   {
+    "text": "family.",
+    "start": 39.22,
+    "end": 39.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0005",
+  "speaker_id": "SPK1",
+  "start": 39.7,
+  "end": 42.78,
+  "text": "And she wanted to make something of her life.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "And",
+    "start": 39.7,
+    "end": 40.4,
+    "confidence": null
+   },
+   {
+    "text": "she",
+    "start": 40.4,
+    "end": 40.56,
+    "confidence": null
+   },
+   {
+    "text": "wanted",
+    "start": 40.26,
+    "end": 41.42,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 41.42,
+    "end": 41.58,
+    "confidence": null
+   },
+   {
+    "text": "make",
+    "start": 41.58,
+    "end": 41.74,
+    "confidence": null
+   },
+   {
+    "text": "something",
+    "start": 41.74,
+    "end": 42.06,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 42.06,
+    "end": 42.22,
+    "confidence": null
+   },
+   {
+    "text": "her",
+    "start": 42.22,
+    "end": 42.32,
+    "confidence": null
+   },
+   {
+    "text": "life.",
+    "start": 42.32,
+    "end": 42.78,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0006",
+  "speaker_id": "SPK1",
+  "start": 42.78,
+  "end": 44.42,
+  "text": "And she asked me a simple little question.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "And",
+    "start": 42.78,
+    "end": 42.96,
+    "confidence": null
+   },
+   {
+    "text": "she",
+    "start": 42.96,
+    "end": 43.06,
+    "confidence": null
+   },
+   {
+    "text": "asked",
+    "start": 43.06,
+    "end": 43.32,
+    "confidence": null
+   },
+   {
+    "text": "me",
+    "start": 43.32,
+    "end": 43.44,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 43.44,
+    "end": 43.56,
+    "confidence": null
+   },
+   {
+    "text": "simple",
+    "start": 43.56,
+    "end": 43.82,
+    "confidence": null
+   },
+   {
+    "text": "little",
+    "start": 43.82,
+    "end": 44.0,
+    "confidence": null
+   },
+   {
+    "text": "question.",
+    "start": 44.0,
+    "end": 44.42,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0007",
+  "speaker_id": "SPK1",
+  "start": 44.42,
+  "end": 46.62,
+  "text": "She said, what leads to success?",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "She",
+    "start": 44.42,
+    "end": 44.96,
+    "confidence": null
+   },
+   {
+    "text": "said,",
+    "start": 44.96,
+    "end": 45.68,
+    "confidence": null
+   },
+   {
+    "text": "what",
+    "start": 45.3,
+    "end": 45.4,
+    "confidence": null
+   },
+   {
+    "text": "leads",
+    "start": 45.4,
+    "end": 45.64,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 45.64,
+    "end": 45.8,
+    "confidence": null
+   },
+   {
+    "text": "success?",
+    "start": 45.8,
+    "end": 46.62,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0008",
+  "speaker_id": "SPK1",
+  "start": 46.62,
+  "end": 50.02,
+  "text": "And I felt really badly because I couldn't give her a good answer.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "And",
+    "start": 46.62,
+    "end": 47.28,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 47.28,
+    "end": 47.4,
+    "confidence": null
+   },
+   {
+    "text": "felt",
+    "start": 47.4,
+    "end": 47.58,
+    "confidence": null
+   },
+   {
+    "text": "really",
+    "start": 47.58,
+    "end": 47.86,
+    "confidence": null
+   },
+   {
+    "text": "badly",
+    "start": 47.86,
+    "end": 48.28,
+    "confidence": null
+   },
+   {
+    "text": "because",
+    "start": 48.28,
+    "end": 48.58,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 48.58,
+    "end": 48.94,
+    "confidence": null
+   },
+   {
+    "text": "couldn't",
+    "start": 48.94,
+    "end": 49.14,
+    "confidence": null
+   },
+   {
+    "text": "give",
+    "start": 49.14,
+    "end": 49.32,
+    "confidence": null
+   },
+   {
+    "text": "her",
+    "start": 49.32,
+    "end": 49.4,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 49.4,
+    "end": 49.52,
+    "confidence": null
+   },
+   {
+    "text": "good",
+    "start": 49.52,
+    "end": 49.62,
+    "confidence": null
+   },
+   {
+    "text": "answer.",
+    "start": 49.62,
+    "end": 50.02,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0009",
+  "speaker_id": "SPK1",
+  "start": 50.68,
+  "end": 52.44,
+  "text": "So I get off the plane and I come to TED.",
+  "language": "en",
+  "confidence": 0.9415,
+  "words": [
+   {
+    "text": "So",
+    "start": 50.68,
+    "end": 50.8,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 50.8,
+    "end": 50.84,
+    "confidence": null
+   },
+   {
+    "text": "get",
+    "start": 50.84,
+    "end": 50.98,
+    "confidence": null
+   },
+   {
+    "text": "off",
+    "start": 50.98,
+    "end": 51.16,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 51.16,
+    "end": 51.3,
+    "confidence": null
+   },
+   {
+    "text": "plane",
+    "start": 51.3,
+    "end": 51.54,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 51.54,
+    "end": 51.68,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 51.68,
+    "end": 51.76,
+    "confidence": null
+   },
+   {
+    "text": "come",
+    "start": 51.76,
+    "end": 51.9,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 51.9,
+    "end": 52.06,
+    "confidence": null
+   },
+   {
+    "text": "TED.",
+    "start": 52.06,
+    "end": 52.44,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0010",
+  "speaker_id": "SPK1",
+  "start": 52.44,
+  "end": 56.68,
+  "text": "And I think, geez, I'm in the middle of a room of successful people.",
+  "language": "en",
+  "confidence": 0.9421,
+  "words": [
+   {
+    "text": "And",
+    "start": 52.44,
+    "end": 52.84,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 52.84,
+    "end": 52.96,
+    "confidence": null
+   },
+   {
+    "text": "think,",
+    "start": 52.96,
+    "end": 53.62,
+    "confidence": null
+   },
+   {
+    "text": "geez,",
+    "start": 53.62,
+    "end": 54.24,
+    "confidence": null
+   },
+   {
+    "text": "I'm",
+    "start": 54.24,
+    "end": 54.38,
+    "confidence": null
+   },
+   {
+    "text": "in",
+    "start": 54.38,
+    "end": 54.46,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 54.46,
+    "end": 54.58,
+    "confidence": null
+   },
+   {
+    "text": "middle",
+    "start": 54.58,
+    "end": 54.8,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 54.8,
+    "end": 54.94,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 54.94,
+    "end": 55.02,
+    "confidence": null
+   },
+   {
+    "text": "room",
+    "start": 55.02,
+    "end": 55.28,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 55.28,
+    "end": 55.46,
+    "confidence": null
+   },
+   {
+    "text": "successful",
+    "start": 55.5,
+    "end": 55.88,
+    "confidence": null
+   },
+   {
+    "text": "people.",
+    "start": 55.88,
+    "end": 56.68,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0011",
+  "speaker_id": "SPK1",
+  "start": 56.68,
+  "end": 61.68,
+  "text": "So why don't I ask them what helped them succeed and pass it on to kids.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "So",
+    "start": 56.68,
+    "end": 56.78,
+    "confidence": null
+   },
+   {
+    "text": "why",
+    "start": 56.78,
+    "end": 56.98,
+    "confidence": null
+   },
+   {
+    "text": "don't",
+    "start": 56.98,
+    "end": 57.1,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 57.1,
+    "end": 57.24,
+    "confidence": null
+   },
+   {
+    "text": "ask",
+    "start": 57.24,
+    "end": 57.52,
+    "confidence": null
+   },
+   {
+    "text": "them",
+    "start": 57.52,
+    "end": 57.68,
+    "confidence": null
+   },
+   {
+    "text": "what",
+    "start": 57.68,
+    "end": 57.88,
+    "confidence": null
+   },
+   {
+    "text": "helped",
+    "start": 57.88,
+    "end": 58.34,
+    "confidence": null
+   },
+   {
+    "text": "them",
+    "start": 58.34,
+    "end": 58.56,
+    "confidence": null
+   },
+   {
+    "text": "succeed",
+    "start": 58.56,
+    "end": 58.94,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 58.94,
+    "end": 59.3,
+    "confidence": null
+   },
+   {
+    "text": "pass",
+    "start": 59.3,
+    "end": 59.62,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 59.62,
+    "end": 59.76,
+    "confidence": null
+   },
+   {
+    "text": "on",
+    "start": 59.76,
+    "end": 59.92,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 59.92,
+    "end": 60.14,
+    "confidence": null
+   },
+   {
+    "text": "kids.",
+    "start": 60.14,
+    "end": 61.68,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0012",
+  "speaker_id": "SPK1",
+  "start": 61.58,
+  "end": 67.78,
+  "text": "here So we are, seven years, 500 interviews later, and I'm going to tell you what really leads to success",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "here",
+    "start": 61.58,
+    "end": 61.96,
+    "confidence": null
+   },
+   {
+    "text": "So",
+    "start": 61.68,
+    "end": 61.78,
+    "confidence": null
+   },
+   {
+    "text": "we",
+    "start": 61.96,
+    "end": 62.12,
+    "confidence": null
+   },
+   {
+    "text": "are,",
+    "start": 62.12,
+    "end": 62.92,
+    "confidence": null
+   },
+   {
+    "text": "seven",
+    "start": 62.92,
+    "end": 63.04,
+    "confidence": null
+   },
+   {
+    "text": "years,",
+    "start": 63.04,
+    "end": 63.72,
+    "confidence": null
+   },
+   {
+    "text": "500",
+    "start": 63.72,
+    "end": 64.08,
+    "confidence": null
+   },
+   {
+    "text": "interviews",
+    "start": 64.08,
+    "end": 64.54,
+    "confidence": null
+   },
+   {
+    "text": "later,",
+    "start": 64.54,
+    "end": 64.98,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 64.98,
+    "end": 65.38,
+    "confidence": null
+   },
+   {
+    "text": "I'm",
+    "start": 65.38,
+    "end": 65.52,
+    "confidence": null
+   },
+   {
+    "text": "going",
+    "start": 65.52,
+    "end": 65.62,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 65.62,
+    "end": 65.7,
+    "confidence": null
+   },
+   {
+    "text": "tell",
+    "start": 65.7,
+    "end": 65.92,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 65.92,
+    "end": 66.08,
+    "confidence": null
+   },
+   {
+    "text": "what",
+    "start": 66.08,
+    "end": 66.24,
+    "confidence": null
+   },
+   {
+    "text": "really",
+    "start": 66.24,
+    "end": 66.76,
+    "confidence": null
+   },
+   {
+    "text": "leads",
+    "start": 66.76,
+    "end": 67.2,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 67.2,
+    "end": 67.36,
+    "confidence": null
+   },
+   {
+    "text": "success",
+    "start": 67.36,
+    "end": 67.78,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0013",
+  "speaker_id": "SPK1",
+  "start": 67.46,
+  "end": 69.9,
+  "text": "and makes Tedsters tick.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "and",
+    "start": 67.46,
+    "end": 68.52,
+    "confidence": null
+   },
+   {
+    "text": "makes",
+    "start": 68.52,
+    "end": 68.8,
+    "confidence": null
+   },
+   {
+    "text": "Tedsters",
+    "start": 68.8,
+    "end": 69.22,
+    "confidence": null
+   },
+   {
+    "text": "tick.",
+    "start": 69.22,
+    "end": 69.9,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0014",
+  "speaker_id": "SPK1",
+  "start": 69.9,
+  "end": 72.58,
+  "text": "And the first thing is passion.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "And",
+    "start": 69.9,
+    "end": 70.28,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 70.28,
+    "end": 70.36,
+    "confidence": null
+   },
+   {
+    "text": "first",
+    "start": 70.36,
+    "end": 70.62,
+    "confidence": null
+   },
+   {
+    "text": "thing",
+    "start": 70.62,
+    "end": 70.9,
+    "confidence": null
+   },
+   {
+    "text": "is",
+    "start": 70.9,
+    "end": 71.24,
+    "confidence": null
+   },
+   {
+    "text": "passion.",
+    "start": 71.24,
+    "end": 72.58,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0015",
+  "speaker_id": "SPK1",
+  "start": 72.58,
+  "end": 75.76,
+  "text": "Freeman Thomas says, I'm driven by my passion.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "Freeman",
+    "start": 72.58,
+    "end": 72.86,
+    "confidence": null
+   },
+   {
+    "text": "Thomas",
+    "start": 72.86,
+    "end": 73.3,
+    "confidence": null
+   },
+   {
+    "text": "says,",
+    "start": 73.3,
+    "end": 73.52,
+    "confidence": null
+   },
+   {
+    "text": "I'm",
+    "start": 73.52,
+    "end": 73.7,
+    "confidence": null
+   },
+   {
+    "text": "driven",
+    "start": 73.7,
+    "end": 74.1,
+    "confidence": null
+   },
+   {
+    "text": "by",
+    "start": 74.1,
+    "end": 74.36,
+    "confidence": null
+   },
+   {
+    "text": "my",
+    "start": 74.36,
+    "end": 74.52,
+    "confidence": null
+   },
+   {
+    "text": "passion.",
+    "start": 74.08,
+    "end": 75.76,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0016",
+  "speaker_id": "SPK1",
+  "start": 75.76,
+  "end": 76.82,
+  "text": "Tedsters do it for love.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "Tedsters",
+    "start": 75.76,
+    "end": 75.94,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 75.94,
+    "end": 76.22,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 76.22,
+    "end": 76.34,
+    "confidence": null
+   },
+   {
+    "text": "for",
+    "start": 76.34,
+    "end": 76.48,
+    "confidence": null
+   },
+   {
+    "text": "love.",
+    "start": 76.48,
+    "end": 76.82,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0017",
+  "speaker_id": "SPK1",
+  "start": 76.82,
+  "end": 77.98,
+  "text": "They don't do it for money.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "They",
+    "start": 76.82,
+    "end": 76.92,
+    "confidence": null
+   },
+   {
+    "text": "don't",
+    "start": 76.92,
+    "end": 77.12,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 77.12,
+    "end": 77.3,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 77.3,
+    "end": 77.42,
+    "confidence": null
+   },
+   {
+    "text": "for",
+    "start": 77.42,
+    "end": 77.54,
+    "confidence": null
+   },
+   {
+    "text": "money.",
+    "start": 77.54,
+    "end": 77.98,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0018",
+  "speaker_id": "SPK1",
+  "start": 77.98,
+  "end": 81.74,
+  "text": "Carol Coletta says, I would pay someone to do what I do.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "Carol",
+    "start": 77.98,
+    "end": 78.22,
+    "confidence": null
+   },
+   {
+    "text": "Coletta",
+    "start": 78.22,
+    "end": 78.54,
+    "confidence": null
+   },
+   {
+    "text": "says,",
+    "start": 78.54,
+    "end": 78.82,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 78.82,
+    "end": 79.0,
+    "confidence": null
+   },
+   {
+    "text": "would",
+    "start": 79.0,
+    "end": 79.14,
+    "confidence": null
+   },
+   {
+    "text": "pay",
+    "start": 79.14,
+    "end": 79.48,
+    "confidence": null
+   },
+   {
+    "text": "someone",
+    "start": 79.48,
+    "end": 79.9,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 80.28,
+    "end": 80.5,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 80.5,
+    "end": 80.66,
+    "confidence": null
+   },
+   {
+    "text": "what",
+    "start": 80.66,
+    "end": 80.84,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 80.84,
+    "end": 80.98,
+    "confidence": null
+   },
+   {
+    "text": "do.",
+    "start": 80.98,
+    "end": 81.74,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0019",
+  "speaker_id": "SPK1",
+  "start": 81.74,
+  "end": 85.22,
+  "text": "And the interesting thing is, if you do it for love, the money comes anyway.",
+  "language": "en",
+  "confidence": 0.9458,
+  "words": [
+   {
+    "text": "And",
+    "start": 81.74,
+    "end": 81.82,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 81.82,
+    "end": 81.88,
+    "confidence": null
+   },
+   {
+    "text": "interesting",
+    "start": 81.88,
+    "end": 82.24,
+    "confidence": null
+   },
+   {
+    "text": "thing",
+    "start": 82.24,
+    "end": 82.48,
+    "confidence": null
+   },
+   {
+    "text": "is,",
+    "start": 82.48,
+    "end": 82.66,
+    "confidence": null
+   },
+   {
+    "text": "if",
+    "start": 82.66,
+    "end": 82.8,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 82.8,
+    "end": 82.88,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 82.88,
+    "end": 83.0,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 83.0,
+    "end": 83.12,
+    "confidence": null
+   },
+   {
+    "text": "for",
+    "start": 83.12,
+    "end": 83.28,
+    "confidence": null
+   },
+   {
+    "text": "love,",
+    "start": 83.28,
+    "end": 83.64,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 83.64,
+    "end": 83.86,
+    "confidence": null
+   },
+   {
+    "text": "money",
+    "start": 83.86,
+    "end": 84.04,
+    "confidence": null
+   },
+   {
+    "text": "comes",
+    "start": 84.04,
+    "end": 84.32,
+    "confidence": null
+   },
+   {
+    "text": "anyway.",
+    "start": 84.32,
+    "end": 85.22,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0020",
+  "speaker_id": "SPK1",
+  "start": 85.68,
+  "end": 86.4,
+  "text": "Work.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Work.",
+    "start": 85.68,
+    "end": 86.4,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0021",
+  "speaker_id": "SPK1",
+  "start": 86.4,
+  "end": 89.02,
+  "text": "Rupert Murdoch said to me, it's all hard work.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Rupert",
+    "start": 86.4,
+    "end": 86.62,
+    "confidence": null
+   },
+   {
+    "text": "Murdoch",
+    "start": 86.62,
+    "end": 86.96,
+    "confidence": null
+   },
+   {
+    "text": "said",
+    "start": 86.96,
+    "end": 87.2,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 87.2,
+    "end": 87.34,
+    "confidence": null
+   },
+   {
+    "text": "me,",
+    "start": 87.34,
+    "end": 87.54,
+    "confidence": null
+   },
+   {
+    "text": "it's",
+    "start": 87.54,
+    "end": 87.6,
+    "confidence": null
+   },
+   {
+    "text": "all",
+    "start": 87.6,
+    "end": 87.9,
+    "confidence": null
+   },
+   {
+    "text": "hard",
+    "start": 87.9,
+    "end": 88.22,
+    "confidence": null
+   },
+   {
+    "text": "work.",
+    "start": 88.22,
+    "end": 89.02,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0022",
+  "speaker_id": "SPK1",
+  "start": 89.02,
+  "end": 91.94,
+  "text": "Nothing comes easily, but I have a lot of fun.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Nothing",
+    "start": 89.02,
+    "end": 89.08,
+    "confidence": null
+   },
+   {
+    "text": "comes",
+    "start": 89.08,
+    "end": 89.44,
+    "confidence": null
+   },
+   {
+    "text": "easily,",
+    "start": 89.44,
+    "end": 90.32,
+    "confidence": null
+   },
+   {
+    "text": "but",
+    "start": 90.32,
+    "end": 90.34,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 90.34,
+    "end": 90.46,
+    "confidence": null
+   },
+   {
+    "text": "have",
+    "start": 90.46,
+    "end": 90.62,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 90.62,
+    "end": 90.74,
+    "confidence": null
+   },
+   {
+    "text": "lot",
+    "start": 90.74,
+    "end": 90.9,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 90.9,
+    "end": 91.04,
+    "confidence": null
+   },
+   {
+    "text": "fun.",
+    "start": 91.04,
+    "end": 91.94,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0023",
+  "speaker_id": "SPK1",
+  "start": 91.94,
+  "end": 93.58,
+  "text": "Did he say fun, Rupert?",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Did",
+    "start": 91.94,
+    "end": 92.0,
+    "confidence": null
+   },
+   {
+    "text": "he",
+    "start": 92.0,
+    "end": 92.18,
+    "confidence": null
+   },
+   {
+    "text": "say",
+    "start": 92.18,
+    "end": 92.5,
+    "confidence": null
+   },
+   {
+    "text": "fun,",
+    "start": 92.5,
+    "end": 93.22,
+    "confidence": null
+   },
+   {
+    "text": "Rupert?",
+    "start": 93.22,
+    "end": 93.58,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0024",
+  "speaker_id": "SPK1",
+  "start": 93.58,
+  "end": 96.46,
+  "text": "Yes.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Yes.",
+    "start": 93.58,
+    "end": 96.46,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0025",
+  "speaker_id": "SPK1",
+  "start": 96.46,
+  "end": 99.24,
+  "text": "Testers do have fun working and they work hard.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Testers",
+    "start": 96.46,
+    "end": 96.8,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 96.8,
+    "end": 97.04,
+    "confidence": null
+   },
+   {
+    "text": "have",
+    "start": 97.04,
+    "end": 97.28,
+    "confidence": null
+   },
+   {
+    "text": "fun",
+    "start": 97.28,
+    "end": 97.58,
+    "confidence": null
+   },
+   {
+    "text": "working",
+    "start": 97.58,
+    "end": 97.96,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 97.96,
+    "end": 98.08,
+    "confidence": null
+   },
+   {
+    "text": "they",
+    "start": 98.08,
+    "end": 98.22,
+    "confidence": null
+   },
+   {
+    "text": "work",
+    "start": 98.22,
+    "end": 98.4,
+    "confidence": null
+   },
+   {
+    "text": "hard.",
+    "start": 98.4,
+    "end": 99.24,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0026",
+  "speaker_id": "SPK1",
+  "start": 99.24,
+  "end": 103.7,
+  "text": "I figured they're not workaholics, they're workafrollics.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "I",
+    "start": 99.24,
+    "end": 99.3,
+    "confidence": null
+   },
+   {
+    "text": "figured",
+    "start": 99.3,
+    "end": 99.56,
+    "confidence": null
+   },
+   {
+    "text": "they're",
+    "start": 99.56,
+    "end": 99.72,
+    "confidence": null
+   },
+   {
+    "text": "not",
+    "start": 99.72,
+    "end": 99.94,
+    "confidence": null
+   },
+   {
+    "text": "workaholics,",
+    "start": 99.94,
+    "end": 100.88,
+    "confidence": null
+   },
+   {
+    "text": "they're",
+    "start": 100.88,
+    "end": 101.1,
+    "confidence": null
+   },
+   {
+    "text": "workafrollics.",
+    "start": 101.1,
+    "end": 103.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0027",
+  "speaker_id": "SPK1",
+  "start": 103.7,
+  "end": 103.86,
+  "text": "Good.",
+  "language": "en",
+  "confidence": 0.87,
+  "words": [
+   {
+    "text": "Good.",
+    "start": 103.7,
+    "end": 103.86,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0028",
+  "speaker_id": "SPK1",
+  "start": 103.96,
+  "end": 104.54,
+  "text": "Good.",
+  "language": "en",
+  "confidence": 0.722,
+  "words": [
+   {
+    "text": "Good.",
+    "start": 103.96,
+    "end": 104.54,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0029",
+  "speaker_id": "SPK1",
+  "start": 105.2,
+  "end": 106.62,
+  "text": "Alice Garden to says,",
+  "language": "en",
+  "confidence": 0.722,
+  "words": [
+   {
+    "text": "Alice",
+    "start": 105.2,
+    "end": 105.9,
+    "confidence": null
+   },
+   {
+    "text": "Garden",
+    "start": 105.9,
+    "end": 106.22,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 106.16,
+    "end": 106.62,
+    "confidence": null
+   },
+   {
+    "text": "says,",
+    "start": 106.22,
+    "end": 106.6,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0030",
+  "speaker_id": "SPK1",
+  "start": 106.62,
+  "end": 107.58,
+  "text": "be successful, put",
+  "language": "en",
+  "confidence": 0.722,
+  "words": [
+   {
+    "text": "be",
+    "start": 106.62,
+    "end": 106.78,
+    "confidence": null
+   },
+   {
+    "text": "successful,",
+    "start": 106.78,
+    "end": 107.46,
+    "confidence": null
+   },
+   {
+    "text": "put",
+    "start": 107.06,
+    "end": 107.58,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0031",
+  "speaker_id": "SPK1",
+  "start": 107.58,
+  "end": 110.24,
+  "text": "your nose down in and something get damn good at it.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "your",
+    "start": 107.58,
+    "end": 107.72,
+    "confidence": null
+   },
+   {
+    "text": "nose",
+    "start": 107.72,
+    "end": 108.0,
+    "confidence": null
+   },
+   {
+    "text": "down",
+    "start": 108.0,
+    "end": 108.24,
+    "confidence": null
+   },
+   {
+    "text": "in",
+    "start": 108.24,
+    "end": 108.36,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 108.34,
+    "end": 108.86,
+    "confidence": null
+   },
+   {
+    "text": "something",
+    "start": 108.36,
+    "end": 108.66,
+    "confidence": null
+   },
+   {
+    "text": "get",
+    "start": 108.86,
+    "end": 109.08,
+    "confidence": null
+   },
+   {
+    "text": "damn",
+    "start": 109.08,
+    "end": 109.46,
+    "confidence": null
+   },
+   {
+    "text": "good",
+    "start": 109.46,
+    "end": 109.68,
+    "confidence": null
+   },
+   {
+    "text": "at",
+    "start": 109.68,
+    "end": 109.94,
+    "confidence": null
+   },
+   {
+    "text": "it.",
+    "start": 109.94,
+    "end": 110.24,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0032",
+  "speaker_id": "SPK1",
+  "start": 110.04,
+  "end": 111.36,
+  "text": "There's no magic.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "There's",
+    "start": 110.04,
+    "end": 110.58,
+    "confidence": null
+   },
+   {
+    "text": "no",
+    "start": 110.58,
+    "end": 110.78,
+    "confidence": null
+   },
+   {
+    "text": "magic.",
+    "start": 110.78,
+    "end": 111.36,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0033",
+  "speaker_id": "SPK1",
+  "start": 110.9,
+  "end": 113.06,
+  "text": "It's practice, practice, practice.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "It's",
+    "start": 110.9,
+    "end": 111.44,
+    "confidence": null
+   },
+   {
+    "text": "practice,",
+    "start": 111.44,
+    "end": 112.2,
+    "confidence": null
+   },
+   {
+    "text": "practice,",
+    "start": 112.2,
+    "end": 112.26,
+    "confidence": null
+   },
+   {
+    "text": "practice.",
+    "start": 112.26,
+    "end": 113.06,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0034",
+  "speaker_id": "SPK1",
+  "start": 112.9,
+  "end": 114.154,
+  "text": "And it's focus.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "And",
+    "start": 112.9,
+    "end": 113.48,
+    "confidence": null
+   },
+   {
+    "text": "it's",
+    "start": 113.454,
+    "end": 113.594,
+    "confidence": null
+   },
+   {
+    "text": "focus.",
+    "start": 113.594,
+    "end": 114.154,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0035",
+  "speaker_id": "SPK1",
+  "start": 114.194,
+  "end": 119.314,
+  "text": "Norman Jewison said to me, I think it all has with to do focusing yourself on one thing.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "Norman",
+    "start": 114.194,
+    "end": 114.474,
+    "confidence": null
+   },
+   {
+    "text": "Jewison",
+    "start": 114.474,
+    "end": 114.834,
+    "confidence": null
+   },
+   {
+    "text": "said",
+    "start": 114.834,
+    "end": 115.074,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 115.074,
+    "end": 115.214,
+    "confidence": null
+   },
+   {
+    "text": "me,",
+    "start": 115.214,
+    "end": 115.514,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 115.514,
+    "end": 115.554,
+    "confidence": null
+   },
+   {
+    "text": "think",
+    "start": 115.554,
+    "end": 115.734,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 115.734,
+    "end": 115.854,
+    "confidence": null
+   },
+   {
+    "text": "all",
+    "start": 115.854,
+    "end": 115.954,
+    "confidence": null
+   },
+   {
+    "text": "has",
+    "start": 115.954,
+    "end": 116.174,
+    "confidence": null
+   },
+   {
+    "text": "with",
+    "start": 116.054,
+    "end": 117.054,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 116.174,
+    "end": 116.334,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 116.334,
+    "end": 116.514,
+    "confidence": null
+   },
+   {
+    "text": "focusing",
+    "start": 117.054,
+    "end": 117.534,
+    "confidence": null
+   },
+   {
+    "text": "yourself",
+    "start": 117.534,
+    "end": 117.874,
+    "confidence": null
+   },
+   {
+    "text": "on",
+    "start": 117.874,
+    "end": 118.114,
+    "confidence": null
+   },
+   {
+    "text": "one",
+    "start": 118.114,
+    "end": 118.394,
+    "confidence": null
+   },
+   {
+    "text": "thing.",
+    "start": 118.394,
+    "end": 119.314,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0036",
+  "speaker_id": "SPK1",
+  "start": 119.594,
+  "end": 120.694,
+  "text": "And push.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "And",
+    "start": 119.594,
+    "end": 119.754,
+    "confidence": null
+   },
+   {
+    "text": "push.",
+    "start": 119.754,
+    "end": 120.694,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0037",
+  "speaker_id": "SPK1",
+  "start": 121.054,
+  "end": 121.874,
+  "text": "David Gallo says,",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "David",
+    "start": 121.054,
+    "end": 121.374,
+    "confidence": null
+   },
+   {
+    "text": "Gallo",
+    "start": 121.374,
+    "end": 121.614,
+    "confidence": null
+   },
+   {
+    "text": "says,",
+    "start": 121.614,
+    "end": 121.874,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0038",
+  "speaker_id": "SPK1",
+  "start": 122.014,
+  "end": 123.114,
+  "text": "push yourself.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "push",
+    "start": 122.014,
+    "end": 122.114,
+    "confidence": null
+   },
+   {
+    "text": "yourself.",
+    "start": 122.114,
+    "end": 123.114,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0039",
+  "speaker_id": "SPK1",
+  "start": 123.074,
+  "end": 124.274,
+  "text": "Physically, you've mentally,",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "Physically,",
+    "start": 123.074,
+    "end": 123.494,
+    "confidence": null
+   },
+   {
+    "text": "you've",
+    "start": 123.414,
+    "end": 124.114,
+    "confidence": null
+   },
+   {
+    "text": "mentally,",
+    "start": 123.494,
+    "end": 124.274,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0040",
+  "speaker_id": "SPK1",
+  "start": 124.114,
+  "end": 125.834,
+  "text": "got to push, push, push.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "got",
+    "start": 124.114,
+    "end": 124.154,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 124.154,
+    "end": 124.254,
+    "confidence": null
+   },
+   {
+    "text": "push,",
+    "start": 124.254,
+    "end": 124.574,
+    "confidence": null
+   },
+   {
+    "text": "push,",
+    "start": 124.574,
+    "end": 124.934,
+    "confidence": null
+   },
+   {
+    "text": "push.",
+    "start": 124.934,
+    "end": 125.834,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0041",
+  "speaker_id": "SPK1",
+  "start": 125.914,
+  "end": 127.374,
+  "text": "You've got to push through shyness and",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "You've",
+    "start": 125.914,
+    "end": 126.094,
+    "confidence": null
+   },
+   {
+    "text": "got",
+    "start": 126.094,
+    "end": 126.154,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 126.154,
+    "end": 126.254,
+    "confidence": null
+   },
+   {
+    "text": "push",
+    "start": 126.254,
+    "end": 126.454,
+    "confidence": null
+   },
+   {
+    "text": "through",
+    "start": 126.454,
+    "end": 126.634,
+    "confidence": null
+   },
+   {
+    "text": "shyness",
+    "start": 126.634,
+    "end": 127.114,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 126.694,
+    "end": 127.374,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0042",
+  "speaker_id": "SPK1",
+  "start": 127.374,
+  "end": 127.914,
+  "text": "self-doubt.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "self-doubt.",
+    "start": 127.374,
+    "end": 127.914,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0043",
+  "speaker_id": "SPK1",
+  "start": 128.534,
+  "end": 129.394,
+  "text": "Goldie I Hawn",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "Goldie",
+    "start": 128.534,
+    "end": 128.834,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 128.814,
+    "end": 129.394,
+    "confidence": null
+   },
+   {
+    "text": "Hawn",
+    "start": 128.834,
+    "end": 129.014,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0044",
+  "speaker_id": "SPK1",
+  "start": 129.014,
+  "end": 131.074,
+  "text": "says, always had self-doubts.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "says,",
+    "start": 129.014,
+    "end": 129.754,
+    "confidence": null
+   },
+   {
+    "text": "always",
+    "start": 129.394,
+    "end": 129.774,
+    "confidence": null
+   },
+   {
+    "text": "had",
+    "start": 129.774,
+    "end": 129.934,
+    "confidence": null
+   },
+   {
+    "text": "self-doubts.",
+    "start": 129.934,
+    "end": 131.074,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0045",
+  "speaker_id": "SPK1",
+  "start": 130.614,
+  "end": 131.694,
+  "text": "I wasn't good I",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "I",
+    "start": 130.614,
+    "end": 130.774,
+    "confidence": null
+   },
+   {
+    "text": "wasn't",
+    "start": 130.774,
+    "end": 131.054,
+    "confidence": null
+   },
+   {
+    "text": "good",
+    "start": 131.054,
+    "end": 131.254,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 131.114,
+    "end": 131.694,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0046",
+  "speaker_id": "SPK1",
+  "start": 131.254,
+  "end": 132.014,
+  "text": "enough.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "enough.",
+    "start": 131.254,
+    "end": 132.014,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0047",
+  "speaker_id": "SPK1",
+  "start": 131.694,
+  "end": 132.994,
+  "text": "wasn't smart I enough.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "wasn't",
+    "start": 131.694,
+    "end": 131.934,
+    "confidence": null
+   },
+   {
+    "text": "smart",
+    "start": 131.934,
+    "end": 132.254,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 132.014,
+    "end": 132.914,
+    "confidence": null
+   },
+   {
+    "text": "enough.",
+    "start": 132.254,
+    "end": 132.994,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0048",
+  "speaker_id": "SPK1",
+  "start": 132.914,
+  "end": 134.054,
+  "text": "didn't think I'd make it.",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "didn't",
+    "start": 132.914,
+    "end": 133.234,
+    "confidence": null
+   },
+   {
+    "text": "think",
+    "start": 133.234,
+    "end": 133.454,
+    "confidence": null
+   },
+   {
+    "text": "I'd",
+    "start": 133.454,
+    "end": 133.654,
+    "confidence": null
+   },
+   {
+    "text": "make",
+    "start": 133.654,
+    "end": 133.894,
+    "confidence": null
+   },
+   {
+    "text": "it.",
+    "start": 133.894,
+    "end": 134.054,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0049",
+  "speaker_id": "SPK1",
+  "start": 135.274,
+  "end": 136.374,
+  "text": "Now, it's not always to easy",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "Now,",
+    "start": 135.274,
+    "end": 135.394,
+    "confidence": null
+   },
+   {
+    "text": "it's",
+    "start": 135.394,
+    "end": 135.534,
+    "confidence": null
+   },
+   {
+    "text": "not",
+    "start": 135.534,
+    "end": 135.714,
+    "confidence": null
+   },
+   {
+    "text": "always",
+    "start": 135.714,
+    "end": 135.954,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 135.714,
+    "end": 136.374,
+    "confidence": null
+   },
+   {
+    "text": "easy",
+    "start": 135.954,
+    "end": 136.214,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0050",
+  "speaker_id": "SPK1",
+  "start": 136.374,
+  "end": 137.414,
+  "text": "push yourself,",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "push",
+    "start": 136.374,
+    "end": 136.574,
+    "confidence": null
+   },
+   {
+    "text": "yourself,",
+    "start": 136.574,
+    "end": 137.414,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0051",
+  "speaker_id": "SPK1",
+  "start": 137.074,
+  "end": 138.014,
+  "text": "and that's why they invented",
+  "language": "en",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "and",
+    "start": 137.074,
+    "end": 137.094,
+    "confidence": null
+   },
+   {
+    "text": "that's",
+    "start": 137.094,
+    "end": 137.314,
+    "confidence": null
+   },
+   {
+    "text": "why",
+    "start": 137.314,
+    "end": 137.474,
+    "confidence": null
+   },
+   {
+    "text": "they",
+    "start": 137.474,
+    "end": 137.614,
+    "confidence": null
+   },
+   {
+    "text": "invented",
+    "start": 137.614,
+    "end": 138.014,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0052",
+  "speaker_id": "SPK1",
+  "start": 137.994,
+  "end": 142.454,
+  "text": "mothers.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "mothers.",
+    "start": 137.994,
+    "end": 142.454,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0053",
+  "speaker_id": "SPK1",
+  "start": 142.454,
+  "end": 147.734,
+  "text": "Frank Gehry said to me, my mother pushed me.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "Frank",
+    "start": 142.454,
+    "end": 142.474,
+    "confidence": null
+   },
+   {
+    "text": "Gehry",
+    "start": 142.474,
+    "end": 142.734,
+    "confidence": null
+   },
+   {
+    "text": "said",
+    "start": 142.734,
+    "end": 144.194,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 144.194,
+    "end": 144.374,
+    "confidence": null
+   },
+   {
+    "text": "me,",
+    "start": 144.374,
+    "end": 144.814,
+    "confidence": null
+   },
+   {
+    "text": "my",
+    "start": 144.814,
+    "end": 144.874,
+    "confidence": null
+   },
+   {
+    "text": "mother",
+    "start": 144.874,
+    "end": 145.214,
+    "confidence": null
+   },
+   {
+    "text": "pushed",
+    "start": 145.214,
+    "end": 145.574,
+    "confidence": null
+   },
+   {
+    "text": "me.",
+    "start": 145.574,
+    "end": 147.734,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0054",
+  "speaker_id": "SPK1",
+  "start": 147.734,
+  "end": 148.674,
+  "text": "Serve.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "Serve.",
+    "start": 147.734,
+    "end": 148.674,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0055",
+  "speaker_id": "SPK1",
+  "start": 148.674,
+  "end": 152.954,
+  "text": "Sherwin-Nuland says it was a to privilege serve as a doctor.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "Sherwin-Nuland",
+    "start": 148.674,
+    "end": 149.834,
+    "confidence": null
+   },
+   {
+    "text": "says",
+    "start": 149.834,
+    "end": 150.134,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 150.134,
+    "end": 150.234,
+    "confidence": null
+   },
+   {
+    "text": "was",
+    "start": 150.234,
+    "end": 150.374,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 150.374,
+    "end": 150.494,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 150.394,
+    "end": 151.194,
+    "confidence": null
+   },
+   {
+    "text": "privilege",
+    "start": 150.494,
+    "end": 150.854,
+    "confidence": null
+   },
+   {
+    "text": "serve",
+    "start": 151.194,
+    "end": 151.394,
+    "confidence": null
+   },
+   {
+    "text": "as",
+    "start": 151.394,
+    "end": 151.534,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 151.534,
+    "end": 151.654,
+    "confidence": null
+   },
+   {
+    "text": "doctor.",
+    "start": 151.654,
+    "end": 152.954,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0056",
+  "speaker_id": "SPK1",
+  "start": 152.954,
+  "end": 154.954,
+  "text": "Now, a lot of kids tell me they want to be millionaires.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "Now,",
+    "start": 152.954,
+    "end": 153.094,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 153.094,
+    "end": 153.154,
+    "confidence": null
+   },
+   {
+    "text": "lot",
+    "start": 153.154,
+    "end": 153.274,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 153.274,
+    "end": 153.374,
+    "confidence": null
+   },
+   {
+    "text": "kids",
+    "start": 153.374,
+    "end": 153.574,
+    "confidence": null
+   },
+   {
+    "text": "tell",
+    "start": 153.574,
+    "end": 153.754,
+    "confidence": null
+   },
+   {
+    "text": "me",
+    "start": 153.754,
+    "end": 153.894,
+    "confidence": null
+   },
+   {
+    "text": "they",
+    "start": 153.894,
+    "end": 153.994,
+    "confidence": null
+   },
+   {
+    "text": "want",
+    "start": 153.994,
+    "end": 154.154,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 154.154,
+    "end": 154.214,
+    "confidence": null
+   },
+   {
+    "text": "be",
+    "start": 154.214,
+    "end": 154.334,
+    "confidence": null
+   },
+   {
+    "text": "millionaires.",
+    "start": 154.334,
+    "end": 154.954,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0057",
+  "speaker_id": "SPK1",
+  "start": 154.954,
+  "end": 158.354,
+  "text": "And I the first thing say to them is, okay, well, you can't serve yourself.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "And",
+    "start": 154.954,
+    "end": 155.074,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 154.994,
+    "end": 155.654,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 155.074,
+    "end": 155.134,
+    "confidence": null
+   },
+   {
+    "text": "first",
+    "start": 155.134,
+    "end": 155.314,
+    "confidence": null
+   },
+   {
+    "text": "thing",
+    "start": 155.314,
+    "end": 155.494,
+    "confidence": null
+   },
+   {
+    "text": "say",
+    "start": 155.654,
+    "end": 155.834,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 155.834,
+    "end": 155.994,
+    "confidence": null
+   },
+   {
+    "text": "them",
+    "start": 155.994,
+    "end": 156.174,
+    "confidence": null
+   },
+   {
+    "text": "is,",
+    "start": 156.174,
+    "end": 156.594,
+    "confidence": null
+   },
+   {
+    "text": "okay,",
+    "start": 156.594,
+    "end": 156.774,
+    "confidence": null
+   },
+   {
+    "text": "well,",
+    "start": 156.774,
+    "end": 156.874,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 156.874,
+    "end": 156.954,
+    "confidence": null
+   },
+   {
+    "text": "can't",
+    "start": 156.954,
+    "end": 157.174,
+    "confidence": null
+   },
+   {
+    "text": "serve",
+    "start": 157.174,
+    "end": 157.434,
+    "confidence": null
+   },
+   {
+    "text": "yourself.",
+    "start": 157.434,
+    "end": 158.354,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0058",
+  "speaker_id": "SPK1",
+  "start": 158.354,
+  "end": 164.254,
+  "text": "You got to serve others something of value because that's the way people really get rich.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "You",
+    "start": 158.354,
+    "end": 158.454,
+    "confidence": null
+   },
+   {
+    "text": "got",
+    "start": 158.454,
+    "end": 158.574,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 158.574,
+    "end": 158.734,
+    "confidence": null
+   },
+   {
+    "text": "serve",
+    "start": 158.734,
+    "end": 158.954,
+    "confidence": null
+   },
+   {
+    "text": "others",
+    "start": 158.954,
+    "end": 159.314,
+    "confidence": null
+   },
+   {
+    "text": "something",
+    "start": 159.314,
+    "end": 159.594,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 159.594,
+    "end": 159.774,
+    "confidence": null
+   },
+   {
+    "text": "value",
+    "start": 159.454,
+    "end": 160.254,
+    "confidence": null
+   },
+   {
+    "text": "because",
+    "start": 160.254,
+    "end": 160.474,
+    "confidence": null
+   },
+   {
+    "text": "that's",
+    "start": 160.474,
+    "end": 160.754,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 160.754,
+    "end": 160.914,
+    "confidence": null
+   },
+   {
+    "text": "way",
+    "start": 160.914,
+    "end": 161.054,
+    "confidence": null
+   },
+   {
+    "text": "people",
+    "start": 161.054,
+    "end": 161.354,
+    "confidence": null
+   },
+   {
+    "text": "really",
+    "start": 161.354,
+    "end": 161.894,
+    "confidence": null
+   },
+   {
+    "text": "get",
+    "start": 161.894,
+    "end": 162.314,
+    "confidence": null
+   },
+   {
+    "text": "rich.",
+    "start": 162.314,
+    "end": 164.254,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0059",
+  "speaker_id": "SPK1",
+  "start": 164.254,
+  "end": 164.854,
+  "text": "Ideas.",
+  "language": "en",
+  "confidence": 0.9331,
+  "words": [
+   {
+    "text": "Ideas.",
+    "start": 164.254,
+    "end": 164.854,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0060",
+  "speaker_id": "SPK1",
+  "start": 164.854,
+  "end": 168.334,
+  "text": "Headster Bill Gates says, I had an idea.",
+  "language": "en",
+  "confidence": 0.9285,
+  "words": [
+   {
+    "text": "Headster",
+    "start": 164.854,
+    "end": 165.234,
+    "confidence": null
+   },
+   {
+    "text": "Bill",
+    "start": 165.234,
+    "end": 165.574,
+    "confidence": null
+   },
+   {
+    "text": "Gates",
+    "start": 165.574,
+    "end": 165.894,
+    "confidence": null
+   },
+   {
+    "text": "says,",
+    "start": 165.894,
+    "end": 166.674,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 166.674,
+    "end": 166.694,
+    "confidence": null
+   },
+   {
+    "text": "had",
+    "start": 166.694,
+    "end": 166.834,
+    "confidence": null
+   },
+   {
+    "text": "an",
+    "start": 166.834,
+    "end": 166.994,
+    "confidence": null
+   },
+   {
+    "text": "idea.",
+    "start": 167.034,
+    "end": 168.334,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0061",
+  "speaker_id": "SPK1",
+  "start": 168.334,
+  "end": 170.974,
+  "text": "Founding the first microcomputer software company.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "Founding",
+    "start": 168.334,
+    "end": 168.414,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 168.414,
+    "end": 168.534,
+    "confidence": null
+   },
+   {
+    "text": "first",
+    "start": 168.534,
+    "end": 168.814,
+    "confidence": null
+   },
+   {
+    "text": "microcomputer",
+    "start": 168.814,
+    "end": 169.514,
+    "confidence": null
+   },
+   {
+    "text": "software",
+    "start": 169.514,
+    "end": 169.974,
+    "confidence": null
+   },
+   {
+    "text": "company.",
+    "start": 169.974,
+    "end": 170.974,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0062",
+  "speaker_id": "SPK1",
+  "start": 170.974,
+  "end": 172.754,
+  "text": "I'd say it was a pretty good idea.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "I'd",
+    "start": 170.974,
+    "end": 171.134,
+    "confidence": null
+   },
+   {
+    "text": "say",
+    "start": 171.134,
+    "end": 171.254,
+    "confidence": null
+   },
+   {
+    "text": "it",
+    "start": 171.254,
+    "end": 171.334,
+    "confidence": null
+   },
+   {
+    "text": "was",
+    "start": 171.334,
+    "end": 171.434,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 171.434,
+    "end": 171.534,
+    "confidence": null
+   },
+   {
+    "text": "pretty",
+    "start": 171.534,
+    "end": 171.714,
+    "confidence": null
+   },
+   {
+    "text": "good",
+    "start": 171.714,
+    "end": 171.914,
+    "confidence": null
+   },
+   {
+    "text": "idea.",
+    "start": 171.914,
+    "end": 172.754,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0063",
+  "speaker_id": "SPK1",
+  "start": 173.094,
+  "end": 175.914,
+  "text": "And there's no magic to creativity and coming up with ideas.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "And",
+    "start": 173.094,
+    "end": 173.234,
+    "confidence": null
+   },
+   {
+    "text": "there's",
+    "start": 173.234,
+    "end": 173.314,
+    "confidence": null
+   },
+   {
+    "text": "no",
+    "start": 173.314,
+    "end": 173.494,
+    "confidence": null
+   },
+   {
+    "text": "magic",
+    "start": 173.494,
+    "end": 173.914,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 173.914,
+    "end": 174.094,
+    "confidence": null
+   },
+   {
+    "text": "creativity",
+    "start": 174.094,
+    "end": 174.674,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 174.674,
+    "end": 174.834,
+    "confidence": null
+   },
+   {
+    "text": "coming",
+    "start": 174.834,
+    "end": 175.034,
+    "confidence": null
+   },
+   {
+    "text": "up",
+    "start": 175.034,
+    "end": 175.194,
+    "confidence": null
+   },
+   {
+    "text": "with",
+    "start": 175.194,
+    "end": 175.334,
+    "confidence": null
+   },
+   {
+    "text": "ideas.",
+    "start": 175.334,
+    "end": 175.914,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0064",
+  "speaker_id": "SPK1",
+  "start": 175.914,
+  "end": 178.214,
+  "text": "It's just doing some very simple things.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "It's",
+    "start": 175.914,
+    "end": 176.014,
+    "confidence": null
+   },
+   {
+    "text": "just",
+    "start": 176.014,
+    "end": 176.174,
+    "confidence": null
+   },
+   {
+    "text": "doing",
+    "start": 176.174,
+    "end": 176.414,
+    "confidence": null
+   },
+   {
+    "text": "some",
+    "start": 176.414,
+    "end": 176.574,
+    "confidence": null
+   },
+   {
+    "text": "very",
+    "start": 176.574,
+    "end": 176.934,
+    "confidence": null
+   },
+   {
+    "text": "simple",
+    "start": 176.934,
+    "end": 177.334,
+    "confidence": null
+   },
+   {
+    "text": "things.",
+    "start": 176.874,
+    "end": 178.214,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0065",
+  "speaker_id": "SPK1",
+  "start": 178.214,
+  "end": 180.334,
+  "text": "And I give lots of evidence.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "And",
+    "start": 178.214,
+    "end": 178.314,
+    "confidence": null
+   },
+   {
+    "text": "I",
+    "start": 178.314,
+    "end": 178.374,
+    "confidence": null
+   },
+   {
+    "text": "give",
+    "start": 178.374,
+    "end": 178.534,
+    "confidence": null
+   },
+   {
+    "text": "lots",
+    "start": 178.534,
+    "end": 178.794,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 178.794,
+    "end": 178.914,
+    "confidence": null
+   },
+   {
+    "text": "evidence.",
+    "start": 178.914,
+    "end": 180.334,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0066",
+  "speaker_id": "SPK1",
+  "start": 180.334,
+  "end": 181.674,
+  "text": "Persist.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "Persist.",
+    "start": 180.334,
+    "end": 181.674,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0067",
+  "speaker_id": "SPK1",
+  "start": 181.674,
+  "end": 185.654,
+  "text": "Joe Crouch says persistence is the reason number one for our success.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "Joe",
+    "start": 181.674,
+    "end": 181.894,
+    "confidence": null
+   },
+   {
+    "text": "Crouch",
+    "start": 181.894,
+    "end": 182.134,
+    "confidence": null
+   },
+   {
+    "text": "says",
+    "start": 182.134,
+    "end": 182.414,
+    "confidence": null
+   },
+   {
+    "text": "persistence",
+    "start": 182.414,
+    "end": 182.874,
+    "confidence": null
+   },
+   {
+    "text": "is",
+    "start": 182.874,
+    "end": 183.234,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 183.234,
+    "end": 183.334,
+    "confidence": null
+   },
+   {
+    "text": "reason",
+    "start": 183.314,
+    "end": 184.114,
+    "confidence": null
+   },
+   {
+    "text": "number",
+    "start": 183.334,
+    "end": 183.574,
+    "confidence": null
+   },
+   {
+    "text": "one",
+    "start": 183.574,
+    "end": 183.754,
+    "confidence": null
+   },
+   {
+    "text": "for",
+    "start": 184.114,
+    "end": 184.294,
+    "confidence": null
+   },
+   {
+    "text": "our",
+    "start": 184.294,
+    "end": 184.414,
+    "confidence": null
+   },
+   {
+    "text": "success.",
+    "start": 184.414,
+    "end": 185.654,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0068",
+  "speaker_id": "SPK1",
+  "start": 185.654,
+  "end": 187.254,
+  "text": "You got to persist through failure.",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "You",
+    "start": 185.654,
+    "end": 185.774,
+    "confidence": null
+   },
+   {
+    "text": "got",
+    "start": 185.774,
+    "end": 185.874,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 185.874,
+    "end": 185.994,
+    "confidence": null
+   },
+   {
+    "text": "persist",
+    "start": 185.994,
+    "end": 186.334,
+    "confidence": null
+   },
+   {
+    "text": "through",
+    "start": 186.334,
+    "end": 186.514,
+    "confidence": null
+   },
+   {
+    "text": "failure.",
+    "start": 186.514,
+    "end": 187.254,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0069",
+  "speaker_id": "SPK1",
+  "start": 187.254,
+  "end": 191.834,
+  "text": "You got to persist through crap, which of course means criticism, rejection, assholes, and",
+  "language": "en",
+  "confidence": 0.8965,
+  "words": [
+   {
+    "text": "You",
+    "start": 187.254,
+    "end": 187.334,
+    "confidence": null
+   },
+   {
+    "text": "got",
+    "start": 187.334,
+    "end": 187.494,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 187.494,
+    "end": 187.614,
+    "confidence": null
+   },
+   {
+    "text": "persist",
+    "start": 187.614,
+    "end": 187.914,
+    "confidence": null
+   },
+   {
+    "text": "through",
+    "start": 187.914,
+    "end": 188.154,
+    "confidence": null
+   },
+   {
+    "text": "crap,",
+    "start": 188.154,
+    "end": 189.094,
+    "confidence": null
+   },
+   {
+    "text": "which",
+    "start": 189.014,
+    "end": 189.134,
+    "confidence": null
+   },
+   {
+    "text": "of",
+    "start": 189.134,
+    "end": 189.274,
+    "confidence": null
+   },
+   {
+    "text": "course",
+    "start": 189.274,
+    "end": 189.554,
+    "confidence": null
+   },
+   {
+    "text": "means",
+    "start": 189.554,
+    "end": 189.894,
+    "confidence": null
+   },
+   {
+    "text": "criticism,",
+    "start": 189.894,
+    "end": 190.694,
+    "confidence": null
+   },
+   {
+    "text": "rejection,",
+    "start": 190.694,
+    "end": 191.194,
+    "confidence": null
+   },
+   {
+    "text": "assholes,",
+    "start": 191.194,
+    "end": 191.754,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 191.754,
+    "end": 191.834,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0070",
+  "speaker_id": "SPK1",
+  "start": 191.834,
+  "end": 192.574,
+  "text": "pressure.",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "pressure.",
+    "start": 191.834,
+    "end": 192.574,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0071",
+  "speaker_id": "SPK1",
+  "start": 192.094,
+  "end": 198.614,
+  "text": "so the answer to this question is simple",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "so",
+    "start": 192.094,
+    "end": 195.614,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 195.614,
+    "end": 195.874,
+    "confidence": null
+   },
+   {
+    "text": "answer",
+    "start": 195.874,
+    "end": 196.654,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 196.654,
+    "end": 196.774,
+    "confidence": null
+   },
+   {
+    "text": "this",
+    "start": 196.774,
+    "end": 196.954,
+    "confidence": null
+   },
+   {
+    "text": "question",
+    "start": 196.954,
+    "end": 197.374,
+    "confidence": null
+   },
+   {
+    "text": "is",
+    "start": 196.934,
+    "end": 198.194,
+    "confidence": null
+   },
+   {
+    "text": "simple",
+    "start": 198.194,
+    "end": 198.614,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0072",
+  "speaker_id": "SPK1",
+  "start": 198.134,
+  "end": 201.034,
+  "text": "pay 4,000 bucks and come to TED",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "pay",
+    "start": 198.134,
+    "end": 199.354,
+    "confidence": null
+   },
+   {
+    "text": "4,000",
+    "start": 199.354,
+    "end": 199.954,
+    "confidence": null
+   },
+   {
+    "text": "bucks",
+    "start": 199.954,
+    "end": 200.274,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 200.274,
+    "end": 200.474,
+    "confidence": null
+   },
+   {
+    "text": "come",
+    "start": 200.474,
+    "end": 200.634,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 200.634,
+    "end": 200.774,
+    "confidence": null
+   },
+   {
+    "text": "TED",
+    "start": 200.774,
+    "end": 201.034,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0073",
+  "speaker_id": "SPK1",
+  "start": 200.634,
+  "end": 203.814,
+  "text": "or failing do that",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "or",
+    "start": 200.634,
+    "end": 202.714,
+    "confidence": null
+   },
+   {
+    "text": "failing",
+    "start": 202.714,
+    "end": 203.074,
+    "confidence": null
+   },
+   {
+    "text": "do",
+    "start": 203.014,
+    "end": 203.814,
+    "confidence": null
+   },
+   {
+    "text": "that",
+    "start": 203.074,
+    "end": 203.474,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0074",
+  "speaker_id": "SPK1",
+  "start": 203.814,
+  "end": 204.914,
+  "text": "the 8 things and",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "the",
+    "start": 203.814,
+    "end": 203.994,
+    "confidence": null
+   },
+   {
+    "text": "8",
+    "start": 203.994,
+    "end": 204.234,
+    "confidence": null
+   },
+   {
+    "text": "things",
+    "start": 204.234,
+    "end": 204.674,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 204.254,
+    "end": 204.914,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0075",
+  "speaker_id": "SPK1",
+  "start": 204.914,
+  "end": 207.354,
+  "text": "trust me these are the big 8 things that",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "trust",
+    "start": 204.914,
+    "end": 205.234,
+    "confidence": null
+   },
+   {
+    "text": "me",
+    "start": 205.234,
+    "end": 205.414,
+    "confidence": null
+   },
+   {
+    "text": "these",
+    "start": 205.414,
+    "end": 205.654,
+    "confidence": null
+   },
+   {
+    "text": "are",
+    "start": 205.654,
+    "end": 205.774,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 205.774,
+    "end": 205.894,
+    "confidence": null
+   },
+   {
+    "text": "big",
+    "start": 205.894,
+    "end": 206.254,
+    "confidence": null
+   },
+   {
+    "text": "8",
+    "start": 206.254,
+    "end": 206.374,
+    "confidence": null
+   },
+   {
+    "text": "things",
+    "start": 206.374,
+    "end": 206.834,
+    "confidence": null
+   },
+   {
+    "text": "that",
+    "start": 206.454,
+    "end": 207.354,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0076",
+  "speaker_id": "SPK1",
+  "start": 207.354,
+  "end": 208.034,
+  "text": "lead to success",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "lead",
+    "start": 207.354,
+    "end": 207.534,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 207.534,
+    "end": 207.654,
+    "confidence": null
+   },
+   {
+    "text": "success",
+    "start": 207.654,
+    "end": 208.034,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0077",
+  "speaker_id": "SPK1",
+  "start": 207.714,
+  "end": 211.014,
+  "text": "thank you TEDsters for all interview your",
+  "language": "en",
+  "confidence": 0.8364,
+  "words": [
+   {
+    "text": "thank",
+    "start": 207.714,
+    "end": 208.874,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 208.874,
+    "end": 209.054,
+    "confidence": null
+   },
+   {
+    "text": "TEDsters",
+    "start": 209.054,
+    "end": 209.434,
+    "confidence": null
+   },
+   {
+    "text": "for",
+    "start": 209.434,
+    "end": 209.794,
+    "confidence": null
+   },
+   {
+    "text": "all",
+    "start": 209.794,
+    "end": 210.474,
+    "confidence": null
+   },
+   {
+    "text": "interview",
+    "start": 210.174,
+    "end": 211.014,
+    "confidence": null
+   },
+   {
+    "text": "your",
+    "start": 210.474,
+    "end": 210.674,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0078",
+  "speaker_id": "SPK1",
+  "start": 225.834,
+  "end": 225.914,
+  "text": "Thank you.",
+  "language": "en",
+  "confidence": 0.6167,
+  "words": [
+   {
+    "text": "Thank",
+    "start": 225.834,
+    "end": 225.854,
+    "confidence": null
+   },
+   {
+    "text": "you.",
+    "start": 225.854,
+    "end": 225.914,
+    "confidence": null
+   }
+  ]
+ }
+]

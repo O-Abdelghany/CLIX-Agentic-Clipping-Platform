@@ -1,0 +1,5137 @@
+{
+ "units": {
+  "loudness": "dBFS",
+  "speaking_speed": "words/second",
+  "pitch_variation": "semitones (std, relative to episode mean pitch)"
+ },
+ "speaker_averages": {
+  "SPK1": {
+   "loudness": -16.939,
+   "speaking_speed": 1.719,
+   "pitch_variation": 2.338
+  }
+ },
+ "points": [
+  {
+   "speaker_id": "SPK1",
+   "start": 0.0,
+   "end": 1.0,
+   "loudness": -16.93,
+   "speaking_speed": 1.5,
+   "pitch_variation": 0.203,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 1.0,
+   "end": 2.0,
+   "loudness": -18.27,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.572,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 2.0,
+   "end": 3.0,
+   "loudness": -15.98,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.409,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 3.0,
+   "end": 4.0,
+   "loudness": -16.09,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.682,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 4.0,
+   "end": 5.0,
+   "loudness": -16.09,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.376,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 5.0,
+   "end": 6.0,
+   "loudness": -16.71,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.131,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 6.0,
+   "end": 7.0,
+   "loudness": -16.31,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.057,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 7.0,
+   "end": 8.0,
+   "loudness": -15.57,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.051,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 8.0,
+   "end": 9.0,
+   "loudness": -18.59,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.087,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 9.0,
+   "end": 10.0,
+   "loudness": -16.22,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.125,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 10.0,
+   "end": 11.0,
+   "loudness": -19.24,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.677,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 11.0,
+   "end": 12.0,
+   "loudness": -17.08,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.325,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 12.0,
+   "end": 13.0,
+   "loudness": -16.49,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.075,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 13.0,
+   "end": 14.0,
+   "loudness": -16.48,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.63,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 14.0,
+   "end": 15.0,
+   "loudness": -18.39,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.302,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 15.0,
+   "end": 16.0,
+   "loudness": -15.2,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.564,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 16.0,
+   "end": 17.0,
+   "loudness": -16.27,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.566,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 17.0,
+   "end": 18.0,
+   "loudness": -19.58,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.06,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 18.0,
+   "end": 19.0,
+   "loudness": -16.65,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.893,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 19.0,
+   "end": 20.0,
+   "loudness": -16.53,
+   "speaking_speed": 3.0,
+   "pitch_variation": 3.288,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 20.0,
+   "end": 21.0,
+   "loudness": -19.78,
+   "speaking_speed": 2.667,
+   "pitch_variation": 4.113,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 21.0,
+   "end": 22.0,
+   "loudness": -17.07,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.488,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 22.0,
+   "end": 23.0,
+   "loudness": -16.82,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.625,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 23.0,
+   "end": 24.0,
+   "loudness": -16.26,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.912,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 24.0,
+   "end": 25.0,
+   "loudness": -17.14,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.01,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 25.0,
+   "end": 26.0,
+   "loudness": -15.58,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.107,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 26.0,
+   "end": 27.0,
+   "loudness": -15.93,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.813,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 27.0,
+   "end": 28.0,
+   "loudness": -18.9,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.982,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 28.0,
+   "end": 29.0,
+   "loudness": -16.0,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.048,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 29.0,
+   "end": 30.0,
+   "loudness": -17.12,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.538,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 30.0,
+   "end": 31.0,
+   "loudness": -17.32,
+   "speaking_speed": 2.667,
+   "pitch_variation": 0.596,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 31.0,
+   "end": 32.0,
+   "loudness": -16.82,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.132,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 32.0,
+   "end": 33.0,
+   "loudness": -19.48,
+   "speaking_speed": 2.0,
+   "pitch_variation": 0.48,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 33.0,
+   "end": 34.0,
+   "loudness": -16.75,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.585,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 34.0,
+   "end": 35.0,
+   "loudness": -17.66,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.721,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 35.0,
+   "end": 36.0,
+   "loudness": -15.81,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.274,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 36.0,
+   "end": 37.0,
+   "loudness": -19.65,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 37.0,
+   "end": 38.0,
+   "loudness": -18.28,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 38.0,
+   "end": 39.0,
+   "loudness": -20.81,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 39.0,
+   "end": 40.0,
+   "loudness": -18.48,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.803,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 40.0,
+   "end": 41.0,
+   "loudness": -16.59,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.778,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 41.0,
+   "end": 42.0,
+   "loudness": -20.27,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.727,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 42.0,
+   "end": 43.0,
+   "loudness": -17.57,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.312,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 43.0,
+   "end": 44.0,
+   "loudness": -17.16,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.379,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 44.0,
+   "end": 45.0,
+   "loudness": -15.83,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.575,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 45.0,
+   "end": 46.0,
+   "loudness": -17.22,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.716,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 46.0,
+   "end": 47.0,
+   "loudness": -18.11,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.403,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 47.0,
+   "end": 48.0,
+   "loudness": -18.25,
+   "speaking_speed": 1.333,
+   "pitch_variation": 4.389,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 48.0,
+   "end": 49.0,
+   "loudness": -15.27,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.891,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 49.0,
+   "end": 50.0,
+   "loudness": -18.17,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.249,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 50.0,
+   "end": 51.0,
+   "loudness": -15.3,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.953,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 51.0,
+   "end": 52.0,
+   "loudness": -15.57,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.023,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 52.0,
+   "end": 53.0,
+   "loudness": -16.35,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.271,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 53.0,
+   "end": 54.0,
+   "loudness": -17.32,
+   "speaking_speed": 1.333,
+   "pitch_variation": 3.06,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 54.0,
+   "end": 55.0,
+   "loudness": -16.33,
+   "speaking_speed": 1.0,
+   "pitch_variation": 3.226,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 55.0,
+   "end": 56.0,
+   "loudness": -18.28,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.584,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 56.0,
+   "end": 57.0,
+   "loudness": -16.84,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.524,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 57.0,
+   "end": 58.0,
+   "loudness": -16.02,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.252,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 58.0,
+   "end": 59.0,
+   "loudness": -18.65,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.831,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 59.0,
+   "end": 60.0,
+   "loudness": -15.73,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.962,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 60.0,
+   "end": 61.0,
+   "loudness": -15.93,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.821,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 61.0,
+   "end": 62.0,
+   "loudness": -16.17,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.323,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 62.0,
+   "end": 63.0,
+   "loudness": -16.31,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.915,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 63.0,
+   "end": 64.0,
+   "loudness": -15.58,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.292,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 64.0,
+   "end": 65.0,
+   "loudness": -18.19,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.771,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 65.0,
+   "end": 66.0,
+   "loudness": -15.05,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.703,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 66.0,
+   "end": 67.0,
+   "loudness": -16.49,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.67,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 67.0,
+   "end": 68.0,
+   "loudness": -16.57,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.531,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 68.0,
+   "end": 69.0,
+   "loudness": -15.17,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.84,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 69.0,
+   "end": 70.0,
+   "loudness": -16.36,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.678,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 70.0,
+   "end": 71.0,
+   "loudness": -23.1,
+   "speaking_speed": 1.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 71.0,
+   "end": 72.0,
+   "loudness": -17.3,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.51,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 72.0,
+   "end": 73.0,
+   "loudness": -17.3,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.427,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 73.0,
+   "end": 74.0,
+   "loudness": -17.96,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.646,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 74.0,
+   "end": 75.0,
+   "loudness": -16.39,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.146,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 75.0,
+   "end": 76.0,
+   "loudness": -17.78,
+   "speaking_speed": 2.0,
+   "pitch_variation": 0.502,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 76.0,
+   "end": 77.0,
+   "loudness": -17.21,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.537,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 77.0,
+   "end": 78.0,
+   "loudness": -18.03,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.44,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 78.0,
+   "end": 79.0,
+   "loudness": -15.57,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.24,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 79.0,
+   "end": 80.0,
+   "loudness": -17.88,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.147,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 80.0,
+   "end": 81.0,
+   "loudness": -14.99,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.695,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 81.0,
+   "end": 82.0,
+   "loudness": -22.16,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 82.0,
+   "end": 83.0,
+   "loudness": -14.61,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.845,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 83.0,
+   "end": 84.0,
+   "loudness": -18.74,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.609,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 84.0,
+   "end": 85.0,
+   "loudness": -14.88,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.803,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 85.0,
+   "end": 86.0,
+   "loudness": -17.1,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.715,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 86.0,
+   "end": 87.0,
+   "loudness": -16.45,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.847,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 87.0,
+   "end": 88.0,
+   "loudness": -18.09,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.031,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 88.0,
+   "end": 89.0,
+   "loudness": -18.25,
+   "speaking_speed": 1.667,
+   "pitch_variation": 0.407,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 89.0,
+   "end": 90.0,
+   "loudness": -18.57,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.687,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 90.0,
+   "end": 91.0,
+   "loudness": -17.76,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.064,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 91.0,
+   "end": 92.0,
+   "loudness": -17.59,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.36,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 92.0,
+   "end": 93.0,
+   "loudness": -16.55,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.565,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 93.0,
+   "end": 94.0,
+   "loudness": -15.51,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.254,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 94.0,
+   "end": 95.0,
+   "loudness": -16.88,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.015,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 95.0,
+   "end": 96.0,
+   "loudness": -16.51,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.149,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 96.0,
+   "end": 97.0,
+   "loudness": -15.66,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.034,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 97.0,
+   "end": 98.0,
+   "loudness": -17.25,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.859,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 98.0,
+   "end": 99.0,
+   "loudness": -15.28,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.778,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 99.0,
+   "end": 100.0,
+   "loudness": -18.11,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.202,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 100.0,
+   "end": 101.0,
+   "loudness": -17.43,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.351,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 101.0,
+   "end": 102.0,
+   "loudness": -15.7,
+   "speaking_speed": 1.667,
+   "pitch_variation": 5.359,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 102.0,
+   "end": 103.0,
+   "loudness": -15.59,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.113,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 103.0,
+   "end": 104.0,
+   "loudness": -15.65,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 104.0,
+   "end": 105.0,
+   "loudness": -17.35,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.926,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 105.0,
+   "end": 106.0,
+   "loudness": -18.73,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.702,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 106.0,
+   "end": 107.0,
+   "loudness": -16.66,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.331,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 107.0,
+   "end": 108.0,
+   "loudness": -16.15,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.532,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 111.0,
+   "end": 112.0,
+   "loudness": -15.44,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.318,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 112.0,
+   "end": 113.0,
+   "loudness": -18.28,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.786,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 113.0,
+   "end": 114.0,
+   "loudness": -18.19,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.277,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 114.0,
+   "end": 115.0,
+   "loudness": -17.1,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.506,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 115.0,
+   "end": 116.0,
+   "loudness": -16.34,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.133,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 116.0,
+   "end": 117.0,
+   "loudness": -18.07,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.277,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 117.0,
+   "end": 118.0,
+   "loudness": -17.25,
+   "speaking_speed": 1.333,
+   "pitch_variation": 5.381,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 118.0,
+   "end": 119.0,
+   "loudness": -15.58,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.797,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 119.0,
+   "end": 120.0,
+   "loudness": -17.42,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.819,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 120.0,
+   "end": 121.0,
+   "loudness": -18.7,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.984,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 121.0,
+   "end": 122.0,
+   "loudness": -15.02,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.702,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 122.0,
+   "end": 123.0,
+   "loudness": -15.67,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.419,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 123.0,
+   "end": 124.0,
+   "loudness": -16.23,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.634,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 124.0,
+   "end": 125.0,
+   "loudness": -15.24,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.913,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 125.0,
+   "end": 126.0,
+   "loudness": -16.65,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.283,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 126.0,
+   "end": 127.0,
+   "loudness": -15.79,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.544,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 127.0,
+   "end": 128.0,
+   "loudness": -17.01,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.37,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 128.0,
+   "end": 129.0,
+   "loudness": -17.26,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.273,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 129.0,
+   "end": 130.0,
+   "loudness": -15.5,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.927,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 130.0,
+   "end": 131.0,
+   "loudness": -22.94,
+   "speaking_speed": 1.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 131.0,
+   "end": 132.0,
+   "loudness": -18.4,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.111,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 132.0,
+   "end": 133.0,
+   "loudness": -22.26,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.982,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 133.0,
+   "end": 134.0,
+   "loudness": -17.21,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.984,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 134.0,
+   "end": 135.0,
+   "loudness": -17.75,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.957,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 135.0,
+   "end": 136.0,
+   "loudness": -17.91,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.38,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 136.0,
+   "end": 137.0,
+   "loudness": -16.15,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.859,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 137.0,
+   "end": 138.0,
+   "loudness": -15.44,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.637,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 138.0,
+   "end": 139.0,
+   "loudness": -16.09,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.056,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 139.0,
+   "end": 140.0,
+   "loudness": -15.79,
+   "speaking_speed": 1.333,
+   "pitch_variation": 3.911,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 140.0,
+   "end": 141.0,
+   "loudness": -16.49,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.345,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 141.0,
+   "end": 142.0,
+   "loudness": -14.57,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.003,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 142.0,
+   "end": 143.0,
+   "loudness": -15.8,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.168,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 143.0,
+   "end": 144.0,
+   "loudness": -16.64,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.976,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 144.0,
+   "end": 145.0,
+   "loudness": -16.39,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.467,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 145.0,
+   "end": 146.0,
+   "loudness": -16.01,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.417,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 146.0,
+   "end": 147.0,
+   "loudness": -15.09,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.663,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 147.0,
+   "end": 148.0,
+   "loudness": -18.69,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.877,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 148.0,
+   "end": 149.0,
+   "loudness": -20.48,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 151.0,
+   "end": 152.0,
+   "loudness": -15.15,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 152.0,
+   "end": 153.0,
+   "loudness": -17.25,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.768,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 160.0,
+   "end": 161.0,
+   "loudness": -16.27,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.666,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 161.0,
+   "end": 162.0,
+   "loudness": -17.95,
+   "speaking_speed": 1.333,
+   "pitch_variation": 4.296,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 162.0,
+   "end": 163.0,
+   "loudness": -16.96,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.446,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 163.0,
+   "end": 164.0,
+   "loudness": -19.23,
+   "speaking_speed": 2.0,
+   "pitch_variation": 0.444,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 164.0,
+   "end": 165.0,
+   "loudness": -15.97,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.688,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 165.0,
+   "end": 166.0,
+   "loudness": -16.62,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.292,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 166.0,
+   "end": 167.0,
+   "loudness": -18.57,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 167.0,
+   "end": 168.0,
+   "loudness": -16.25,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.145,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 168.0,
+   "end": 169.0,
+   "loudness": -18.23,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.948,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 169.0,
+   "end": 170.0,
+   "loudness": -15.66,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.525,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 170.0,
+   "end": 171.0,
+   "loudness": -18.11,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.515,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 171.0,
+   "end": 172.0,
+   "loudness": -16.85,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.569,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 172.0,
+   "end": 173.0,
+   "loudness": -17.33,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.333,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 173.0,
+   "end": 174.0,
+   "loudness": -17.53,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.629,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 174.0,
+   "end": 175.0,
+   "loudness": -15.74,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.955,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 175.0,
+   "end": 176.0,
+   "loudness": -16.64,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.744,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 176.0,
+   "end": 177.0,
+   "loudness": -19.83,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.492,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 177.0,
+   "end": 178.0,
+   "loudness": -16.43,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.85,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 178.0,
+   "end": 179.0,
+   "loudness": -18.78,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.366,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 179.0,
+   "end": 180.0,
+   "loudness": -16.87,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.057,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 180.0,
+   "end": 181.0,
+   "loudness": -17.09,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.826,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 181.0,
+   "end": 182.0,
+   "loudness": -16.29,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.123,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 182.0,
+   "end": 183.0,
+   "loudness": -18.16,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.637,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 185.0,
+   "end": 186.0,
+   "loudness": -18.77,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 186.0,
+   "end": 187.0,
+   "loudness": -20.72,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.344,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 187.0,
+   "end": 188.0,
+   "loudness": -16.17,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.434,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 188.0,
+   "end": 189.0,
+   "loudness": -16.92,
+   "speaking_speed": 0.667,
+   "pitch_variation": 3.582,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 189.0,
+   "end": 190.0,
+   "loudness": -15.4,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.959,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 190.0,
+   "end": 191.0,
+   "loudness": -16.64,
+   "speaking_speed": 0.333,
+   "pitch_variation": 3.261,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 191.0,
+   "end": 192.0,
+   "loudness": -15.22,
+   "speaking_speed": 1.0,
+   "pitch_variation": 3.473,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 192.0,
+   "end": 193.0,
+   "loudness": -18.39,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.683,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 193.0,
+   "end": 194.0,
+   "loudness": -17.42,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.489,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 194.0,
+   "end": 195.0,
+   "loudness": -13.73,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.393,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 195.0,
+   "end": 196.0,
+   "loudness": -16.98,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.884,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 196.0,
+   "end": 197.0,
+   "loudness": -15.04,
+   "speaking_speed": 0.667,
+   "pitch_variation": 3.674,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 199.0,
+   "end": 200.0,
+   "loudness": -17.66,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.991,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 200.0,
+   "end": 201.0,
+   "loudness": -16.6,
+   "speaking_speed": 1.0,
+   "pitch_variation": 3.414,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 201.0,
+   "end": 202.0,
+   "loudness": -17.11,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.297,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 202.0,
+   "end": 203.0,
+   "loudness": -19.46,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.773,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 203.0,
+   "end": 204.0,
+   "loudness": -17.83,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.515,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 204.0,
+   "end": 205.0,
+   "loudness": -16.46,
+   "speaking_speed": 1.0,
+   "pitch_variation": 3.429,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 205.0,
+   "end": 206.0,
+   "loudness": -15.08,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.649,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 206.0,
+   "end": 207.0,
+   "loudness": -18.32,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.729,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 207.0,
+   "end": 208.0,
+   "loudness": -17.3,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.855,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 208.0,
+   "end": 209.0,
+   "loudness": -16.88,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.757,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 209.0,
+   "end": 210.0,
+   "loudness": -15.81,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.412,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 210.0,
+   "end": 211.0,
+   "loudness": -18.35,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 211.0,
+   "end": 212.0,
+   "loudness": -16.99,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.268,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 212.0,
+   "end": 213.0,
+   "loudness": -16.83,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.773,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 213.0,
+   "end": 214.0,
+   "loudness": -19.29,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.124,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 214.0,
+   "end": 215.0,
+   "loudness": -15.63,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.856,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 215.0,
+   "end": 216.0,
+   "loudness": -14.99,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.543,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 216.0,
+   "end": 217.0,
+   "loudness": -16.77,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.04,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 217.0,
+   "end": 218.0,
+   "loudness": -16.77,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.844,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 218.0,
+   "end": 219.0,
+   "loudness": -15.74,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.728,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 219.0,
+   "end": 220.0,
+   "loudness": -15.23,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.393,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 220.0,
+   "end": 221.0,
+   "loudness": -15.21,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.774,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 221.0,
+   "end": 222.0,
+   "loudness": -15.03,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.564,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 222.0,
+   "end": 223.0,
+   "loudness": -15.53,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.421,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 223.0,
+   "end": 224.0,
+   "loudness": -14.81,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.191,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 224.0,
+   "end": 225.0,
+   "loudness": -16.34,
+   "speaking_speed": 2.333,
+   "pitch_variation": 5.551,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 225.0,
+   "end": 226.0,
+   "loudness": -15.57,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.072,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 226.0,
+   "end": 227.0,
+   "loudness": -18.41,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.185,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 227.0,
+   "end": 228.0,
+   "loudness": -18.01,
+   "speaking_speed": 1.333,
+   "pitch_variation": 3.366,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 228.0,
+   "end": 229.0,
+   "loudness": -17.31,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.727,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 229.0,
+   "end": 230.0,
+   "loudness": -16.6,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.061,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 230.0,
+   "end": 231.0,
+   "loudness": -14.97,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.708,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 231.0,
+   "end": 232.0,
+   "loudness": -15.54,
+   "speaking_speed": 2.0,
+   "pitch_variation": 5.563,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 232.0,
+   "end": 233.0,
+   "loudness": -16.73,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.553,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 233.0,
+   "end": 234.0,
+   "loudness": -17.87,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 234.0,
+   "end": 235.0,
+   "loudness": -15.76,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.66,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 235.0,
+   "end": 236.0,
+   "loudness": -14.89,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.5,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 236.0,
+   "end": 237.0,
+   "loudness": -17.37,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.71,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 237.0,
+   "end": 238.0,
+   "loudness": -17.46,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.695,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 238.0,
+   "end": 239.0,
+   "loudness": -17.23,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.074,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 239.0,
+   "end": 240.0,
+   "loudness": -14.71,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.186,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 240.0,
+   "end": 241.0,
+   "loudness": -16.89,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.913,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 241.0,
+   "end": 242.0,
+   "loudness": -16.21,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.587,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 242.0,
+   "end": 243.0,
+   "loudness": -17.06,
+   "speaking_speed": 3.0,
+   "pitch_variation": 3.417,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 243.0,
+   "end": 244.0,
+   "loudness": -15.08,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.082,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 244.0,
+   "end": 245.0,
+   "loudness": -16.34,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.854,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 245.0,
+   "end": 246.0,
+   "loudness": -16.63,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.403,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 246.0,
+   "end": 247.0,
+   "loudness": -15.16,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.142,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 247.0,
+   "end": 248.0,
+   "loudness": -17.32,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.317,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 248.0,
+   "end": 249.0,
+   "loudness": -15.24,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.166,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 249.0,
+   "end": 250.0,
+   "loudness": -16.96,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.684,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 250.0,
+   "end": 251.0,
+   "loudness": -15.51,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.023,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 251.0,
+   "end": 252.0,
+   "loudness": -17.47,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.376,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 252.0,
+   "end": 253.0,
+   "loudness": -16.06,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.839,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 253.0,
+   "end": 254.0,
+   "loudness": -15.92,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.93,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 254.0,
+   "end": 255.0,
+   "loudness": -16.38,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.334,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 255.0,
+   "end": 256.0,
+   "loudness": -17.87,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.019,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 256.0,
+   "end": 257.0,
+   "loudness": -17.92,
+   "speaking_speed": 2.0,
+   "pitch_variation": 5.103,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 257.0,
+   "end": 258.0,
+   "loudness": -15.12,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.874,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 258.0,
+   "end": 259.0,
+   "loudness": -16.11,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.031,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 259.0,
+   "end": 260.0,
+   "loudness": -16.72,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.21,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 260.0,
+   "end": 261.0,
+   "loudness": -16.1,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.456,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 261.0,
+   "end": 262.0,
+   "loudness": -18.3,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.711,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 262.0,
+   "end": 263.0,
+   "loudness": -19.12,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.201,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 263.0,
+   "end": 264.0,
+   "loudness": -17.27,
+   "speaking_speed": 2.333,
+   "pitch_variation": 0.944,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 264.0,
+   "end": 265.0,
+   "loudness": -19.72,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.555,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 265.0,
+   "end": 266.0,
+   "loudness": -14.04,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.581,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 266.0,
+   "end": 267.0,
+   "loudness": -14.7,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.456,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 267.0,
+   "end": 268.0,
+   "loudness": -15.07,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.048,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 268.0,
+   "end": 269.0,
+   "loudness": -16.96,
+   "speaking_speed": 3.333,
+   "pitch_variation": 3.435,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 269.0,
+   "end": 270.0,
+   "loudness": -15.64,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.341,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 270.0,
+   "end": 271.0,
+   "loudness": -15.86,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.373,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 271.0,
+   "end": 272.0,
+   "loudness": -15.54,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.808,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 272.0,
+   "end": 273.0,
+   "loudness": -14.84,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.241,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 273.0,
+   "end": 274.0,
+   "loudness": -15.7,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.744,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 274.0,
+   "end": 275.0,
+   "loudness": -19.48,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.256,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 275.0,
+   "end": 276.0,
+   "loudness": -13.71,
+   "speaking_speed": 1.667,
+   "pitch_variation": 5.398,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 276.0,
+   "end": 277.0,
+   "loudness": -16.36,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.374,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 277.0,
+   "end": 278.0,
+   "loudness": -14.37,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.5,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 278.0,
+   "end": 279.0,
+   "loudness": -15.38,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.98,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 279.0,
+   "end": 280.0,
+   "loudness": -14.79,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.196,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 280.0,
+   "end": 281.0,
+   "loudness": -15.53,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.567,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 281.0,
+   "end": 282.0,
+   "loudness": -14.8,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.784,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 282.0,
+   "end": 283.0,
+   "loudness": -17.5,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.374,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 283.0,
+   "end": 284.0,
+   "loudness": -18.04,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.907,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 284.0,
+   "end": 285.0,
+   "loudness": -15.75,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.805,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 285.0,
+   "end": 286.0,
+   "loudness": -15.0,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.662,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 286.0,
+   "end": 287.0,
+   "loudness": -15.91,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.233,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 287.0,
+   "end": 288.0,
+   "loudness": -16.37,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.046,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 288.0,
+   "end": 289.0,
+   "loudness": -15.88,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.786,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 289.0,
+   "end": 290.0,
+   "loudness": -16.63,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.428,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 290.0,
+   "end": 291.0,
+   "loudness": -16.15,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.608,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 291.0,
+   "end": 292.0,
+   "loudness": -15.03,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.682,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 292.0,
+   "end": 293.0,
+   "loudness": -17.57,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.687,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 293.0,
+   "end": 294.0,
+   "loudness": -16.08,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.832,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 294.0,
+   "end": 295.0,
+   "loudness": -15.16,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.618,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 295.0,
+   "end": 296.0,
+   "loudness": -18.84,
+   "speaking_speed": 2.333,
+   "pitch_variation": 0.986,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 296.0,
+   "end": 297.0,
+   "loudness": -19.4,
+   "speaking_speed": 1.667,
+   "pitch_variation": 0.305,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 297.0,
+   "end": 298.0,
+   "loudness": -15.92,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.911,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 298.0,
+   "end": 299.0,
+   "loudness": -15.74,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.775,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 299.0,
+   "end": 300.0,
+   "loudness": -15.43,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.417,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 300.0,
+   "end": 301.0,
+   "loudness": -16.2,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.454,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 301.0,
+   "end": 302.0,
+   "loudness": -16.83,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.103,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 302.0,
+   "end": 303.0,
+   "loudness": -15.92,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.099,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 303.0,
+   "end": 304.0,
+   "loudness": -15.27,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.073,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 304.0,
+   "end": 305.0,
+   "loudness": -15.68,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.948,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 305.0,
+   "end": 306.0,
+   "loudness": -17.14,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.276,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 306.0,
+   "end": 307.0,
+   "loudness": -15.87,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.04,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 307.0,
+   "end": 308.0,
+   "loudness": -16.5,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.288,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 308.0,
+   "end": 309.0,
+   "loudness": -16.39,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.369,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 309.0,
+   "end": 310.0,
+   "loudness": -16.21,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.163,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 310.0,
+   "end": 311.0,
+   "loudness": -16.14,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.882,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 311.0,
+   "end": 312.0,
+   "loudness": -16.02,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.879,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 312.0,
+   "end": 313.0,
+   "loudness": -15.9,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.028,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 313.0,
+   "end": 314.0,
+   "loudness": -18.25,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.304,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 314.0,
+   "end": 315.0,
+   "loudness": -18.5,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.316,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 315.0,
+   "end": 316.0,
+   "loudness": -20.6,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.542,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 316.0,
+   "end": 317.0,
+   "loudness": -19.78,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.25,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 317.0,
+   "end": 318.0,
+   "loudness": -15.59,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.765,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 318.0,
+   "end": 319.0,
+   "loudness": -16.14,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.612,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 319.0,
+   "end": 320.0,
+   "loudness": -18.76,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.577,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 320.0,
+   "end": 321.0,
+   "loudness": -14.42,
+   "speaking_speed": 4.333,
+   "pitch_variation": 1.381,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 321.0,
+   "end": 322.0,
+   "loudness": -19.35,
+   "speaking_speed": 4.333,
+   "pitch_variation": 1.701,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 324.0,
+   "end": 325.0,
+   "loudness": -15.37,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.321,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 325.0,
+   "end": 326.0,
+   "loudness": -14.73,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.676,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 338.0,
+   "end": 339.0,
+   "loudness": -17.96,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.424,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 339.0,
+   "end": 340.0,
+   "loudness": -17.49,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.949,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 340.0,
+   "end": 341.0,
+   "loudness": -19.15,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.471,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 341.0,
+   "end": 342.0,
+   "loudness": -18.59,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.321,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 342.0,
+   "end": 343.0,
+   "loudness": -19.03,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.07,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 343.0,
+   "end": 344.0,
+   "loudness": -17.13,
+   "speaking_speed": 1.667,
+   "pitch_variation": 5.028,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 344.0,
+   "end": 345.0,
+   "loudness": -17.75,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.364,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 345.0,
+   "end": 346.0,
+   "loudness": -19.73,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 346.0,
+   "end": 347.0,
+   "loudness": -15.51,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.077,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 347.0,
+   "end": 348.0,
+   "loudness": -15.26,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.657,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 348.0,
+   "end": 349.0,
+   "loudness": -17.64,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.063,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 349.0,
+   "end": 350.0,
+   "loudness": -22.55,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.543,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 350.0,
+   "end": 351.0,
+   "loudness": -16.47,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.136,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 351.0,
+   "end": 352.0,
+   "loudness": -14.32,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.091,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 352.0,
+   "end": 353.0,
+   "loudness": -15.98,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.392,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 353.0,
+   "end": 354.0,
+   "loudness": -16.72,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.197,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 354.0,
+   "end": 355.0,
+   "loudness": -15.63,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.073,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 355.0,
+   "end": 356.0,
+   "loudness": -18.09,
+   "speaking_speed": 2.333,
+   "pitch_variation": 0.919,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 356.0,
+   "end": 357.0,
+   "loudness": -18.07,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.518,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 357.0,
+   "end": 358.0,
+   "loudness": -16.62,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.021,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 358.0,
+   "end": 359.0,
+   "loudness": -18.92,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.398,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 359.0,
+   "end": 360.0,
+   "loudness": -20.41,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.465,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 360.0,
+   "end": 361.0,
+   "loudness": -14.3,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.176,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 361.0,
+   "end": 362.0,
+   "loudness": -15.78,
+   "speaking_speed": 3.0,
+   "pitch_variation": 3.81,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 362.0,
+   "end": 363.0,
+   "loudness": -15.91,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.992,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 363.0,
+   "end": 364.0,
+   "loudness": -16.48,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.56,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 364.0,
+   "end": 365.0,
+   "loudness": -16.43,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.266,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 365.0,
+   "end": 366.0,
+   "loudness": -15.19,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.521,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 366.0,
+   "end": 367.0,
+   "loudness": -15.55,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.917,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 367.0,
+   "end": 368.0,
+   "loudness": -16.11,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.436,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 368.0,
+   "end": 369.0,
+   "loudness": -18.08,
+   "speaking_speed": 2.333,
+   "pitch_variation": 3.007,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 369.0,
+   "end": 370.0,
+   "loudness": -15.47,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.362,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 370.0,
+   "end": 371.0,
+   "loudness": -18.25,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.502,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 371.0,
+   "end": 372.0,
+   "loudness": -16.66,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.886,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 372.0,
+   "end": 373.0,
+   "loudness": -19.7,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 373.0,
+   "end": 374.0,
+   "loudness": -15.17,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.775,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 374.0,
+   "end": 375.0,
+   "loudness": -18.82,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.734,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 375.0,
+   "end": 376.0,
+   "loudness": -14.33,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.405,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 376.0,
+   "end": 377.0,
+   "loudness": -14.62,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.406,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 377.0,
+   "end": 378.0,
+   "loudness": -16.95,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.004,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 378.0,
+   "end": 379.0,
+   "loudness": -16.08,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.627,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 379.0,
+   "end": 380.0,
+   "loudness": -14.75,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.437,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 380.0,
+   "end": 381.0,
+   "loudness": -16.67,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.025,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 381.0,
+   "end": 382.0,
+   "loudness": -17.5,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.576,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 382.0,
+   "end": 383.0,
+   "loudness": -21.6,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 383.0,
+   "end": 384.0,
+   "loudness": -15.49,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.224,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 384.0,
+   "end": 385.0,
+   "loudness": -15.29,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.19,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 385.0,
+   "end": 386.0,
+   "loudness": -16.89,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.479,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 386.0,
+   "end": 387.0,
+   "loudness": -15.08,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.265,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 387.0,
+   "end": 388.0,
+   "loudness": -15.07,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.307,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 388.0,
+   "end": 389.0,
+   "loudness": -16.72,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.995,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 389.0,
+   "end": 390.0,
+   "loudness": -16.66,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.146,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 390.0,
+   "end": 391.0,
+   "loudness": -17.45,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.018,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 391.0,
+   "end": 392.0,
+   "loudness": -15.67,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.018,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 392.0,
+   "end": 393.0,
+   "loudness": -16.05,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.421,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 393.0,
+   "end": 394.0,
+   "loudness": -15.43,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.678,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 394.0,
+   "end": 395.0,
+   "loudness": -15.74,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.766,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 395.0,
+   "end": 396.0,
+   "loudness": -17.47,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.393,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 396.0,
+   "end": 397.0,
+   "loudness": -16.53,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.77,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 397.0,
+   "end": 398.0,
+   "loudness": -16.53,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.854,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 398.0,
+   "end": 399.0,
+   "loudness": -15.61,
+   "speaking_speed": 1.333,
+   "pitch_variation": 3.631,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 399.0,
+   "end": 400.0,
+   "loudness": -19.09,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.956,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 400.0,
+   "end": 401.0,
+   "loudness": -16.72,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.068,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 401.0,
+   "end": 402.0,
+   "loudness": -17.74,
+   "speaking_speed": 1.0,
+   "pitch_variation": 3.794,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 402.0,
+   "end": 403.0,
+   "loudness": -21.82,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 403.0,
+   "end": 404.0,
+   "loudness": -17.14,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.659,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 406.0,
+   "end": 407.0,
+   "loudness": -16.43,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.118,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 407.0,
+   "end": 408.0,
+   "loudness": -15.88,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.319,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 408.0,
+   "end": 409.0,
+   "loudness": -16.33,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.909,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 409.0,
+   "end": 410.0,
+   "loudness": -17.14,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.746,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 410.0,
+   "end": 411.0,
+   "loudness": -18.3,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.741,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 411.0,
+   "end": 412.0,
+   "loudness": -16.96,
+   "speaking_speed": 0.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 419.0,
+   "end": 420.0,
+   "loudness": -18.73,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 420.0,
+   "end": 421.0,
+   "loudness": -18.14,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.198,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 421.0,
+   "end": 422.0,
+   "loudness": -15.67,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.138,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 422.0,
+   "end": 423.0,
+   "loudness": -19.03,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 423.0,
+   "end": 424.0,
+   "loudness": -19.39,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.022,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 424.0,
+   "end": 425.0,
+   "loudness": -20.12,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.255,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 425.0,
+   "end": 426.0,
+   "loudness": -15.89,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.948,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 426.0,
+   "end": 427.0,
+   "loudness": -18.42,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.618,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 427.0,
+   "end": 428.0,
+   "loudness": -18.92,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.032,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 428.0,
+   "end": 429.0,
+   "loudness": -17.8,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.474,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 429.0,
+   "end": 430.0,
+   "loudness": -17.98,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.004,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 430.0,
+   "end": 431.0,
+   "loudness": -17.5,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.268,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 431.0,
+   "end": 432.0,
+   "loudness": -18.41,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.081,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 432.0,
+   "end": 433.0,
+   "loudness": -17.89,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.26,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 433.0,
+   "end": 434.0,
+   "loudness": -16.14,
+   "speaking_speed": 3.333,
+   "pitch_variation": 7.129,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 434.0,
+   "end": 435.0,
+   "loudness": -16.8,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.327,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 435.0,
+   "end": 436.0,
+   "loudness": -17.91,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.374,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 436.0,
+   "end": 437.0,
+   "loudness": -17.84,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.978,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 437.0,
+   "end": 438.0,
+   "loudness": -16.22,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.914,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 438.0,
+   "end": 439.0,
+   "loudness": -14.18,
+   "speaking_speed": 0.333,
+   "pitch_variation": 5.011,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 439.0,
+   "end": 440.0,
+   "loudness": -16.91,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.38,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 440.0,
+   "end": 441.0,
+   "loudness": -16.35,
+   "speaking_speed": 0.667,
+   "pitch_variation": 3.838,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 441.0,
+   "end": 442.0,
+   "loudness": -16.99,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 442.0,
+   "end": 443.0,
+   "loudness": -16.51,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 443.0,
+   "end": 444.0,
+   "loudness": -15.76,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 444.0,
+   "end": 445.0,
+   "loudness": -14.5,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.967,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 445.0,
+   "end": 446.0,
+   "loudness": -16.08,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.283,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 446.0,
+   "end": 447.0,
+   "loudness": -14.99,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 451.0,
+   "end": 452.0,
+   "loudness": -23.57,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 452.0,
+   "end": 453.0,
+   "loudness": -18.58,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.701,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 453.0,
+   "end": 454.0,
+   "loudness": -17.84,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.485,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 454.0,
+   "end": 455.0,
+   "loudness": -18.43,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.644,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 455.0,
+   "end": 456.0,
+   "loudness": -15.95,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.232,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 456.0,
+   "end": 457.0,
+   "loudness": -18.02,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.633,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 457.0,
+   "end": 458.0,
+   "loudness": -26.25,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.331,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 458.0,
+   "end": 459.0,
+   "loudness": -19.75,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.413,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 459.0,
+   "end": 460.0,
+   "loudness": -17.68,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.434,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 460.0,
+   "end": 461.0,
+   "loudness": -17.19,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.592,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 461.0,
+   "end": 462.0,
+   "loudness": -17.27,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.19,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 462.0,
+   "end": 463.0,
+   "loudness": -19.52,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.489,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 463.0,
+   "end": 464.0,
+   "loudness": -19.15,
+   "speaking_speed": 0.0,
+   "pitch_variation": 0.383,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 464.0,
+   "end": 465.0,
+   "loudness": -15.53,
+   "speaking_speed": 0.333,
+   "pitch_variation": 4.449,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 465.0,
+   "end": 466.0,
+   "loudness": -14.71,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.598,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 466.0,
+   "end": 467.0,
+   "loudness": -21.15,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.022,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 467.0,
+   "end": 468.0,
+   "loudness": -15.44,
+   "speaking_speed": 0.0,
+   "pitch_variation": 2.334,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 468.0,
+   "end": 469.0,
+   "loudness": -17.41,
+   "speaking_speed": 0.0,
+   "pitch_variation": 2.221,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 469.0,
+   "end": 470.0,
+   "loudness": -17.08,
+   "speaking_speed": 0.0,
+   "pitch_variation": 4.473,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 470.0,
+   "end": 471.0,
+   "loudness": -17.11,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 471.0,
+   "end": 472.0,
+   "loudness": -16.36,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.563,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 472.0,
+   "end": 473.0,
+   "loudness": -17.0,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.18,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 473.0,
+   "end": 474.0,
+   "loudness": -16.02,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.061,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 474.0,
+   "end": 475.0,
+   "loudness": -19.59,
+   "speaking_speed": 1.667,
+   "pitch_variation": 6.884,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 475.0,
+   "end": 476.0,
+   "loudness": -16.2,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.485,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 476.0,
+   "end": 477.0,
+   "loudness": -16.1,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.12,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 477.0,
+   "end": 478.0,
+   "loudness": -18.04,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.279,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 478.0,
+   "end": 479.0,
+   "loudness": -17.38,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.019,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 479.0,
+   "end": 480.0,
+   "loudness": -14.95,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.416,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 480.0,
+   "end": 481.0,
+   "loudness": -15.24,
+   "speaking_speed": 1.667,
+   "pitch_variation": 3.176,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 481.0,
+   "end": 482.0,
+   "loudness": -15.77,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.933,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 482.0,
+   "end": 483.0,
+   "loudness": -13.97,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.452,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 483.0,
+   "end": 484.0,
+   "loudness": -14.74,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.633,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 484.0,
+   "end": 485.0,
+   "loudness": -16.08,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.048,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 485.0,
+   "end": 486.0,
+   "loudness": -18.12,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.162,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 486.0,
+   "end": 487.0,
+   "loudness": -17.74,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.226,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 487.0,
+   "end": 488.0,
+   "loudness": -16.92,
+   "speaking_speed": 2.333,
+   "pitch_variation": 4.487,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 488.0,
+   "end": 489.0,
+   "loudness": -17.18,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.903,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 489.0,
+   "end": 490.0,
+   "loudness": -15.14,
+   "speaking_speed": 1.667,
+   "pitch_variation": 0.873,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 490.0,
+   "end": 491.0,
+   "loudness": -17.19,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.566,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 491.0,
+   "end": 492.0,
+   "loudness": -17.14,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.009,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 492.0,
+   "end": 493.0,
+   "loudness": -18.81,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.208,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 493.0,
+   "end": 494.0,
+   "loudness": -17.04,
+   "speaking_speed": 2.0,
+   "pitch_variation": 3.276,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 494.0,
+   "end": 495.0,
+   "loudness": -15.41,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.32,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 495.0,
+   "end": 496.0,
+   "loudness": -18.88,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.352,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 556.0,
+   "end": 557.0,
+   "loudness": -19.4,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.158,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 557.0,
+   "end": 558.0,
+   "loudness": -16.86,
+   "speaking_speed": 1.667,
+   "pitch_variation": 1.218,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 558.0,
+   "end": 559.0,
+   "loudness": -17.75,
+   "speaking_speed": 1.667,
+   "pitch_variation": 0.97,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 559.0,
+   "end": 560.0,
+   "loudness": -20.86,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.234,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 560.0,
+   "end": 561.0,
+   "loudness": -17.45,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.447,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 561.0,
+   "end": 562.0,
+   "loudness": -16.94,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.447,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 562.0,
+   "end": 563.0,
+   "loudness": -18.08,
+   "speaking_speed": 3.667,
+   "pitch_variation": 0.904,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 563.0,
+   "end": 564.0,
+   "loudness": -17.15,
+   "speaking_speed": 3.0,
+   "pitch_variation": 1.273,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 564.0,
+   "end": 565.0,
+   "loudness": -20.61,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 565.0,
+   "end": 566.0,
+   "loudness": -20.41,
+   "speaking_speed": 1.333,
+   "pitch_variation": 2.57,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 566.0,
+   "end": 567.0,
+   "loudness": -19.79,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.18,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 567.0,
+   "end": 568.0,
+   "loudness": -19.94,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.364,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 568.0,
+   "end": 569.0,
+   "loudness": -16.81,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.79,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 569.0,
+   "end": 570.0,
+   "loudness": -17.63,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.237,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 570.0,
+   "end": 571.0,
+   "loudness": -18.13,
+   "speaking_speed": 1.333,
+   "pitch_variation": 0.361,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 571.0,
+   "end": 572.0,
+   "loudness": -14.72,
+   "speaking_speed": 1.667,
+   "pitch_variation": 4.635,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 572.0,
+   "end": 573.0,
+   "loudness": -17.21,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.598,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 573.0,
+   "end": 574.0,
+   "loudness": -15.46,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.067,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 574.0,
+   "end": 575.0,
+   "loudness": -16.08,
+   "speaking_speed": 2.333,
+   "pitch_variation": 1.652,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 575.0,
+   "end": 576.0,
+   "loudness": -15.32,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.633,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 576.0,
+   "end": 577.0,
+   "loudness": -15.06,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.027,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 577.0,
+   "end": 578.0,
+   "loudness": -18.45,
+   "speaking_speed": 2.0,
+   "pitch_variation": 4.287,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 578.0,
+   "end": 579.0,
+   "loudness": -18.86,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 579.0,
+   "end": 580.0,
+   "loudness": -17.9,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.464,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 580.0,
+   "end": 581.0,
+   "loudness": -15.31,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.029,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 581.0,
+   "end": 582.0,
+   "loudness": -17.44,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.438,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 582.0,
+   "end": 583.0,
+   "loudness": -18.04,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.26,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 583.0,
+   "end": 584.0,
+   "loudness": -16.52,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.853,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 584.0,
+   "end": 585.0,
+   "loudness": -19.04,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 585.0,
+   "end": 586.0,
+   "loudness": -17.03,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 587.0,
+   "end": 588.0,
+   "loudness": -16.29,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.117,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 588.0,
+   "end": 589.0,
+   "loudness": -17.05,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.242,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 589.0,
+   "end": 590.0,
+   "loudness": -16.85,
+   "speaking_speed": 3.667,
+   "pitch_variation": 3.117,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 590.0,
+   "end": 591.0,
+   "loudness": -14.5,
+   "speaking_speed": 3.667,
+   "pitch_variation": 2.112,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 591.0,
+   "end": 592.0,
+   "loudness": -15.74,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.169,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 592.0,
+   "end": 593.0,
+   "loudness": -16.62,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.503,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 593.0,
+   "end": 594.0,
+   "loudness": -14.55,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.717,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 594.0,
+   "end": 595.0,
+   "loudness": -16.32,
+   "speaking_speed": 0.667,
+   "pitch_variation": 2.978,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 595.0,
+   "end": 596.0,
+   "loudness": -15.75,
+   "speaking_speed": 2.0,
+   "pitch_variation": 1.657,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 596.0,
+   "end": 597.0,
+   "loudness": -18.84,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.848,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 597.0,
+   "end": 598.0,
+   "loudness": -14.43,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.481,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 598.0,
+   "end": 599.0,
+   "loudness": -16.13,
+   "speaking_speed": 1.333,
+   "pitch_variation": 1.57,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 599.0,
+   "end": 600.0,
+   "loudness": -19.17,
+   "speaking_speed": 1.0,
+   "pitch_variation": 0.711,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 600.0,
+   "end": 601.0,
+   "loudness": -16.59,
+   "speaking_speed": 0.0,
+   "pitch_variation": 3.657,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 601.0,
+   "end": 602.0,
+   "loudness": -16.57,
+   "speaking_speed": 0.0,
+   "pitch_variation": 3.283,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 602.0,
+   "end": 603.0,
+   "loudness": -17.53,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.635,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 603.0,
+   "end": 604.0,
+   "loudness": -15.89,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.334,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 604.0,
+   "end": 605.0,
+   "loudness": -18.24,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.955,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 605.0,
+   "end": 606.0,
+   "loudness": -15.62,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.261,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 606.0,
+   "end": 607.0,
+   "loudness": -15.01,
+   "speaking_speed": 0.0,
+   "pitch_variation": 2.697,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 607.0,
+   "end": 608.0,
+   "loudness": -15.55,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.051,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 608.0,
+   "end": 609.0,
+   "loudness": -16.84,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.348,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 609.0,
+   "end": 610.0,
+   "loudness": -17.84,
+   "speaking_speed": 0.333,
+   "pitch_variation": 3.782,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 610.0,
+   "end": 611.0,
+   "loudness": -17.2,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.309,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 611.0,
+   "end": 612.0,
+   "loudness": -16.59,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.531,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 612.0,
+   "end": 613.0,
+   "loudness": -16.79,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.874,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 613.0,
+   "end": 614.0,
+   "loudness": -17.11,
+   "speaking_speed": 0.667,
+   "pitch_variation": 3.001,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 614.0,
+   "end": 615.0,
+   "loudness": -34.61,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 615.0,
+   "end": 616.0,
+   "loudness": -16.99,
+   "speaking_speed": 1.667,
+   "pitch_variation": 0.797,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 616.0,
+   "end": 617.0,
+   "loudness": -15.72,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.217,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 617.0,
+   "end": 618.0,
+   "loudness": -17.06,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.12,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 618.0,
+   "end": 619.0,
+   "loudness": -14.97,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.457,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 619.0,
+   "end": 620.0,
+   "loudness": -24.74,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 621.0,
+   "end": 622.0,
+   "loudness": -21.25,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 622.0,
+   "end": 623.0,
+   "loudness": -16.43,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.049,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 623.0,
+   "end": 624.0,
+   "loudness": -14.72,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.58,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 624.0,
+   "end": 625.0,
+   "loudness": -17.27,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.24,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 625.0,
+   "end": 626.0,
+   "loudness": -15.11,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.727,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 626.0,
+   "end": 627.0,
+   "loudness": -16.89,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.282,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 627.0,
+   "end": 628.0,
+   "loudness": -15.63,
+   "speaking_speed": 2.333,
+   "pitch_variation": 2.6,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 628.0,
+   "end": 629.0,
+   "loudness": -15.29,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.347,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 629.0,
+   "end": 630.0,
+   "loudness": -15.17,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.024,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 630.0,
+   "end": 631.0,
+   "loudness": -14.52,
+   "speaking_speed": 1.667,
+   "pitch_variation": 2.395,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 631.0,
+   "end": 632.0,
+   "loudness": -17.78,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.377,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 632.0,
+   "end": 633.0,
+   "loudness": -15.12,
+   "speaking_speed": 3.0,
+   "pitch_variation": 2.131,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 633.0,
+   "end": 634.0,
+   "loudness": -15.22,
+   "speaking_speed": 3.333,
+   "pitch_variation": 1.122,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 634.0,
+   "end": 635.0,
+   "loudness": -15.87,
+   "speaking_speed": 3.0,
+   "pitch_variation": 0.73,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 635.0,
+   "end": 636.0,
+   "loudness": -14.66,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.598,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 636.0,
+   "end": 637.0,
+   "loudness": -18.11,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.464,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 637.0,
+   "end": 638.0,
+   "loudness": -16.32,
+   "speaking_speed": 2.667,
+   "pitch_variation": 2.339,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 638.0,
+   "end": 639.0,
+   "loudness": -15.0,
+   "speaking_speed": 2.667,
+   "pitch_variation": 1.685,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 639.0,
+   "end": 640.0,
+   "loudness": -16.21,
+   "speaking_speed": 3.333,
+   "pitch_variation": 2.006,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 640.0,
+   "end": 641.0,
+   "loudness": -15.75,
+   "speaking_speed": 2.667,
+   "pitch_variation": 3.322,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 641.0,
+   "end": 642.0,
+   "loudness": -16.61,
+   "speaking_speed": 2.0,
+   "pitch_variation": 2.835,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 642.0,
+   "end": 643.0,
+   "loudness": -17.23,
+   "speaking_speed": 1.0,
+   "pitch_variation": 1.758,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 643.0,
+   "end": 644.0,
+   "loudness": -16.32,
+   "speaking_speed": 1.0,
+   "pitch_variation": 2.584,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 644.0,
+   "end": 645.0,
+   "loudness": -16.28,
+   "speaking_speed": 3.333,
+   "pitch_variation": 2.45,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 645.0,
+   "end": 646.0,
+   "loudness": -16.25,
+   "speaking_speed": 3.0,
+   "pitch_variation": 3.054,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 649.0,
+   "end": 650.0,
+   "loudness": -17.37,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 650.0,
+   "end": 651.0,
+   "loudness": -17.45,
+   "speaking_speed": 0.667,
+   "pitch_variation": 0.807,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 651.0,
+   "end": 652.0,
+   "loudness": -18.03,
+   "speaking_speed": 0.667,
+   "pitch_variation": 1.38,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 652.0,
+   "end": 653.0,
+   "loudness": -18.9,
+   "speaking_speed": 0.0,
+   "pitch_variation": 0.982,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 653.0,
+   "end": 654.0,
+   "loudness": -17.44,
+   "speaking_speed": 0.0,
+   "pitch_variation": 0.618,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 654.0,
+   "end": 655.0,
+   "loudness": -19.61,
+   "speaking_speed": 0.0,
+   "pitch_variation": 0.545,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 655.0,
+   "end": 656.0,
+   "loudness": -18.82,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.279,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 656.0,
+   "end": 657.0,
+   "loudness": -24.19,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 657.0,
+   "end": 658.0,
+   "loudness": -17.94,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.9,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 658.0,
+   "end": 659.0,
+   "loudness": -20.17,
+   "speaking_speed": 0.333,
+   "pitch_variation": 0.379,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 659.0,
+   "end": 660.0,
+   "loudness": -20.29,
+   "speaking_speed": 0.0,
+   "pitch_variation": 2.282,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 660.0,
+   "end": 661.0,
+   "loudness": -17.78,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.813,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 661.0,
+   "end": 662.0,
+   "loudness": -18.21,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.315,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 662.0,
+   "end": 663.0,
+   "loudness": -17.81,
+   "speaking_speed": 0.0,
+   "pitch_variation": 0.743,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 663.0,
+   "end": 664.0,
+   "loudness": -19.88,
+   "speaking_speed": 0.0,
+   "pitch_variation": 1.997,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 664.0,
+   "end": 665.0,
+   "loudness": -18.42,
+   "speaking_speed": 0.333,
+   "pitch_variation": 1.685,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 665.0,
+   "end": 666.0,
+   "loudness": -16.88,
+   "speaking_speed": 0.333,
+   "pitch_variation": 5.001,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 666.0,
+   "end": 667.0,
+   "loudness": -15.97,
+   "speaking_speed": 0.333,
+   "pitch_variation": 2.666,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 667.0,
+   "end": 668.0,
+   "loudness": -16.24,
+   "speaking_speed": 1.333,
+   "pitch_variation": 3.035,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 668.0,
+   "end": 669.0,
+   "loudness": -10.6,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 669.0,
+   "end": 670.0,
+   "loudness": -10.27,
+   "speaking_speed": 2.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 670.0,
+   "end": 671.0,
+   "loudness": -14.86,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 671.0,
+   "end": 672.0,
+   "loudness": -12.11,
+   "speaking_speed": 0.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 672.0,
+   "end": 673.0,
+   "loudness": -14.89,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 673.0,
+   "end": 674.0,
+   "loudness": -15.2,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 674.0,
+   "end": 675.0,
+   "loudness": -9.62,
+   "speaking_speed": 1.667,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 675.0,
+   "end": 676.0,
+   "loudness": -12.66,
+   "speaking_speed": 1.0,
+   "pitch_variation": null,
+   "confidence": null
+  },
+  {
+   "speaker_id": "SPK1",
+   "start": 676.0,
+   "end": 677.0,
+   "loudness": -12.17,
+   "speaking_speed": 0.333,
+   "pitch_variation": null,
+   "confidence": null
+  }
+ ]
+}

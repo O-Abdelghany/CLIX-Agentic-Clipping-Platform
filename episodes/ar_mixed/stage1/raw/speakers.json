@@ -1,0 +1,93 @@
+[
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 0.031,
+  "end": 70.99,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 71.395,
+  "end": 87.933,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 88.574,
+  "end": 125.834,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 126.712,
+  "end": 202.649,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 203.273,
+  "end": 236.635,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 237.108,
+  "end": 268.934,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK2",
+  "start": 268.934,
+  "end": 269.238,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 269.71,
+  "end": 270.318,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK2",
+  "start": 270.875,
+  "end": 274.621,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK2",
+  "start": 274.958,
+  "end": 275.38,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK2",
+  "start": 275.87,
+  "end": 286.062,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 286.062,
+  "end": 289.268,
+  "confidence": null
+ },
+ {
+  "turn_id": null,
+  "speaker_id": "SPK1",
+  "start": 289.977,
+  "end": 299.967,
+  "confidence": null
+ }
+]

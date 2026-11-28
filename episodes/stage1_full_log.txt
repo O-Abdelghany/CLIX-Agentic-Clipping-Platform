@@ -1,0 +1,69 @@
+
+=== ar_mixed ===
+C:\Users\user\OneDrive - Misr International University\Documents\CLIX\CLIX-Agentic-Clipping-Platform\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\user\.cache\huggingface\hub\models--pyannote--speaker-diarization-community-1. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+C:\Users\user\OneDrive - Misr International University\Documents\CLIX\CLIX-Agentic-Clipping-Platform\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\user\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+C:\Users\user\OneDrive - Misr International University\Documents\CLIX\CLIX-Agentic-Clipping-Platform\.venv\Lib\site-packages\pyannote\audio\models\blocks\pooling.py:102: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\ReduceOps.cpp:1927.)
+  std = sequences.std(dim=-1, correction=1)
+{
+ "checks": {
+  "pass": 9,
+  "warn": 0,
+  "fail": 0,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [],
+ "tools": {
+  "transcription": "Groq whisper-large-v3 (language=auto, prompt=mixed)",
+  "sentences": "clix stage1 punctuation/segment grouping",
+  "speakers": "pyannote speaker-diarization-community-1",
+  "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+  "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s) + PANNs sound event detection"
+ },
+ "events": {
+  "silence": 1,
+  "laughter": 0,
+  "music": 0
+ },
+ "speakers": [
+  "SPK1",
+  "SPK2"
+ ],
+ "turns": 13
+}
+
+=== en_richard ===
+C:\Users\user\OneDrive - Misr International University\Documents\CLIX\CLIX-Agentic-Clipping-Platform\.venv\Lib\site-packages\pyannote\audio\models\blocks\pooling.py:102: UserWarning: std(): degrees of freedom is <= 0. Correction should be strictly less than the reduction factor (input numel divided by output numel). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\ReduceOps.cpp:1927.)
+  std = sequences.std(dim=-1, correction=1)
+{
+ "checks": {
+  "pass": 8,
+  "warn": 1,
+  "fail": 0,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [],
+ "tools": {
+  "transcription": "Groq whisper-large-v3 (language=en, prompt=none)",
+  "sentences": "clix stage1 punctuation/segment grouping",
+  "speakers": "pyannote speaker-diarization-community-1",
+  "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+  "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s) + PANNs sound event detection"
+ },
+ "events": {
+  "silence": 3,
+  "laughter": 0,
+  "music": 3
+ },
+ "speakers": [
+  "SPK1"
+ ],
+ "turns": 30
+}
+
+ALL DONE

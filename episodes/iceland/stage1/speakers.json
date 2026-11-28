@@ -1,0 +1,37 @@
+[
+ {
+  "turn_id": "T0001",
+  "speaker_id": "SPK1",
+  "start": 5.06,
+  "end": 64.1,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0002",
+  "speaker_id": "SPK1",
+  "start": 68.62,
+  "end": 100.04,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0003",
+  "speaker_id": "SPK1",
+  "start": 102.38,
+  "end": 127.4,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0004",
+  "speaker_id": "SPK1",
+  "start": 133.5,
+  "end": 154.96,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0005",
+  "speaker_id": "SPK1",
+  "start": 157.46,
+  "end": 270.84,
+  "confidence": null
+ }
+]

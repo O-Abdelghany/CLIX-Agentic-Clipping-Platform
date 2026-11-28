@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CLIX — From long videos to moments that matter</title>
+<meta name="description" content="CLIX turns long videos, podcasts and interviews into short clips that keep their meaning, with Arabic and English support.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="brand/clix-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite">
+  <img src="brand/clix-emblem.svg" alt="" width="120" height="108">
+  <p id="loaderText">Threading the reel</p>
+  <div class="bar"><span id="loaderBar"></span></div>
+</div>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<svg id="callout" aria-hidden="true"><line id="calloutLine"/><circle id="calloutDot" r="5"/></svg>
+<div id="calloutLabel" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#home" aria-label="CLIX home"><img src="brand/clix-mark.svg" alt="" width="34" height="34"><img src="brand/clix-wordmark.svg" alt="CLIX" width="78" height="28"></a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#features">Features</a><a href="#how">How It Works</a><a href="#about">About</a>
+  </nav>
+  <div class="tools">
+    <button id="soundBtn" class="ghost" type="button" aria-pressed="false">Sound off</button>
+    <button id="blueprintBtn" class="ghost" type="button" aria-pressed="false">Blueprint</button>
+    <a class="btn small" href="#experience">Get Started</a>
+  </div>
+</header>
+
+<main class="story">
+  <!-- 1 · Hero -->
+  <section id="home" class="hero" data-cue="hero">
+    <div class="copy reveal">
+      <h1>From Long Videos to Moments That Matter.</h1>
+      <p class="lead">CLIX watches the whole video for you, finds the moments worth sharing, and turns them into short clips with subtitles and titles. In Arabic, English, or both at once.</p>
+      <div class="actions">
+        <a class="btn" href="#experience">Get Started</a>
+        <button id="holdBtn" class="hold" type="button" aria-describedby="holdHint">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" class="track"/><circle id="holdRing" cx="24" cy="24" r="20" class="ring"/><path d="M19 15 L34 24 L19 33Z" class="play"/></svg>
+          <span id="holdLabel">Hold to roll</span>
+        </button>
+      </div>
+      <p id="holdHint" class="hint">Press and hold to spin the reel. Turns the projector sound on.</p>
+    </div>
+    <p class="scrollcue" aria-hidden="true">Scroll to follow the film</p>
+  </section>
+
+  <!-- 2 · Problem -->
+  <section id="problem" class="right" data-cue="problem">
+    <div class="copy reveal">
+      <h2>Creating Great Content Shouldn't Take Hours.</h2>
+      <p class="lead">A one-hour podcast hides a few great minutes. Finding them by hand is slow.</p>
+      <ul class="problems">
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 9 V16 L21 19"/></svg><div><h3>Hours of watching</h3><p>You scrub through the whole episode to find the parts people would share.</p></div></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="23" r="4"/><circle cx="23" cy="23" r="4"/><path d="M11 20 L24 5 M21 20 L8 5"/></svg><div><h3>Hours of editing</h3><p>Every clip needs cutting, subtitles, a title and a caption, one by one.</p></div></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 19 L10 22 A4 4 0 0 1 4 16 L8 12 A4 4 0 0 1 13 12 M19 13 L22 10 A4 4 0 0 1 28 16 L24 20 A4 4 0 0 1 19 20"/></svg><div><h3>Lost context</h3><p>A clip that starts mid-sentence or cuts the punchline loses what made the moment good.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3 · Introducing CLIX -->
+  <section id="about" data-cue="meet">
+    <div class="copy reveal">
+      <h2>Meet Your AI-Powered Content Creation Partner.</h2>
+      <p class="lead">CLIX doesn't cut at random timestamps. It follows the conversation: who is speaking, what the topic is, where a story starts and where it lands. Then it picks moments that make sense on their own.</p>
+      <ol class="flow" aria-label="How a video becomes clips">
+        <li><span class="fi"><svg viewBox="0 0 40 24" aria-hidden="true"><rect x="1" y="3" width="38" height="18" rx="2"/><path d="M7 3v18M33 3v18"/></svg></span>One long video</li>
+        <li><span class="fi"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M2 12 h6 l3 -8 4 16 4 -12 3 8 3 -4 h13"/></svg></span>AI analysis</li>
+        <li><span class="fi"><svg viewBox="0 0 40 24" aria-hidden="true"><rect x="1" y="7" width="38" height="10" rx="2"/><rect x="8" y="5" width="8" height="14" class="hot"/><rect x="25" y="5" width="6" height="14" class="hot"/></svg></span>Selected moments</li>
+        <li><span class="fi"><svg viewBox="0 0 40 24" aria-hidden="true"><rect x="6" y="1" width="8" height="22" rx="2"/><rect x="16" y="1" width="8" height="22" rx="2"/><rect x="26" y="1" width="8" height="22" rx="2"/></svg></span>Short clips</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4 · How it works -->
+  <section id="how" class="how">
+    <div class="howhead reveal"><h2>How It Works</h2><p class="lead">Four steps, from the raw episode to clips you approve.</p></div>
+    <article class="step" data-cue="listen" data-anchor="listen">
+      <div class="copy reveal"><p class="num">01</p><h3>Listen <span>Understand</span></h3>
+      <p>CLIX analyzes the video, follows the conversation, tells the speakers apart, and handles more than one language, including Egyptian Arabic and English mixed in the same sentence.</p></div>
+    </article>
+    <article class="step right" data-cue="select" data-anchor="select">
+      <div class="copy reveal"><p class="num">02</p><h3>Select <span>Discover</span></h3>
+      <p>It finds the meaningful, engaging moments: a story with its ending, a question with its answer, a joke with its punchline. Your goal and audience shape what it picks.</p></div>
+    </article>
+    <article class="step right" data-cue="create" data-anchor="create">
+      <div class="copy reveal"><p class="num">03</p><h3>Create <span>Produce</span></h3>
+      <p>Each moment becomes an editable vertical video with subtitles, a title, a hook and a caption, ready for Reels, TikTok and Shorts.</p></div>
+    </article>
+    <article class="step" data-cue="empower" data-anchor="empower">
+      <div class="copy reveal"><p class="num">04</p><h3>Empower <span>Take control</span></h3>
+      <p>You review every clip, refine it, and approve it. Nothing is published without you.</p></div>
+    </article>
+  </section>
+
+  <!-- 5 · Features -->
+  <section id="features" class="right" data-cue="features">
+    <div class="copy wide reveal">
+      <h2>Core Features</h2>
+      <ul class="features">
+        <li class="f-big"><h3>AI-powered moment detection</h3><p>Finds the parts of an episode worth sharing, so you don't have to watch it all.</p></li>
+        <li><h3>Multilingual transcription</h3><p>Arabic, English and the mix of both.</p></li>
+        <li><h3>Context-aware selection</h3><p>Clips start and end where the thought does.</p></li>
+        <li><h3>Hooks and captions</h3><p>A strong first line and a caption for every clip.</p></li>
+        <li><h3>Automated editing</h3><p>Vertical crop, subtitles and trimmed silences.</p></li>
+        <li><h3>Meaning kept intact</h3><p>No clip that needs earlier context to make sense.</p></li>
+        <li><h3>Made for each platform</h3><p>Formats and lengths that fit Reels, TikTok and Shorts.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6 · The CLIX experience -->
+  <section id="experience" data-cue="experience">
+    <div class="pin">
+      <div class="xhead reveal"><h2>The CLIX Experience</h2><p class="lead">Keep scrolling: watch one long episode become four clips.</p></div>
+      <div class="xdemo" id="xdemo">
+        <div class="timeline">
+          <div class="tlmeta"><span>Sample podcast episode</span><span id="xstatus">Scanning</span><span>72:40</span></div>
+          <div class="wave" id="wave"><div class="scan" id="scan"></div></div>
+          <div class="segs" id="segs"></div>
+        </div>
+        <div class="clipsrow" id="clipsrow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · Why CLIX -->
+  <section id="why" data-cue="why">
+    <div class="copy wide reveal">
+      <h2>More Than Just Automatic Clipping.</h2>
+      <table class="compare">
+        <thead><tr><th scope="col"></th><th scope="col">Cutting by timestamps</th><th scope="col">CLIX</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">What it looks at</th><td>Isolated moments on a timeline</td><td>The whole conversation and its context</td></tr>
+          <tr><th scope="row">Language</th><td>Usually one language at a time</td><td>Arabic, English, and Egyptian Arabic–English code-switching</td></tr>
+          <tr><th scope="row">Your goals</th><td>The same picks for everyone</td><td>Shaped by your goal and your audience</td></tr>
+          <tr><th scope="row">Meaning</th><td>Can start mid-thought or cut the ending</td><td>Keeps the setup, the point and the landing together</td></tr>
+          <tr><th scope="row">Final say</th><td>Auto-publish or nothing</td><td>You review, edit and approve every clip</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 8 · Call to action -->
+  <section id="cta" data-cue="cta">
+    <div class="ctabox reveal">
+      <img src="brand/clix-emblem.svg" alt="CLIX logo: a vintage film camera with two metal reels and a clapperboard" width="260" height="234">
+      <h2>Your Next Great Clip Starts Here.</h2>
+      <p class="lead">Turn hours of footage into moments worth sharing.</p>
+      <a class="btn" href="#experience">Get Started with CLIX</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div><img src="brand/clix-wordmark.svg" alt="CLIX" width="96" height="34"><p>CLIX turns long-form video into short clips that keep their meaning. A graduation project at Misr International University.</p></div>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#features">Features</a><a href="#how">How It Works</a><a href="#about">About</a></nav>
+  <p class="contact">Contact and social links: add the team's details here.</p>
+  <p class="copy-note">© 2026 CLIX team. The 3D reel is built entirely in code with three.js.</p>
+</footer>
+
+<script type="module" src="js/page.js"></script>
+</body>
+</html>

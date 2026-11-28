@@ -1,0 +1,164 @@
+
+=== en_richard ===
+Transcribing chunk 1/1 (0-226 s) with Groq whisper-large-v3...
+{
+ "seconds_taken": 29.6,
+ "tool": "Groq whisper-large-v3 (language=en, prompt=none)",
+ "sentences": 78,
+ "mean_confidence": 0.874,
+ "language_tags": {
+  "en": 78
+ },
+ "words_in_latin_letters": 542,
+ "checks": {
+  "pass": 7,
+  "warn": 1,
+  "fail": 1,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection"
+ ],
+ "first_sentences": [
+  "This is really a two-hour presentation I give to high school students, cut down to three",
+  "minutes.",
+  "And it all started one day on a plane on my way to TED seven years ago.",
+  "And in the seat next to me was a high school student, a teenager, and she came from a really poor family.",
+  "And she wanted to make something of her life.",
+  "And she asked me a simple little question.",
+  "She said, what leads to success?",
+  "And I felt really badly because I couldn't give her a good answer.",
+  "So I get off the plane and I come to TED.",
+  "And I think, geez, I'm in the middle of a room of successful people.",
+  "So why don't I ask them what helped them succeed and pass it on to kids.",
+  "So here we are, seven years, 500 interviews later, and I'm going to tell you what really leads to success"
+ ]
+}
+
+=== ar_lang_ar ===
+Transcribing chunk 1/1 (0-300 s) with Groq whisper-large-v3...
+{
+ "seconds_taken": 18.1,
+ "tool": "Groq whisper-large-v3 (language=ar, prompt=none)",
+ "sentences": 111,
+ "mean_confidence": 0.822,
+ "language_tags": {
+  "ar": 91,
+  "mixed": 13,
+  "en": 7
+ },
+ "words_in_latin_letters": 56,
+ "checks": {
+  "pass": 8,
+  "warn": 0,
+  "fail": 1,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection"
+ ],
+ "first_sentences": [
+  "الممكن يبقى موجود في عائلات كتيرة تحديات مش عارفين يتكلموا عنه",
+  "أو مشاكل لي علاقة إيه اللي وديها هناك",
+  "أو تحديات لي علاقة فولين",
+  "مش ممكن يعمل كده",
+  "وتحديات حقيقية",
+  "لو ما كناش اتكلمنا عنها في سيف",
+  "لو ما كناش ويتاكل دي طوبيكس دي",
+  "كنها هنبقى بنجازف",
+  "باربعين مليون طفل",
+  "وخمسين مليون ست",
+  "وسبعة وعشرين مليون عيلة",
+  "والكراك دي لما بتحصل حقيقي بتأثر على المجتمع"
+ ]
+}
+
+=== ar_auto ===
+Transcribing chunk 1/1 (0-300 s) with Groq whisper-large-v3...
+{
+ "seconds_taken": 18.5,
+ "tool": "Groq whisper-large-v3 (language=auto, prompt=none)",
+ "sentences": 108,
+ "mean_confidence": 0.815,
+ "language_tags": {
+  "ar": 86,
+  "mixed": 16,
+  "en": 6
+ },
+ "words_in_latin_letters": 61,
+ "checks": {
+  "pass": 8,
+  "warn": 0,
+  "fail": 1,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection"
+ ],
+ "first_sentences": [
+  "الممكن يبقى موجود في عائلات كتيرة تحديات مش عارفين يتكلموا عنه",
+  "أو مشاكل لي علاقة إيه اللي وديها هناك",
+  "أو تحديات لي علاقة فولين",
+  "مش ممكن يعمل كده",
+  "وتحديات حقيقية",
+  "لو ما كناش اتكلمنا عنها في سيف",
+  "لو ما كناش ويتاكل دي طوبيكس دي",
+  "كنها هنبقى بنجازف",
+  "باربعين مليون طفل",
+  "وخمسين مليون ست",
+  "وسبعة وعشرين مليون عيلة",
+  "والكراك دي لما بتحصل حقيقي بتأثر على المجتمع"
+ ]
+}
+
+=== ar_mixed ===
+Transcribing chunk 1/1 (0-300 s) with Groq whisper-large-v3...
+{
+ "seconds_taken": 19.5,
+ "tool": "Groq whisper-large-v3 (language=auto, prompt=mixed)",
+ "sentences": 67,
+ "mean_confidence": 0.792,
+ "language_tags": {
+  "mixed": 40,
+  "ar": 13,
+  "en": 14
+ },
+ "words_in_latin_letters": 188,
+ "checks": {
+  "pass": 7,
+  "warn": 0,
+  "fail": 2,
+  "skipped": 2,
+  "manual": 6
+ },
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection"
+ ],
+ "first_sentences": [
+  "الـ health اللي ممكن يبقى موجود في عائلات كتيرة تحديات مش عارفين يتكلموا عنه، أو مشاكل لي علاقة إيه اللي وديها هناك، أو تحديات لي علاقة فولين، مش ممكن يعمل",
+  "كده.",
+  "Questions وتحديات حقيقية.",
+  "لو ما كناش اتكلمنا عنها في safe، لو ما كناش ويتاكل the topics دي، كنها هنبقى بنجازف.",
+  "بـ 40 مليون طفل و 50 مليون ست و 27 مليون عيلة.",
+  "و الـ crack دي لما بتحصل حقيقي بتأثر على المجتمع.",
+  "بس الحل ظهر في 2012.",
+  "2012 كانت أول session بنعملها لأصغر مجموعة 25 عيلة بنتكلم فيها عن safety and protection.",
+  "جمب و حضروا والـ parents الأول مرة بتسمع إزاي نتكلم عن topic حساس بطريقة بسيطة مناسبة للثقافة بتاعتنا",
+  "بس في الحل موجود.",
+  "و الإمكانية بتاعت إن أنا أتكلم و وعي فعلاً كات موجودة.",
+  "B2C model العيلة بتيجي وتتعلم كبيرنا."
+ ]
+}
+
+ALL DONE

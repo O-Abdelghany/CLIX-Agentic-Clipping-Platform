@@ -1,0 +1,17 @@
+{
+ "episode_id": "ar_lang_ar",
+ "created_at": "2026-11-28T21:22:58+00:00",
+ "window": {
+  "start": 60,
+  "length": 300
+ },
+ "rights_note": "Only process videos you have permission to use.",
+ "kind": "file",
+ "file": "C:\\Users\\user\\OneDrive - Misr International University\\Documents\\CLIX\\CLIX-Agentic-Clipping-Platform\\test videos input\\She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من.mp4",
+ "title": "She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من",
+ "original_duration": 686.986,
+ "video_for_render": "C:\\Users\\user\\OneDrive - Misr International University\\Documents\\CLIX\\CLIX-Agentic-Clipping-Platform\\test videos input\\She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من.mp4",
+ "duration": 300.0,
+ "audio": "audio.mp3",
+ "audio_bytes": 1200872
+}

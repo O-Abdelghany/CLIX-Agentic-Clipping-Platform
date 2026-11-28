@@ -1,0 +1,1065 @@
+{
+ "generated_at": "2026-11-27T08:39:59+00:00",
+ "commit": "2ee71a3 streamlit added",
+ "uncommitted_changes": 27,
+ "groups": [
+  {
+   "id": "entry",
+   "name": "Ways to start CLIX",
+   "about": "What a person runs: the terminal chat and the Streamlit web page.",
+   "files": [
+    "main.py",
+    "streamlit_app.py"
+   ]
+  },
+  {
+   "id": "graph",
+   "name": "LangGraph wiring",
+   "about": "The graph that decides which agent handles a message, its shared state and the LLM connection.",
+   "files": [
+    "app/graph/graph.py",
+    "app/graph/llm.py",
+    "app/graph/routing.py",
+    "app/graph/state.py"
+   ]
+  },
+  {
+   "id": "agents",
+   "name": "Agents",
+   "about": "The workers inside the graph: router, chat, transcription.",
+   "files": [
+    "app/agents/chatting_agent.py",
+    "app/agents/orchestrator.py",
+    "app/agents/transcription_agent.py"
+   ]
+  },
+  {
+   "id": "prompts",
+   "name": "Prompts",
+   "about": "Text instructions given to the LLM.",
+   "files": [
+    "app/system_prompt/chat_prompt.py"
+   ]
+  },
+  {
+   "id": "preprocessing",
+   "name": "Audio measurements",
+   "about": "Signal processing that needs no AI model, such as pitch.",
+   "files": [
+    "app/preprocessing/pitch.py"
+   ]
+  },
+  {
+   "id": "stage1",
+   "name": "Stage 1: Video Analysis",
+   "about": "The new pipeline: writes the 5 Stage 1 files and checks them.",
+   "files": [
+    "app/stage1/__init__.py",
+    "app/stage1/build.py",
+    "app/stage1/validate.py"
+   ]
+  },
+  {
+   "id": "tests",
+   "name": "Tests",
+   "about": "Automatic checks with made-up inputs that have known answers.",
+   "files": [
+    "tests/test_pitch.py",
+    "tests/test_stage1.py"
+   ]
+  },
+  {
+   "id": "tools",
+   "name": "Project tools",
+   "about": "Helper scripts for the team, not part of CLIX itself.",
+   "files": [
+    "scripts/make_map.py"
+   ]
+  }
+ ],
+ "files": [
+  {
+   "id": "app/agents/chatting_agent.py",
+   "group": "agents",
+   "lines": 8,
+   "about": "Answers normal chat messages with the LLM, using the CLIX system prompt.",
+   "functions": [
+    {
+     "name": "chatting_agent",
+     "kind": "function",
+     "line": 5,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.graph.llm",
+    "app.graph.state",
+    "app.system_prompt.chat_prompt"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/graph/llm.py",
+    "app/graph/state.py",
+    "app/system_prompt/chat_prompt.py"
+   ],
+   "external": [],
+   "third_party": [],
+   "used_by": [
+    "app/graph/graph.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/agents/orchestrator.py",
+   "group": "agents",
+   "lines": 21,
+   "about": "The router. If the last message ends in a media file extension (.mp4, .mp3, ...) it sends it to transcription; otherwise it calls the LLM and sends it to chat.",
+   "functions": [
+    {
+     "name": "orchestrator",
+     "kind": "function",
+     "line": 6,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.graph.llm",
+    "app.graph.state"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/graph/llm.py",
+    "app/graph/state.py"
+   ],
+   "external": [],
+   "third_party": [],
+   "used_by": [
+    "app/graph/graph.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/agents/transcription_agent.py",
+   "group": "agents",
+   "lines": 43,
+   "about": "Transcribes a file with local Whisper \"tiny\" (word timestamps on), then runs the pitch analysis on the spoken-word intervals and returns a text summary.",
+   "functions": [
+    {
+     "name": "transcription_agent",
+     "kind": "function",
+     "line": 8,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.graph.state",
+    "app.preprocessing.pitch",
+    "whisper"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/graph/state.py",
+    "app/preprocessing/pitch.py"
+   ],
+   "external": [
+    "whisper"
+   ],
+   "third_party": [
+    "whisper"
+   ],
+   "used_by": [
+    "app/graph/graph.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/graph/graph.py",
+   "group": "graph",
+   "lines": 19,
+   "about": "Builds the LangGraph graph: START -> orchestrator -> (transcription OR chatting_agent) -> END. This is the \"brain wiring\" both entry points call.",
+   "functions": [],
+   "imports": [
+    "app.agents.chatting_agent",
+    "app.agents.orchestrator",
+    "app.agents.transcription_agent",
+    "app.graph.routing",
+    "app.graph.state",
+    "langgraph.graph"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/agents/chatting_agent.py",
+    "app/agents/orchestrator.py",
+    "app/agents/transcription_agent.py",
+    "app/graph/routing.py",
+    "app/graph/state.py"
+   ],
+   "external": [
+    "langgraph"
+   ],
+   "third_party": [
+    "langgraph"
+   ],
+   "used_by": [
+    "main.py",
+    "streamlit_app.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/graph/llm.py",
+   "group": "graph",
+   "lines": 11,
+   "about": "Connects to the Groq API (model openai/gpt-oss-120b) using GROQ_API_KEY from .env. Every LLM call in the app goes through this one object.",
+   "functions": [],
+   "imports": [
+    "dotenv",
+    "langchain_groq",
+    "os"
+   ],
+   "entry_point": false,
+   "reads_env": true,
+   "uses": [],
+   "external": [
+    "dotenv",
+    "langchain_groq"
+   ],
+   "third_party": [
+    "dotenv",
+    "langchain_groq"
+   ],
+   "used_by": [
+    "app/agents/chatting_agent.py",
+    "app/agents/orchestrator.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/graph/routing.py",
+   "group": "graph",
+   "lines": 5,
+   "about": "Tiny helper: reads \"route_to\" from the state so the graph knows which node runs next.",
+   "functions": [
+    {
+     "name": "route",
+     "kind": "function",
+     "line": 4,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.graph.state"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/graph/state.py"
+   ],
+   "external": [],
+   "third_party": [],
+   "used_by": [
+    "app/graph/graph.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/graph/state.py",
+   "group": "graph",
+   "lines": 10,
+   "about": "The shared notebook every node reads and writes: the message list, where to route next, and the pitch analysis result.",
+   "functions": [
+    {
+     "name": "State",
+     "kind": "class",
+     "line": 6,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "langgraph.graph.message",
+    "typing",
+    "typing_extensions"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [],
+   "external": [
+    "langgraph"
+   ],
+   "third_party": [
+    "langgraph",
+    "typing_extensions"
+   ],
+   "used_by": [
+    "app/agents/chatting_agent.py",
+    "app/agents/orchestrator.py",
+    "app/agents/transcription_agent.py",
+    "app/graph/graph.py",
+    "app/graph/routing.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/preprocessing/pitch.py",
+   "group": "preprocessing",
+   "lines": 146,
+   "about": "Measures voice pitch over time with librosa pYIN (no AI model). Rejects silence and unsure frames and explains why. A delivery measurement, not an emotion score. Also runs alone from the terminal.",
+   "functions": [
+    {
+     "name": "analyze_pitch",
+     "kind": "function",
+     "line": 16,
+     "doc": "Return JSON-safe measurements; silence/unvoiced frames have null pitch."
+    },
+    {
+     "name": "analyze_file",
+     "kind": "function",
+     "line": 117,
+     "doc": "Decode an audio/video file using FFmpeg and analyze its mono audio."
+    },
+    {
+     "name": "main",
+     "kind": "function",
+     "line": 133,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "argparse",
+    "collections",
+    "json",
+    "librosa",
+    "numpy",
+    "pathlib",
+    "subprocess"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [],
+   "external": [
+    "ffmpeg",
+    "librosa",
+    "numpy"
+   ],
+   "third_party": [
+    "librosa",
+    "numpy"
+   ],
+   "used_by": [
+    "app/agents/transcription_agent.py",
+    "tests/test_pitch.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "app/stage1/__init__.py",
+   "group": "stage1",
+   "lines": 1,
+   "about": "Marks app/stage1 as a Python package so it can be imported.",
+   "functions": [],
+   "imports": [],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [],
+   "external": [],
+   "third_party": [],
+   "used_by": [],
+   "in_app": false
+  },
+  {
+   "id": "app/stage1/build.py",
+   "group": "stage1",
+   "lines": 290,
+   "about": "Stage 1 writer. Turns a Whisper result + the media file into the 5 Stage 1 files (episode, transcript, speakers, voice, events) under episodes/<id>/stage1/. Things not measured yet are written as empty/null.",
+   "functions": [
+    {
+     "name": "decode_audio",
+     "kind": "function",
+     "line": 31,
+     "doc": "Decode any audio/video file to mono 16 kHz float32 with FFmpeg."
+    },
+    {
+     "name": "detect_language",
+     "kind": "function",
+     "line": 42,
+     "doc": ""
+    },
+    {
+     "name": "_clean_conf",
+     "kind": "function",
+     "line": 53,
+     "doc": ""
+    },
+    {
+     "name": "build_sentences",
+     "kind": "function",
+     "line": 59,
+     "doc": "Group Whisper words into sentences."
+    },
+    {
+     "name": "speech_turns",
+     "kind": "function",
+     "line": 110,
+     "doc": "Placeholder speaker turns: one speaker, a new turn after a pause > gap s."
+    },
+    {
+     "name": "frame_db",
+     "kind": "function",
+     "line": 130,
+     "doc": "Loudness per frame in dBFS (0 = full scale; quieter is more negative)."
+    },
+    {
+     "name": "silence_events",
+     "kind": "function",
+     "line": 141,
+     "doc": "Stretches quieter than threshold_db for at least min_seconds."
+    },
+    {
+     "name": "voice_points",
+     "kind": "function",
+     "line": 161,
+     "doc": "About one point per second while someone is speaking."
+    },
+    {
+     "name": "build_episode",
+     "kind": "function",
+     "line": 221,
+     "doc": "Write the five Stage 1 files and return their paths."
+    },
+    {
+     "name": "main",
+     "kind": "function",
+     "line": 267,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "argparse",
+    "datetime",
+    "json",
+    "math",
+    "numpy",
+    "pathlib",
+    "re",
+    "subprocess"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [],
+   "external": [
+    "ffmpeg",
+    "numpy"
+   ],
+   "third_party": [
+    "numpy"
+   ],
+   "used_by": [
+    "tests/test_stage1.py"
+   ],
+   "in_app": false
+  },
+  {
+   "id": "app/stage1/validate.py",
+   "group": "stage1",
+   "lines": 216,
+   "about": "Stage 1 checker. Runs the 11 code checks from the Stage 1 doc and writes checks.json; lists the 6 ear checks for a person.",
+   "functions": [
+    {
+     "name": "_result",
+     "kind": "function",
+     "line": 30,
+     "doc": ""
+    },
+    {
+     "name": "_timed_items",
+     "kind": "function",
+     "line": 35,
+     "doc": "Yield (label, item) for every item that has start/end."
+    },
+    {
+     "name": "validate",
+     "kind": "function",
+     "line": 49,
+     "doc": ""
+    },
+    {
+     "name": "_finish",
+     "kind": "function",
+     "line": 196,
+     "doc": ""
+    },
+    {
+     "name": "main",
+     "kind": "function",
+     "line": 205,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "argparse",
+    "json",
+    "pathlib"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [],
+   "external": [],
+   "third_party": [],
+   "used_by": [
+    "tests/test_stage1.py"
+   ],
+   "in_app": false
+  },
+  {
+   "id": "app/system_prompt/chat_prompt.py",
+   "group": "prompts",
+   "lines": 22,
+   "about": "The instructions that tell the LLM who CLIX is and what it can do (transcription now; clipping \"coming soon\").",
+   "functions": [],
+   "imports": [],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [],
+   "external": [],
+   "third_party": [],
+   "used_by": [
+    "app/agents/chatting_agent.py"
+   ],
+   "in_app": true
+  },
+  {
+   "id": "main.py",
+   "group": "entry",
+   "lines": 34,
+   "about": "Terminal chat. You type a message, it goes through the LangGraph graph, and the reply is printed. Keeps the chat history between turns.",
+   "functions": [
+    {
+     "name": "main",
+     "kind": "function",
+     "line": 4,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.graph.graph"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [
+    "app/graph/graph.py"
+   ],
+   "external": [],
+   "third_party": [],
+   "used_by": [],
+   "in_app": true
+  },
+  {
+   "id": "scripts/make_map.py",
+   "group": "tools",
+   "lines": 281,
+   "about": "This script: reads the repo and writes docs/project_map.json for the Project Map artifact.",
+   "functions": [
+    {
+     "name": "group_of",
+     "kind": "function",
+     "line": 99,
+     "doc": ""
+    },
+    {
+     "name": "git",
+     "kind": "function",
+     "line": 112,
+     "doc": ""
+    },
+    {
+     "name": "scan",
+     "kind": "function",
+     "line": 119,
+     "doc": ""
+    },
+    {
+     "name": "reachable",
+     "kind": "function",
+     "line": 161,
+     "doc": ""
+    },
+    {
+     "name": "health",
+     "kind": "function",
+     "line": 172,
+     "doc": ""
+    },
+    {
+     "name": "main",
+     "kind": "function",
+     "line": 245,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "ast",
+    "datetime",
+    "json",
+    "pathlib",
+    "re",
+    "subprocess"
+   ],
+   "entry_point": true,
+   "reads_env": true,
+   "uses": [],
+   "external": [],
+   "third_party": [],
+   "used_by": [],
+   "in_app": false
+  },
+  {
+   "id": "streamlit_app.py",
+   "group": "entry",
+   "lines": 150,
+   "about": "The current web page. Lets you chat with CLIX or upload a video/audio file; the file is saved to a temp file and its path is sent through the graph for transcription.",
+   "functions": [],
+   "imports": [
+    "app.graph.graph",
+    "os",
+    "streamlit",
+    "tempfile"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [
+    "app/graph/graph.py"
+   ],
+   "external": [
+    "streamlit"
+   ],
+   "third_party": [
+    "streamlit"
+   ],
+   "used_by": [],
+   "in_app": true
+  },
+  {
+   "id": "tests/test_pitch.py",
+   "group": "tests",
+   "lines": 107,
+   "about": "Tests pitch.py with pure tones (150 Hz should measure 150 Hz), silence, and broken input.",
+   "functions": [
+    {
+     "name": "tone",
+     "kind": "function",
+     "line": 10,
+     "doc": ""
+    },
+    {
+     "name": "PitchTests",
+     "kind": "class",
+     "line": 14,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.preprocessing.pitch",
+    "json",
+    "numpy",
+    "unittest",
+    "unittest.mock"
+   ],
+   "entry_point": false,
+   "reads_env": false,
+   "uses": [
+    "app/preprocessing/pitch.py"
+   ],
+   "external": [
+    "numpy"
+   ],
+   "third_party": [
+    "numpy"
+   ],
+   "used_by": [],
+   "in_app": false
+  },
+  {
+   "id": "tests/test_stage1.py",
+   "group": "tests",
+   "lines": 92,
+   "about": "Tests the Stage 1 writer and checker: sentence splitting, language tags, silence detection, and that broken data is caught.",
+   "functions": [
+    {
+     "name": "whisper",
+     "kind": "function",
+     "line": 12,
+     "doc": "A fake Whisper result: list of segments, each a list of (word, start, end)."
+    },
+    {
+     "name": "tone_with_gap",
+     "kind": "function",
+     "line": 19,
+     "doc": ""
+    },
+    {
+     "name": "SentenceTests",
+     "kind": "class",
+     "line": 26,
+     "doc": ""
+    },
+    {
+     "name": "SilenceTests",
+     "kind": "class",
+     "line": 46,
+     "doc": ""
+    },
+    {
+     "name": "EpisodeTests",
+     "kind": "class",
+     "line": 57,
+     "doc": ""
+    }
+   ],
+   "imports": [
+    "app.stage1.build",
+    "app.stage1.validate",
+    "json",
+    "numpy",
+    "pathlib",
+    "tempfile",
+    "unittest"
+   ],
+   "entry_point": true,
+   "reads_env": false,
+   "uses": [
+    "app/stage1/build.py",
+    "app/stage1/validate.py"
+   ],
+   "external": [
+    "numpy"
+   ],
+   "third_party": [
+    "numpy"
+   ],
+   "used_by": [],
+   "in_app": false
+  }
+ ],
+ "group_edges": [
+  {
+   "from": "agents",
+   "to": "graph",
+   "count": 5
+  },
+  {
+   "from": "agents",
+   "to": "preprocessing",
+   "count": 1
+  },
+  {
+   "from": "agents",
+   "to": "prompts",
+   "count": 1
+  },
+  {
+   "from": "entry",
+   "to": "graph",
+   "count": 2
+  },
+  {
+   "from": "graph",
+   "to": "agents",
+   "count": 3
+  },
+  {
+   "from": "tests",
+   "to": "preprocessing",
+   "count": 1
+  },
+  {
+   "from": "tests",
+   "to": "stage1",
+   "count": 2
+  }
+ ],
+ "external": [
+  {
+   "id": "langgraph",
+   "name": "LangGraph",
+   "kind": "library",
+   "about": "Runs the graph of agents",
+   "used_by": [
+    "app/graph/graph.py",
+    "app/graph/state.py"
+   ]
+  },
+  {
+   "id": "langchain_groq",
+   "name": "Groq API",
+   "kind": "online service",
+   "about": "Hosted LLM (free tier); needs GROQ_API_KEY",
+   "used_by": [
+    "app/graph/llm.py"
+   ]
+  },
+  {
+   "id": "dotenv",
+   "name": "python-dotenv",
+   "kind": "library",
+   "about": "Loads keys from .env",
+   "used_by": [
+    "app/graph/llm.py"
+   ]
+  },
+  {
+   "id": "whisper",
+   "name": "Whisper (local)",
+   "kind": "AI model",
+   "about": "Speech to text on your own computer",
+   "used_by": [
+    "app/agents/transcription_agent.py"
+   ]
+  },
+  {
+   "id": "librosa",
+   "name": "librosa",
+   "kind": "library",
+   "about": "Audio analysis (pitch)",
+   "used_by": [
+    "app/preprocessing/pitch.py"
+   ]
+  },
+  {
+   "id": "numpy",
+   "name": "NumPy",
+   "kind": "library",
+   "about": "Number arrays and math",
+   "used_by": [
+    "app/preprocessing/pitch.py",
+    "app/stage1/build.py",
+    "tests/test_pitch.py",
+    "tests/test_stage1.py"
+   ]
+  },
+  {
+   "id": "streamlit",
+   "name": "Streamlit",
+   "kind": "library",
+   "about": "Quick Python web pages",
+   "used_by": [
+    "streamlit_app.py"
+   ]
+  },
+  {
+   "id": "ffmpeg",
+   "name": "FFmpeg",
+   "kind": "program",
+   "about": "Decodes audio/video; must be installed on PATH",
+   "used_by": [
+    "app/preprocessing/pitch.py",
+    "app/stage1/build.py"
+   ]
+  }
+ ],
+ "flows": [
+  {
+   "name": "Chat in the terminal",
+   "steps": [
+    [
+     "main.py",
+     "You type a message; it is added to the history."
+    ],
+    [
+     "app/graph/graph.py",
+     "graph.invoke() starts the graph with the history."
+    ],
+    [
+     "app/agents/orchestrator.py",
+     "Not a file path, so it asks the LLM and routes to \"chat\"."
+    ],
+    [
+     "app/graph/llm.py",
+     "The request goes to the Groq API."
+    ],
+    [
+     "app/agents/chatting_agent.py",
+     "Asks the LLM again with the CLIX system prompt and returns the reply."
+    ],
+    [
+     "main.py",
+     "Prints the reply."
+    ]
+   ]
+  },
+  {
+   "name": "Upload a video in Streamlit",
+   "steps": [
+    [
+     "streamlit_app.py",
+     "Saves the upload to a temp file and sends its path as a message."
+    ],
+    [
+     "app/agents/orchestrator.py",
+     "The path ends in .mp4, so it routes to \"transcription\"."
+    ],
+    [
+     "app/agents/transcription_agent.py",
+     "Whisper tiny transcribes with word timestamps."
+    ],
+    [
+     "app/preprocessing/pitch.py",
+     "FFmpeg decodes the audio; pYIN measures pitch on the spoken words."
+    ],
+    [
+     "app/agents/transcription_agent.py",
+     "Returns language, transcript and a pitch summary."
+    ],
+    [
+     "streamlit_app.py",
+     "Shows it as a chat message, then deletes the temp file."
+    ]
+   ]
+  },
+  {
+   "name": "Stage 1 (new pipeline, run by hand)",
+   "steps": [
+    [
+     "app/stage1/build.py",
+     "Reads a saved Whisper result and the media file (FFmpeg decode)."
+    ],
+    [
+     "app/stage1/build.py",
+     "Groups words into sentences, finds silences, measures voice each second."
+    ],
+    [
+     "app/stage1/build.py",
+     "Writes episodes/<id>/stage1/*.json."
+    ],
+    [
+     "app/stage1/validate.py",
+     "Runs checks 1-11 and writes checks.json."
+    ],
+    [
+     "CLIX Test Bench",
+     "You open the episode folder in the Test Bench artifact to see the result."
+    ]
+   ]
+  }
+ ],
+ "stages": [
+  {
+   "n": 0,
+   "name": "Ingest",
+   "status": "not built",
+   "files": []
+  },
+  {
+   "n": 1,
+   "name": "Video Analysis",
+   "status": "built",
+   "files": [
+    "app/stage1/build.py",
+    "app/stage1/validate.py",
+    "app/agents/transcription_agent.py",
+    "app/preprocessing/pitch.py"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Video Understanding",
+   "status": "designed",
+   "files": []
+  },
+  {
+   "n": 3,
+   "name": "Clip Discovery",
+   "status": "designed",
+   "files": []
+  },
+  {
+   "n": 4,
+   "name": "Evaluation & Ranking",
+   "status": "designed",
+   "files": []
+  },
+  {
+   "n": 5,
+   "name": "Editing Planning",
+   "status": "not built",
+   "files": []
+  },
+  {
+   "n": 6,
+   "name": "Rendering",
+   "status": "not built",
+   "files": []
+  },
+  {
+   "n": 7,
+   "name": "Human Review",
+   "status": "not built",
+   "files": []
+  }
+ ],
+ "health": [
+  {
+   "status": "pass",
+   "title": "Keys written in code",
+   "detail": "No API keys found in .py files. Keys are read from .env.",
+   "fix": ""
+  },
+  {
+   "status": "pass",
+   "title": ".env is ignored by Git",
+   "detail": ".gitignore lists .env, so new commits will not include your keys.",
+   "fix": ""
+  },
+  {
+   "status": "warn",
+   "title": ".env was committed in the past",
+   "detail": "2 commit(s) touched .env, so an old key is still readable in Git history (and on GitHub).",
+   "fix": "Delete that key in the Groq console and create a new one."
+  },
+  {
+   "status": "warn",
+   "title": "Python cache files are in Git",
+   "detail": "6 .pyc files are tracked (they were added before .gitignore).",
+   "fix": "Run git rm -r --cached on the __pycache__ folders, then commit."
+  },
+  {
+   "status": "warn",
+   "title": "Video/audio files are in Git",
+   "detail": "video.mp4 (large files make cloning slow).",
+   "fix": "Keep test media out of Git; share it another way."
+  },
+  {
+   "status": "fail",
+   "title": "requirements.txt has an unfinished line",
+   "detail": "langchain- is not a real package name.",
+   "fix": "Change it to langchain-groq."
+  },
+  {
+   "status": "warn",
+   "title": "Every imported package is in requirements.txt",
+   "detail": "Missing: langchain-groq, numpy, python-dotenv",
+   "fix": "Add them so a teammate can install everything with one command."
+  },
+  {
+   "status": "info",
+   "title": "New pipeline is not connected to the app yet",
+   "detail": "These run on their own from the terminal; main.py and streamlit_app.py never call them: app/stage1/build.py, app/stage1/validate.py.",
+   "fix": "Expected for now. They join the app when the LangGraph pipeline replaces the chatbot routing."
+  },
+  {
+   "status": "info",
+   "title": "Files with tests",
+   "detail": "3 of 10 code files have tests. No tests yet: app/agents/chatting_agent.py, app/agents/orchestrator.py, app/agents/transcription_agent.py, app/graph/graph.py, app/graph/llm.py, app/graph/routing.py, app/graph/state.py.",
+   "fix": "Agents call the LLM or Whisper; test them with mocked calls."
+  },
+  {
+   "status": "info",
+   "title": "Experiment results sit in the repo root",
+   "detail": "13 pitch_* files.",
+   "fix": "Move them into results/ and add results/ to .gitignore."
+  }
+ ]
+}

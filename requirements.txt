@@ -1,0 +1,17 @@
+# Core (free / open source)
+langgraph==1.2.20
+langchain-groq
+python-dotenv
+numpy
+librosa==0.11.0
+requests
+yt-dlp
+streamlit
+grandalf
+openai-whisper   # still imported by app/agents/transcription_agent.py (chatbot)
+# FFmpeg must be installed separately: winget install ffmpeg
+
+# Optional, for better Stage 1 (install when you need them):
+# faster-whisper        # local fallback: python -m app.run ... --local-whisper
+# pyannote.audio        # speaker labels (needs HF_TOKEN in .env)
+# panns-inference torch # laughter and music detection

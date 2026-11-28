@@ -1,0 +1,114 @@
+[
+ {
+  "turn_id": "T0001",
+  "speaker_id": "SPK1",
+  "start": 0.0,
+  "end": 107.96,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0002",
+  "speaker_id": "SPK1",
+  "start": 111.0,
+  "end": 148.96,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0003",
+  "speaker_id": "SPK1",
+  "start": 151.84,
+  "end": 152.94,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0004",
+  "speaker_id": "SPK1",
+  "start": 160.26,
+  "end": 182.24,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0005",
+  "speaker_id": "SPK1",
+  "start": 185.62,
+  "end": 196.78,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0006",
+  "speaker_id": "SPK1",
+  "start": 199.8,
+  "end": 321.34,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0007",
+  "speaker_id": "SPK1",
+  "start": 324.68,
+  "end": 325.82,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0008",
+  "speaker_id": "SPK1",
+  "start": 338.14,
+  "end": 403.28,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0009",
+  "speaker_id": "SPK1",
+  "start": 406.34,
+  "end": 411.14,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0010",
+  "speaker_id": "SPK1",
+  "start": 419.3,
+  "end": 441.12,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0011",
+  "speaker_id": "SPK1",
+  "start": 442.82,
+  "end": 446.08,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0012",
+  "speaker_id": "SPK1",
+  "start": 451.16,
+  "end": 495.74,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0013",
+  "speaker_id": "SPK1",
+  "start": 556.2,
+  "end": 585.38,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0014",
+  "speaker_id": "SPK1",
+  "start": 587.68,
+  "end": 619.86,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0015",
+  "speaker_id": "SPK1",
+  "start": 621.84,
+  "end": 645.9,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0016",
+  "speaker_id": "SPK1",
+  "start": 649.42,
+  "end": 676.22,
+  "confidence": null
+ }
+]

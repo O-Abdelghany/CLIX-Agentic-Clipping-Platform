@@ -1,0 +1,9594 @@
+[
+ {
+  "sentence_id": "S0001",
+  "speaker_id": "SPK1",
+  "start": 0.0,
+  "end": 1.84,
+  "text": "حيث أن أسرازيس",
+  "language": "ar",
+  "confidence": 0.224,
+  "words": [
+   {
+    "text": "حيث",
+    "start": 0.0,
+    "end": 0.74,
+    "confidence": 0.211
+   },
+   {
+    "text": "أن",
+    "start": 0.74,
+    "end": 0.78,
+    "confidence": 0.095
+   },
+   {
+    "text": "أسرازيس",
+    "start": 0.78,
+    "end": 1.84,
+    "confidence": 0.3661
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0002",
+  "speaker_id": "SPK1",
+  "start": 1.84,
+  "end": 4.18,
+  "text": "وانوحدة كريزي من الاسيف جرابز",
+  "language": "ar",
+  "confidence": 0.4794,
+  "words": [
+   {
+    "text": "وانوحدة",
+    "start": 1.84,
+    "end": 2.62,
+    "confidence": 0.3715
+   },
+   {
+    "text": "كريزي",
+    "start": 2.62,
+    "end": 3.24,
+    "confidence": 0.5628
+   },
+   {
+    "text": "من",
+    "start": 3.24,
+    "end": 3.38,
+    "confidence": 0.8488
+   },
+   {
+    "text": "الاسيف",
+    "start": 3.38,
+    "end": 3.82,
+    "confidence": 0.2836
+   },
+   {
+    "text": "جرابز",
+    "start": 3.82,
+    "end": 4.18,
+    "confidence": 0.3302
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0003",
+  "speaker_id": "SPK1",
+  "start": 4.18,
+  "end": 5.5,
+  "text": "لتكلم عليهم وإل",
+  "language": "ar",
+  "confidence": 0.5184,
+  "words": [
+   {
+    "text": "لتكلم",
+    "start": 4.18,
+    "end": 4.56,
+    "confidence": 0.48
+   },
+   {
+    "text": "عليهم",
+    "start": 4.56,
+    "end": 4.98,
+    "confidence": 0.795
+   },
+   {
+    "text": "وإل",
+    "start": 4.98,
+    "end": 5.5,
+    "confidence": 0.2802
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0004",
+  "speaker_id": "SPK1",
+  "start": 5.5,
+  "end": 7.7,
+  "text": "إنهم أبب بيبيهم ستدينهم",
+  "language": "ar",
+  "confidence": 0.3843,
+  "words": [
+   {
+    "text": "إنهم",
+    "start": 5.5,
+    "end": 6.08,
+    "confidence": 0.4412
+   },
+   {
+    "text": "أبب",
+    "start": 6.08,
+    "end": 6.62,
+    "confidence": 0.207
+   },
+   {
+    "text": "بيبيهم",
+    "start": 6.62,
+    "end": 7.16,
+    "confidence": 0.2899
+   },
+   {
+    "text": "ستدينهم",
+    "start": 7.16,
+    "end": 7.7,
+    "confidence": 0.5993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0005",
+  "speaker_id": "SPK1",
+  "start": 7.7,
+  "end": 8.74,
+  "text": "ما ديكشينجتوات",
+  "language": "ar",
+  "confidence": 0.1722,
+  "words": [
+   {
+    "text": "ما",
+    "start": 7.7,
+    "end": 7.88,
+    "confidence": 0.0672
+   },
+   {
+    "text": "ديكشينجتوات",
+    "start": 7.88,
+    "end": 8.74,
+    "confidence": 0.2772
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0006",
+  "speaker_id": "SPK1",
+  "start": 8.74,
+  "end": 10.44,
+  "text": "لمكن عن زر باطوش السل",
+  "language": "ar",
+  "confidence": 0.356,
+  "words": [
+   {
+    "text": "لمكن",
+    "start": 8.74,
+    "end": 9.3,
+    "confidence": 0.3245
+   },
+   {
+    "text": "عن",
+    "start": 9.3,
+    "end": 9.48,
+    "confidence": 0.3274
+   },
+   {
+    "text": "زر",
+    "start": 9.48,
+    "end": 9.64,
+    "confidence": 0.2542
+   },
+   {
+    "text": "باطوش",
+    "start": 9.64,
+    "end": 10.02,
+    "confidence": 0.5881
+   },
+   {
+    "text": "السل",
+    "start": 10.02,
+    "end": 10.44,
+    "confidence": 0.2858
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0007",
+  "speaker_id": "SPK1",
+  "start": 10.44,
+  "end": 12.42,
+  "text": "في المنطقة لحنكناشين فيها",
+  "language": "ar",
+  "confidence": 0.4309,
+  "words": [
+   {
+    "text": "في",
+    "start": 10.44,
+    "end": 10.9,
+    "confidence": 0.0737
+   },
+   {
+    "text": "المنطقة",
+    "start": 10.9,
+    "end": 11.2,
+    "confidence": 0.5955
+   },
+   {
+    "text": "لحنكناشين",
+    "start": 11.2,
+    "end": 12.04,
+    "confidence": 0.3472
+   },
+   {
+    "text": "فيها",
+    "start": 12.04,
+    "end": 12.42,
+    "confidence": 0.7073
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0008",
+  "speaker_id": "SPK1",
+  "start": 12.42,
+  "end": 13.72,
+  "text": "مكان شبي جلنا جرود",
+  "language": "ar",
+  "confidence": 0.5186,
+  "words": [
+   {
+    "text": "مكان",
+    "start": 12.42,
+    "end": 12.8,
+    "confidence": 0.7536
+   },
+   {
+    "text": "شبي",
+    "start": 12.8,
+    "end": 13.1,
+    "confidence": 0.3681
+   },
+   {
+    "text": "جلنا",
+    "start": 13.1,
+    "end": 13.36,
+    "confidence": 0.42
+   },
+   {
+    "text": "جرود",
+    "start": 13.36,
+    "end": 13.72,
+    "confidence": 0.5327
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0009",
+  "speaker_id": "SPK1",
+  "start": 13.72,
+  "end": 17.2,
+  "text": "وراست في النظوة في طريق جب الجرود من مكان بايد",
+  "language": "ar",
+  "confidence": 0.444,
+  "words": [
+   {
+    "text": "وراست",
+    "start": 13.72,
+    "end": 14.58,
+    "confidence": 0.2211
+   },
+   {
+    "text": "في",
+    "start": 14.58,
+    "end": 14.84,
+    "confidence": 0.0393
+   },
+   {
+    "text": "النظوة",
+    "start": 14.84,
+    "end": 15.06,
+    "confidence": 0.3792
+   },
+   {
+    "text": "في",
+    "start": 15.06,
+    "end": 15.28,
+    "confidence": 0.1715
+   },
+   {
+    "text": "طريق",
+    "start": 15.28,
+    "end": 15.6,
+    "confidence": 0.4636
+   },
+   {
+    "text": "جب",
+    "start": 15.6,
+    "end": 15.82,
+    "confidence": 0.3544
+   },
+   {
+    "text": "الجرود",
+    "start": 15.82,
+    "end": 16.16,
+    "confidence": 0.7152
+   },
+   {
+    "text": "من",
+    "start": 16.16,
+    "end": 16.3,
+    "confidence": 0.9269
+   },
+   {
+    "text": "مكان",
+    "start": 16.3,
+    "end": 16.6,
+    "confidence": 0.7556
+   },
+   {
+    "text": "بايد",
+    "start": 16.6,
+    "end": 17.2,
+    "confidence": 0.4132
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0010",
+  "speaker_id": "SPK1",
+  "start": 17.2,
+  "end": 19.24,
+  "text": "فكررت أو الحجة جتالة في الي",
+  "language": "ar",
+  "confidence": 0.3681,
+  "words": [
+   {
+    "text": "فكررت",
+    "start": 17.2,
+    "end": 18.08,
+    "confidence": 0.5209
+   },
+   {
+    "text": "أو",
+    "start": 18.08,
+    "end": 18.38,
+    "confidence": 0.4618
+   },
+   {
+    "text": "الحجة",
+    "start": 18.38,
+    "end": 18.64,
+    "confidence": 0.415
+   },
+   {
+    "text": "جتالة",
+    "start": 18.64,
+    "end": 19.1,
+    "confidence": 0.4556
+   },
+   {
+    "text": "في",
+    "start": 19.1,
+    "end": 19.1,
+    "confidence": 0.2378
+   },
+   {
+    "text": "الي",
+    "start": 19.1,
+    "end": 19.24,
+    "confidence": 0.1176
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0011",
+  "speaker_id": "SPK1",
+  "start": 19.24,
+  "end": 20.84,
+  "text": "أنا هكلم شركة العروم",
+  "language": "ar",
+  "confidence": 0.4822,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 19.24,
+    "end": 19.44,
+    "confidence": 0.1477
+   },
+   {
+    "text": "هكلم",
+    "start": 19.44,
+    "end": 19.72,
+    "confidence": 0.6476
+   },
+   {
+    "text": "شركة",
+    "start": 19.72,
+    "end": 20.12,
+    "confidence": 0.7989
+   },
+   {
+    "text": "العروم",
+    "start": 20.12,
+    "end": 20.84,
+    "confidence": 0.3345
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0012",
+  "speaker_id": "SPK1",
+  "start": 20.84,
+  "end": 22.38,
+  "text": "حلو شركة العروم",
+  "language": "ar",
+  "confidence": 0.7372,
+  "words": [
+   {
+    "text": "حلو",
+    "start": 20.84,
+    "end": 21.32,
+    "confidence": 0.5371
+   },
+   {
+    "text": "شركة",
+    "start": 21.32,
+    "end": 21.78,
+    "confidence": 0.7232
+   },
+   {
+    "text": "العروم",
+    "start": 21.78,
+    "end": 22.38,
+    "confidence": 0.9514
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0013",
+  "speaker_id": "SPK1",
+  "start": 22.38,
+  "end": 23.76,
+  "text": "أنا عايزة أكيب جرود",
+  "language": "ar",
+  "confidence": 0.4706,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 22.38,
+    "end": 22.72,
+    "confidence": 0.0687
+   },
+   {
+    "text": "عايزة",
+    "start": 22.72,
+    "end": 23.06,
+    "confidence": 0.5541
+   },
+   {
+    "text": "أكيب",
+    "start": 23.06,
+    "end": 23.32,
+    "confidence": 0.3613
+   },
+   {
+    "text": "جرود",
+    "start": 23.32,
+    "end": 23.76,
+    "confidence": 0.8983
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0014",
+  "speaker_id": "SPK1",
+  "start": 23.76,
+  "end": 24.14,
+  "text": "وفعلا",
+  "language": "ar",
+  "confidence": 0.5354,
+  "words": [
+   {
+    "text": "وفعلا",
+    "start": 23.76,
+    "end": 24.14,
+    "confidence": 0.5354
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0015",
+  "speaker_id": "SPK1",
+  "start": 24.56,
+  "end": 26.32,
+  "text": "لموضدت سبتسني إنك إن أول",
+  "language": "ar",
+  "confidence": 0.3564,
+  "words": [
+   {
+    "text": "لموضدت",
+    "start": 24.56,
+    "end": 25.26,
+    "confidence": 0.2515
+   },
+   {
+    "text": "سبتسني",
+    "start": 25.26,
+    "end": 25.72,
+    "confidence": 0.4382
+   },
+   {
+    "text": "إنك",
+    "start": 25.72,
+    "end": 25.96,
+    "confidence": 0.352
+   },
+   {
+    "text": "إن",
+    "start": 25.96,
+    "end": 26.18,
+    "confidence": 0.0596
+   },
+   {
+    "text": "أول",
+    "start": 26.18,
+    "end": 26.32,
+    "confidence": 0.6806
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0016",
+  "speaker_id": "SPK1",
+  "start": 26.32,
+  "end": 27.74,
+  "text": "بسناس عمل تصحياتي",
+  "language": "ar",
+  "confidence": 0.4049,
+  "words": [
+   {
+    "text": "بسناس",
+    "start": 26.32,
+    "end": 26.74,
+    "confidence": 0.1394
+   },
+   {
+    "text": "عمل",
+    "start": 26.74,
+    "end": 26.92,
+    "confidence": 0.6252
+   },
+   {
+    "text": "تصحياتي",
+    "start": 26.92,
+    "end": 27.74,
+    "confidence": 0.4501
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0017",
+  "speaker_id": "SPK1",
+  "start": 27.74,
+  "end": 28.72,
+  "text": "ونمي بايسكي",
+  "language": "ar",
+  "confidence": 0.355,
+  "words": [
+   {
+    "text": "ونمي",
+    "start": 27.74,
+    "end": 28.24,
+    "confidence": 0.3035
+   },
+   {
+    "text": "بايسكي",
+    "start": 28.24,
+    "end": 28.72,
+    "confidence": 0.4065
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0018",
+  "speaker_id": "SPK1",
+  "start": 28.93,
+  "end": 30.44,
+  "text": "وزا جرود في المنطقة",
+  "language": "ar",
+  "confidence": 0.4852,
+  "words": [
+   {
+    "text": "وزا",
+    "start": 28.93,
+    "end": 29.38,
+    "confidence": 0.2807
+   },
+   {
+    "text": "جرود",
+    "start": 29.38,
+    "end": 29.82,
+    "confidence": 0.1441
+   },
+   {
+    "text": "في",
+    "start": 29.82,
+    "end": 29.98,
+    "confidence": 0.8791
+   },
+   {
+    "text": "المنطقة",
+    "start": 29.98,
+    "end": 30.44,
+    "confidence": 0.6368
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0019",
+  "speaker_id": "SPK1",
+  "start": 30.44,
+  "end": 31.22,
+  "text": "اللي نفية",
+  "language": "ar",
+  "confidence": 0.3184,
+  "words": [
+   {
+    "text": "اللي",
+    "start": 30.44,
+    "end": 30.74,
+    "confidence": 0.1701
+   },
+   {
+    "text": "نفية",
+    "start": 30.74,
+    "end": 31.22,
+    "confidence": 0.4667
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0020",
+  "speaker_id": "SPK1",
+  "start": 31.22,
+  "end": 32.8,
+  "text": "بس مجدين مشكلة",
+  "language": "ar",
+  "confidence": 0.6143,
+  "words": [
+   {
+    "text": "بس",
+    "start": 31.22,
+    "end": 31.58,
+    "confidence": 0.6991
+   },
+   {
+    "text": "مجدين",
+    "start": 31.58,
+    "end": 31.96,
+    "confidence": 0.4768
+   },
+   {
+    "text": "مشكلة",
+    "start": 31.96,
+    "end": 32.8,
+    "confidence": 0.667
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0021",
+  "speaker_id": "SPK1",
+  "start": 32.8,
+  "end": 34.36,
+  "text": "كلنا جيكلم كفيا نظهر",
+  "language": "ar",
+  "confidence": 0.2601,
+  "words": [
+   {
+    "text": "كلنا",
+    "start": 32.8,
+    "end": 33.1,
+    "confidence": 0.1125
+   },
+   {
+    "text": "جيكلم",
+    "start": 33.1,
+    "end": 33.48,
+    "confidence": 0.2584
+   },
+   {
+    "text": "كفيا",
+    "start": 33.48,
+    "end": 33.78,
+    "confidence": 0.3769
+   },
+   {
+    "text": "نظهر",
+    "start": 33.78,
+    "end": 34.36,
+    "confidence": 0.2925
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0022",
+  "speaker_id": "SPK1",
+  "start": 34.36,
+  "end": 35.48,
+  "text": "أنا جيكلم شكلة",
+  "language": "ar",
+  "confidence": 0.4226,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 34.36,
+    "end": 34.56,
+    "confidence": 0.0084
+   },
+   {
+    "text": "جيكلم",
+    "start": 34.56,
+    "end": 34.9,
+    "confidence": 0.7806
+   },
+   {
+    "text": "شكلة",
+    "start": 34.9,
+    "end": 35.48,
+    "confidence": 0.4787
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0023",
+  "speaker_id": "SPK1",
+  "start": 35.48,
+  "end": 36.45,
+  "text": "وقتنا بعد عشارسينين",
+  "language": "ar",
+  "confidence": 0.4489,
+  "words": [
+   {
+    "text": "وقتنا",
+    "start": 35.48,
+    "end": 35.8,
+    "confidence": 0.2713
+   },
+   {
+    "text": "بعد",
+    "start": 35.8,
+    "end": 36.0,
+    "confidence": 0.5803
+   },
+   {
+    "text": "عشارسينين",
+    "start": 36.0,
+    "end": 36.45,
+    "confidence": 0.495
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0024",
+  "speaker_id": "SPK1",
+  "start": 37.04,
+  "end": 38.51,
+  "text": "أجب أجب أجب أحيي",
+  "language": "ar",
+  "confidence": 0.4473,
+  "words": [
+   {
+    "text": "أجب",
+    "start": 37.04,
+    "end": 37.5,
+    "confidence": 0.3668
+   },
+   {
+    "text": "أجب",
+    "start": 37.5,
+    "end": 37.96,
+    "confidence": 0.6022
+   },
+   {
+    "text": "أجب",
+    "start": 37.96,
+    "end": 38.06,
+    "confidence": 0.4985
+   },
+   {
+    "text": "أحيي",
+    "start": 38.06,
+    "end": 38.51,
+    "confidence": 0.3217
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0025",
+  "speaker_id": "SPK1",
+  "start": 38.96,
+  "end": 40.34,
+  "text": "إكتشفتكنا في تعمل",
+  "language": "ar",
+  "confidence": 0.3967,
+  "words": [
+   {
+    "text": "إكتشفتكنا",
+    "start": 38.96,
+    "end": 39.92,
+    "confidence": 0.508
+   },
+   {
+    "text": "في",
+    "start": 39.92,
+    "end": 40.04,
+    "confidence": 0.139
+   },
+   {
+    "text": "تعمل",
+    "start": 40.04,
+    "end": 40.34,
+    "confidence": 0.543
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0026",
+  "speaker_id": "SPK1",
+  "start": 40.34,
+  "end": 41.54,
+  "text": "كراك بغد",
+  "language": "ar",
+  "confidence": 0.4183,
+  "words": [
+   {
+    "text": "كراك",
+    "start": 40.34,
+    "end": 40.82,
+    "confidence": 0.4438
+   },
+   {
+    "text": "بغد",
+    "start": 40.82,
+    "end": 41.54,
+    "confidence": 0.3929
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0027",
+  "speaker_id": "SPK1",
+  "start": 41.54,
+  "end": 43.34,
+  "text": "في أساس المختامة",
+  "language": "ar",
+  "confidence": 0.5027,
+  "words": [
+   {
+    "text": "في",
+    "start": 41.54,
+    "end": 42.04,
+    "confidence": 0.2688
+   },
+   {
+    "text": "أساس",
+    "start": 42.04,
+    "end": 42.4,
+    "confidence": 0.6937
+   },
+   {
+    "text": "المختامة",
+    "start": 42.4,
+    "end": 43.34,
+    "confidence": 0.5457
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0028",
+  "speaker_id": "SPK1",
+  "start": 43.34,
+  "end": 45.54,
+  "text": "أجبت موضة في بيوت كتير أول",
+  "language": "ar",
+  "confidence": 0.6257,
+  "words": [
+   {
+    "text": "أجبت",
+    "start": 43.34,
+    "end": 43.78,
+    "confidence": 0.8249
+   },
+   {
+    "text": "موضة",
+    "start": 43.78,
+    "end": 44.26,
+    "confidence": 0.3857
+   },
+   {
+    "text": "في",
+    "start": 44.26,
+    "end": 44.5,
+    "confidence": 0.7101
+   },
+   {
+    "text": "بيوت",
+    "start": 44.5,
+    "end": 44.84,
+    "confidence": 0.8404
+   },
+   {
+    "text": "كتير",
+    "start": 44.84,
+    "end": 45.24,
+    "confidence": 0.5697
+   },
+   {
+    "text": "أول",
+    "start": 45.24,
+    "end": 45.54,
+    "confidence": 0.4234
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0029",
+  "speaker_id": "SPK1",
+  "start": 45.54,
+  "end": 46.2,
+  "text": "أسيلة",
+  "language": "ar",
+  "confidence": 0.4487,
+  "words": [
+   {
+    "text": "أسيلة",
+    "start": 45.54,
+    "end": 46.2,
+    "confidence": 0.4487
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0030",
+  "speaker_id": "SPK1",
+  "start": 46.2,
+  "end": 47.8,
+  "text": "دحزيت ومشيكل",
+  "language": "ar",
+  "confidence": 0.5565,
+  "words": [
+   {
+    "text": "دحزيت",
+    "start": 46.2,
+    "end": 47.12,
+    "confidence": 0.4474
+   },
+   {
+    "text": "ومشيكل",
+    "start": 47.12,
+    "end": 47.8,
+    "confidence": 0.6657
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0031",
+  "speaker_id": "SPK1",
+  "start": 47.8,
+  "end": 48.82,
+  "text": "ممكن الأهنية",
+  "language": "ar",
+  "confidence": 0.4014,
+  "words": [
+   {
+    "text": "ممكن",
+    "start": 47.8,
+    "end": 48.38,
+    "confidence": 0.4248
+   },
+   {
+    "text": "الأهنية",
+    "start": 48.38,
+    "end": 48.82,
+    "confidence": 0.3781
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0032",
+  "speaker_id": "SPK1",
+  "start": 48.82,
+  "end": 49.7,
+  "text": "حسة",
+  "language": "ar",
+  "confidence": 0.5596,
+  "words": [
+   {
+    "text": "حسة",
+    "start": 48.82,
+    "end": 49.7,
+    "confidence": 0.5596
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0033",
+  "speaker_id": "SPK1",
+  "start": 49.7,
+  "end": 50.88,
+  "text": "حنك لمنها زين",
+  "language": "ar",
+  "confidence": 0.5997,
+  "words": [
+   {
+    "text": "حنك",
+    "start": 49.7,
+    "end": 50.0,
+    "confidence": 0.5914
+   },
+   {
+    "text": "لمنها",
+    "start": 50.0,
+    "end": 50.48,
+    "confidence": 0.3556
+   },
+   {
+    "text": "زين",
+    "start": 50.48,
+    "end": 50.88,
+    "confidence": 0.852
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0034",
+  "speaker_id": "SPK1",
+  "start": 50.88,
+  "end": 53.82,
+  "text": "كبوب محادش فيتكلم عن الحجنزي",
+  "language": "ar",
+  "confidence": 0.5524,
+  "words": [
+   {
+    "text": "كبوب",
+    "start": 50.88,
+    "end": 51.54,
+    "confidence": 0.5658
+   },
+   {
+    "text": "محادش",
+    "start": 51.54,
+    "end": 52.2,
+    "confidence": 0.44
+   },
+   {
+    "text": "فيتكلم",
+    "start": 52.2,
+    "end": 52.64,
+    "confidence": 0.4466
+   },
+   {
+    "text": "عن",
+    "start": 52.64,
+    "end": 52.82,
+    "confidence": 0.702
+   },
+   {
+    "text": "الحجنزي",
+    "start": 52.82,
+    "end": 53.82,
+    "confidence": 0.6074
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0035",
+  "speaker_id": "SPK1",
+  "start": 53.82,
+  "end": 54.76,
+  "text": "ويبيجمين",
+  "language": "ar",
+  "confidence": 0.2464,
+  "words": [
+   {
+    "text": "ويبيجمين",
+    "start": 53.82,
+    "end": 54.76,
+    "confidence": 0.2464
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0036",
+  "speaker_id": "SPK1",
+  "start": 54.76,
+  "end": 55.82,
+  "text": "حيب",
+  "language": "ar",
+  "confidence": 0.5739,
+  "words": [
+   {
+    "text": "حيب",
+    "start": 54.76,
+    "end": 55.82,
+    "confidence": 0.5739
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0037",
+  "speaker_id": "SPK1",
+  "start": 55.82,
+  "end": 56.7,
+  "text": "تفتلولات",
+  "language": "ar",
+  "confidence": 0.4807,
+  "words": [
+   {
+    "text": "تفتلولات",
+    "start": 55.82,
+    "end": 56.7,
+    "confidence": 0.4807
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0038",
+  "speaker_id": "SPK1",
+  "start": 56.7,
+  "end": 57.38,
+  "text": "من فاشيعة",
+  "language": "ar",
+  "confidence": 0.3538,
+  "words": [
+   {
+    "text": "من",
+    "start": 56.7,
+    "end": 56.86,
+    "confidence": 0.3043
+   },
+   {
+    "text": "فاشيعة",
+    "start": 56.86,
+    "end": 57.38,
+    "confidence": 0.4032
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0039",
+  "speaker_id": "SPK1",
+  "start": 57.38,
+  "end": 58.46,
+  "text": "رغم عياج",
+  "language": "ar",
+  "confidence": 0.3832,
+  "words": [
+   {
+    "text": "رغم",
+    "start": 57.38,
+    "end": 57.96,
+    "confidence": 0.3907
+   },
+   {
+    "text": "عياج",
+    "start": 57.96,
+    "end": 58.46,
+    "confidence": 0.3758
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0040",
+  "speaker_id": "SPK1",
+  "start": 58.46,
+  "end": 59.86,
+  "text": "أو سحن السيئ",
+  "language": "ar",
+  "confidence": 0.283,
+  "words": [
+   {
+    "text": "أو",
+    "start": 58.46,
+    "end": 59.06,
+    "confidence": 0.1241
+   },
+   {
+    "text": "سحن",
+    "start": 59.06,
+    "end": 59.44,
+    "confidence": 0.4052
+   },
+   {
+    "text": "السيئ",
+    "start": 59.44,
+    "end": 59.86,
+    "confidence": 0.3198
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0041",
+  "speaker_id": "SPK1",
+  "start": 59.86,
+  "end": 60.6,
+  "text": "والمنطل هل",
+  "language": "ar",
+  "confidence": 0.495,
+  "words": [
+   {
+    "text": "والمنطل",
+    "start": 59.86,
+    "end": 60.28,
+    "confidence": 0.7016
+   },
+   {
+    "text": "هل",
+    "start": 60.28,
+    "end": 60.6,
+    "confidence": 0.2885
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0042",
+  "speaker_id": "SPK1",
+  "start": 60.6,
+  "end": 61.74,
+  "text": "الممكن أموود",
+  "language": "ar",
+  "confidence": 0.4014,
+  "words": [
+   {
+    "text": "الممكن",
+    "start": 60.6,
+    "end": 61.18,
+    "confidence": 0.3195
+   },
+   {
+    "text": "أموود",
+    "start": 61.18,
+    "end": 61.74,
+    "confidence": 0.4834
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0043",
+  "speaker_id": "SPK1",
+  "start": 61.74,
+  "end": 62.8,
+  "text": "صعيلات كتيرت",
+  "language": "ar",
+  "confidence": 0.424,
+  "words": [
+   {
+    "text": "صعيلات",
+    "start": 61.74,
+    "end": 62.32,
+    "confidence": 0.4577
+   },
+   {
+    "text": "كتيرت",
+    "start": 62.32,
+    "end": 62.8,
+    "confidence": 0.3903
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0044",
+  "speaker_id": "SPK1",
+  "start": 62.8,
+  "end": 63.86,
+  "text": "حزيت مشارفينية",
+  "language": "ar",
+  "confidence": 0.575,
+  "words": [
+   {
+    "text": "حزيت",
+    "start": 62.8,
+    "end": 63.2,
+    "confidence": 0.4556
+   },
+   {
+    "text": "مشارفينية",
+    "start": 63.2,
+    "end": 63.86,
+    "confidence": 0.6944
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0045",
+  "speaker_id": "SPK1",
+  "start": 63.86,
+  "end": 64.5,
+  "text": "كل معن",
+  "language": "ar",
+  "confidence": 0.3228,
+  "words": [
+   {
+    "text": "كل",
+    "start": 63.86,
+    "end": 64.08,
+    "confidence": 0.3434
+   },
+   {
+    "text": "معن",
+    "start": 64.08,
+    "end": 64.5,
+    "confidence": 0.3023
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0046",
+  "speaker_id": "SPK1",
+  "start": 64.5,
+  "end": 65.36,
+  "text": "أو مشكلة",
+  "language": "ar",
+  "confidence": 0.3967,
+  "words": [
+   {
+    "text": "أو",
+    "start": 64.5,
+    "end": 65.0,
+    "confidence": 0.1449
+   },
+   {
+    "text": "مشكلة",
+    "start": 65.0,
+    "end": 65.36,
+    "confidence": 0.6484
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0047",
+  "speaker_id": "SPK1",
+  "start": 65.36,
+  "end": 66.82,
+  "text": "لعلق ألوة دائه نك",
+  "language": "ar",
+  "confidence": 0.4182,
+  "words": [
+   {
+    "text": "لعلق",
+    "start": 65.36,
+    "end": 65.66,
+    "confidence": 0.4072
+   },
+   {
+    "text": "ألوة",
+    "start": 65.66,
+    "end": 66.12,
+    "confidence": 0.3705
+   },
+   {
+    "text": "دائه",
+    "start": 66.12,
+    "end": 66.38,
+    "confidence": 0.5077
+   },
+   {
+    "text": "نك",
+    "start": 66.38,
+    "end": 66.82,
+    "confidence": 0.3873
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0048",
+  "speaker_id": "SPK1",
+  "start": 66.82,
+  "end": 68.5,
+  "text": "أو تحزيت لعلق أفولين",
+  "language": "ar",
+  "confidence": 0.6571,
+  "words": [
+   {
+    "text": "أو",
+    "start": 66.82,
+    "end": 67.12,
+    "confidence": 0.4469
+   },
+   {
+    "text": "تحزيت",
+    "start": 67.12,
+    "end": 67.56,
+    "confidence": 0.851
+   },
+   {
+    "text": "لعلق",
+    "start": 67.56,
+    "end": 67.94,
+    "confidence": 0.8117
+   },
+   {
+    "text": "أفولين",
+    "start": 67.94,
+    "end": 68.5,
+    "confidence": 0.5188
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0049",
+  "speaker_id": "SPK1",
+  "start": 68.5,
+  "end": 70.24,
+  "text": "مش ممكن يعمل كدا",
+  "language": "ar",
+  "confidence": 0.5001,
+  "words": [
+   {
+    "text": "مش",
+    "start": 68.5,
+    "end": 68.88,
+    "confidence": 0.2828
+   },
+   {
+    "text": "ممكن",
+    "start": 68.88,
+    "end": 69.28,
+    "confidence": 0.4776
+   },
+   {
+    "text": "يعمل",
+    "start": 69.28,
+    "end": 69.66,
+    "confidence": 0.7496
+   },
+   {
+    "text": "كدا",
+    "start": 69.66,
+    "end": 70.24,
+    "confidence": 0.4903
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0050",
+  "speaker_id": "SPK1",
+  "start": 70.82,
+  "end": 72.6,
+  "text": "كوستشتتتحزيت حائية",
+  "language": "ar",
+  "confidence": 0.4082,
+  "words": [
+   {
+    "text": "كوستشتتتحزيت",
+    "start": 70.82,
+    "end": 71.76,
+    "confidence": 0.3038
+   },
+   {
+    "text": "حائية",
+    "start": 71.76,
+    "end": 72.6,
+    "confidence": 0.5126
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0051",
+  "speaker_id": "SPK1",
+  "start": 72.6,
+  "end": 73.78,
+  "text": "لومكنش",
+  "language": "ar",
+  "confidence": 0.4058,
+  "words": [
+   {
+    "text": "لومكنش",
+    "start": 72.6,
+    "end": 73.78,
+    "confidence": 0.4058
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0052",
+  "speaker_id": "SPK1",
+  "start": 73.78,
+  "end": 75.56,
+  "text": "إكلمنا عنها في سيح",
+  "language": "ar",
+  "confidence": 0.5632,
+  "words": [
+   {
+    "text": "إكلمنا",
+    "start": 73.78,
+    "end": 74.66,
+    "confidence": 0.4513
+   },
+   {
+    "text": "عنها",
+    "start": 74.66,
+    "end": 74.98,
+    "confidence": 0.8561
+   },
+   {
+    "text": "في",
+    "start": 74.98,
+    "end": 75.14,
+    "confidence": 0.516
+   },
+   {
+    "text": "سيح",
+    "start": 75.14,
+    "end": 75.56,
+    "confidence": 0.4295
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0053",
+  "speaker_id": "SPK1",
+  "start": 75.56,
+  "end": 76.46,
+  "text": "لومكنش",
+  "language": "ar",
+  "confidence": 0.9439,
+  "words": [
+   {
+    "text": "لومكنش",
+    "start": 75.56,
+    "end": 76.46,
+    "confidence": 0.9439
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0054",
+  "speaker_id": "SPK1",
+  "start": 76.46,
+  "end": 78.14,
+  "text": "ويتناك الدطو بكسي",
+  "language": "ar",
+  "confidence": 0.3999,
+  "words": [
+   {
+    "text": "ويتناك",
+    "start": 76.46,
+    "end": 77.08,
+    "confidence": 0.386
+   },
+   {
+    "text": "الدطو",
+    "start": 77.08,
+    "end": 77.52,
+    "confidence": 0.2136
+   },
+   {
+    "text": "بكسي",
+    "start": 77.52,
+    "end": 78.14,
+    "confidence": 0.6001
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0055",
+  "speaker_id": "SPK1",
+  "start": 78.14,
+  "end": 79.72,
+  "text": "كناحن بأبن جزف",
+  "language": "ar",
+  "confidence": 0.3343,
+  "words": [
+   {
+    "text": "كناحن",
+    "start": 78.14,
+    "end": 78.62,
+    "confidence": 0.3767
+   },
+   {
+    "text": "بأبن",
+    "start": 78.62,
+    "end": 78.92,
+    "confidence": 0.2938
+   },
+   {
+    "text": "جزف",
+    "start": 78.92,
+    "end": 79.72,
+    "confidence": 0.3323
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0056",
+  "speaker_id": "SPK1",
+  "start": 79.72,
+  "end": 80.44,
+  "text": "بر بحين",
+  "language": "ar",
+  "confidence": 0.616,
+  "words": [
+   {
+    "text": "بر",
+    "start": 79.72,
+    "end": 79.98,
+    "confidence": 0.6115
+   },
+   {
+    "text": "بحين",
+    "start": 79.98,
+    "end": 80.44,
+    "confidence": 0.6206
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0057",
+  "speaker_id": "SPK1",
+  "start": 80.44,
+  "end": 81.0,
+  "text": "مليون",
+  "language": "ar",
+  "confidence": 0.8322,
+  "words": [
+   {
+    "text": "مليون",
+    "start": 80.44,
+    "end": 81.0,
+    "confidence": 0.8322
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0058",
+  "speaker_id": "SPK1",
+  "start": 81.0,
+  "end": 82.64,
+  "text": "ويحم سين",
+  "language": "ar",
+  "confidence": 0.3305,
+  "words": [
+   {
+    "text": "ويحم",
+    "start": 81.0,
+    "end": 82.24,
+    "confidence": 0.1415
+   },
+   {
+    "text": "سين",
+    "start": 82.24,
+    "end": 82.64,
+    "confidence": 0.5195
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0059",
+  "speaker_id": "SPK1",
+  "start": 82.64,
+  "end": 83.56,
+  "text": "مليون سين",
+  "language": "ar",
+  "confidence": 0.6898,
+  "words": [
+   {
+    "text": "مليون",
+    "start": 82.64,
+    "end": 83.18,
+    "confidence": 0.7908
+   },
+   {
+    "text": "سين",
+    "start": 83.18,
+    "end": 83.56,
+    "confidence": 0.5889
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0060",
+  "speaker_id": "SPK1",
+  "start": 83.56,
+  "end": 84.5,
+  "text": "ويسابعوا",
+  "language": "ar",
+  "confidence": 0.3662,
+  "words": [
+   {
+    "text": "ويسابعوا",
+    "start": 83.56,
+    "end": 84.5,
+    "confidence": 0.3662
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0061",
+  "speaker_id": "SPK1",
+  "start": 84.5,
+  "end": 85.48,
+  "text": "ويحم مليون على",
+  "language": "ar",
+  "confidence": 0.3901,
+  "words": [
+   {
+    "text": "ويحم",
+    "start": 84.5,
+    "end": 84.82,
+    "confidence": 0.3166
+   },
+   {
+    "text": "مليون",
+    "start": 84.82,
+    "end": 85.18,
+    "confidence": 0.7175
+   },
+   {
+    "text": "على",
+    "start": 85.18,
+    "end": 85.48,
+    "confidence": 0.1363
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0062",
+  "speaker_id": "SPK1",
+  "start": 85.7,
+  "end": 87.12,
+  "text": "ويترع كديل مقصل",
+  "language": "ar",
+  "confidence": 0.2286,
+  "words": [
+   {
+    "text": "ويترع",
+    "start": 85.7,
+    "end": 86.22,
+    "confidence": 0.1888
+   },
+   {
+    "text": "كديل",
+    "start": 86.22,
+    "end": 86.5,
+    "confidence": 0.2562
+   },
+   {
+    "text": "مقصل",
+    "start": 86.5,
+    "end": 87.12,
+    "confidence": 0.2408
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0063",
+  "speaker_id": "SPK1",
+  "start": 87.12,
+  "end": 88.12,
+  "text": "حائيي",
+  "language": "ar",
+  "confidence": 0.5949,
+  "words": [
+   {
+    "text": "حائيي",
+    "start": 87.12,
+    "end": 88.12,
+    "confidence": 0.5949
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0064",
+  "speaker_id": "SPK1",
+  "start": 88.12,
+  "end": 89.44,
+  "text": "وكأسر على المكتابة",
+  "language": "ar",
+  "confidence": 0.4684,
+  "words": [
+   {
+    "text": "وكأسر",
+    "start": 88.12,
+    "end": 88.62,
+    "confidence": 0.3619
+   },
+   {
+    "text": "على",
+    "start": 88.62,
+    "end": 88.76,
+    "confidence": 0.3706
+   },
+   {
+    "text": "المكتابة",
+    "start": 88.76,
+    "end": 89.44,
+    "confidence": 0.6726
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0065",
+  "speaker_id": "SPK1",
+  "start": 89.44,
+  "end": 90.28,
+  "text": "بس الحلزة",
+  "language": "ar",
+  "confidence": 0.4812,
+  "words": [
+   {
+    "text": "بس",
+    "start": 89.44,
+    "end": 89.72,
+    "confidence": 0.4353
+   },
+   {
+    "text": "الحلزة",
+    "start": 89.72,
+    "end": 90.28,
+    "confidence": 0.527
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0066",
+  "speaker_id": "SPK1",
+  "start": 90.28,
+  "end": 91.18,
+  "text": "فعشرين",
+  "language": "ar",
+  "confidence": 0.5606,
+  "words": [
+   {
+    "text": "فعشرين",
+    "start": 90.28,
+    "end": 91.18,
+    "confidence": 0.5606
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0067",
+  "speaker_id": "SPK1",
+  "start": 91.18,
+  "end": 91.9,
+  "text": "اتنوشك",
+  "language": "ar",
+  "confidence": 0.5004,
+  "words": [
+   {
+    "text": "اتنوشك",
+    "start": 91.18,
+    "end": 91.9,
+    "confidence": 0.5004
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0068",
+  "speaker_id": "SPK1",
+  "start": 91.9,
+  "end": 92.98,
+  "text": "الفينوت نوشك",
+  "language": "ar",
+  "confidence": 0.4707,
+  "words": [
+   {
+    "text": "الفينوت",
+    "start": 91.9,
+    "end": 92.46,
+    "confidence": 0.3183
+   },
+   {
+    "text": "نوشك",
+    "start": 92.46,
+    "end": 92.98,
+    "confidence": 0.623
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0069",
+  "speaker_id": "SPK1",
+  "start": 92.98,
+  "end": 94.58,
+  "text": "كنات أول ساشن",
+  "language": "ar",
+  "confidence": 0.3202,
+  "words": [
+   {
+    "text": "كنات",
+    "start": 92.98,
+    "end": 93.36,
+    "confidence": 0.105
+   },
+   {
+    "text": "أول",
+    "start": 93.36,
+    "end": 93.72,
+    "confidence": 0.4365
+   },
+   {
+    "text": "ساشن",
+    "start": 93.72,
+    "end": 94.58,
+    "confidence": 0.4192
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0070",
+  "speaker_id": "SPK1",
+  "start": 94.58,
+  "end": 95.52,
+  "text": "بنعملها",
+  "language": "ar",
+  "confidence": 0.7822,
+  "words": [
+   {
+    "text": "بنعملها",
+    "start": 94.58,
+    "end": 95.52,
+    "confidence": 0.7822
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0071",
+  "speaker_id": "SPK1",
+  "start": 95.52,
+  "end": 96.58,
+  "text": "الأزغر مجموعة",
+  "language": "ar",
+  "confidence": 0.5396,
+  "words": [
+   {
+    "text": "الأزغر",
+    "start": 95.52,
+    "end": 96.14,
+    "confidence": 0.4834
+   },
+   {
+    "text": "مجموعة",
+    "start": 96.14,
+    "end": 96.58,
+    "confidence": 0.5958
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0072",
+  "speaker_id": "SPK1",
+  "start": 96.58,
+  "end": 97.8,
+  "text": "أخمسوا عشين على",
+  "language": "ar",
+  "confidence": 0.4454,
+  "words": [
+   {
+    "text": "أخمسوا",
+    "start": 96.58,
+    "end": 97.02,
+    "confidence": 0.2964
+   },
+   {
+    "text": "عشين",
+    "start": 97.02,
+    "end": 97.42,
+    "confidence": 0.622
+   },
+   {
+    "text": "على",
+    "start": 97.42,
+    "end": 97.8,
+    "confidence": 0.4178
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0073",
+  "speaker_id": "SPK1",
+  "start": 97.8,
+  "end": 98.84,
+  "text": "بناتكلم فيها",
+  "language": "ar",
+  "confidence": 0.4887,
+  "words": [
+   {
+    "text": "بناتكلم",
+    "start": 97.8,
+    "end": 98.56,
+    "confidence": 0.3728
+   },
+   {
+    "text": "فيها",
+    "start": 98.56,
+    "end": 98.84,
+    "confidence": 0.6046
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0074",
+  "speaker_id": "SPK1",
+  "start": 98.84,
+  "end": 100.32,
+  "text": "حنسسي في تكش",
+  "language": "ar",
+  "confidence": 0.3127,
+  "words": [
+   {
+    "text": "حنسسي",
+    "start": 98.84,
+    "end": 99.4,
+    "confidence": 0.2405
+   },
+   {
+    "text": "في",
+    "start": 99.4,
+    "end": 99.52,
+    "confidence": 0.3626
+   },
+   {
+    "text": "تكش",
+    "start": 99.52,
+    "end": 100.32,
+    "confidence": 0.3351
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0075",
+  "speaker_id": "SPK1",
+  "start": 100.32,
+  "end": 100.82,
+  "text": "جمب",
+  "language": "ar",
+  "confidence": 0.3221,
+  "words": [
+   {
+    "text": "جمب",
+    "start": 100.32,
+    "end": 100.82,
+    "confidence": 0.3221
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0076",
+  "speaker_id": "SPK1",
+  "start": 100.82,
+  "end": 101.68,
+  "text": "وهدروا",
+  "language": "ar",
+  "confidence": 0.4743,
+  "words": [
+   {
+    "text": "وهدروا",
+    "start": 100.82,
+    "end": 101.68,
+    "confidence": 0.4743
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0077",
+  "speaker_id": "SPK1",
+  "start": 101.68,
+  "end": 102.22,
+  "text": "والبارنس",
+  "language": "ar",
+  "confidence": 0.5993,
+  "words": [
+   {
+    "text": "والبارنس",
+    "start": 101.68,
+    "end": 102.22,
+    "confidence": 0.5993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0078",
+  "speaker_id": "SPK1",
+  "start": 102.22,
+  "end": 103.32,
+  "text": "أول مرتبس مع",
+  "language": "ar",
+  "confidence": 0.493,
+  "words": [
+   {
+    "text": "أول",
+    "start": 102.22,
+    "end": 102.5,
+    "confidence": 0.5544
+   },
+   {
+    "text": "مرتبس",
+    "start": 102.5,
+    "end": 103.12,
+    "confidence": 0.588
+   },
+   {
+    "text": "مع",
+    "start": 103.12,
+    "end": 103.32,
+    "confidence": 0.3366
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0079",
+  "speaker_id": "SPK1",
+  "start": 103.84,
+  "end": 104.36,
+  "text": "إزينتكلم",
+  "language": "ar",
+  "confidence": 0.7365,
+  "words": [
+   {
+    "text": "إزينتكلم",
+    "start": 103.84,
+    "end": 104.36,
+    "confidence": 0.7365
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0080",
+  "speaker_id": "SPK1",
+  "start": 104.36,
+  "end": 105.7,
+  "text": "عن طبك حساس",
+  "language": "ar",
+  "confidence": 0.5542,
+  "words": [
+   {
+    "text": "عن",
+    "start": 104.36,
+    "end": 104.76,
+    "confidence": 0.3582
+   },
+   {
+    "text": "طبك",
+    "start": 104.76,
+    "end": 105.14,
+    "confidence": 0.6001
+   },
+   {
+    "text": "حساس",
+    "start": 105.14,
+    "end": 105.7,
+    "confidence": 0.7043
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0081",
+  "speaker_id": "SPK1",
+  "start": 105.7,
+  "end": 107.04,
+  "text": "بطريع بوسيدة",
+  "language": "ar",
+  "confidence": 0.5849,
+  "words": [
+   {
+    "text": "بطريع",
+    "start": 105.7,
+    "end": 106.3,
+    "confidence": 0.5749
+   },
+   {
+    "text": "بوسيدة",
+    "start": 106.3,
+    "end": 107.04,
+    "confidence": 0.5949
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0082",
+  "speaker_id": "SPK1",
+  "start": 107.04,
+  "end": 107.96,
+  "text": "ونزبا لسقصة",
+  "language": "ar",
+  "confidence": 0.536,
+  "words": [
+   {
+    "text": "ونزبا",
+    "start": 107.04,
+    "end": 107.5,
+    "confidence": 0.5124
+   },
+   {
+    "text": "لسقصة",
+    "start": 107.5,
+    "end": 107.96,
+    "confidence": 0.5596
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0083",
+  "speaker_id": "SPK1",
+  "start": 111.0,
+  "end": 111.74,
+  "text": "ويحم سينتكلم",
+  "language": "ar",
+  "confidence": 0.0465,
+  "words": [
+   {
+    "text": "ويحم",
+    "start": 111.0,
+    "end": 111.58,
+    "confidence": 0.0543
+   },
+   {
+    "text": "سينتكلم",
+    "start": 111.58,
+    "end": 111.74,
+    "confidence": 0.0386
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0084",
+  "speaker_id": "SPK1",
+  "start": 111.74,
+  "end": 112.7,
+  "text": "وعي فيها",
+  "language": "ar",
+  "confidence": 0.2944,
+  "words": [
+   {
+    "text": "وعي",
+    "start": 111.74,
+    "end": 112.28,
+    "confidence": 0.4168
+   },
+   {
+    "text": "فيها",
+    "start": 112.28,
+    "end": 112.7,
+    "confidence": 0.1721
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0085",
+  "speaker_id": "SPK1",
+  "start": 112.7,
+  "end": 113.44,
+  "text": "لنكت موجود",
+  "language": "ar",
+  "confidence": 0.6041,
+  "words": [
+   {
+    "text": "لنكت",
+    "start": 112.7,
+    "end": 113.04,
+    "confidence": 0.5454
+   },
+   {
+    "text": "موجود",
+    "start": 113.04,
+    "end": 113.44,
+    "confidence": 0.6629
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0086",
+  "speaker_id": "SPK1",
+  "start": 113.44,
+  "end": 114.88,
+  "text": "بطريع بسي مدر",
+  "language": "ar",
+  "confidence": 0.1994,
+  "words": [
+   {
+    "text": "بطريع",
+    "start": 113.44,
+    "end": 114.34,
+    "confidence": 0.0679
+   },
+   {
+    "text": "بسي",
+    "start": 114.34,
+    "end": 114.4,
+    "confidence": 0.1764
+   },
+   {
+    "text": "مدر",
+    "start": 114.4,
+    "end": 114.88,
+    "confidence": 0.3539
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0087",
+  "speaker_id": "SPK1",
+  "start": 114.88,
+  "end": 116.7,
+  "text": "لأي لبتصيه في تعلق",
+  "language": "ar",
+  "confidence": 0.2943,
+  "words": [
+   {
+    "text": "لأي",
+    "start": 114.88,
+    "end": 115.44,
+    "confidence": 0.2393
+   },
+   {
+    "text": "لبتصيه",
+    "start": 115.44,
+    "end": 115.86,
+    "confidence": 0.345
+   },
+   {
+    "text": "في",
+    "start": 115.86,
+    "end": 116.04,
+    "confidence": 0.1689
+   },
+   {
+    "text": "تعلق",
+    "start": 116.04,
+    "end": 116.7,
+    "confidence": 0.4241
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0088",
+  "speaker_id": "SPK1",
+  "start": 116.7,
+  "end": 117.48,
+  "text": "كبيرنا",
+  "language": "ar",
+  "confidence": 0.5708,
+  "words": [
+   {
+    "text": "كبيرنا",
+    "start": 116.7,
+    "end": 117.48,
+    "confidence": 0.5708
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0089",
+  "speaker_id": "SPK1",
+  "start": 117.48,
+  "end": 118.68,
+  "text": "وفقرنا نحلزن",
+  "language": "ar",
+  "confidence": 0.4717,
+  "words": [
+   {
+    "text": "وفقرنا",
+    "start": 117.48,
+    "end": 118.16,
+    "confidence": 0.51
+   },
+   {
+    "text": "نحلزن",
+    "start": 118.16,
+    "end": 118.68,
+    "confidence": 0.4334
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0090",
+  "speaker_id": "SPK1",
+  "start": 118.68,
+  "end": 120.3,
+  "text": "فكميونيتك أول",
+  "language": "ar",
+  "confidence": 0.2328,
+  "words": [
+   {
+    "text": "فكميونيتك",
+    "start": 118.68,
+    "end": 120.06,
+    "confidence": 0.279
+   },
+   {
+    "text": "أول",
+    "start": 120.06,
+    "end": 120.3,
+    "confidence": 0.1865
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0091",
+  "speaker_id": "SPK1",
+  "start": 120.3,
+  "end": 122.24,
+  "text": "فتحرغنا نلبيت بي",
+  "language": "ar",
+  "confidence": 0.4546,
+  "words": [
+   {
+    "text": "فتحرغنا",
+    "start": 120.3,
+    "end": 121.38,
+    "confidence": 0.5339
+   },
+   {
+    "text": "نلبيت",
+    "start": 121.38,
+    "end": 121.82,
+    "confidence": 0.355
+   },
+   {
+    "text": "بي",
+    "start": 121.82,
+    "end": 122.24,
+    "confidence": 0.475
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0092",
+  "speaker_id": "SPK1",
+  "start": 122.24,
+  "end": 122.92,
+  "text": "هو أول مجمع",
+  "language": "ar",
+  "confidence": 0.2308,
+  "words": [
+   {
+    "text": "هو",
+    "start": 122.24,
+    "end": 122.5,
+    "confidence": 0.3604
+   },
+   {
+    "text": "أول",
+    "start": 122.5,
+    "end": 122.62,
+    "confidence": 0.2105
+   },
+   {
+    "text": "مجمع",
+    "start": 122.62,
+    "end": 122.92,
+    "confidence": 0.1215
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0093",
+  "speaker_id": "SPK1",
+  "start": 122.92,
+  "end": 124.4,
+  "text": "محتاجة من الحلز",
+  "language": "ar",
+  "confidence": 0.3856,
+  "words": [
+   {
+    "text": "محتاجة",
+    "start": 122.92,
+    "end": 123.86,
+    "confidence": 0.4318
+   },
+   {
+    "text": "من",
+    "start": 123.86,
+    "end": 124.08,
+    "confidence": 0.6668
+   },
+   {
+    "text": "الحلز",
+    "start": 124.08,
+    "end": 124.4,
+    "confidence": 0.0581
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0094",
+  "speaker_id": "SPK1",
+  "start": 124.4,
+  "end": 125.34,
+  "text": "برغمي لنبويز",
+  "language": "ar",
+  "confidence": 0.2919,
+  "words": [
+   {
+    "text": "برغمي",
+    "start": 124.4,
+    "end": 124.86,
+    "confidence": 0.3427
+   },
+   {
+    "text": "لنبويز",
+    "start": 124.86,
+    "end": 125.34,
+    "confidence": 0.2411
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0095",
+  "speaker_id": "SPK1",
+  "start": 125.34,
+  "end": 126.08,
+  "text": "بتايتها",
+  "language": "ar",
+  "confidence": 0.4012,
+  "words": [
+   {
+    "text": "بتايتها",
+    "start": 125.34,
+    "end": 126.08,
+    "confidence": 0.4012
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0096",
+  "speaker_id": "SPK1",
+  "start": 126.08,
+  "end": 127.44,
+  "text": "فشترلنا مع أكثر",
+  "language": "ar",
+  "confidence": 0.5304,
+  "words": [
+   {
+    "text": "فشترلنا",
+    "start": 126.08,
+    "end": 126.8,
+    "confidence": 0.5863
+   },
+   {
+    "text": "مع",
+    "start": 126.8,
+    "end": 127.04,
+    "confidence": 0.5704
+   },
+   {
+    "text": "أكثر",
+    "start": 127.04,
+    "end": 127.44,
+    "confidence": 0.4344
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0097",
+  "speaker_id": "SPK1",
+  "start": 127.44,
+  "end": 128.82,
+  "text": "من خمس طوشة",
+  "language": "ar",
+  "confidence": 0.7223,
+  "words": [
+   {
+    "text": "من",
+    "start": 127.44,
+    "end": 127.82,
+    "confidence": 0.9923
+   },
+   {
+    "text": "خمس",
+    "start": 127.82,
+    "end": 128.24,
+    "confidence": 0.6241
+   },
+   {
+    "text": "طوشة",
+    "start": 128.24,
+    "end": 128.82,
+    "confidence": 0.5504
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0098",
+  "speaker_id": "SPK1",
+  "start": 128.82,
+  "end": 129.5,
+  "text": "مليون",
+  "language": "ar",
+  "confidence": 0.6127,
+  "words": [
+   {
+    "text": "مليون",
+    "start": 128.82,
+    "end": 129.5,
+    "confidence": 0.6127
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0099",
+  "speaker_id": "SPK1",
+  "start": 129.5,
+  "end": 130.5,
+  "text": "شخص",
+  "language": "ar",
+  "confidence": 0.8609,
+  "words": [
+   {
+    "text": "شخص",
+    "start": 129.5,
+    "end": 130.5,
+    "confidence": 0.8609
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0100",
+  "speaker_id": "SPK1",
+  "start": 130.5,
+  "end": 132.38,
+  "text": "كير جبس",
+  "language": "ar",
+  "confidence": 0.3201,
+  "words": [
+   {
+    "text": "كير",
+    "start": 130.5,
+    "end": 130.9,
+    "confidence": 0.412
+   },
+   {
+    "text": "جبس",
+    "start": 130.9,
+    "end": 132.38,
+    "confidence": 0.2282
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0101",
+  "speaker_id": "SPK1",
+  "start": 132.38,
+  "end": 133.54,
+  "text": "تششش",
+  "language": "ar",
+  "confidence": 0.1162,
+  "words": [
+   {
+    "text": "تششش",
+    "start": 132.38,
+    "end": 133.54,
+    "confidence": 0.1162
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0102",
+  "speaker_id": "SPK1",
+  "start": 133.54,
+  "end": 134.58,
+  "text": "هناني سمريس",
+  "language": "ar",
+  "confidence": 0.5179,
+  "words": [
+   {
+    "text": "هناني",
+    "start": 133.54,
+    "end": 133.92,
+    "confidence": 0.5338
+   },
+   {
+    "text": "سمريس",
+    "start": 133.92,
+    "end": 134.58,
+    "confidence": 0.5019
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0103",
+  "speaker_id": "SPK1",
+  "start": 134.58,
+  "end": 135.72,
+  "text": "كورتشت في النواج",
+  "language": "ar",
+  "confidence": 0.3391,
+  "words": [
+   {
+    "text": "كورتشت",
+    "start": 134.58,
+    "end": 135.28,
+    "confidence": 0.1384
+   },
+   {
+    "text": "في",
+    "start": 135.28,
+    "end": 135.3,
+    "confidence": 0.2559
+   },
+   {
+    "text": "النواج",
+    "start": 135.3,
+    "end": 135.72,
+    "confidence": 0.623
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0104",
+  "speaker_id": "SPK1",
+  "start": 135.72,
+  "end": 137.18,
+  "text": "كورت في السيئوز",
+  "language": "ar",
+  "confidence": 0.316,
+  "words": [
+   {
+    "text": "كورت",
+    "start": 135.72,
+    "end": 136.44,
+    "confidence": 0.5948
+   },
+   {
+    "text": "في",
+    "start": 136.44,
+    "end": 136.7,
+    "confidence": 0.0677
+   },
+   {
+    "text": "السيئوز",
+    "start": 136.7,
+    "end": 137.18,
+    "confidence": 0.2855
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0105",
+  "speaker_id": "SPK1",
+  "start": 137.18,
+  "end": 139.0,
+  "text": "من المشتغل معيوم",
+  "language": "ar",
+  "confidence": 0.3668,
+  "words": [
+   {
+    "text": "من",
+    "start": 137.18,
+    "end": 137.3,
+    "confidence": 0.0667
+   },
+   {
+    "text": "المشتغل",
+    "start": 137.3,
+    "end": 138.44,
+    "confidence": 0.415
+   },
+   {
+    "text": "معيوم",
+    "start": 138.44,
+    "end": 139.0,
+    "confidence": 0.6187
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0106",
+  "speaker_id": "SPK1",
+  "start": 139.0,
+  "end": 140.74,
+  "text": "عن البولسي الجوشرق",
+  "language": "ar",
+  "confidence": 0.3432,
+  "words": [
+   {
+    "text": "عن",
+    "start": 139.0,
+    "end": 139.36,
+    "confidence": 0.1334
+   },
+   {
+    "text": "البولسي",
+    "start": 139.36,
+    "end": 139.94,
+    "confidence": 0.5295
+   },
+   {
+    "text": "الجوشرق",
+    "start": 139.94,
+    "end": 140.74,
+    "confidence": 0.3666
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0107",
+  "speaker_id": "SPK1",
+  "start": 140.74,
+  "end": 142.06,
+  "text": "اللبعا لن فيها زين",
+  "language": "ar",
+  "confidence": 0.4164,
+  "words": [
+   {
+    "text": "اللبعا",
+    "start": 140.74,
+    "end": 141.34,
+    "confidence": 0.284
+   },
+   {
+    "text": "لن",
+    "start": 141.34,
+    "end": 141.5,
+    "confidence": 0.3974
+   },
+   {
+    "text": "فيها",
+    "start": 141.5,
+    "end": 141.84,
+    "confidence": 0.4246
+   },
+   {
+    "text": "زين",
+    "start": 141.84,
+    "end": 142.06,
+    "confidence": 0.5596
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0108",
+  "speaker_id": "SPK1",
+  "start": 142.06,
+  "end": 142.7,
+  "text": "إمكروي",
+  "language": "ar",
+  "confidence": 0.5285,
+  "words": [
+   {
+    "text": "إمكروي",
+    "start": 142.06,
+    "end": 142.7,
+    "confidence": 0.5285
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0109",
+  "speaker_id": "SPK1",
+  "start": 142.7,
+  "end": 143.92,
+  "text": "حساس بمين",
+  "language": "ar",
+  "confidence": 0.289,
+  "words": [
+   {
+    "text": "حساس",
+    "start": 142.7,
+    "end": 143.4,
+    "confidence": 0.1894
+   },
+   {
+    "text": "بمين",
+    "start": 143.4,
+    "end": 143.92,
+    "confidence": 0.3885
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0110",
+  "speaker_id": "SPK1",
+  "start": 143.92,
+  "end": 145.34,
+  "text": "وعن بطشعر البرتكشن",
+  "language": "ar",
+  "confidence": 0.4187,
+  "words": [
+   {
+    "text": "وعن",
+    "start": 143.92,
+    "end": 144.46,
+    "confidence": 0.5423
+   },
+   {
+    "text": "بطشعر",
+    "start": 144.46,
+    "end": 144.78,
+    "confidence": 0.3902
+   },
+   {
+    "text": "البرتكشن",
+    "start": 144.78,
+    "end": 145.34,
+    "confidence": 0.3237
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0111",
+  "speaker_id": "SPK1",
+  "start": 145.34,
+  "end": 147.24,
+  "text": "وعن دوين في الوي بولسي",
+  "language": "ar",
+  "confidence": 0.4746,
+  "words": [
+   {
+    "text": "وعن",
+    "start": 145.34,
+    "end": 146.14,
+    "confidence": 0.6106
+   },
+   {
+    "text": "دوين",
+    "start": 146.14,
+    "end": 146.36,
+    "confidence": 0.2961
+   },
+   {
+    "text": "في",
+    "start": 146.36,
+    "end": 146.48,
+    "confidence": 0.3576
+   },
+   {
+    "text": "الوي",
+    "start": 146.48,
+    "end": 146.66,
+    "confidence": 0.3698
+   },
+   {
+    "text": "بولسي",
+    "start": 146.66,
+    "end": 147.24,
+    "confidence": 0.7388
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0112",
+  "speaker_id": "SPK1",
+  "start": 147.24,
+  "end": 147.82,
+  "text": "موود",
+  "language": "ar",
+  "confidence": 0.627,
+  "words": [
+   {
+    "text": "موود",
+    "start": 147.24,
+    "end": 147.82,
+    "confidence": 0.627
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0113",
+  "speaker_id": "SPK1",
+  "start": 147.82,
+  "end": 148.62,
+  "text": "موود",
+  "language": "ar",
+  "confidence": 0.4932,
+  "words": [
+   {
+    "text": "موود",
+    "start": 147.82,
+    "end": 148.62,
+    "confidence": 0.4932
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0114",
+  "speaker_id": "SPK1",
+  "start": 148.62,
+  "end": 148.96,
+  "text": "موود",
+  "language": "ar",
+  "confidence": 0.3315,
+  "words": [
+   {
+    "text": "موود",
+    "start": 148.62,
+    "end": 148.96,
+    "confidence": 0.3315
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0115",
+  "speaker_id": "SPK1",
+  "start": 151.84,
+  "end": 152.94,
+  "text": "موود",
+  "language": "ar",
+  "confidence": 0.2217,
+  "words": [
+   {
+    "text": "موود",
+    "start": 151.84,
+    "end": 152.94,
+    "confidence": 0.2217
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0116",
+  "speaker_id": "SPK1",
+  "start": 160.26,
+  "end": 161.36,
+  "text": "موود",
+  "language": "ar",
+  "confidence": 0.1895,
+  "words": [
+   {
+    "text": "موود",
+    "start": 160.26,
+    "end": 161.36,
+    "confidence": 0.1895
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0117",
+  "speaker_id": "SPK1",
+  "start": 161.36,
+  "end": 163.56,
+  "text": "ومن أخلال شغيات الحصط",
+  "language": "ar",
+  "confidence": 0.4189,
+  "words": [
+   {
+    "text": "ومن",
+    "start": 161.36,
+    "end": 162.22,
+    "confidence": 0.2987
+   },
+   {
+    "text": "أخلال",
+    "start": 162.22,
+    "end": 162.68,
+    "confidence": 0.4971
+   },
+   {
+    "text": "شغيات",
+    "start": 162.68,
+    "end": 162.96,
+    "confidence": 0.4786
+   },
+   {
+    "text": "الحصط",
+    "start": 162.96,
+    "end": 163.56,
+    "confidence": 0.4014
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0118",
+  "speaker_id": "SPK1",
+  "start": 163.56,
+  "end": 164.84,
+  "text": "لمشتغلنا معي حكم",
+  "language": "ar",
+  "confidence": 0.4685,
+  "words": [
+   {
+    "text": "لمشتغلنا",
+    "start": 163.56,
+    "end": 164.34,
+    "confidence": 0.4128
+   },
+   {
+    "text": "معي",
+    "start": 164.34,
+    "end": 164.58,
+    "confidence": 0.5329
+   },
+   {
+    "text": "حكم",
+    "start": 164.58,
+    "end": 164.84,
+    "confidence": 0.4599
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0119",
+  "speaker_id": "SPK1",
+  "start": 164.84,
+  "end": 166.68,
+  "text": "على أفكار مختلفة",
+  "language": "ar",
+  "confidence": 0.5055,
+  "words": [
+   {
+    "text": "على",
+    "start": 164.84,
+    "end": 165.42,
+    "confidence": 0.0161
+   },
+   {
+    "text": "أفكار",
+    "start": 165.42,
+    "end": 165.9,
+    "confidence": 0.564
+   },
+   {
+    "text": "مختلفة",
+    "start": 165.9,
+    "end": 166.68,
+    "confidence": 0.9364
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0120",
+  "speaker_id": "SPK1",
+  "start": 166.68,
+  "end": 168.6,
+  "text": "وقوى لكيشن سبراكتك",
+  "language": "ar",
+  "confidence": 0.4812,
+  "words": [
+   {
+    "text": "وقوى",
+    "start": 166.68,
+    "end": 167.16,
+    "confidence": 0.2581
+   },
+   {
+    "text": "لكيشن",
+    "start": 167.16,
+    "end": 167.84,
+    "confidence": 0.688
+   },
+   {
+    "text": "سبراكتك",
+    "start": 167.84,
+    "end": 168.6,
+    "confidence": 0.4976
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0121",
+  "speaker_id": "SPK1",
+  "start": 168.6,
+  "end": 170.18,
+  "text": "بتنسل المكتمع",
+  "language": "ar",
+  "confidence": 0.5216,
+  "words": [
+   {
+    "text": "بتنسل",
+    "start": 168.6,
+    "end": 169.36,
+    "confidence": 0.4006
+   },
+   {
+    "text": "المكتمع",
+    "start": 169.36,
+    "end": 170.18,
+    "confidence": 0.6426
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0122",
+  "speaker_id": "SPK1",
+  "start": 170.18,
+  "end": 170.96,
+  "text": "من السيد",
+  "language": "ar",
+  "confidence": 0.7178,
+  "words": [
+   {
+    "text": "من",
+    "start": 170.18,
+    "end": 170.46,
+    "confidence": 0.9135
+   },
+   {
+    "text": "السيد",
+    "start": 170.46,
+    "end": 170.96,
+    "confidence": 0.5221
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0123",
+  "speaker_id": "SPK1",
+  "start": 170.96,
+  "end": 172.34,
+  "text": "لتنقمع",
+  "language": "ar",
+  "confidence": 0.2144,
+  "words": [
+   {
+    "text": "لتنقمع",
+    "start": 170.96,
+    "end": 172.34,
+    "confidence": 0.2144
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0124",
+  "speaker_id": "SPK1",
+  "start": 172.34,
+  "end": 174.06,
+  "text": "لكولل سلفية المختلفة",
+  "language": "ar",
+  "confidence": 0.5439,
+  "words": [
+   {
+    "text": "لكولل",
+    "start": 172.34,
+    "end": 172.94,
+    "confidence": 0.3424
+   },
+   {
+    "text": "سلفية",
+    "start": 172.94,
+    "end": 173.32,
+    "confidence": 0.4017
+   },
+   {
+    "text": "المختلفة",
+    "start": 173.32,
+    "end": 174.06,
+    "confidence": 0.8877
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0125",
+  "speaker_id": "SPK1",
+  "start": 174.06,
+  "end": 175.18,
+  "text": "اللي محنية نجت طوية",
+  "language": "ar",
+  "confidence": 0.4349,
+  "words": [
+   {
+    "text": "اللي",
+    "start": 174.06,
+    "end": 174.28,
+    "confidence": 0.552
+   },
+   {
+    "text": "محنية",
+    "start": 174.28,
+    "end": 174.56,
+    "confidence": 0.6202
+   },
+   {
+    "text": "نجت",
+    "start": 174.56,
+    "end": 174.86,
+    "confidence": 0.1761
+   },
+   {
+    "text": "طوية",
+    "start": 174.86,
+    "end": 175.18,
+    "confidence": 0.3911
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0126",
+  "speaker_id": "SPK1",
+  "start": 175.18,
+  "end": 177.12,
+  "text": "من حياتة",
+  "language": "ar",
+  "confidence": 0.4002,
+  "words": [
+   {
+    "text": "من",
+    "start": 175.18,
+    "end": 176.38,
+    "confidence": 0.0507
+   },
+   {
+    "text": "حياتة",
+    "start": 176.38,
+    "end": 177.12,
+    "confidence": 0.7496
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0127",
+  "speaker_id": "SPK1",
+  "start": 177.12,
+  "end": 177.88,
+  "text": "وشتغلنا معي",
+  "language": "ar",
+  "confidence": 0.8246,
+  "words": [
+   {
+    "text": "وشتغلنا",
+    "start": 177.12,
+    "end": 177.64,
+    "confidence": 0.9224
+   },
+   {
+    "text": "معي",
+    "start": 177.64,
+    "end": 177.88,
+    "confidence": 0.7268
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0128",
+  "speaker_id": "SPK1",
+  "start": 177.88,
+  "end": 179.12,
+  "text": "المختلفة",
+  "language": "ar",
+  "confidence": 0.751,
+  "words": [
+   {
+    "text": "المختلفة",
+    "start": 177.88,
+    "end": 179.12,
+    "confidence": 0.751
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0129",
+  "speaker_id": "SPK1",
+  "start": 179.12,
+  "end": 179.32,
+  "text": "مختلفة",
+  "language": "ar",
+  "confidence": 0.5316,
+  "words": [
+   {
+    "text": "مختلفة",
+    "start": 179.12,
+    "end": 179.32,
+    "confidence": 0.5316
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0130",
+  "speaker_id": "SPK1",
+  "start": 179.32,
+  "end": 182.24,
+  "text": "من التقلن فيه",
+  "language": "ar",
+  "confidence": 0.1009,
+  "words": [
+   {
+    "text": "من",
+    "start": 179.32,
+    "end": 179.32,
+    "confidence": 0.0487
+   },
+   {
+    "text": "التقلن",
+    "start": 179.32,
+    "end": 180.72,
+    "confidence": 0.0132
+   },
+   {
+    "text": "فيه",
+    "start": 180.72,
+    "end": 182.24,
+    "confidence": 0.2409
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0131",
+  "speaker_id": "SPK1",
+  "start": 185.62,
+  "end": 187.02,
+  "text": "Whatever",
+  "language": "en",
+  "confidence": 0.0,
+  "words": [
+   {
+    "text": "Whatever",
+    "start": 185.62,
+    "end": 187.02,
+    "confidence": 0.0
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0132",
+  "speaker_id": "SPK1",
+  "start": 187.02,
+  "end": 192.48,
+  "text": "ومن أنك غ來到",
+  "language": "ar",
+  "confidence": 0.0102,
+  "words": [
+   {
+    "text": "ومن",
+    "start": 187.02,
+    "end": 187.12,
+    "confidence": 0.0122
+   },
+   {
+    "text": "أنك",
+    "start": 187.12,
+    "end": 192.36,
+    "confidence": 0.0173
+   },
+   {
+    "text": "غ來到",
+    "start": 192.36,
+    "end": 192.48,
+    "confidence": 0.0012
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0133",
+  "speaker_id": "SPK1",
+  "start": 192.48,
+  "end": 192.6,
+  "text": "بيتين",
+  "language": "ar",
+  "confidence": 0.0204,
+  "words": [
+   {
+    "text": "بيتين",
+    "start": 192.48,
+    "end": 192.6,
+    "confidence": 0.0204
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0134",
+  "speaker_id": "SPK1",
+  "start": 192.6,
+  "end": 193.72,
+  "text": "غلونا التريني",
+  "language": "ar",
+  "confidence": 0.1844,
+  "words": [
+   {
+    "text": "غلونا",
+    "start": 192.6,
+    "end": 192.6,
+    "confidence": 0.0569
+   },
+   {
+    "text": "التريني",
+    "start": 192.6,
+    "end": 193.72,
+    "confidence": 0.3119
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0135",
+  "speaker_id": "SPK1",
+  "start": 193.72,
+  "end": 195.36,
+  "text": "music",
+  "language": "en",
+  "confidence": 0.0,
+  "words": [
+   {
+    "text": "music",
+    "start": 193.72,
+    "end": 195.36,
+    "confidence": 0.0
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0136",
+  "speaker_id": "SPK1",
+  "start": 195.36,
+  "end": 196.78,
+  "text": "من درزس",
+  "language": "ar",
+  "confidence": 0.0165,
+  "words": [
+   {
+    "text": "من",
+    "start": 195.36,
+    "end": 195.72,
+    "confidence": 0.0022
+   },
+   {
+    "text": "درزس",
+    "start": 195.72,
+    "end": 196.78,
+    "confidence": 0.0309
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0137",
+  "speaker_id": "SPK1",
+  "start": 199.8,
+  "end": 201.2,
+  "text": "منهم",
+  "language": "ar",
+  "confidence": 0.0082,
+  "words": [
+   {
+    "text": "منهم",
+    "start": 199.8,
+    "end": 201.2,
+    "confidence": 0.0082
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0138",
+  "speaker_id": "SPK1",
+  "start": 201.2,
+  "end": 205.42,
+  "text": "من الم Chemس",
+  "language": "mixed",
+  "confidence": 0.0371,
+  "words": [
+   {
+    "text": "من",
+    "start": 201.2,
+    "end": 201.2,
+    "confidence": 0.0395
+   },
+   {
+    "text": "الم",
+    "start": 201.2,
+    "end": 202.58,
+    "confidence": 0.0576
+   },
+   {
+    "text": "Chemس",
+    "start": 202.58,
+    "end": 205.42,
+    "confidence": 0.0141
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0139",
+  "speaker_id": "SPK1",
+  "start": 205.42,
+  "end": 207.6,
+  "text": "سوين سلبنا أدمو فيهم",
+  "language": "ar",
+  "confidence": 0.3981,
+  "words": [
+   {
+    "text": "سوين",
+    "start": 205.42,
+    "end": 205.68,
+    "confidence": 0.2118
+   },
+   {
+    "text": "سلبنا",
+    "start": 205.68,
+    "end": 206.08,
+    "confidence": 0.318
+   },
+   {
+    "text": "أدمو",
+    "start": 206.08,
+    "end": 206.8,
+    "confidence": 0.2752
+   },
+   {
+    "text": "فيهم",
+    "start": 206.8,
+    "end": 207.6,
+    "confidence": 0.7873
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0140",
+  "speaker_id": "SPK1",
+  "start": 207.6,
+  "end": 210.26,
+  "text": "إنه كذه من الحال موكيني وموجود",
+  "language": "ar",
+  "confidence": 0.4576,
+  "words": [
+   {
+    "text": "إنه",
+    "start": 207.6,
+    "end": 207.96,
+    "confidence": 0.1915
+   },
+   {
+    "text": "كذه",
+    "start": 207.96,
+    "end": 208.3,
+    "confidence": 0.2824
+   },
+   {
+    "text": "من",
+    "start": 208.3,
+    "end": 208.46,
+    "confidence": 0.8584
+   },
+   {
+    "text": "الحال",
+    "start": 208.46,
+    "end": 208.94,
+    "confidence": 0.6449
+   },
+   {
+    "text": "موكيني",
+    "start": 208.94,
+    "end": 209.6,
+    "confidence": 0.3673
+   },
+   {
+    "text": "وموجود",
+    "start": 209.6,
+    "end": 210.26,
+    "confidence": 0.4013
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0141",
+  "speaker_id": "SPK1",
+  "start": 210.26,
+  "end": 211.06,
+  "text": "في الحائية",
+  "language": "ar",
+  "confidence": 0.4521,
+  "words": [
+   {
+    "text": "في",
+    "start": 210.26,
+    "end": 210.56,
+    "confidence": 0.4678
+   },
+   {
+    "text": "الحائية",
+    "start": 210.56,
+    "end": 211.06,
+    "confidence": 0.4363
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0142",
+  "speaker_id": "SPK1",
+  "start": 211.06,
+  "end": 212.44,
+  "text": "الماضل بتانا",
+  "language": "ar",
+  "confidence": 0.4668,
+  "words": [
+   {
+    "text": "الماضل",
+    "start": 211.06,
+    "end": 211.9,
+    "confidence": 0.342
+   },
+   {
+    "text": "بتانا",
+    "start": 211.9,
+    "end": 212.44,
+    "confidence": 0.5917
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0143",
+  "speaker_id": "SPK1",
+  "start": 212.44,
+  "end": 213.76,
+  "text": "تتوى ربشك",
+  "language": "ar",
+  "confidence": 0.4534,
+  "words": [
+   {
+    "text": "تتوى",
+    "start": 212.44,
+    "end": 213.08,
+    "confidence": 0.3893
+   },
+   {
+    "text": "ربشك",
+    "start": 213.08,
+    "end": 213.76,
+    "confidence": 0.5175
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0144",
+  "speaker_id": "SPK1",
+  "start": 213.76,
+  "end": 214.94,
+  "text": "ورغانك جد",
+  "language": "ar",
+  "confidence": 0.4613,
+  "words": [
+   {
+    "text": "ورغانك",
+    "start": 213.76,
+    "end": 214.62,
+    "confidence": 0.526
+   },
+   {
+    "text": "جد",
+    "start": 214.62,
+    "end": 214.94,
+    "confidence": 0.3965
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0145",
+  "speaker_id": "SPK1",
+  "start": 214.94,
+  "end": 217.1,
+  "text": "فكن طبيعي نعم الكوطب وليعب",
+  "language": "ar",
+  "confidence": 0.5476,
+  "words": [
+   {
+    "text": "فكن",
+    "start": 214.94,
+    "end": 215.44,
+    "confidence": 0.4387
+   },
+   {
+    "text": "طبيعي",
+    "start": 215.44,
+    "end": 215.9,
+    "confidence": 0.6367
+   },
+   {
+    "text": "نعم",
+    "start": 215.9,
+    "end": 216.12,
+    "confidence": 0.6729
+   },
+   {
+    "text": "الكوطب",
+    "start": 216.12,
+    "end": 216.58,
+    "confidence": 0.4975
+   },
+   {
+    "text": "وليعب",
+    "start": 216.58,
+    "end": 217.1,
+    "confidence": 0.492
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0146",
+  "speaker_id": "SPK1",
+  "start": 217.1,
+  "end": 218.98,
+  "text": "تتحرك الكوطب أبل انهم",
+  "language": "ar",
+  "confidence": 0.6368,
+  "words": [
+   {
+    "text": "تتحرك",
+    "start": 217.1,
+    "end": 217.62,
+    "confidence": 0.5298
+   },
+   {
+    "text": "الكوطب",
+    "start": 217.62,
+    "end": 218.2,
+    "confidence": 0.9364
+   },
+   {
+    "text": "أبل",
+    "start": 218.2,
+    "end": 218.54,
+    "confidence": 0.7229
+   },
+   {
+    "text": "انهم",
+    "start": 218.54,
+    "end": 218.98,
+    "confidence": 0.3579
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0147",
+  "speaker_id": "SPK1",
+  "start": 218.98,
+  "end": 221.32,
+  "text": "كوصص أبل انهم يحسف يبن دحائيي",
+  "language": "ar",
+  "confidence": 0.5014,
+  "words": [
+   {
+    "text": "كوصص",
+    "start": 218.98,
+    "end": 219.4,
+    "confidence": 0.557
+   },
+   {
+    "text": "أبل",
+    "start": 219.4,
+    "end": 219.66,
+    "confidence": 0.9057
+   },
+   {
+    "text": "انهم",
+    "start": 219.66,
+    "end": 219.92,
+    "confidence": 0.3372
+   },
+   {
+    "text": "يحسف",
+    "start": 219.92,
+    "end": 220.12,
+    "confidence": 0.4888
+   },
+   {
+    "text": "يبن",
+    "start": 220.12,
+    "end": 220.52,
+    "confidence": 0.309
+   },
+   {
+    "text": "دحائيي",
+    "start": 220.52,
+    "end": 221.32,
+    "confidence": 0.4104
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0148",
+  "speaker_id": "SPK1",
+  "start": 221.32,
+  "end": 222.18,
+  "text": "مبين النابي",
+  "language": "ar",
+  "confidence": 0.5103,
+  "words": [
+   {
+    "text": "مبين",
+    "start": 221.32,
+    "end": 221.64,
+    "confidence": 0.4426
+   },
+   {
+    "text": "النابي",
+    "start": 221.64,
+    "end": 222.18,
+    "confidence": 0.5781
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0149",
+  "speaker_id": "SPK1",
+  "start": 222.18,
+  "end": 224.36,
+  "text": "وولدهم ووين الوماهاته وولدهم",
+  "language": "ar",
+  "confidence": 0.5748,
+  "words": [
+   {
+    "text": "وولدهم",
+    "start": 222.18,
+    "end": 222.94,
+    "confidence": 0.3766
+   },
+   {
+    "text": "ووين",
+    "start": 222.94,
+    "end": 223.14,
+    "confidence": 0.5656
+   },
+   {
+    "text": "الوماهاته",
+    "start": 223.14,
+    "end": 223.84,
+    "confidence": 0.5007
+   },
+   {
+    "text": "وولدهم",
+    "start": 223.84,
+    "end": 224.36,
+    "confidence": 0.8565
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0150",
+  "speaker_id": "SPK1",
+  "start": 224.36,
+  "end": 226.68,
+  "text": "يتكلم عن طبكس بجد مهمة",
+  "language": "ar",
+  "confidence": 0.4963,
+  "words": [
+   {
+    "text": "يتكلم",
+    "start": 224.36,
+    "end": 224.82,
+    "confidence": 0.6348
+   },
+   {
+    "text": "عن",
+    "start": 224.82,
+    "end": 225.08,
+    "confidence": 0.5115
+   },
+   {
+    "text": "طبكس",
+    "start": 225.08,
+    "end": 225.56,
+    "confidence": 0.4213
+   },
+   {
+    "text": "بجد",
+    "start": 225.56,
+    "end": 225.86,
+    "confidence": 0.6642
+   },
+   {
+    "text": "مهمة",
+    "start": 225.86,
+    "end": 226.68,
+    "confidence": 0.2496
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0151",
+  "speaker_id": "SPK1",
+  "start": 226.68,
+  "end": 227.54,
+  "text": "فوتكشط",
+  "language": "ar",
+  "confidence": 0.3377,
+  "words": [
+   {
+    "text": "فوتكشط",
+    "start": 226.68,
+    "end": 227.54,
+    "confidence": 0.3377
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0152",
+  "speaker_id": "SPK1",
+  "start": 227.54,
+  "end": 228.2,
+  "text": "تنامور",
+  "language": "ar",
+  "confidence": 0.2554,
+  "words": [
+   {
+    "text": "تنامور",
+    "start": 227.54,
+    "end": 228.2,
+    "confidence": 0.2554
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0153",
+  "speaker_id": "SPK1",
+  "start": 228.2,
+  "end": 229.4,
+  "text": "online safety",
+  "language": "en",
+  "confidence": 0.4812,
+  "words": [
+   {
+    "text": "online",
+    "start": 228.2,
+    "end": 228.82,
+    "confidence": 0.0383
+   },
+   {
+    "text": "safety",
+    "start": 228.82,
+    "end": 229.4,
+    "confidence": 0.9241
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0154",
+  "speaker_id": "SPK1",
+  "start": 229.4,
+  "end": 230.38,
+  "text": "من تلها المسلمين",
+  "language": "ar",
+  "confidence": 0.4899,
+  "words": [
+   {
+    "text": "من",
+    "start": 229.4,
+    "end": 229.82,
+    "confidence": 0.8076
+   },
+   {
+    "text": "تلها",
+    "start": 229.82,
+    "end": 230.14,
+    "confidence": 0.5182
+   },
+   {
+    "text": "المسلمين",
+    "start": 230.14,
+    "end": 230.38,
+    "confidence": 0.1438
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0155",
+  "speaker_id": "SPK1",
+  "start": 230.78,
+  "end": 232.18,
+  "text": "بيين قد سواند",
+  "language": "ar",
+  "confidence": 0.3075,
+  "words": [
+   {
+    "text": "بيين",
+    "start": 230.78,
+    "end": 231.24,
+    "confidence": 0.3591
+   },
+   {
+    "text": "قد",
+    "start": 231.24,
+    "end": 231.5,
+    "confidence": 0.3367
+   },
+   {
+    "text": "سواند",
+    "start": 231.5,
+    "end": 232.18,
+    "confidence": 0.2267
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0156",
+  "speaker_id": "SPK1",
+  "start": 232.18,
+  "end": 233.18,
+  "text": "ويكسط بي موجود",
+  "language": "ar",
+  "confidence": 0.3567,
+  "words": [
+   {
+    "text": "ويكسط",
+    "start": 232.18,
+    "end": 232.64,
+    "confidence": 0.5453
+   },
+   {
+    "text": "بي",
+    "start": 232.64,
+    "end": 232.9,
+    "confidence": 0.1374
+   },
+   {
+    "text": "موجود",
+    "start": 232.9,
+    "end": 233.18,
+    "confidence": 0.3873
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0157",
+  "speaker_id": "SPK1",
+  "start": 234.16,
+  "end": 235.54,
+  "text": "وولدهم يتكلم عن دل",
+  "language": "ar",
+  "confidence": 0.1588,
+  "words": [
+   {
+    "text": "وولدهم",
+    "start": 234.16,
+    "end": 234.96,
+    "confidence": 0.0219
+   },
+   {
+    "text": "يتكلم",
+    "start": 234.96,
+    "end": 234.96,
+    "confidence": 0.1708
+   },
+   {
+    "text": "عن",
+    "start": 234.96,
+    "end": 235.36,
+    "confidence": 0.3086
+   },
+   {
+    "text": "دل",
+    "start": 235.36,
+    "end": 235.54,
+    "confidence": 0.1338
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0158",
+  "speaker_id": "SPK1",
+  "start": 235.54,
+  "end": 236.86,
+  "text": "عمر من تلت سنين",
+  "language": "ar",
+  "confidence": 0.6711,
+  "words": [
+   {
+    "text": "عمر",
+    "start": 235.54,
+    "end": 235.92,
+    "confidence": 0.6308
+   },
+   {
+    "text": "من",
+    "start": 235.92,
+    "end": 236.12,
+    "confidence": 0.8586
+   },
+   {
+    "text": "تلت",
+    "start": 236.12,
+    "end": 236.4,
+    "confidence": 0.5741
+   },
+   {
+    "text": "سنين",
+    "start": 236.4,
+    "end": 236.86,
+    "confidence": 0.6207
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0159",
+  "speaker_id": "SPK1",
+  "start": 236.86,
+  "end": 237.74,
+  "text": "يتتويد",
+  "language": "ar",
+  "confidence": 0.436,
+  "words": [
+   {
+    "text": "يتتويد",
+    "start": 236.86,
+    "end": 237.74,
+    "confidence": 0.436
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0160",
+  "speaker_id": "SPK1",
+  "start": 237.74,
+  "end": 240.42,
+  "text": "وطور الماضل انه نحن عاللناه",
+  "language": "ar",
+  "confidence": 0.3404,
+  "words": [
+   {
+    "text": "وطور",
+    "start": 237.74,
+    "end": 239.2,
+    "confidence": 0.3407
+   },
+   {
+    "text": "الماضل",
+    "start": 239.2,
+    "end": 239.58,
+    "confidence": 0.3277
+   },
+   {
+    "text": "انه",
+    "start": 239.58,
+    "end": 239.84,
+    "confidence": 0.1096
+   },
+   {
+    "text": "نحن",
+    "start": 239.84,
+    "end": 239.94,
+    "confidence": 0.6633
+   },
+   {
+    "text": "عاللناه",
+    "start": 239.94,
+    "end": 240.42,
+    "confidence": 0.2608
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0161",
+  "speaker_id": "SPK1",
+  "start": 240.42,
+  "end": 242.5,
+  "text": "سو برسيف ان سو برسلمين",
+  "language": "ar",
+  "confidence": 0.438,
+  "words": [
+   {
+    "text": "سو",
+    "start": 240.42,
+    "end": 241.24,
+    "confidence": 0.0227
+   },
+   {
+    "text": "برسيف",
+    "start": 241.24,
+    "end": 241.66,
+    "confidence": 0.6083
+   },
+   {
+    "text": "ان",
+    "start": 241.66,
+    "end": 241.92,
+    "confidence": 0.2466
+   },
+   {
+    "text": "سو",
+    "start": 241.92,
+    "end": 242.1,
+    "confidence": 0.719
+   },
+   {
+    "text": "برسلمين",
+    "start": 242.1,
+    "end": 242.5,
+    "confidence": 0.5933
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0162",
+  "speaker_id": "SPK1",
+  "start": 242.9,
+  "end": 243.78,
+  "text": "ويلي فيه من نوحة",
+  "language": "ar",
+  "confidence": 0.3821,
+  "words": [
+   {
+    "text": "ويلي",
+    "start": 242.9,
+    "end": 243.08,
+    "confidence": 0.0801
+   },
+   {
+    "text": "فيه",
+    "start": 243.08,
+    "end": 243.24,
+    "confidence": 0.2281
+   },
+   {
+    "text": "من",
+    "start": 243.24,
+    "end": 243.46,
+    "confidence": 0.9194
+   },
+   {
+    "text": "نوحة",
+    "start": 243.46,
+    "end": 243.78,
+    "confidence": 0.3007
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0163",
+  "speaker_id": "SPK1",
+  "start": 243.78,
+  "end": 245.26,
+  "text": "يتحرك الأفلي وطحرك",
+  "language": "ar",
+  "confidence": 0.4631,
+  "words": [
+   {
+    "text": "يتحرك",
+    "start": 243.78,
+    "end": 244.18,
+    "confidence": 0.3256
+   },
+   {
+    "text": "الأفلي",
+    "start": 244.18,
+    "end": 244.7,
+    "confidence": 0.4197
+   },
+   {
+    "text": "وطحرك",
+    "start": 244.7,
+    "end": 245.26,
+    "confidence": 0.6441
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0164",
+  "speaker_id": "SPK1",
+  "start": 245.26,
+  "end": 246.1,
+  "text": "لطقى قصبية",
+  "language": "ar",
+  "confidence": 0.333,
+  "words": [
+   {
+    "text": "لطقى",
+    "start": 245.26,
+    "end": 245.76,
+    "confidence": 0.2951
+   },
+   {
+    "text": "قصبية",
+    "start": 245.76,
+    "end": 246.1,
+    "confidence": 0.3709
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0165",
+  "speaker_id": "SPK1",
+  "start": 246.1,
+  "end": 247.54,
+  "text": "تكلم لغة تكتف",
+  "language": "ar",
+  "confidence": 0.4557,
+  "words": [
+   {
+    "text": "تكلم",
+    "start": 246.1,
+    "end": 246.54,
+    "confidence": 0.4517
+   },
+   {
+    "text": "لغة",
+    "start": 246.54,
+    "end": 247.0,
+    "confidence": 0.3731
+   },
+   {
+    "text": "تكتف",
+    "start": 247.0,
+    "end": 247.54,
+    "confidence": 0.5424
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0166",
+  "speaker_id": "SPK1",
+  "start": 247.54,
+  "end": 248.62,
+  "text": "من شغل في العربية",
+  "language": "ar",
+  "confidence": 0.5019,
+  "words": [
+   {
+    "text": "من",
+    "start": 247.54,
+    "end": 247.74,
+    "confidence": 0.26
+   },
+   {
+    "text": "شغل",
+    "start": 247.74,
+    "end": 248.02,
+    "confidence": 0.7273
+   },
+   {
+    "text": "في",
+    "start": 248.02,
+    "end": 248.22,
+    "confidence": 0.2338
+   },
+   {
+    "text": "العربية",
+    "start": 248.22,
+    "end": 248.62,
+    "confidence": 0.7865
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0167",
+  "speaker_id": "SPK1",
+  "start": 248.62,
+  "end": 249.62,
+  "text": "ووينتكلم في",
+  "language": "ar",
+  "confidence": 0.7077,
+  "words": [
+   {
+    "text": "ووينتكلم",
+    "start": 248.62,
+    "end": 249.24,
+    "confidence": 0.4943
+   },
+   {
+    "text": "في",
+    "start": 249.24,
+    "end": 249.62,
+    "confidence": 0.9211
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0168",
+  "speaker_id": "SPK1",
+  "start": 249.62,
+  "end": 251.2,
+  "text": "من اكثر الماضل دبي",
+  "language": "ar",
+  "confidence": 0.5559,
+  "words": [
+   {
+    "text": "من",
+    "start": 249.62,
+    "end": 250.0,
+    "confidence": 0.1851
+   },
+   {
+    "text": "اكثر",
+    "start": 250.0,
+    "end": 250.38,
+    "confidence": 0.3391
+   },
+   {
+    "text": "الماضل",
+    "start": 250.38,
+    "end": 250.88,
+    "confidence": 0.9229
+   },
+   {
+    "text": "دبي",
+    "start": 250.88,
+    "end": 251.2,
+    "confidence": 0.7767
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0169",
+  "speaker_id": "SPK1",
+  "start": 251.2,
+  "end": 251.86,
+  "text": "وول",
+  "language": "ar",
+  "confidence": 0.3557,
+  "words": [
+   {
+    "text": "وول",
+    "start": 251.2,
+    "end": 251.86,
+    "confidence": 0.3557
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0170",
+  "speaker_id": "SPK1",
+  "start": 251.86,
+  "end": 254.16,
+  "text": "افتحكون زرزيشن معولادك بنهت",
+  "language": "ar",
+  "confidence": 0.4102,
+  "words": [
+   {
+    "text": "افتحكون",
+    "start": 251.86,
+    "end": 252.68,
+    "confidence": 0.5102
+   },
+   {
+    "text": "زرزيشن",
+    "start": 252.68,
+    "end": 253.28,
+    "confidence": 0.4284
+   },
+   {
+    "text": "معولادك",
+    "start": 253.28,
+    "end": 253.74,
+    "confidence": 0.4176
+   },
+   {
+    "text": "بنهت",
+    "start": 253.74,
+    "end": 254.16,
+    "confidence": 0.2846
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0171",
+  "speaker_id": "SPK1",
+  "start": 254.16,
+  "end": 256.22,
+  "text": "تكلم في شركة كنت بكسموين",
+  "language": "ar",
+  "confidence": 0.4939,
+  "words": [
+   {
+    "text": "تكلم",
+    "start": 254.16,
+    "end": 254.72,
+    "confidence": 0.7317
+   },
+   {
+    "text": "في",
+    "start": 254.72,
+    "end": 254.94,
+    "confidence": 0.1882
+   },
+   {
+    "text": "شركة",
+    "start": 254.94,
+    "end": 255.26,
+    "confidence": 0.6066
+   },
+   {
+    "text": "كنت",
+    "start": 255.26,
+    "end": 255.58,
+    "confidence": 0.6252
+   },
+   {
+    "text": "بكسموين",
+    "start": 255.58,
+    "end": 256.22,
+    "confidence": 0.3177
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0172",
+  "speaker_id": "SPK1",
+  "start": 256.22,
+  "end": 258.38,
+  "text": "ووشه الماضل بشككج الازيز",
+  "language": "ar",
+  "confidence": 0.5933,
+  "words": [
+   {
+    "text": "ووشه",
+    "start": 256.22,
+    "end": 257.14,
+    "confidence": 0.5613
+   },
+   {
+    "text": "الماضل",
+    "start": 257.14,
+    "end": 257.5,
+    "confidence": 0.7789
+   },
+   {
+    "text": "بشككج",
+    "start": 257.5,
+    "end": 258.0,
+    "confidence": 0.473
+   },
+   {
+    "text": "الازيز",
+    "start": 258.0,
+    "end": 258.38,
+    "confidence": 0.56
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0173",
+  "speaker_id": "SPK1",
+  "start": 258.38,
+  "end": 258.84,
+  "text": "ووصيد",
+  "language": "ar",
+  "confidence": 0.5533,
+  "words": [
+   {
+    "text": "ووصيد",
+    "start": 258.38,
+    "end": 258.84,
+    "confidence": 0.5533
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0174",
+  "speaker_id": "SPK1",
+  "start": 258.84,
+  "end": 259.66,
+  "text": "يوصل",
+  "language": "ar",
+  "confidence": 0.4801,
+  "words": [
+   {
+    "text": "يوصل",
+    "start": 258.84,
+    "end": 259.66,
+    "confidence": 0.4801
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0175",
+  "speaker_id": "SPK1",
+  "start": 259.66,
+  "end": 261.26,
+  "text": "ويغير ويماكن",
+  "language": "ar",
+  "confidence": 0.477,
+  "words": [
+   {
+    "text": "ويغير",
+    "start": 259.66,
+    "end": 260.28,
+    "confidence": 0.4508
+   },
+   {
+    "text": "ويماكن",
+    "start": 260.28,
+    "end": 261.26,
+    "confidence": 0.5033
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0176",
+  "speaker_id": "SPK1",
+  "start": 261.26,
+  "end": 262.88,
+  "text": "بعد محصل دوت",
+  "language": "ar",
+  "confidence": 0.3631,
+  "words": [
+   {
+    "text": "بعد",
+    "start": 261.26,
+    "end": 261.84,
+    "confidence": 0.3813
+   },
+   {
+    "text": "محصل",
+    "start": 261.84,
+    "end": 262.28,
+    "confidence": 0.4686
+   },
+   {
+    "text": "دوت",
+    "start": 262.28,
+    "end": 262.88,
+    "confidence": 0.2394
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0177",
+  "speaker_id": "SPK1",
+  "start": 262.88,
+  "end": 264.64,
+  "text": "اكتذين ان شوف الأوت",
+  "language": "ar",
+  "confidence": 0.4904,
+  "words": [
+   {
+    "text": "اكتذين",
+    "start": 262.88,
+    "end": 263.72,
+    "confidence": 0.5775
+   },
+   {
+    "text": "ان",
+    "start": 263.72,
+    "end": 264.02,
+    "confidence": 0.3948
+   },
+   {
+    "text": "شوف",
+    "start": 264.02,
+    "end": 264.1,
+    "confidence": 0.4766
+   },
+   {
+    "text": "الأوت",
+    "start": 264.1,
+    "end": 264.64,
+    "confidence": 0.5125
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0178",
+  "speaker_id": "SPK1",
+  "start": 264.64,
+  "end": 267.36,
+  "text": "هو بوونت جداً وغريط في البيدين",
+  "language": "ar",
+  "confidence": 0.3455,
+  "words": [
+   {
+    "text": "هو",
+    "start": 264.64,
+    "end": 265.24,
+    "confidence": 0.0301
+   },
+   {
+    "text": "بوونت",
+    "start": 265.24,
+    "end": 266.1,
+    "confidence": 0.0511
+   },
+   {
+    "text": "جداً",
+    "start": 266.1,
+    "end": 266.58,
+    "confidence": 0.5608
+   },
+   {
+    "text": "وغريط",
+    "start": 266.58,
+    "end": 266.92,
+    "confidence": 0.4445
+   },
+   {
+    "text": "في",
+    "start": 266.92,
+    "end": 267.06,
+    "confidence": 0.6065
+   },
+   {
+    "text": "البيدين",
+    "start": 267.06,
+    "end": 267.36,
+    "confidence": 0.3801
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0179",
+  "speaker_id": "SPK1",
+  "start": 267.36,
+  "end": 268.28,
+  "text": "انه نحن حنان نغان",
+  "language": "ar",
+  "confidence": 0.444,
+  "words": [
+   {
+    "text": "انه",
+    "start": 267.36,
+    "end": 267.56,
+    "confidence": 0.2937
+   },
+   {
+    "text": "نحن",
+    "start": 267.56,
+    "end": 267.68,
+    "confidence": 0.7478
+   },
+   {
+    "text": "حنان",
+    "start": 267.68,
+    "end": 268.0,
+    "confidence": 0.2732
+   },
+   {
+    "text": "نغان",
+    "start": 268.0,
+    "end": 268.28,
+    "confidence": 0.4611
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0180",
+  "speaker_id": "SPK1",
+  "start": 268.28,
+  "end": 270.96,
+  "text": "بس كما يبدو شسن الوغيرك جنشن ده",
+  "language": "ar",
+  "confidence": 0.4553,
+  "words": [
+   {
+    "text": "بس",
+    "start": 268.28,
+    "end": 268.64,
+    "confidence": 0.6197
+   },
+   {
+    "text": "كما",
+    "start": 268.64,
+    "end": 268.9,
+    "confidence": 0.5362
+   },
+   {
+    "text": "يبدو",
+    "start": 268.9,
+    "end": 269.1,
+    "confidence": 0.221
+   },
+   {
+    "text": "شسن",
+    "start": 269.1,
+    "end": 269.5,
+    "confidence": 0.4062
+   },
+   {
+    "text": "الوغيرك",
+    "start": 269.5,
+    "end": 270.18,
+    "confidence": 0.4392
+   },
+   {
+    "text": "جنشن",
+    "start": 270.18,
+    "end": 270.6,
+    "confidence": 0.1477
+   },
+   {
+    "text": "ده",
+    "start": 270.6,
+    "end": 270.96,
+    "confidence": 0.8173
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0181",
+  "speaker_id": "SPK1",
+  "start": 270.96,
+  "end": 271.98,
+  "text": "بيقول ان التعابق",
+  "language": "ar",
+  "confidence": 0.472,
+  "words": [
+   {
+    "text": "بيقول",
+    "start": 270.96,
+    "end": 271.3,
+    "confidence": 0.5854
+   },
+   {
+    "text": "ان",
+    "start": 271.3,
+    "end": 271.54,
+    "confidence": 0.351
+   },
+   {
+    "text": "التعابق",
+    "start": 271.54,
+    "end": 271.98,
+    "confidence": 0.4795
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0182",
+  "speaker_id": "SPK1",
+  "start": 272.2,
+  "end": 273.26,
+  "text": "والمدهود على مضور",
+  "language": "ar",
+  "confidence": 0.6132,
+  "words": [
+   {
+    "text": "والمدهود",
+    "start": 272.2,
+    "end": 272.78,
+    "confidence": 0.5354
+   },
+   {
+    "text": "على",
+    "start": 272.78,
+    "end": 272.94,
+    "confidence": 0.7496
+   },
+   {
+    "text": "مضور",
+    "start": 272.94,
+    "end": 273.26,
+    "confidence": 0.5547
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0183",
+  "speaker_id": "SPK1",
+  "start": 273.26,
+  "end": 275.06,
+  "text": "اربعة عطوشر سنة",
+  "language": "ar",
+  "confidence": 0.5433,
+  "words": [
+   {
+    "text": "اربعة",
+    "start": 273.26,
+    "end": 273.8,
+    "confidence": 0.5223
+   },
+   {
+    "text": "عطوشر",
+    "start": 273.8,
+    "end": 274.32,
+    "confidence": 0.3978
+   },
+   {
+    "text": "سنة",
+    "start": 274.32,
+    "end": 275.06,
+    "confidence": 0.7098
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0184",
+  "speaker_id": "SPK1",
+  "start": 275.06,
+  "end": 276.54,
+  "text": "بأبيغير نارتف",
+  "language": "ar",
+  "confidence": 0.6668,
+  "words": [
+   {
+    "text": "بأبيغير",
+    "start": 275.06,
+    "end": 275.76,
+    "confidence": 0.6492
+   },
+   {
+    "text": "نارتف",
+    "start": 275.76,
+    "end": 276.54,
+    "confidence": 0.6845
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0185",
+  "speaker_id": "SPK1",
+  "start": 276.54,
+  "end": 278.24,
+  "text": "بأبيحم الديوه مختلف",
+  "language": "ar",
+  "confidence": 0.5574,
+  "words": [
+   {
+    "text": "بأبيحم",
+    "start": 276.54,
+    "end": 277.2,
+    "confidence": 0.6714
+   },
+   {
+    "text": "الديوه",
+    "start": 277.2,
+    "end": 277.72,
+    "confidence": 0.1785
+   },
+   {
+    "text": "مختلف",
+    "start": 277.72,
+    "end": 278.24,
+    "confidence": 0.8222
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0186",
+  "speaker_id": "SPK1",
+  "start": 278.24,
+  "end": 279.32,
+  "text": "وبأبيقول",
+  "language": "ar",
+  "confidence": 0.8454,
+  "words": [
+   {
+    "text": "وبأبيقول",
+    "start": 278.24,
+    "end": 279.32,
+    "confidence": 0.8454
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0187",
+  "speaker_id": "SPK1",
+  "start": 279.32,
+  "end": 280.36,
+  "text": "ان انه اردو",
+  "language": "ar",
+  "confidence": 0.5883,
+  "words": [
+   {
+    "text": "ان",
+    "start": 279.32,
+    "end": 279.68,
+    "confidence": 0.8812
+   },
+   {
+    "text": "انه",
+    "start": 279.68,
+    "end": 279.92,
+    "confidence": 0.4748
+   },
+   {
+    "text": "اردو",
+    "start": 279.92,
+    "end": 280.36,
+    "confidence": 0.4088
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0188",
+  "speaker_id": "SPK1",
+  "start": 280.36,
+  "end": 281.78,
+  "text": "احن بنغاركون زيشن",
+  "language": "ar",
+  "confidence": 0.648,
+  "words": [
+   {
+    "text": "احن",
+    "start": 280.36,
+    "end": 280.6,
+    "confidence": 0.7826
+   },
+   {
+    "text": "بنغاركون",
+    "start": 280.6,
+    "end": 281.34,
+    "confidence": 0.5793
+   },
+   {
+    "text": "زيشن",
+    "start": 281.34,
+    "end": 281.78,
+    "confidence": 0.5822
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0189",
+  "speaker_id": "SPK1",
+  "start": 281.78,
+  "end": 282.58,
+  "text": "ونويتك بوت",
+  "language": "ar",
+  "confidence": 0.2639,
+  "words": [
+   {
+    "text": "ونويتك",
+    "start": 281.78,
+    "end": 282.14,
+    "confidence": 0.3778
+   },
+   {
+    "text": "بوت",
+    "start": 282.14,
+    "end": 282.58,
+    "confidence": 0.1499
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0190",
+  "speaker_id": "SPK1",
+  "start": 282.58,
+  "end": 283.68,
+  "text": "كشال تلتكشن",
+  "language": "ar",
+  "confidence": 0.3918,
+  "words": [
+   {
+    "text": "كشال",
+    "start": 282.58,
+    "end": 282.9,
+    "confidence": 0.4191
+   },
+   {
+    "text": "تلتكشن",
+    "start": 282.9,
+    "end": 283.68,
+    "confidence": 0.3645
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0191",
+  "speaker_id": "SPK1",
+  "start": 283.68,
+  "end": 284.96,
+  "text": "ووين من انكارمت",
+  "language": "ar",
+  "confidence": 0.4109,
+  "words": [
+   {
+    "text": "ووين",
+    "start": 283.68,
+    "end": 284.08,
+    "confidence": 0.2888
+   },
+   {
+    "text": "من",
+    "start": 284.08,
+    "end": 284.22,
+    "confidence": 0.5276
+   },
+   {
+    "text": "انكارمت",
+    "start": 284.22,
+    "end": 284.96,
+    "confidence": 0.4163
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0192",
+  "speaker_id": "SPK1",
+  "start": 284.96,
+  "end": 286.54,
+  "text": "اند منت الهلسن والبيين",
+  "language": "ar",
+  "confidence": 0.4749,
+  "words": [
+   {
+    "text": "اند",
+    "start": 284.96,
+    "end": 285.46,
+    "confidence": 0.407
+   },
+   {
+    "text": "منت",
+    "start": 285.46,
+    "end": 285.62,
+    "confidence": 0.4761
+   },
+   {
+    "text": "الهلسن",
+    "start": 285.62,
+    "end": 285.94,
+    "confidence": 0.5566
+   },
+   {
+    "text": "والبيين",
+    "start": 285.94,
+    "end": 286.54,
+    "confidence": 0.4601
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0193",
+  "speaker_id": "SPK1",
+  "start": 286.54,
+  "end": 288.02,
+  "text": "لكل اسئة المكتما",
+  "language": "ar",
+  "confidence": 0.3874,
+  "words": [
+   {
+    "text": "لكل",
+    "start": 286.54,
+    "end": 287.08,
+    "confidence": 0.2119
+   },
+   {
+    "text": "اسئة",
+    "start": 287.08,
+    "end": 287.46,
+    "confidence": 0.3296
+   },
+   {
+    "text": "المكتما",
+    "start": 287.46,
+    "end": 288.02,
+    "confidence": 0.6207
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0194",
+  "speaker_id": "SPK1",
+  "start": 288.02,
+  "end": 289.58,
+  "text": "ووونس تيس بيكن",
+  "language": "ar",
+  "confidence": 0.2364,
+  "words": [
+   {
+    "text": "ووونس",
+    "start": 288.02,
+    "end": 288.94,
+    "confidence": 0.17
+   },
+   {
+    "text": "تيس",
+    "start": 288.94,
+    "end": 289.18,
+    "confidence": 0.2363
+   },
+   {
+    "text": "بيكن",
+    "start": 289.18,
+    "end": 289.58,
+    "confidence": 0.303
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0195",
+  "speaker_id": "SPK1",
+  "start": 289.58,
+  "end": 290.78,
+  "text": "بنشوف الزي",
+  "language": "ar",
+  "confidence": 0.6165,
+  "words": [
+   {
+    "text": "بنشوف",
+    "start": 289.58,
+    "end": 290.24,
+    "confidence": 0.5404
+   },
+   {
+    "text": "الزي",
+    "start": 290.24,
+    "end": 290.78,
+    "confidence": 0.6926
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0196",
+  "speaker_id": "SPK1",
+  "start": 290.78,
+  "end": 292.62,
+  "text": "ان ان ناس لما بتيخود الحلول",
+  "language": "ar",
+  "confidence": 0.3818,
+  "words": [
+   {
+    "text": "ان",
+    "start": 290.78,
+    "end": 291.18,
+    "confidence": 0.182
+   },
+   {
+    "text": "ان",
+    "start": 291.18,
+    "end": 291.36,
+    "confidence": 0.0418
+   },
+   {
+    "text": "ناس",
+    "start": 291.36,
+    "end": 291.48,
+    "confidence": 0.4576
+   },
+   {
+    "text": "لما",
+    "start": 291.48,
+    "end": 291.7,
+    "confidence": 0.4048
+   },
+   {
+    "text": "بتيخود",
+    "start": 291.7,
+    "end": 292.14,
+    "confidence": 0.4484
+   },
+   {
+    "text": "الحلول",
+    "start": 292.14,
+    "end": 292.62,
+    "confidence": 0.7564
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0197",
+  "speaker_id": "SPK1",
+  "start": 292.62,
+  "end": 294.74,
+  "text": "بتحسنو عن بها في الديه",
+  "language": "ar",
+  "confidence": 0.6096,
+  "words": [
+   {
+    "text": "بتحسنو",
+    "start": 292.62,
+    "end": 293.78,
+    "confidence": 0.5842
+   },
+   {
+    "text": "عن",
+    "start": 293.78,
+    "end": 294.06,
+    "confidence": 0.8144
+   },
+   {
+    "text": "بها",
+    "start": 294.06,
+    "end": 294.34,
+    "confidence": 0.5558
+   },
+   {
+    "text": "في",
+    "start": 294.34,
+    "end": 294.48,
+    "confidence": 0.7739
+   },
+   {
+    "text": "الديه",
+    "start": 294.48,
+    "end": 294.74,
+    "confidence": 0.3199
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0198",
+  "speaker_id": "SPK1",
+  "start": 294.74,
+  "end": 295.58,
+  "text": "اتولى الراكتكل",
+  "language": "ar",
+  "confidence": 0.5025,
+  "words": [
+   {
+    "text": "اتولى",
+    "start": 294.74,
+    "end": 295.02,
+    "confidence": 0.4272
+   },
+   {
+    "text": "الراكتكل",
+    "start": 295.02,
+    "end": 295.58,
+    "confidence": 0.5777
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0199",
+  "speaker_id": "SPK1",
+  "start": 295.58,
+  "end": 297.02,
+  "text": "اللدغير بها",
+  "language": "ar",
+  "confidence": 0.5454,
+  "words": [
+   {
+    "text": "اللدغير",
+    "start": 295.58,
+    "end": 296.28,
+    "confidence": 0.2541
+   },
+   {
+    "text": "بها",
+    "start": 296.28,
+    "end": 297.02,
+    "confidence": 0.8367
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0200",
+  "speaker_id": "SPK1",
+  "start": 297.02,
+  "end": 298.02,
+  "text": "موضرز بتايتنا",
+  "language": "ar",
+  "confidence": 0.5095,
+  "words": [
+   {
+    "text": "موضرز",
+    "start": 297.02,
+    "end": 297.58,
+    "confidence": 0.4401
+   },
+   {
+    "text": "بتايتنا",
+    "start": 297.58,
+    "end": 298.02,
+    "confidence": 0.579
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0201",
+  "speaker_id": "SPK1",
+  "start": 298.02,
+  "end": 298.78,
+  "text": "ورغن يستنينيز",
+  "language": "ar",
+  "confidence": 0.3612,
+  "words": [
+   {
+    "text": "ورغن",
+    "start": 298.02,
+    "end": 298.34,
+    "confidence": 0.3444
+   },
+   {
+    "text": "يستنينيز",
+    "start": 298.34,
+    "end": 298.78,
+    "confidence": 0.3781
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0202",
+  "speaker_id": "SPK1",
+  "start": 298.78,
+  "end": 299.82,
+  "text": "مكسسمة لبيتوسي",
+  "language": "ar",
+  "confidence": 0.5321,
+  "words": [
+   {
+    "text": "مكسسمة",
+    "start": 298.78,
+    "end": 299.38,
+    "confidence": 0.4062
+   },
+   {
+    "text": "لبيتوسي",
+    "start": 299.38,
+    "end": 299.82,
+    "confidence": 0.6579
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0203",
+  "speaker_id": "SPK1",
+  "start": 300.1,
+  "end": 300.54,
+  "text": "والبيتوبي",
+  "language": "ar",
+  "confidence": 0.6298,
+  "words": [
+   {
+    "text": "والبيتوبي",
+    "start": 300.1,
+    "end": 300.54,
+    "confidence": 0.6298
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0204",
+  "speaker_id": "SPK1",
+  "start": 301.16,
+  "end": 302.16,
+  "text": "والشعال كير سروز",
+  "language": "ar",
+  "confidence": 0.4826,
+  "words": [
+   {
+    "text": "والشعال",
+    "start": 301.16,
+    "end": 301.56,
+    "confidence": 0.4839
+   },
+   {
+    "text": "كير",
+    "start": 301.56,
+    "end": 301.84,
+    "confidence": 0.6132
+   },
+   {
+    "text": "سروز",
+    "start": 301.84,
+    "end": 302.16,
+    "confidence": 0.3507
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0205",
+  "speaker_id": "SPK1",
+  "start": 302.16,
+  "end": 302.98,
+  "text": "اصكل حسنة",
+  "language": "ar",
+  "confidence": 0.3945,
+  "words": [
+   {
+    "text": "اصكل",
+    "start": 302.16,
+    "end": 302.52,
+    "confidence": 0.1983
+   },
+   {
+    "text": "حسنة",
+    "start": 302.52,
+    "end": 302.98,
+    "confidence": 0.5907
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0206",
+  "speaker_id": "SPK1",
+  "start": 302.98,
+  "end": 304.38,
+  "text": "وتطور طبيعي للبرنامك",
+  "language": "ar",
+  "confidence": 0.6084,
+  "words": [
+   {
+    "text": "وتطور",
+    "start": 302.98,
+    "end": 303.44,
+    "confidence": 0.6322
+   },
+   {
+    "text": "طبيعي",
+    "start": 303.44,
+    "end": 303.88,
+    "confidence": 0.6195
+   },
+   {
+    "text": "للبرنامك",
+    "start": 303.88,
+    "end": 304.38,
+    "confidence": 0.5734
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0207",
+  "speaker_id": "SPK1",
+  "start": 304.38,
+  "end": 305.56,
+  "text": "بتعناوشي الكتسيف",
+  "language": "ar",
+  "confidence": 0.584,
+  "words": [
+   {
+    "text": "بتعناوشي",
+    "start": 304.38,
+    "end": 305.0,
+    "confidence": 0.5689
+   },
+   {
+    "text": "الكتسيف",
+    "start": 305.0,
+    "end": 305.56,
+    "confidence": 0.5992
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0208",
+  "speaker_id": "SPK1",
+  "start": 305.56,
+  "end": 306.86,
+  "text": "اني بأننا حدونك",
+  "language": "ar",
+  "confidence": 0.4005,
+  "words": [
+   {
+    "text": "اني",
+    "start": 305.56,
+    "end": 305.86,
+    "confidence": 0.3837
+   },
+   {
+    "text": "بأننا",
+    "start": 305.86,
+    "end": 306.16,
+    "confidence": 0.4179
+   },
+   {
+    "text": "حدونك",
+    "start": 306.16,
+    "end": 306.86,
+    "confidence": 0.3999
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0209",
+  "speaker_id": "SPK1",
+  "start": 306.86,
+  "end": 308.84,
+  "text": "بيروحليات تفتبت على ميكناس كيف",
+  "language": "ar",
+  "confidence": 0.4669,
+  "words": [
+   {
+    "text": "بيروحليات",
+    "start": 306.86,
+    "end": 307.46,
+    "confidence": 0.463
+   },
+   {
+    "text": "تفتبت",
+    "start": 307.46,
+    "end": 308.04,
+    "confidence": 0.5036
+   },
+   {
+    "text": "على",
+    "start": 308.04,
+    "end": 308.14,
+    "confidence": 0.464
+   },
+   {
+    "text": "ميكناس",
+    "start": 308.14,
+    "end": 308.6,
+    "confidence": 0.5519
+   },
+   {
+    "text": "كيف",
+    "start": 308.6,
+    "end": 308.84,
+    "confidence": 0.3521
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0210",
+  "speaker_id": "SPK1",
+  "start": 308.84,
+  "end": 310.72,
+  "text": "وو بارز بتوه بتعلمو",
+  "language": "ar",
+  "confidence": 0.3911,
+  "words": [
+   {
+    "text": "وو",
+    "start": 308.84,
+    "end": 309.56,
+    "confidence": 0.0658
+   },
+   {
+    "text": "بارز",
+    "start": 309.56,
+    "end": 309.8,
+    "confidence": 0.4226
+   },
+   {
+    "text": "بتوه",
+    "start": 309.8,
+    "end": 310.18,
+    "confidence": 0.5898
+   },
+   {
+    "text": "بتعلمو",
+    "start": 310.18,
+    "end": 310.72,
+    "confidence": 0.4861
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0211",
+  "speaker_id": "SPK1",
+  "start": 310.72,
+  "end": 311.7,
+  "text": "وهنا نهاي النحلة",
+  "language": "ar",
+  "confidence": 0.1367,
+  "words": [
+   {
+    "text": "وهنا",
+    "start": 310.72,
+    "end": 310.9,
+    "confidence": 0.2923
+   },
+   {
+    "text": "نهاي",
+    "start": 310.9,
+    "end": 311.28,
+    "confidence": 0.0602
+   },
+   {
+    "text": "النحلة",
+    "start": 311.28,
+    "end": 311.7,
+    "confidence": 0.0575
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0212",
+  "speaker_id": "SPK1",
+  "start": 311.7,
+  "end": 313.2,
+  "text": "وراقوا من أي النزاص",
+  "language": "ar",
+  "confidence": 0.0197,
+  "words": [
+   {
+    "text": "وراقوا",
+    "start": 311.7,
+    "end": 312.02,
+    "confidence": 0.037
+   },
+   {
+    "text": "من",
+    "start": 312.02,
+    "end": 312.6,
+    "confidence": 0.0265
+   },
+   {
+    "text": "أي",
+    "start": 312.6,
+    "end": 312.6,
+    "confidence": 0.0037
+   },
+   {
+    "text": "النزاص",
+    "start": 312.6,
+    "end": 313.2,
+    "confidence": 0.0117
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0213",
+  "speaker_id": "SPK1",
+  "start": 313.2,
+  "end": 320.66,
+  "text": "بتصغر شخون When I see on You",
+  "language": "mixed",
+  "confidence": 0.0416,
+  "words": [
+   {
+    "text": "بتصغر",
+    "start": 313.2,
+    "end": 313.8,
+    "confidence": 0.0621
+   },
+   {
+    "text": "شخون",
+    "start": 313.8,
+    "end": 314.66,
+    "confidence": 0.0457
+   },
+   {
+    "text": "When",
+    "start": 314.66,
+    "end": 316.24,
+    "confidence": 0.0001
+   },
+   {
+    "text": "I",
+    "start": 316.24,
+    "end": 320.42,
+    "confidence": 0.1508
+   },
+   {
+    "text": "see",
+    "start": 320.42,
+    "end": 320.66,
+    "confidence": 0.0181
+   },
+   {
+    "text": "on",
+    "start": 320.66,
+    "end": 320.66,
+    "confidence": 0.0106
+   },
+   {
+    "text": "You",
+    "start": 320.66,
+    "end": 320.66,
+    "confidence": 0.0036
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0214",
+  "speaker_id": "SPK1",
+  "start": 320.66,
+  "end": 321.14,
+  "text": "where I really may be",
+  "language": "en",
+  "confidence": 0.1017,
+  "words": [
+   {
+    "text": "where",
+    "start": 320.66,
+    "end": 320.66,
+    "confidence": 0.0007
+   },
+   {
+    "text": "I",
+    "start": 320.66,
+    "end": 320.66,
+    "confidence": 0.3318
+   },
+   {
+    "text": "really",
+    "start": 320.66,
+    "end": 321.12,
+    "confidence": 0.0012
+   },
+   {
+    "text": "may",
+    "start": 321.12,
+    "end": 321.14,
+    "confidence": 0.0004
+   },
+   {
+    "text": "be",
+    "start": 321.14,
+    "end": 321.14,
+    "confidence": 0.1744
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0215",
+  "speaker_id": "SPK1",
+  "start": 321.14,
+  "end": 321.34,
+  "text": "with the steps of touching.",
+  "language": "en",
+  "confidence": 0.0476,
+  "words": [
+   {
+    "text": "with",
+    "start": 321.14,
+    "end": 321.34,
+    "confidence": 0.0098
+   },
+   {
+    "text": "the",
+    "start": 321.34,
+    "end": 321.34,
+    "confidence": 0.0905
+   },
+   {
+    "text": "steps",
+    "start": 321.34,
+    "end": 321.34,
+    "confidence": 0.0003
+   },
+   {
+    "text": "of",
+    "start": 321.34,
+    "end": 321.34,
+    "confidence": 0.137
+   },
+   {
+    "text": "touching.",
+    "start": 321.34,
+    "end": 321.34,
+    "confidence": 0.0002
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0216",
+  "speaker_id": "SPK1",
+  "start": 324.68,
+  "end": 325.82,
+  "text": "Thank you!",
+  "language": "en",
+  "confidence": 0.4405,
+  "words": [
+   {
+    "text": "Thank",
+    "start": 324.68,
+    "end": 325.6,
+    "confidence": 0.0073
+   },
+   {
+    "text": "you!",
+    "start": 325.6,
+    "end": 325.82,
+    "confidence": 0.8737
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0217",
+  "speaker_id": "SPK1",
+  "start": 338.14,
+  "end": 339.98,
+  "text": "you come after this",
+  "language": "en",
+  "confidence": 0.0059,
+  "words": [
+   {
+    "text": "you",
+    "start": 338.14,
+    "end": 339.06,
+    "confidence": 0.0018
+   },
+   {
+    "text": "come",
+    "start": 339.06,
+    "end": 339.98,
+    "confidence": 0.0021
+   },
+   {
+    "text": "after",
+    "start": 339.98,
+    "end": 339.98,
+    "confidence": 0.0038
+   },
+   {
+    "text": "this",
+    "start": 339.98,
+    "end": 339.98,
+    "confidence": 0.0159
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0218",
+  "speaker_id": "SPK1",
+  "start": 339.98,
+  "end": 340.62,
+  "text": "from work to work",
+  "language": "en",
+  "confidence": 0.0986,
+  "words": [
+   {
+    "text": "from",
+    "start": 339.98,
+    "end": 339.98,
+    "confidence": 0.0123
+   },
+   {
+    "text": "work",
+    "start": 339.98,
+    "end": 340.16,
+    "confidence": 0.0014
+   },
+   {
+    "text": "to",
+    "start": 340.16,
+    "end": 340.38,
+    "confidence": 0.045
+   },
+   {
+    "text": "work",
+    "start": 340.38,
+    "end": 340.62,
+    "confidence": 0.3356
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0219",
+  "speaker_id": "SPK1",
+  "start": 340.62,
+  "end": 342.9,
+  "text": "ويحباً في ذلك المترينيكس",
+  "language": "ar",
+  "confidence": 0.2391,
+  "words": [
+   {
+    "text": "ويحباً",
+    "start": 340.62,
+    "end": 340.94,
+    "confidence": 0.1114
+   },
+   {
+    "text": "في",
+    "start": 340.94,
+    "end": 341.96,
+    "confidence": 0.0489
+   },
+   {
+    "text": "ذلك",
+    "start": 341.96,
+    "end": 342.16,
+    "confidence": 0.4682
+   },
+   {
+    "text": "المترينيكس",
+    "start": 342.16,
+    "end": 342.9,
+    "confidence": 0.3279
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0220",
+  "speaker_id": "SPK1",
+  "start": 342.9,
+  "end": 343.5,
+  "text": "وماذا مود",
+  "language": "ar",
+  "confidence": 0.1968,
+  "words": [
+   {
+    "text": "وماذا",
+    "start": 342.9,
+    "end": 343.1,
+    "confidence": 0.2871
+   },
+   {
+    "text": "مود",
+    "start": 343.1,
+    "end": 343.5,
+    "confidence": 0.1064
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0221",
+  "speaker_id": "SPK1",
+  "start": 344.44,
+  "end": 345.88,
+  "text": "وديكشة متيريونشك",
+  "language": "ar",
+  "confidence": 0.3342,
+  "words": [
+   {
+    "text": "وديكشة",
+    "start": 344.44,
+    "end": 345.24,
+    "confidence": 0.3719
+   },
+   {
+    "text": "متيريونشك",
+    "start": 345.24,
+    "end": 345.88,
+    "confidence": 0.2964
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0222",
+  "speaker_id": "SPK1",
+  "start": 345.88,
+  "end": 347.88,
+  "text": "عندنا أقوم ان الول مدموضل البيتوسي",
+  "language": "ar",
+  "confidence": 0.304,
+  "words": [
+   {
+    "text": "عندنا",
+    "start": 345.88,
+    "end": 346.58,
+    "confidence": 0.3601
+   },
+   {
+    "text": "أقوم",
+    "start": 346.58,
+    "end": 346.74,
+    "confidence": 0.2973
+   },
+   {
+    "text": "ان",
+    "start": 346.74,
+    "end": 346.92,
+    "confidence": 0.097
+   },
+   {
+    "text": "الول",
+    "start": 346.92,
+    "end": 347.1,
+    "confidence": 0.097
+   },
+   {
+    "text": "مدموضل",
+    "start": 347.1,
+    "end": 347.48,
+    "confidence": 0.3288
+   },
+   {
+    "text": "البيتوسي",
+    "start": 347.48,
+    "end": 347.88,
+    "confidence": 0.6437
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0223",
+  "speaker_id": "SPK1",
+  "start": 348.44,
+  "end": 350.84,
+  "text": "بروح في الكل القصة",
+  "language": "ar",
+  "confidence": 0.4151,
+  "words": [
+   {
+    "text": "بروح",
+    "start": 348.44,
+    "end": 348.9,
+    "confidence": 0.4943
+   },
+   {
+    "text": "في",
+    "start": 348.9,
+    "end": 349.5,
+    "confidence": 0.498
+   },
+   {
+    "text": "الكل",
+    "start": 349.5,
+    "end": 350.4,
+    "confidence": 0.491
+   },
+   {
+    "text": "القصة",
+    "start": 350.4,
+    "end": 350.84,
+    "confidence": 0.1772
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0224",
+  "speaker_id": "SPK1",
+  "start": 350.84,
+  "end": 352.58,
+  "text": "البيتوبي مطارك بنفس المدل",
+  "language": "ar",
+  "confidence": 0.5808,
+  "words": [
+   {
+    "text": "البيتوبي",
+    "start": 350.84,
+    "end": 351.54,
+    "confidence": 0.5827
+   },
+   {
+    "text": "مطارك",
+    "start": 351.54,
+    "end": 351.94,
+    "confidence": 0.4032
+   },
+   {
+    "text": "بنفس",
+    "start": 351.94,
+    "end": 352.22,
+    "confidence": 0.8045
+   },
+   {
+    "text": "المدل",
+    "start": 352.22,
+    "end": 352.58,
+    "confidence": 0.533
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0225",
+  "speaker_id": "SPK1",
+  "start": 352.58,
+  "end": 354.2,
+  "text": "لتقابق سندنا تساطع بكسموك طرف",
+  "language": "ar",
+  "confidence": 0.3807,
+  "words": [
+   {
+    "text": "لتقابق",
+    "start": 352.58,
+    "end": 352.94,
+    "confidence": 0.2526
+   },
+   {
+    "text": "سندنا",
+    "start": 352.94,
+    "end": 353.34,
+    "confidence": 0.4531
+   },
+   {
+    "text": "تساطع",
+    "start": 353.34,
+    "end": 353.74,
+    "confidence": 0.3074
+   },
+   {
+    "text": "بكسموك",
+    "start": 353.74,
+    "end": 354.06,
+    "confidence": 0.388
+   },
+   {
+    "text": "طرف",
+    "start": 354.06,
+    "end": 354.2,
+    "confidence": 0.5024
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0226",
+  "speaker_id": "SPK1",
+  "start": 354.2,
+  "end": 355.72,
+  "text": "مقدر بيشركة",
+  "language": "ar",
+  "confidence": 0.3757,
+  "words": [
+   {
+    "text": "مقدر",
+    "start": 354.2,
+    "end": 354.5,
+    "confidence": 0.2937
+   },
+   {
+    "text": "بيشركة",
+    "start": 354.5,
+    "end": 355.72,
+    "confidence": 0.4577
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0227",
+  "speaker_id": "SPK1",
+  "start": 355.72,
+  "end": 356.26,
+  "text": "أو النايد",
+  "language": "ar",
+  "confidence": 0.2439,
+  "words": [
+   {
+    "text": "أو",
+    "start": 355.72,
+    "end": 355.88,
+    "confidence": 0.0973
+   },
+   {
+    "text": "النايد",
+    "start": 355.88,
+    "end": 356.26,
+    "confidence": 0.3904
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0228",
+  "speaker_id": "SPK1",
+  "start": 356.26,
+  "end": 357.12,
+  "text": "أو الحضل",
+  "language": "ar",
+  "confidence": 0.2884,
+  "words": [
+   {
+    "text": "أو",
+    "start": 356.26,
+    "end": 356.7,
+    "confidence": 0.0984
+   },
+   {
+    "text": "الحضل",
+    "start": 356.7,
+    "end": 357.12,
+    "confidence": 0.4785
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0229",
+  "speaker_id": "SPK1",
+  "start": 357.12,
+  "end": 358.5,
+  "text": "أو المالك",
+  "language": "ar",
+  "confidence": 0.5462,
+  "words": [
+   {
+    "text": "أو",
+    "start": 357.12,
+    "end": 357.64,
+    "confidence": 0.7116
+   },
+   {
+    "text": "المالك",
+    "start": 357.64,
+    "end": 358.5,
+    "confidence": 0.3808
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0230",
+  "speaker_id": "SPK1",
+  "start": 358.5,
+  "end": 359.6,
+  "text": "إدفنس",
+  "language": "ar",
+  "confidence": 0.2981,
+  "words": [
+   {
+    "text": "إدفنس",
+    "start": 358.5,
+    "end": 359.6,
+    "confidence": 0.2981
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0231",
+  "speaker_id": "SPK1",
+  "start": 359.6,
+  "end": 361.26,
+  "text": "بس أعد روح لكل الميكي",
+  "language": "ar",
+  "confidence": 0.4439,
+  "words": [
+   {
+    "text": "بس",
+    "start": 359.6,
+    "end": 359.9,
+    "confidence": 0.6044
+   },
+   {
+    "text": "أعد",
+    "start": 359.9,
+    "end": 360.16,
+    "confidence": 0.305
+   },
+   {
+    "text": "روح",
+    "start": 360.16,
+    "end": 360.36,
+    "confidence": 0.4175
+   },
+   {
+    "text": "لكل",
+    "start": 360.36,
+    "end": 360.66,
+    "confidence": 0.4744
+   },
+   {
+    "text": "الميكي",
+    "start": 360.66,
+    "end": 361.26,
+    "confidence": 0.418
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0232",
+  "speaker_id": "SPK1",
+  "start": 361.26,
+  "end": 362.74,
+  "text": "وشتغل مع كل الفئة الموضل",
+  "language": "ar",
+  "confidence": 0.6459,
+  "words": [
+   {
+    "text": "وشتغل",
+    "start": 361.26,
+    "end": 361.66,
+    "confidence": 0.6841
+   },
+   {
+    "text": "مع",
+    "start": 361.66,
+    "end": 361.84,
+    "confidence": 0.4195
+   },
+   {
+    "text": "كل",
+    "start": 361.84,
+    "end": 362.04,
+    "confidence": 0.9058
+   },
+   {
+    "text": "الفئة",
+    "start": 362.04,
+    "end": 362.26,
+    "confidence": 0.5884
+   },
+   {
+    "text": "الموضل",
+    "start": 362.26,
+    "end": 362.74,
+    "confidence": 0.6317
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0233",
+  "speaker_id": "SPK1",
+  "start": 362.74,
+  "end": 363.7,
+  "text": "فلمادرسة",
+  "language": "ar",
+  "confidence": 0.3496,
+  "words": [
+   {
+    "text": "فلمادرسة",
+    "start": 362.74,
+    "end": 363.7,
+    "confidence": 0.3496
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0234",
+  "speaker_id": "SPK1",
+  "start": 363.7,
+  "end": 364.42,
+  "text": "من المدرس",
+  "language": "ar",
+  "confidence": 0.8283,
+  "words": [
+   {
+    "text": "من",
+    "start": 363.7,
+    "end": 363.86,
+    "confidence": 0.9378
+   },
+   {
+    "text": "المدرس",
+    "start": 363.86,
+    "end": 364.42,
+    "confidence": 0.7189
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0235",
+  "speaker_id": "SPK1",
+  "start": 364.42,
+  "end": 365.78,
+  "text": "لتولب للايلة",
+  "language": "ar",
+  "confidence": 0.4831,
+  "words": [
+   {
+    "text": "لتولب",
+    "start": 364.42,
+    "end": 365.06,
+    "confidence": 0.4058
+   },
+   {
+    "text": "للايلة",
+    "start": 365.06,
+    "end": 365.78,
+    "confidence": 0.5604
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0236",
+  "speaker_id": "SPK1",
+  "start": 365.78,
+  "end": 366.78,
+  "text": "لناني لفرحمام",
+  "language": "ar",
+  "confidence": 0.5355,
+  "words": [
+   {
+    "text": "لناني",
+    "start": 365.78,
+    "end": 366.16,
+    "confidence": 0.6946
+   },
+   {
+    "text": "لفرحمام",
+    "start": 366.16,
+    "end": 366.78,
+    "confidence": 0.3764
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0237",
+  "speaker_id": "SPK1",
+  "start": 366.78,
+  "end": 368.74,
+  "text": "لسوال وطميسك لسكرة العربك",
+  "language": "ar",
+  "confidence": 0.4556,
+  "words": [
+   {
+    "text": "لسوال",
+    "start": 366.78,
+    "end": 367.14,
+    "confidence": 0.3849
+   },
+   {
+    "text": "وطميسك",
+    "start": 367.14,
+    "end": 367.68,
+    "confidence": 0.4632
+   },
+   {
+    "text": "لسكرة",
+    "start": 367.68,
+    "end": 368.1,
+    "confidence": 0.5092
+   },
+   {
+    "text": "العربك",
+    "start": 368.1,
+    "end": 368.74,
+    "confidence": 0.4651
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0238",
+  "speaker_id": "SPK1",
+  "start": 368.74,
+  "end": 370.1,
+  "text": "كل واحد لتريني مدر",
+  "language": "ar",
+  "confidence": 0.3807,
+  "words": [
+   {
+    "text": "كل",
+    "start": 368.74,
+    "end": 369.06,
+    "confidence": 0.2787
+   },
+   {
+    "text": "واحد",
+    "start": 369.06,
+    "end": 369.26,
+    "confidence": 0.5061
+   },
+   {
+    "text": "لتريني",
+    "start": 369.26,
+    "end": 369.76,
+    "confidence": 0.4209
+   },
+   {
+    "text": "مدر",
+    "start": 369.76,
+    "end": 370.1,
+    "confidence": 0.317
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0239",
+  "speaker_id": "SPK1",
+  "start": 370.1,
+  "end": 372.04,
+  "text": "نفس الفكرة بتحرك النازي",
+  "language": "ar",
+  "confidence": 0.5725,
+  "words": [
+   {
+    "text": "نفس",
+    "start": 370.1,
+    "end": 370.42,
+    "confidence": 0.5952
+   },
+   {
+    "text": "الفكرة",
+    "start": 370.42,
+    "end": 370.78,
+    "confidence": 0.7202
+   },
+   {
+    "text": "بتحرك",
+    "start": 370.78,
+    "end": 371.24,
+    "confidence": 0.5048
+   },
+   {
+    "text": "النازي",
+    "start": 371.24,
+    "end": 372.04,
+    "confidence": 0.4697
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0240",
+  "speaker_id": "SPK1",
+  "start": 372.04,
+  "end": 372.66,
+  "text": "الكوش",
+  "language": "ar",
+  "confidence": 0.3943,
+  "words": [
+   {
+    "text": "الكوش",
+    "start": 372.04,
+    "end": 372.66,
+    "confidence": 0.3943
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0241",
+  "speaker_id": "SPK1",
+  "start": 373.76,
+  "end": 374.68,
+  "text": "الادمانتين",
+  "language": "ar",
+  "confidence": 0.472,
+  "words": [
+   {
+    "text": "الادمانتين",
+    "start": 373.76,
+    "end": 374.68,
+    "confidence": 0.472
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0242",
+  "speaker_id": "SPK1",
+  "start": 374.68,
+  "end": 376.16,
+  "text": "الناس المحتاج لأود",
+  "language": "ar",
+  "confidence": 0.4297,
+  "words": [
+   {
+    "text": "الناس",
+    "start": 374.68,
+    "end": 375.46,
+    "confidence": 0.6238
+   },
+   {
+    "text": "المحتاج",
+    "start": 375.46,
+    "end": 375.86,
+    "confidence": 0.4937
+   },
+   {
+    "text": "لأود",
+    "start": 375.86,
+    "end": 376.16,
+    "confidence": 0.1715
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0243",
+  "speaker_id": "SPK1",
+  "start": 376.16,
+  "end": 377.76,
+  "text": "بالله بيين سمتح سمتح",
+  "language": "ar",
+  "confidence": 0.3481,
+  "words": [
+   {
+    "text": "بالله",
+    "start": 376.16,
+    "end": 376.52,
+    "confidence": 0.4735
+   },
+   {
+    "text": "بيين",
+    "start": 376.52,
+    "end": 377.02,
+    "confidence": 0.1509
+   },
+   {
+    "text": "سمتح",
+    "start": 377.02,
+    "end": 377.56,
+    "confidence": 0.3712
+   },
+   {
+    "text": "سمتح",
+    "start": 377.56,
+    "end": 377.76,
+    "confidence": 0.397
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0244",
+  "speaker_id": "SPK1",
+  "start": 377.76,
+  "end": 378.84,
+  "text": "بم أبل محسل الانتين",
+  "language": "ar",
+  "confidence": 0.4207,
+  "words": [
+   {
+    "text": "بم",
+    "start": 377.76,
+    "end": 377.96,
+    "confidence": 0.1327
+   },
+   {
+    "text": "أبل",
+    "start": 377.96,
+    "end": 378.08,
+    "confidence": 0.5669
+   },
+   {
+    "text": "محسل",
+    "start": 378.08,
+    "end": 378.38,
+    "confidence": 0.402
+   },
+   {
+    "text": "الانتين",
+    "start": 378.38,
+    "end": 378.84,
+    "confidence": 0.5814
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0245",
+  "speaker_id": "SPK1",
+  "start": 378.84,
+  "end": 379.74,
+  "text": "حوي مباور",
+  "language": "ar",
+  "confidence": 0.3858,
+  "words": [
+   {
+    "text": "حوي",
+    "start": 378.84,
+    "end": 379.22,
+    "confidence": 0.3018
+   },
+   {
+    "text": "مباور",
+    "start": 379.22,
+    "end": 379.74,
+    "confidence": 0.4698
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0246",
+  "speaker_id": "SPK1",
+  "start": 379.74,
+  "end": 380.88,
+  "text": "كمان الفاملز",
+  "language": "ar",
+  "confidence": 0.5225,
+  "words": [
+   {
+    "text": "كمان",
+    "start": 379.74,
+    "end": 380.28,
+    "confidence": 0.5901
+   },
+   {
+    "text": "الفاملز",
+    "start": 380.28,
+    "end": 380.88,
+    "confidence": 0.455
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0247",
+  "speaker_id": "SPK1",
+  "start": 380.88,
+  "end": 381.52,
+  "text": "وصوصائتين",
+  "language": "ar",
+  "confidence": 0.2999,
+  "words": [
+   {
+    "text": "وصوصائتين",
+    "start": 380.88,
+    "end": 381.52,
+    "confidence": 0.2999
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0248",
+  "speaker_id": "SPK1",
+  "start": 381.52,
+  "end": 382.36,
+  "text": "أكوس سمتن كل",
+  "language": "ar",
+  "confidence": 0.3684,
+  "words": [
+   {
+    "text": "أكوس",
+    "start": 381.52,
+    "end": 381.88,
+    "confidence": 0.5273
+   },
+   {
+    "text": "سمتن",
+    "start": 381.88,
+    "end": 382.2,
+    "confidence": 0.2967
+   },
+   {
+    "text": "كل",
+    "start": 382.2,
+    "end": 382.36,
+    "confidence": 0.2813
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0249",
+  "speaker_id": "SPK1",
+  "start": 382.36,
+  "end": 383.9,
+  "text": "بث موض",
+  "language": "ar",
+  "confidence": 0.1862,
+  "words": [
+   {
+    "text": "بث",
+    "start": 382.36,
+    "end": 383.38,
+    "confidence": 0.1866
+   },
+   {
+    "text": "موض",
+    "start": 383.38,
+    "end": 383.9,
+    "confidence": 0.1858
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0250",
+  "speaker_id": "SPK1",
+  "start": 383.9,
+  "end": 385.12,
+  "text": "أنلين وفلت",
+  "language": "ar",
+  "confidence": 0.3369,
+  "words": [
+   {
+    "text": "أنلين",
+    "start": 383.9,
+    "end": 384.52,
+    "confidence": 0.2316
+   },
+   {
+    "text": "وفلت",
+    "start": 384.52,
+    "end": 385.12,
+    "confidence": 0.4422
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0251",
+  "speaker_id": "SPK1",
+  "start": 385.12,
+  "end": 385.62,
+  "text": "فحنا نين",
+  "language": "ar",
+  "confidence": 0.3794,
+  "words": [
+   {
+    "text": "فحنا",
+    "start": 385.12,
+    "end": 385.4,
+    "confidence": 0.475
+   },
+   {
+    "text": "نين",
+    "start": 385.4,
+    "end": 385.62,
+    "confidence": 0.2838
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0252",
+  "speaker_id": "SPK1",
+  "start": 385.62,
+  "end": 386.7,
+  "text": "ركود كوش",
+  "language": "ar",
+  "confidence": 0.3427,
+  "words": [
+   {
+    "text": "ركود",
+    "start": 385.62,
+    "end": 386.26,
+    "confidence": 0.247
+   },
+   {
+    "text": "كوش",
+    "start": 386.26,
+    "end": 386.7,
+    "confidence": 0.4385
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0253",
+  "speaker_id": "SPK1",
+  "start": 386.7,
+  "end": 387.68,
+  "text": "إنتهر دونز",
+  "language": "ar",
+  "confidence": 0.4075,
+  "words": [
+   {
+    "text": "إنتهر",
+    "start": 386.7,
+    "end": 387.3,
+    "confidence": 0.1635
+   },
+   {
+    "text": "دونز",
+    "start": 387.3,
+    "end": 387.68,
+    "confidence": 0.6515
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0254",
+  "speaker_id": "SPK1",
+  "start": 387.68,
+  "end": 388.34,
+  "text": "مدسمانا",
+  "language": "ar",
+  "confidence": 0.4306,
+  "words": [
+   {
+    "text": "مدسمانا",
+    "start": 387.68,
+    "end": 388.34,
+    "confidence": 0.4306
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0255",
+  "speaker_id": "SPK1",
+  "start": 388.34,
+  "end": 389.42,
+  "text": "وكتخش دلوات",
+  "language": "ar",
+  "confidence": 0.6475,
+  "words": [
+   {
+    "text": "وكتخش",
+    "start": 388.34,
+    "end": 388.82,
+    "confidence": 0.6089
+   },
+   {
+    "text": "دلوات",
+    "start": 388.82,
+    "end": 389.42,
+    "confidence": 0.686
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0256",
+  "speaker_id": "SPK1",
+  "start": 389.42,
+  "end": 390.64,
+  "text": "فأي بلتش العالم",
+  "language": "ar",
+  "confidence": 0.5658,
+  "words": [
+   {
+    "text": "فأي",
+    "start": 389.42,
+    "end": 389.88,
+    "confidence": 0.4472
+   },
+   {
+    "text": "بلتش",
+    "start": 389.88,
+    "end": 390.24,
+    "confidence": 0.4741
+   },
+   {
+    "text": "العالم",
+    "start": 390.24,
+    "end": 390.64,
+    "confidence": 0.776
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0257",
+  "speaker_id": "SPK1",
+  "start": 390.64,
+  "end": 392.14,
+  "text": "يدريوا صلترينيك",
+  "language": "ar",
+  "confidence": 0.4057,
+  "words": [
+   {
+    "text": "يدريوا",
+    "start": 390.64,
+    "end": 391.3,
+    "confidence": 0.3467
+   },
+   {
+    "text": "صلترينيك",
+    "start": 391.3,
+    "end": 392.14,
+    "confidence": 0.4648
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0258",
+  "speaker_id": "SPK1",
+  "start": 392.14,
+  "end": 393.08,
+  "text": "أوش جزو",
+  "language": "ar",
+  "confidence": 0.2415,
+  "words": [
+   {
+    "text": "أوش",
+    "start": 392.14,
+    "end": 392.7,
+    "confidence": 0.0512
+   },
+   {
+    "text": "جزو",
+    "start": 392.7,
+    "end": 393.08,
+    "confidence": 0.4318
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0259",
+  "speaker_id": "SPK1",
+  "start": 393.08,
+  "end": 394.68,
+  "text": "وخ perlu أعت kennenون",
+  "language": "mixed",
+  "confidence": 0.0166,
+  "words": [
+   {
+    "text": "وخ",
+    "start": 393.08,
+    "end": 393.48,
+    "confidence": 0.0089
+   },
+   {
+    "text": "perlu",
+    "start": 393.48,
+    "end": 393.76,
+    "confidence": 0.0
+   },
+   {
+    "text": "أعت",
+    "start": 393.76,
+    "end": 394.68,
+    "confidence": 0.0558
+   },
+   {
+    "text": "kennenون",
+    "start": 394.68,
+    "end": 394.68,
+    "confidence": 0.0017
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0260",
+  "speaker_id": "SPK1",
+  "start": 394.68,
+  "end": 395.2,
+  "text": "يوجد من المحلة",
+  "language": "ar",
+  "confidence": 0.1347,
+  "words": [
+   {
+    "text": "يوجد",
+    "start": 394.68,
+    "end": 394.78,
+    "confidence": 0.3154
+   },
+   {
+    "text": "من",
+    "start": 394.78,
+    "end": 394.78,
+    "confidence": 0.0269
+   },
+   {
+    "text": "المحلة",
+    "start": 394.78,
+    "end": 395.2,
+    "confidence": 0.0618
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0261",
+  "speaker_id": "SPK1",
+  "start": 395.2,
+  "end": 396.42,
+  "text": "بعزيا",
+  "language": "ar",
+  "confidence": 0.0033,
+  "words": [
+   {
+    "text": "بعزيا",
+    "start": 395.2,
+    "end": 396.42,
+    "confidence": 0.0033
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0262",
+  "speaker_id": "SPK1",
+  "start": 396.42,
+  "end": 397.26,
+  "text": "أضعور residذا",
+  "language": "mixed",
+  "confidence": 0.0305,
+  "words": [
+   {
+    "text": "أضعور",
+    "start": 396.42,
+    "end": 396.98,
+    "confidence": 0.0537
+   },
+   {
+    "text": "residذا",
+    "start": 396.98,
+    "end": 397.26,
+    "confidence": 0.0073
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0263",
+  "speaker_id": "SPK1",
+  "start": 397.26,
+  "end": 401.54,
+  "text": "يirler على في القولإم",
+  "language": "mixed",
+  "confidence": 0.0198,
+  "words": [
+   {
+    "text": "يirler",
+    "start": 397.26,
+    "end": 398.24,
+    "confidence": 0.0123
+   },
+   {
+    "text": "على",
+    "start": 398.24,
+    "end": 398.24,
+    "confidence": 0.002
+   },
+   {
+    "text": "في",
+    "start": 398.24,
+    "end": 399.1,
+    "confidence": 0.0045
+   },
+   {
+    "text": "القولإم",
+    "start": 399.1,
+    "end": 401.54,
+    "confidence": 0.0604
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0264",
+  "speaker_id": "SPK1",
+  "start": 401.54,
+  "end": 403.28,
+  "text": "that toilدي",
+  "language": "mixed",
+  "confidence": 0.004,
+  "words": [
+   {
+    "text": "that",
+    "start": 401.54,
+    "end": 401.9,
+    "confidence": 0.0068
+   },
+   {
+    "text": "toilدي",
+    "start": 401.9,
+    "end": 403.28,
+    "confidence": 0.0013
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0265",
+  "speaker_id": "SPK1",
+  "start": 406.34,
+  "end": 407.46,
+  "text": "ا companions",
+  "language": "mixed",
+  "confidence": 0.0037,
+  "words": [
+   {
+    "text": "ا",
+    "start": 406.34,
+    "end": 407.46,
+    "confidence": 0.0075
+   },
+   {
+    "text": "companions",
+    "start": 407.46,
+    "end": 407.46,
+    "confidence": 0.0
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0266",
+  "speaker_id": "SPK1",
+  "start": 407.46,
+  "end": 407.78,
+  "text": "نوت",
+  "language": "ar",
+  "confidence": 0.0185,
+  "words": [
+   {
+    "text": "نوت",
+    "start": 407.46,
+    "end": 407.78,
+    "confidence": 0.0185
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0267",
+  "speaker_id": "SPK1",
+  "start": 407.78,
+  "end": 411.14,
+  "text": "هذا للمظنية۔",
+  "language": "ar",
+  "confidence": 0.0119,
+  "words": [
+   {
+    "text": "هذا",
+    "start": 407.78,
+    "end": 408.24,
+    "confidence": 0.0025
+   },
+   {
+    "text": "للمظنية۔",
+    "start": 408.24,
+    "end": 411.14,
+    "confidence": 0.0214
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0268",
+  "speaker_id": "SPK1",
+  "start": 419.3,
+  "end": 424.6,
+  "text": "هذا سيرصدتبت ا tirدميصف",
+  "language": "mixed",
+  "confidence": 0.0145,
+  "words": [
+   {
+    "text": "هذا",
+    "start": 419.3,
+    "end": 420.7,
+    "confidence": 0.0055
+   },
+   {
+    "text": "سيرصدتبت",
+    "start": 420.7,
+    "end": 422.1,
+    "confidence": 0.0208
+   },
+   {
+    "text": "ا",
+    "start": 422.1,
+    "end": 423.08,
+    "confidence": 0.0089
+   },
+   {
+    "text": "tirدميصف",
+    "start": 423.08,
+    "end": 424.6,
+    "confidence": 0.0229
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0269",
+  "speaker_id": "SPK1",
+  "start": 424.6,
+  "end": 425.92,
+  "text": "وإحظه faisناة",
+  "language": "mixed",
+  "confidence": 0.0348,
+  "words": [
+   {
+    "text": "وإحظه",
+    "start": 424.6,
+    "end": 424.64,
+    "confidence": 0.0357
+   },
+   {
+    "text": "faisناة",
+    "start": 424.64,
+    "end": 425.92,
+    "confidence": 0.0338
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0270",
+  "speaker_id": "SPK1",
+  "start": 425.92,
+  "end": 432.76,
+  "text": "الى اسرفما Arnoldى ي",
+  "language": "mixed",
+  "confidence": 0.0188,
+  "words": [
+   {
+    "text": "الى",
+    "start": 425.92,
+    "end": 426.34,
+    "confidence": 0.0427
+   },
+   {
+    "text": "اسرفما",
+    "start": 426.34,
+    "end": 432.14,
+    "confidence": 0.0015
+   },
+   {
+    "text": "Arnoldى",
+    "start": 432.14,
+    "end": 432.76,
+    "confidence": 0.0017
+   },
+   {
+    "text": "ي",
+    "start": 432.76,
+    "end": 432.76,
+    "confidence": 0.0295
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0271",
+  "speaker_id": "SPK1",
+  "start": 432.76,
+  "end": 433.68,
+  "text": "انت امرش meet وإي افجمة",
+  "language": "mixed",
+  "confidence": 0.025,
+  "words": [
+   {
+    "text": "انت",
+    "start": 432.76,
+    "end": 432.76,
+    "confidence": 0.0544
+   },
+   {
+    "text": "امرش",
+    "start": 432.76,
+    "end": 432.76,
+    "confidence": 0.0245
+   },
+   {
+    "text": "meet",
+    "start": 432.76,
+    "end": 433.18,
+    "confidence": 0.0
+   },
+   {
+    "text": "وإي",
+    "start": 433.18,
+    "end": 433.3,
+    "confidence": 0.0266
+   },
+   {
+    "text": "افجمة",
+    "start": 433.3,
+    "end": 433.68,
+    "confidence": 0.0193
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0272",
+  "speaker_id": "SPK1",
+  "start": 433.68,
+  "end": 435.26,
+  "text": "اذا كانه خ entrevيد ت",
+  "language": "mixed",
+  "confidence": 0.0169,
+  "words": [
+   {
+    "text": "اذا",
+    "start": 433.68,
+    "end": 433.68,
+    "confidence": 0.0414
+   },
+   {
+    "text": "كانه",
+    "start": 433.68,
+    "end": 434.52,
+    "confidence": 0.0202
+   },
+   {
+    "text": "خ",
+    "start": 434.52,
+    "end": 435.26,
+    "confidence": 0.0116
+   },
+   {
+    "text": "entrevيد",
+    "start": 435.26,
+    "end": 435.26,
+    "confidence": 0.0034
+   },
+   {
+    "text": "ت",
+    "start": 435.26,
+    "end": 435.26,
+    "confidence": 0.008
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0273",
+  "speaker_id": "SPK1",
+  "start": 435.26,
+  "end": 436.82,
+  "text": "implicهم 입فمة سأرياج",
+  "language": "mixed",
+  "confidence": 0.0087,
+  "words": [
+   {
+    "text": "implicهم",
+    "start": 435.26,
+    "end": 435.26,
+    "confidence": 0.0034
+   },
+   {
+    "text": "입فمة",
+    "start": 435.26,
+    "end": 436.74,
+    "confidence": 0.0055
+   },
+   {
+    "text": "سأرياج",
+    "start": 436.74,
+    "end": 436.82,
+    "confidence": 0.0171
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0274",
+  "speaker_id": "SPK1",
+  "start": 436.82,
+  "end": 441.12,
+  "text": "a week هذا ق oscillاضح",
+  "language": "mixed",
+  "confidence": 0.0238,
+  "words": [
+   {
+    "text": "a",
+    "start": 436.82,
+    "end": 436.82,
+    "confidence": 0.0141
+   },
+   {
+    "text": "week",
+    "start": 436.82,
+    "end": 436.82,
+    "confidence": 0.0708
+   },
+   {
+    "text": "هذا",
+    "start": 436.82,
+    "end": 441.12,
+    "confidence": 0.0011
+   },
+   {
+    "text": "ق",
+    "start": 441.12,
+    "end": 441.12,
+    "confidence": 0.007
+   },
+   {
+    "text": "oscillاضح",
+    "start": 441.12,
+    "end": 441.12,
+    "confidence": 0.0258
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0275",
+  "speaker_id": "SPK1",
+  "start": 442.82,
+  "end": 446.08,
+  "text": "ولكن أتصيل رجاح��",
+  "language": "ar",
+  "confidence": 0.1235,
+  "words": [
+   {
+    "text": "ولكن",
+    "start": 442.82,
+    "end": 444.22,
+    "confidence": 0.3317
+   },
+   {
+    "text": "أتصيل",
+    "start": 444.22,
+    "end": 444.58,
+    "confidence": 0.0232
+   },
+   {
+    "text": "رجاح��",
+    "start": 444.58,
+    "end": 446.08,
+    "confidence": 0.0155
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0276",
+  "speaker_id": "SPK1",
+  "start": 451.16,
+  "end": 452.56,
+  "text": "تاهشوناونذه",
+  "language": "ar",
+  "confidence": 0.018,
+  "words": [
+   {
+    "text": "تاهشوناونذه",
+    "start": 451.16,
+    "end": 452.56,
+    "confidence": 0.018
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0277",
+  "speaker_id": "SPK1",
+  "start": 452.56,
+  "end": 458.32,
+  "text": "الأحلة quelquى",
+  "language": "mixed",
+  "confidence": 0.0106,
+  "words": [
+   {
+    "text": "الأحلة",
+    "start": 452.56,
+    "end": 453.1,
+    "confidence": 0.0205
+   },
+   {
+    "text": "quelquى",
+    "start": 453.1,
+    "end": 458.32,
+    "confidence": 0.0007
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0278",
+  "speaker_id": "SPK1",
+  "start": 458.32,
+  "end": 459.78,
+  "text": "tecnطة تصلب النبي الأك",
+  "language": "mixed",
+  "confidence": 0.0207,
+  "words": [
+   {
+    "text": "tecnطة",
+    "start": 458.32,
+    "end": 459.66,
+    "confidence": 0.0238
+   },
+   {
+    "text": "تصلب",
+    "start": 459.66,
+    "end": 459.76,
+    "confidence": 0.0134
+   },
+   {
+    "text": "النبي",
+    "start": 459.76,
+    "end": 459.78,
+    "confidence": 0.0291
+   },
+   {
+    "text": "الأك",
+    "start": 459.78,
+    "end": 459.78,
+    "confidence": 0.0167
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0279",
+  "speaker_id": "SPK1",
+  "start": 459.78,
+  "end": 470.24,
+  "text": "impedصور الجوpiano",
+  "language": "mixed",
+  "confidence": 0.0091,
+  "words": [
+   {
+    "text": "impedصور",
+    "start": 459.78,
+    "end": 459.9,
+    "confidence": 0.007
+   },
+   {
+    "text": "الجوpiano",
+    "start": 459.9,
+    "end": 470.24,
+    "confidence": 0.0112
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0280",
+  "speaker_id": "SPK1",
+  "start": 471.12,
+  "end": 472.02,
+  "text": "يبطي اخترها معي.",
+  "language": "ar",
+  "confidence": 0.3297,
+  "words": [
+   {
+    "text": "يبطي",
+    "start": 471.12,
+    "end": 471.38,
+    "confidence": 0.095
+   },
+   {
+    "text": "اخترها",
+    "start": 471.38,
+    "end": 471.8,
+    "confidence": 0.2696
+   },
+   {
+    "text": "معي.",
+    "start": 471.8,
+    "end": 472.02,
+    "confidence": 0.6246
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0281",
+  "speaker_id": "SPK1",
+  "start": 472.16,
+  "end": 472.86,
+  "text": "نبارها مع الأجر.",
+  "language": "ar",
+  "confidence": 0.2489,
+  "words": [
+   {
+    "text": "نبارها",
+    "start": 472.16,
+    "end": 472.4,
+    "confidence": 0.3072
+   },
+   {
+    "text": "مع",
+    "start": 472.4,
+    "end": 472.46,
+    "confidence": 0.087
+   },
+   {
+    "text": "الأجر.",
+    "start": 472.46,
+    "end": 472.86,
+    "confidence": 0.3526
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0282",
+  "speaker_id": "SPK1",
+  "start": 473.48,
+  "end": 474.5,
+  "text": "ودي السي.",
+  "language": "ar",
+  "confidence": 0.2378,
+  "words": [
+   {
+    "text": "ودي",
+    "start": 473.48,
+    "end": 473.76,
+    "confidence": 0.1007
+   },
+   {
+    "text": "السي.",
+    "start": 473.76,
+    "end": 474.5,
+    "confidence": 0.3748
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0283",
+  "speaker_id": "SPK1",
+  "start": 474.78,
+  "end": 475.46,
+  "text": "عيث صلي.",
+  "language": "ar",
+  "confidence": 0.3738,
+  "words": [
+   {
+    "text": "عيث",
+    "start": 474.78,
+    "end": 475.06,
+    "confidence": 0.4421
+   },
+   {
+    "text": "صلي.",
+    "start": 475.06,
+    "end": 475.46,
+    "confidence": 0.3055
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0284",
+  "speaker_id": "SPK1",
+  "start": 475.84,
+  "end": 477.04,
+  "text": "أنا الإمترويس ترست.",
+  "language": "ar",
+  "confidence": 0.2613,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 475.84,
+    "end": 476.02,
+    "confidence": 0.1565
+   },
+   {
+    "text": "الإمترويس",
+    "start": 476.02,
+    "end": 476.62,
+    "confidence": 0.3648
+   },
+   {
+    "text": "ترست.",
+    "start": 476.62,
+    "end": 477.04,
+    "confidence": 0.2626
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0285",
+  "speaker_id": "SPK1",
+  "start": 477.14,
+  "end": 478.26,
+  "text": "لست توقع باوتسترس.",
+  "language": "ar",
+  "confidence": 0.3817,
+  "words": [
+   {
+    "text": "لست",
+    "start": 477.14,
+    "end": 477.34,
+    "confidence": 0.2401
+   },
+   {
+    "text": "توقع",
+    "start": 477.34,
+    "end": 477.6,
+    "confidence": 0.4398
+   },
+   {
+    "text": "باوتسترس.",
+    "start": 477.6,
+    "end": 478.26,
+    "confidence": 0.4651
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0286",
+  "speaker_id": "SPK1",
+  "start": 478.44,
+  "end": 481.52,
+  "text": "الإمترويس سيناهم معتجين حاجات لحيلتكهم",
+  "language": "ar",
+  "confidence": 0.5098,
+  "words": [
+   {
+    "text": "الإمترويس",
+    "start": 478.44,
+    "end": 478.88,
+    "confidence": 0.8549
+   },
+   {
+    "text": "سيناهم",
+    "start": 478.88,
+    "end": 479.48,
+    "confidence": 0.2237
+   },
+   {
+    "text": "معتجين",
+    "start": 479.48,
+    "end": 480.44,
+    "confidence": 0.4032
+   },
+   {
+    "text": "حاجات",
+    "start": 480.44,
+    "end": 480.78,
+    "confidence": 0.6828
+   },
+   {
+    "text": "لحيلتكهم",
+    "start": 480.78,
+    "end": 481.52,
+    "confidence": 0.3843
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0287",
+  "speaker_id": "SPK1",
+  "start": 481.52,
+  "end": 483.92,
+  "text": "فهي تممنون نحن وغذين بلنا من عيلتهم",
+  "language": "ar",
+  "confidence": 0.5333,
+  "words": [
+   {
+    "text": "فهي",
+    "start": 481.52,
+    "end": 481.82,
+    "confidence": 0.3906
+   },
+   {
+    "text": "تممنون",
+    "start": 481.82,
+    "end": 482.42,
+    "confidence": 0.2754
+   },
+   {
+    "text": "نحن",
+    "start": 482.42,
+    "end": 482.62,
+    "confidence": 0.5805
+   },
+   {
+    "text": "وغذين",
+    "start": 482.62,
+    "end": 483.04,
+    "confidence": 0.4368
+   },
+   {
+    "text": "بلنا",
+    "start": 483.04,
+    "end": 483.34,
+    "confidence": 0.4782
+   },
+   {
+    "text": "من",
+    "start": 483.34,
+    "end": 483.48,
+    "confidence": 0.963
+   },
+   {
+    "text": "عيلتهم",
+    "start": 483.48,
+    "end": 483.92,
+    "confidence": 0.6087
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0288",
+  "speaker_id": "SPK1",
+  "start": 483.92,
+  "end": 484.72,
+  "text": "والذير اتهم.",
+  "language": "ar",
+  "confidence": 0.4345,
+  "words": [
+   {
+    "text": "والذير",
+    "start": 483.92,
+    "end": 484.3,
+    "confidence": 0.4012
+   },
+   {
+    "text": "اتهم.",
+    "start": 484.3,
+    "end": 484.72,
+    "confidence": 0.4679
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0289",
+  "speaker_id": "SPK1",
+  "start": 484.8,
+  "end": 487.36,
+  "text": "وحاجة ميكزة الصستين ورلعون لانك ترم.",
+  "language": "ar",
+  "confidence": 0.384,
+  "words": [
+   {
+    "text": "وحاجة",
+    "start": 484.8,
+    "end": 485.16,
+    "confidence": 0.3416
+   },
+   {
+    "text": "ميكزة",
+    "start": 485.16,
+    "end": 485.56,
+    "confidence": 0.3506
+   },
+   {
+    "text": "الصستين",
+    "start": 485.56,
+    "end": 486.02,
+    "confidence": 0.6246
+   },
+   {
+    "text": "ورلعون",
+    "start": 486.02,
+    "end": 486.44,
+    "confidence": 0.2462
+   },
+   {
+    "text": "لانك",
+    "start": 486.44,
+    "end": 486.78,
+    "confidence": 0.268
+   },
+   {
+    "text": "ترم.",
+    "start": 486.78,
+    "end": 487.36,
+    "confidence": 0.473
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0290",
+  "speaker_id": "SPK1",
+  "start": 487.68,
+  "end": 489.06,
+  "text": "الموضوع دي كلاب تتفح.",
+  "language": "ar",
+  "confidence": 0.513,
+  "words": [
+   {
+    "text": "الموضوع",
+    "start": 487.68,
+    "end": 488.0,
+    "confidence": 0.505
+   },
+   {
+    "text": "دي",
+    "start": 488.0,
+    "end": 488.22,
+    "confidence": 0.3317
+   },
+   {
+    "text": "كلاب",
+    "start": 488.22,
+    "end": 488.58,
+    "confidence": 0.6504
+   },
+   {
+    "text": "تتفح.",
+    "start": 488.58,
+    "end": 489.06,
+    "confidence": 0.565
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0291",
+  "speaker_id": "SPK1",
+  "start": 489.54,
+  "end": 492.36,
+  "text": "ويدل لحنا باريب ترضو.",
+  "language": "ar",
+  "confidence": 0.3258,
+  "words": [
+   {
+    "text": "ويدل",
+    "start": 489.54,
+    "end": 490.18,
+    "confidence": 0.3213
+   },
+   {
+    "text": "لحنا",
+    "start": 490.18,
+    "end": 490.98,
+    "confidence": 0.6733
+   },
+   {
+    "text": "باريب",
+    "start": 490.98,
+    "end": 491.72,
+    "confidence": 0.1904
+   },
+   {
+    "text": "ترضو.",
+    "start": 491.72,
+    "end": 492.36,
+    "confidence": 0.1183
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0292",
+  "speaker_id": "SPK1",
+  "start": 492.6,
+  "end": 493.96,
+  "text": "احنا صموض مرمعة وشرسا.",
+  "language": "ar",
+  "confidence": 0.5041,
+  "words": [
+   {
+    "text": "احنا",
+    "start": 492.6,
+    "end": 492.86,
+    "confidence": 0.7373
+   },
+   {
+    "text": "صموض",
+    "start": 492.86,
+    "end": 493.12,
+    "confidence": 0.4601
+   },
+   {
+    "text": "مرمعة",
+    "start": 493.12,
+    "end": 493.42,
+    "confidence": 0.2731
+   },
+   {
+    "text": "وشرسا.",
+    "start": 493.42,
+    "end": 493.96,
+    "confidence": 0.546
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0293",
+  "speaker_id": "SPK1",
+  "start": 494.3,
+  "end": 495.74,
+  "text": "وعدينا خبطة تنكبر.",
+  "language": "ar",
+  "confidence": 0.5611,
+  "words": [
+   {
+    "text": "وعدينا",
+    "start": 494.3,
+    "end": 494.94,
+    "confidence": 0.6567
+   },
+   {
+    "text": "خبطة",
+    "start": 494.94,
+    "end": 495.34,
+    "confidence": 0.502
+   },
+   {
+    "text": "تنكبر.",
+    "start": 495.34,
+    "end": 495.74,
+    "confidence": 0.5247
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0294",
+  "speaker_id": "SPK1",
+  "start": 556.2,
+  "end": 558.64,
+  "text": "لقد تنبع المسجد عامد المطاصة",
+  "language": "ar",
+  "confidence": 0.2534,
+  "words": [
+   {
+    "text": "لقد",
+    "start": 556.2,
+    "end": 556.92,
+    "confidence": 0.072
+   },
+   {
+    "text": "تنبع",
+    "start": 556.92,
+    "end": 556.92,
+    "confidence": 0.123
+   },
+   {
+    "text": "المسجد",
+    "start": 556.92,
+    "end": 557.38,
+    "confidence": 0.3504
+   },
+   {
+    "text": "عامد",
+    "start": 557.38,
+    "end": 557.86,
+    "confidence": 0.1592
+   },
+   {
+    "text": "المطاصة",
+    "start": 557.86,
+    "end": 558.64,
+    "confidence": 0.5626
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0295",
+  "speaker_id": "SPK1",
+  "start": 558.64,
+  "end": 559.94,
+  "text": "ويحلتوني وطويل.",
+  "language": "ar",
+  "confidence": 0.2513,
+  "words": [
+   {
+    "text": "ويحلتوني",
+    "start": 558.64,
+    "end": 559.74,
+    "confidence": 0.0937
+   },
+   {
+    "text": "وطويل.",
+    "start": 559.74,
+    "end": 559.94,
+    "confidence": 0.409
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0296",
+  "speaker_id": "SPK1",
+  "start": 560.16,
+  "end": 561.32,
+  "text": "على النشان بركتكت.",
+  "language": "ar",
+  "confidence": 0.2794,
+  "words": [
+   {
+    "text": "على",
+    "start": 560.16,
+    "end": 560.28,
+    "confidence": 0.1309
+   },
+   {
+    "text": "النشان",
+    "start": 560.28,
+    "end": 560.74,
+    "confidence": 0.3467
+   },
+   {
+    "text": "بركتكت.",
+    "start": 560.74,
+    "end": 561.32,
+    "confidence": 0.3606
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0297",
+  "speaker_id": "SPK1",
+  "start": 561.46,
+  "end": 562.32,
+  "text": "ميه في الميه في الميه.",
+  "language": "ar",
+  "confidence": 0.5356,
+  "words": [
+   {
+    "text": "ميه",
+    "start": 561.46,
+    "end": 561.72,
+    "confidence": 0.2385
+   },
+   {
+    "text": "في",
+    "start": 561.72,
+    "end": 561.8,
+    "confidence": 0.6309
+   },
+   {
+    "text": "الميه",
+    "start": 561.8,
+    "end": 561.96,
+    "confidence": 0.6167
+   },
+   {
+    "text": "في",
+    "start": 561.96,
+    "end": 562.32,
+    "confidence": 0.3714
+   },
+   {
+    "text": "الميه.",
+    "start": 562.32,
+    "end": 562.32,
+    "confidence": 0.8205
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0298",
+  "speaker_id": "SPK1",
+  "start": 562.4,
+  "end": 564.36,
+  "text": "حاجة أحنا كلنا من النهات حصلية.",
+  "language": "ar",
+  "confidence": 0.3745,
+  "words": [
+   {
+    "text": "حاجة",
+    "start": 562.4,
+    "end": 562.74,
+    "confidence": 0.3384
+   },
+   {
+    "text": "أحنا",
+    "start": 562.74,
+    "end": 562.98,
+    "confidence": 0.4782
+   },
+   {
+    "text": "كلنا",
+    "start": 562.98,
+    "end": 563.34,
+    "confidence": 0.5831
+   },
+   {
+    "text": "من",
+    "start": 563.34,
+    "end": 563.7,
+    "confidence": 0.2738
+   },
+   {
+    "text": "النهات",
+    "start": 563.7,
+    "end": 563.96,
+    "confidence": 0.2462
+   },
+   {
+    "text": "حصلية.",
+    "start": 563.96,
+    "end": 564.36,
+    "confidence": 0.3273
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0299",
+  "speaker_id": "SPK1",
+  "start": 564.7,
+  "end": 566.34,
+  "text": "وشحلم صارة.",
+  "language": "ar",
+  "confidence": 0.5169,
+  "words": [
+   {
+    "text": "وشحلم",
+    "start": 564.7,
+    "end": 565.26,
+    "confidence": 0.3148
+   },
+   {
+    "text": "صارة.",
+    "start": 565.26,
+    "end": 566.34,
+    "confidence": 0.7189
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0300",
+  "speaker_id": "SPK1",
+  "start": 566.66,
+  "end": 567.12,
+  "text": "كتصير.",
+  "language": "ar",
+  "confidence": 0.6836,
+  "words": [
+   {
+    "text": "كتصير.",
+    "start": 566.66,
+    "end": 567.12,
+    "confidence": 0.6836
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0301",
+  "speaker_id": "SPK1",
+  "start": 567.76,
+  "end": 569.46,
+  "text": "ننستطيع بأنزك ورصفية حلم.",
+  "language": "ar",
+  "confidence": 0.5769,
+  "words": [
+   {
+    "text": "ننستطيع",
+    "start": 567.76,
+    "end": 568.2,
+    "confidence": 0.5092
+   },
+   {
+    "text": "بأنزك",
+    "start": 568.2,
+    "end": 568.56,
+    "confidence": 0.4158
+   },
+   {
+    "text": "ورصفية",
+    "start": 568.56,
+    "end": 569.1,
+    "confidence": 0.5056
+   },
+   {
+    "text": "حلم.",
+    "start": 569.1,
+    "end": 569.46,
+    "confidence": 0.877
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0302",
+  "speaker_id": "SPK1",
+  "start": 570.5,
+  "end": 571.52,
+  "text": "ويجدت روه.",
+  "language": "ar",
+  "confidence": 0.315,
+  "words": [
+   {
+    "text": "ويجدت",
+    "start": 570.5,
+    "end": 571.14,
+    "confidence": 0.31
+   },
+   {
+    "text": "روه.",
+    "start": 571.14,
+    "end": 571.52,
+    "confidence": 0.3201
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0303",
+  "speaker_id": "SPK1",
+  "start": 571.72,
+  "end": 573.98,
+  "text": "لست بحكي في تريني كنت تفين.",
+  "language": "ar",
+  "confidence": 0.3929,
+  "words": [
+   {
+    "text": "لست",
+    "start": 571.72,
+    "end": 572.12,
+    "confidence": 0.2699
+   },
+   {
+    "text": "بحكي",
+    "start": 572.12,
+    "end": 572.62,
+    "confidence": 0.5692
+   },
+   {
+    "text": "في",
+    "start": 572.62,
+    "end": 572.9,
+    "confidence": 0.3957
+   },
+   {
+    "text": "تريني",
+    "start": 572.9,
+    "end": 573.4,
+    "confidence": 0.4164
+   },
+   {
+    "text": "كنت",
+    "start": 573.4,
+    "end": 573.54,
+    "confidence": 0.2496
+   },
+   {
+    "text": "تفين.",
+    "start": 573.54,
+    "end": 573.98,
+    "confidence": 0.4566
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0304",
+  "speaker_id": "SPK1",
+  "start": 574.1,
+  "end": 575.4,
+  "text": "لحلم عملت خصائي.",
+  "language": "ar",
+  "confidence": 0.5021,
+  "words": [
+   {
+    "text": "لحلم",
+    "start": 574.1,
+    "end": 574.42,
+    "confidence": 0.6737
+   },
+   {
+    "text": "عملت",
+    "start": 574.42,
+    "end": 574.8,
+    "confidence": 0.4192
+   },
+   {
+    "text": "خصائي.",
+    "start": 574.8,
+    "end": 575.4,
+    "confidence": 0.4134
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0305",
+  "speaker_id": "SPK1",
+  "start": 575.56,
+  "end": 577.42,
+  "text": "إدسمينز النزمة جميلة زوض.",
+  "language": "ar",
+  "confidence": 0.3961,
+  "words": [
+   {
+    "text": "إدسمينز",
+    "start": 575.56,
+    "end": 576.16,
+    "confidence": 0.2544
+   },
+   {
+    "text": "النزمة",
+    "start": 576.16,
+    "end": 576.48,
+    "confidence": 0.3564
+   },
+   {
+    "text": "جميلة",
+    "start": 576.48,
+    "end": 577.0,
+    "confidence": 0.5477
+   },
+   {
+    "text": "زوض.",
+    "start": 577.0,
+    "end": 577.42,
+    "confidence": 0.4257
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0306",
+  "speaker_id": "SPK1",
+  "start": 577.6,
+  "end": 578.8,
+  "text": "أنا بحزة بحلام.",
+  "language": "ar",
+  "confidence": 0.2871,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 577.6,
+    "end": 577.74,
+    "confidence": 0.048
+   },
+   {
+    "text": "بحزة",
+    "start": 577.74,
+    "end": 578.02,
+    "confidence": 0.5315
+   },
+   {
+    "text": "بحلام.",
+    "start": 578.02,
+    "end": 578.8,
+    "confidence": 0.2819
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0307",
+  "speaker_id": "SPK1",
+  "start": 579.4,
+  "end": 580.36,
+  "text": "أنا بحلام.",
+  "language": "ar",
+  "confidence": 0.7663,
+  "words": [
+   {
+    "text": "أنا",
+    "start": 579.4,
+    "end": 579.76,
+    "confidence": 0.6356
+   },
+   {
+    "text": "بحلام.",
+    "start": 579.76,
+    "end": 580.36,
+    "confidence": 0.8969
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0308",
+  "speaker_id": "SPK1",
+  "start": 580.68,
+  "end": 582.96,
+  "text": "إنه نوصل ربعوميت.",
+  "language": "ar",
+  "confidence": 0.4552,
+  "words": [
+   {
+    "text": "إنه",
+    "start": 580.68,
+    "end": 580.8,
+    "confidence": 0.5379
+   },
+   {
+    "text": "نوصل",
+    "start": 580.8,
+    "end": 581.92,
+    "confidence": 0.4503
+   },
+   {
+    "text": "ربعوميت.",
+    "start": 581.92,
+    "end": 582.96,
+    "confidence": 0.3774
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0309",
+  "speaker_id": "SPK1",
+  "start": 583.14,
+  "end": 583.8,
+  "text": "متحاولة.",
+  "language": "ar",
+  "confidence": 0.3579,
+  "words": [
+   {
+    "text": "متحاولة.",
+    "start": 583.14,
+    "end": 583.8,
+    "confidence": 0.3579
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0310",
+  "speaker_id": "SPK1",
+  "start": 584.68,
+  "end": 585.38,
+  "text": "شهل.",
+  "language": "ar",
+  "confidence": 0.0814,
+  "words": [
+   {
+    "text": "شهل.",
+    "start": 584.68,
+    "end": 585.38,
+    "confidence": 0.0814
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0311",
+  "speaker_id": "SPK1",
+  "start": 587.68,
+  "end": 589.32,
+  "text": "been a supportive",
+  "language": "en",
+  "confidence": 0.0248,
+  "words": [
+   {
+    "text": "been",
+    "start": 587.68,
+    "end": 587.68,
+    "confidence": 0.0001
+   },
+   {
+    "text": "a",
+    "start": 587.68,
+    "end": 588.68,
+    "confidence": 0.0744
+   },
+   {
+    "text": "supportive",
+    "start": 588.68,
+    "end": 589.32,
+    "confidence": 0.0
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0312",
+  "speaker_id": "SPK1",
+  "start": 589.32,
+  "end": 589.34,
+  "text": "أشكية لها منك هتئين.",
+  "language": "ar",
+  "confidence": 0.0213,
+  "words": [
+   {
+    "text": "أشكية",
+    "start": 589.32,
+    "end": 589.34,
+    "confidence": 0.0184
+   },
+   {
+    "text": "لها",
+    "start": 589.34,
+    "end": 589.34,
+    "confidence": 0.0259
+   },
+   {
+    "text": "منك",
+    "start": 589.34,
+    "end": 589.34,
+    "confidence": 0.0117
+   },
+   {
+    "text": "هتئين.",
+    "start": 589.34,
+    "end": 589.34,
+    "confidence": 0.0291
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0313",
+  "speaker_id": "SPK1",
+  "start": 589.34,
+  "end": 589.56,
+  "text": "إحلم inteهم.",
+  "language": "mixed",
+  "confidence": 0.0135,
+  "words": [
+   {
+    "text": "إحلم",
+    "start": 589.34,
+    "end": 589.34,
+    "confidence": 0.0233
+   },
+   {
+    "text": "inteهم.",
+    "start": 589.34,
+    "end": 589.56,
+    "confidence": 0.0036
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0314",
+  "speaker_id": "SPK1",
+  "start": 589.56,
+  "end": 596.1,
+  "text": "when you look at one view",
+  "language": "en",
+  "confidence": 0.1399,
+  "words": [
+   {
+    "text": "when",
+    "start": 589.56,
+    "end": 589.56,
+    "confidence": 0.0007
+   },
+   {
+    "text": "you",
+    "start": 589.56,
+    "end": 590.82,
+    "confidence": 0.2563
+   },
+   {
+    "text": "look",
+    "start": 590.82,
+    "end": 591.12,
+    "confidence": 0.0164
+   },
+   {
+    "text": "at",
+    "start": 591.12,
+    "end": 592.6,
+    "confidence": 0.555
+   },
+   {
+    "text": "one",
+    "start": 592.6,
+    "end": 594.38,
+    "confidence": 0.0054
+   },
+   {
+    "text": "view",
+    "start": 594.38,
+    "end": 596.1,
+    "confidence": 0.0057
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0315",
+  "speaker_id": "SPK1",
+  "start": 596.1,
+  "end": 596.58,
+  "text": "from order your path.",
+  "language": "en",
+  "confidence": 0.0137,
+  "words": [
+   {
+    "text": "from",
+    "start": 596.1,
+    "end": 596.1,
+    "confidence": 0.0467
+   },
+   {
+    "text": "order",
+    "start": 596.1,
+    "end": 596.1,
+    "confidence": 0.0
+   },
+   {
+    "text": "your",
+    "start": 596.1,
+    "end": 596.1,
+    "confidence": 0.006
+   },
+   {
+    "text": "path.",
+    "start": 596.1,
+    "end": 596.58,
+    "confidence": 0.002
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0316",
+  "speaker_id": "SPK1",
+  "start": 596.62,
+  "end": 611.8,
+  "text": "So only who sits at your property.",
+  "language": "en",
+  "confidence": 0.0209,
+  "words": [
+   {
+    "text": "So",
+    "start": 596.62,
+    "end": 596.62,
+    "confidence": 0.0204
+   },
+   {
+    "text": "only",
+    "start": 596.62,
+    "end": 598.46,
+    "confidence": 0.0009
+   },
+   {
+    "text": "who",
+    "start": 598.46,
+    "end": 598.46,
+    "confidence": 0.0005
+   },
+   {
+    "text": "sits",
+    "start": 598.46,
+    "end": 598.78,
+    "confidence": 0.001
+   },
+   {
+    "text": "at",
+    "start": 598.78,
+    "end": 598.78,
+    "confidence": 0.0717
+   },
+   {
+    "text": "your",
+    "start": 598.78,
+    "end": 608.36,
+    "confidence": 0.0516
+   },
+   {
+    "text": "property.",
+    "start": 608.36,
+    "end": 611.8,
+    "confidence": 0.0004
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0317",
+  "speaker_id": "SPK1",
+  "start": 612.58,
+  "end": 613.98,
+  "text": "تبزير جالبيد",
+  "language": "ar",
+  "confidence": 0.333,
+  "words": [
+   {
+    "text": "تبزير",
+    "start": 612.58,
+    "end": 613.28,
+    "confidence": 0.3343
+   },
+   {
+    "text": "جالبيد",
+    "start": 613.28,
+    "end": 613.98,
+    "confidence": 0.3317
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0318",
+  "speaker_id": "SPK1",
+  "start": 614.78,
+  "end": 617.08,
+  "text": "عندي توقع حب بليس البيد",
+  "language": "ar",
+  "confidence": 0.3634,
+  "words": [
+   {
+    "text": "عندي",
+    "start": 614.78,
+    "end": 615.48,
+    "confidence": 0.0887
+   },
+   {
+    "text": "توقع",
+    "start": 615.48,
+    "end": 615.86,
+    "confidence": 0.5835
+   },
+   {
+    "text": "حب",
+    "start": 615.86,
+    "end": 616.28,
+    "confidence": 0.3595
+   },
+   {
+    "text": "بليس",
+    "start": 616.28,
+    "end": 616.48,
+    "confidence": 0.2136
+   },
+   {
+    "text": "البيد",
+    "start": 616.48,
+    "end": 617.08,
+    "confidence": 0.5718
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0319",
+  "speaker_id": "SPK1",
+  "start": 617.08,
+  "end": 619.86,
+  "text": "كنت معليف البيد وابنيليف البيد",
+  "language": "ar",
+  "confidence": 0.6303,
+  "words": [
+   {
+    "text": "كنت",
+    "start": 617.08,
+    "end": 617.6,
+    "confidence": 0.4249
+   },
+   {
+    "text": "معليف",
+    "start": 617.6,
+    "end": 618.1,
+    "confidence": 0.4777
+   },
+   {
+    "text": "البيد",
+    "start": 618.1,
+    "end": 618.5,
+    "confidence": 0.9156
+   },
+   {
+    "text": "وابنيليف",
+    "start": 618.5,
+    "end": 619.14,
+    "confidence": 0.3629
+   },
+   {
+    "text": "البيد",
+    "start": 619.14,
+    "end": 619.86,
+    "confidence": 0.9704
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0320",
+  "speaker_id": "SPK1",
+  "start": 621.84,
+  "end": 625.2,
+  "text": "حين ابن فرس حون طريقة نحن من حطة الوبرية شمكاستبتانا",
+  "language": "ar",
+  "confidence": 0.3675,
+  "words": [
+   {
+    "text": "حين",
+    "start": 621.84,
+    "end": 622.54,
+    "confidence": 0.2272
+   },
+   {
+    "text": "ابن",
+    "start": 622.54,
+    "end": 622.78,
+    "confidence": 0.4355
+   },
+   {
+    "text": "فرس",
+    "start": 622.78,
+    "end": 623.06,
+    "confidence": 0.2623
+   },
+   {
+    "text": "حون",
+    "start": 623.06,
+    "end": 623.22,
+    "confidence": 0.1328
+   },
+   {
+    "text": "طريقة",
+    "start": 623.22,
+    "end": 623.42,
+    "confidence": 0.5453
+   },
+   {
+    "text": "نحن",
+    "start": 623.42,
+    "end": 623.64,
+    "confidence": 0.5974
+   },
+   {
+    "text": "من",
+    "start": 623.64,
+    "end": 623.76,
+    "confidence": 0.223
+   },
+   {
+    "text": "حطة",
+    "start": 623.76,
+    "end": 624.0,
+    "confidence": 0.5103
+   },
+   {
+    "text": "الوبرية",
+    "start": 624.0,
+    "end": 624.3,
+    "confidence": 0.3306
+   },
+   {
+    "text": "شمكاستبتانا",
+    "start": 624.3,
+    "end": 625.2,
+    "confidence": 0.4102
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0321",
+  "speaker_id": "SPK1",
+  "start": 625.2,
+  "end": 627.02,
+  "text": "وحطة الموجد انزوطات لو انك الكليت",
+  "language": "ar",
+  "confidence": 0.4268,
+  "words": [
+   {
+    "text": "وحطة",
+    "start": 625.2,
+    "end": 625.52,
+    "confidence": 0.6342
+   },
+   {
+    "text": "الموجد",
+    "start": 625.52,
+    "end": 625.78,
+    "confidence": 0.5171
+   },
+   {
+    "text": "انزوطات",
+    "start": 625.78,
+    "end": 626.18,
+    "confidence": 0.3118
+   },
+   {
+    "text": "لو",
+    "start": 626.18,
+    "end": 626.4,
+    "confidence": 0.2304
+   },
+   {
+    "text": "انك",
+    "start": 626.4,
+    "end": 626.58,
+    "confidence": 0.4533
+   },
+   {
+    "text": "الكليت",
+    "start": 626.58,
+    "end": 627.02,
+    "confidence": 0.4141
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0322",
+  "speaker_id": "SPK1",
+  "start": 627.02,
+  "end": 631.01,
+  "text": "بابا ان بييف من مضلموطة لاني بيطبير البيطسي",
+  "language": "ar",
+  "confidence": 0.4632,
+  "words": [
+   {
+    "text": "بابا",
+    "start": 627.02,
+    "end": 627.56,
+    "confidence": 0.3336
+   },
+   {
+    "text": "ان",
+    "start": 627.56,
+    "end": 627.72,
+    "confidence": 0.237
+   },
+   {
+    "text": "بييف",
+    "start": 627.72,
+    "end": 628.72,
+    "confidence": 0.3756
+   },
+   {
+    "text": "من",
+    "start": 628.72,
+    "end": 629.08,
+    "confidence": 0.7928
+   },
+   {
+    "text": "مضلموطة",
+    "start": 629.08,
+    "end": 630.0,
+    "confidence": 0.4689
+   },
+   {
+    "text": "لاني",
+    "start": 630.0,
+    "end": 630.2,
+    "confidence": 0.5161
+   },
+   {
+    "text": "بيطبير",
+    "start": 630.2,
+    "end": 630.66,
+    "confidence": 0.4883
+   },
+   {
+    "text": "البيطسي",
+    "start": 630.66,
+    "end": 631.01,
+    "confidence": 0.4937
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0323",
+  "speaker_id": "SPK1",
+  "start": 631.68,
+  "end": 632.84,
+  "text": "خليبا لك احنا دينة بيجن",
+  "language": "ar",
+  "confidence": 0.5015,
+  "words": [
+   {
+    "text": "خليبا",
+    "start": 631.68,
+    "end": 631.94,
+    "confidence": 0.4565
+   },
+   {
+    "text": "لك",
+    "start": 631.94,
+    "end": 632.08,
+    "confidence": 0.6576
+   },
+   {
+    "text": "احنا",
+    "start": 632.08,
+    "end": 632.22,
+    "confidence": 0.5994
+   },
+   {
+    "text": "دينة",
+    "start": 632.22,
+    "end": 632.46,
+    "confidence": 0.3161
+   },
+   {
+    "text": "بيجن",
+    "start": 632.46,
+    "end": 632.84,
+    "confidence": 0.4777
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0324",
+  "speaker_id": "SPK1",
+  "start": 632.84,
+  "end": 636.6,
+  "text": "ووانه نحن عزين نوصر لك اكتر من 18 مليون طولة فمص",
+  "language": "ar",
+  "confidence": 0.4613,
+  "words": [
+   {
+    "text": "ووانه",
+    "start": 632.84,
+    "end": 633.2,
+    "confidence": 0.259
+   },
+   {
+    "text": "نحن",
+    "start": 633.2,
+    "end": 633.32,
+    "confidence": 0.5341
+   },
+   {
+    "text": "عزين",
+    "start": 633.32,
+    "end": 633.56,
+    "confidence": 0.5286
+   },
+   {
+    "text": "نوصر",
+    "start": 633.56,
+    "end": 634.16,
+    "confidence": 0.506
+   },
+   {
+    "text": "لك",
+    "start": 634.16,
+    "end": 634.66,
+    "confidence": 0.2103
+   },
+   {
+    "text": "اكتر",
+    "start": 634.66,
+    "end": 635.0,
+    "confidence": 0.5344
+   },
+   {
+    "text": "من",
+    "start": 635.0,
+    "end": 635.12,
+    "confidence": 0.8454
+   },
+   {
+    "text": "18",
+    "start": 635.12,
+    "end": 635.32,
+    "confidence": 0.1314
+   },
+   {
+    "text": "مليون",
+    "start": 635.32,
+    "end": 635.92,
+    "confidence": 0.4332
+   },
+   {
+    "text": "طولة",
+    "start": 635.92,
+    "end": 636.22,
+    "confidence": 0.5331
+   },
+   {
+    "text": "فمص",
+    "start": 636.22,
+    "end": 636.6,
+    "confidence": 0.5587
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0325",
+  "speaker_id": "SPK1",
+  "start": 636.6,
+  "end": 640.52,
+  "text": "فحنا بينا عنينة فلقس بالمضلم على مديرت لانوص نفس الوطة الوطة الوغة",
+  "language": "ar",
+  "confidence": 0.4708,
+  "words": [
+   {
+    "text": "فحنا",
+    "start": 636.6,
+    "end": 637.14,
+    "confidence": 0.7974
+   },
+   {
+    "text": "بينا",
+    "start": 637.14,
+    "end": 637.68,
+    "confidence": 0.435
+   },
+   {
+    "text": "عنينة",
+    "start": 637.68,
+    "end": 638.0,
+    "confidence": 0.549
+   },
+   {
+    "text": "فلقس",
+    "start": 638.0,
+    "end": 638.4,
+    "confidence": 0.4071
+   },
+   {
+    "text": "بالمضلم",
+    "start": 638.4,
+    "end": 638.8,
+    "confidence": 0.7128
+   },
+   {
+    "text": "على",
+    "start": 638.8,
+    "end": 638.96,
+    "confidence": 0.2409
+   },
+   {
+    "text": "مديرت",
+    "start": 638.96,
+    "end": 639.36,
+    "confidence": 0.36
+   },
+   {
+    "text": "لانوص",
+    "start": 639.36,
+    "end": 639.7,
+    "confidence": 0.3436
+   },
+   {
+    "text": "نفس",
+    "start": 639.7,
+    "end": 639.94,
+    "confidence": 0.8484
+   },
+   {
+    "text": "الوطة",
+    "start": 639.94,
+    "end": 640.28,
+    "confidence": 0.3988
+   },
+   {
+    "text": "الوطة",
+    "start": 640.28,
+    "end": 640.5,
+    "confidence": 0.3249
+   },
+   {
+    "text": "الوغة",
+    "start": 640.5,
+    "end": 640.52,
+    "confidence": 0.2314
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0326",
+  "speaker_id": "SPK1",
+  "start": 640.52,
+  "end": 642.94,
+  "text": "في الصحال General..",
+  "language": "mixed",
+  "confidence": 0.0319,
+  "words": [
+   {
+    "text": "في",
+    "start": 640.52,
+    "end": 640.96,
+    "confidence": 0.0612
+   },
+   {
+    "text": "الصحال",
+    "start": 640.96,
+    "end": 641.4,
+    "confidence": 0.033
+   },
+   {
+    "text": "General..",
+    "start": 641.4,
+    "end": 642.94,
+    "confidence": 0.0016
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0327",
+  "speaker_id": "SPK1",
+  "start": 642.94,
+  "end": 645.88,
+  "text": "مائل الزيج FIN هذه الأمو elves الشر celebrating",
+  "language": "mixed",
+  "confidence": 0.0354,
+  "words": [
+   {
+    "text": "مائل",
+    "start": 642.94,
+    "end": 643.88,
+    "confidence": 0.0609
+   },
+   {
+    "text": "الزيج",
+    "start": 643.88,
+    "end": 645.22,
+    "confidence": 0.1012
+   },
+   {
+    "text": "FIN",
+    "start": 645.22,
+    "end": 645.22,
+    "confidence": 0.0
+   },
+   {
+    "text": "هذه",
+    "start": 645.22,
+    "end": 645.8,
+    "confidence": 0.0
+   },
+   {
+    "text": "الأمو",
+    "start": 645.8,
+    "end": 645.88,
+    "confidence": 0.0974
+   },
+   {
+    "text": "elves",
+    "start": 645.88,
+    "end": 645.88,
+    "confidence": 0.0
+   },
+   {
+    "text": "الشر",
+    "start": 645.88,
+    "end": 645.88,
+    "confidence": 0.0237
+   },
+   {
+    "text": "celebrating",
+    "start": 645.88,
+    "end": 645.88,
+    "confidence": 0.0
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0328",
+  "speaker_id": "SPK1",
+  "start": 645.88,
+  "end": 645.9,
+  "text": "الم���أي جدا",
+  "language": "ar",
+  "confidence": 0.0382,
+  "words": [
+   {
+    "text": "الم���أي",
+    "start": 645.88,
+    "end": 645.88,
+    "confidence": 0.019
+   },
+   {
+    "text": "جدا",
+    "start": 645.88,
+    "end": 645.9,
+    "confidence": 0.0574
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0329",
+  "speaker_id": "SPK1",
+  "start": 649.42,
+  "end": 668.24,
+  "text": "أشandal أن القاطياء بنطن وعنية",
+  "language": "mixed",
+  "confidence": 0.0243,
+  "words": [
+   {
+    "text": "أشandal",
+    "start": 649.42,
+    "end": 650.82,
+    "confidence": 0.0185
+   },
+   {
+    "text": "أن",
+    "start": 650.82,
+    "end": 650.82,
+    "confidence": 0.0299
+   },
+   {
+    "text": "القاطياء",
+    "start": 650.82,
+    "end": 663.76,
+    "confidence": 0.0091
+   },
+   {
+    "text": "بنطن",
+    "start": 663.76,
+    "end": 668.16,
+    "confidence": 0.0251
+   },
+   {
+    "text": "وعنية",
+    "start": 668.16,
+    "end": 668.24,
+    "confidence": 0.0387
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0330",
+  "speaker_id": "SPK1",
+  "start": 668.24,
+  "end": 670.36,
+  "text": "لكن يبغى إيتواograph الأasan",
+  "language": "mixed",
+  "confidence": 0.0092,
+  "words": [
+   {
+    "text": "لكن",
+    "start": 668.24,
+    "end": 668.48,
+    "confidence": 0.0029
+   },
+   {
+    "text": "يبغى",
+    "start": 668.48,
+    "end": 668.48,
+    "confidence": 0.0202
+   },
+   {
+    "text": "إيتواograph",
+    "start": 668.48,
+    "end": 668.48,
+    "confidence": 0.0055
+   },
+   {
+    "text": "الأasan",
+    "start": 668.48,
+    "end": 670.36,
+    "confidence": 0.0082
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0331",
+  "speaker_id": "SPK1",
+  "start": 670.36,
+  "end": 673.78,
+  "text": "هل ليون مهزف أหشريك؟",
+  "language": "ar",
+  "confidence": 0.0455,
+  "words": [
+   {
+    "text": "هل",
+    "start": 670.36,
+    "end": 670.36,
+    "confidence": 0.1085
+   },
+   {
+    "text": "ليون",
+    "start": 670.36,
+    "end": 673.78,
+    "confidence": 0.0052
+   },
+   {
+    "text": "مهزف",
+    "start": 673.78,
+    "end": 673.78,
+    "confidence": 0.0225
+   },
+   {
+    "text": "أหشريك؟",
+    "start": 673.78,
+    "end": 673.78,
+    "confidence": 0.0458
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0332",
+  "speaker_id": "SPK1",
+  "start": 673.78,
+  "end": 676.22,
+  "text": "شاش في مفراء",
+  "language": "ar",
+  "confidence": 0.0134,
+  "words": [
+   {
+    "text": "شاش",
+    "start": 673.78,
+    "end": 674.54,
+    "confidence": 0.0142
+   },
+   {
+    "text": "في",
+    "start": 674.54,
+    "end": 675.4,
+    "confidence": 0.0023
+   },
+   {
+    "text": "مفراء",
+    "start": 675.4,
+    "end": 676.22,
+    "confidence": 0.0236
+   }
+  ]
+ }
+]

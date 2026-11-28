@@ -1,0 +1,66 @@
+[
+  {
+    "video": "Iceland in 3 Minutes.mp4",
+    "duration_seconds": 273.507875,
+    "language": "en",
+    "speech_interval_seconds": 212.58,
+    "settings_comparison": [
+      {
+        "threshold": 0.5,
+        "mean_pitch_hz": 236.0007199878059,
+        "variation_percent": 25.95483701934039,
+        "speech_coverage_percent": 2.248565246025026,
+        "accepted_frames": 239,
+        "example": {
+          "time_seconds": 160.9,
+          "pitch_hz": 227.65433896553014,
+          "relative_change_percent": -3.536591338664985
+        }
+      },
+      {
+        "threshold": 0.1,
+        "mean_pitch_hz": 224.14902870471425,
+        "variation_percent": 30.326094179137367,
+        "speech_coverage_percent": 16.558472104619437,
+        "accepted_frames": 1760,
+        "example": {
+          "time_seconds": 164.76,
+          "pitch_hz": 359.2973487916218,
+          "relative_change_percent": 60.29395749242661
+        }
+      }
+    ]
+  },
+  {
+    "video": "She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من.mp4",
+    "duration_seconds": 686.9855625,
+    "language": "ar",
+    "speech_interval_seconds": 534.36,
+    "settings_comparison": [
+      {
+        "threshold": 0.5,
+        "mean_pitch_hz": 223.62044723004794,
+        "variation_percent": 22.699920129020704,
+        "speech_coverage_percent": 16.217531252339246,
+        "accepted_frames": 4333,
+        "example": {
+          "time_seconds": 298.02,
+          "pitch_hz": 181.73609144327253,
+          "relative_change_percent": -18.730110017035773
+        }
+      },
+      {
+        "threshold": 0.1,
+        "mean_pitch_hz": 215.47546275700125,
+        "variation_percent": 23.573354777358023,
+        "speech_coverage_percent": 39.639943109514185,
+        "accepted_frames": 10591,
+        "example": {
+          "time_seconds": 293.14,
+          "pitch_hz": 252.59830469993753,
+          "relative_change_percent": 17.228338423294588
+        }
+      }
+    ]
+  }
+]

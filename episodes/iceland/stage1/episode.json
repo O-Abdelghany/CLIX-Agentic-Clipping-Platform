@@ -1,0 +1,20 @@
+{
+ "episode_id": "iceland",
+ "duration": 273.508,
+ "source": "Iceland in 3 Minutes.mp4",
+ "created_at": "2026-11-27T07:49:11+00:00",
+ "tools": {
+  "transcription": "openai-whisper (tiny)",
+  "sentences": "clix stage1 punctuation/segment grouping",
+  "speakers": "none: single-speaker placeholder",
+  "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+  "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s)"
+ },
+ "chunk_edges": [],
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection"
+ ],
+ "transcript_language": "en"
+}

@@ -1,0 +1,173 @@
+"""Stage 1 transcription: Whisper large-v3 on Groq's free tier, with a local fallback.
+
+Long audio is cut into chunks (Groq's free tier takes 25 MB per file). Each cut
+is moved to the nearest silence so no sentence is split, and the cut times are
+returned as `chunk_edges` for the Stage 1 checks. Every chunk's answer is
+cached on disk, so a re-run does not spend the free quota again.
+
+Output has the same shape as openai-whisper's result, so build.py reads both:
+    {'language': 'ar', 'segments': [{'start', 'end', 'text', 'confidence',
+                                     'words': [{'word', 'start', 'end', 'probability'}]}]}
+Groq gives no confidence per word, so word `probability` is None (never invented).
+Segment confidence = exp(avg_logprob), Whisper's own average token probability.
+"""
+import json
+import math
+import time
+from pathlib import Path
+
+from app.stage0.ingest import run_ffmpeg, AUDIO_ARGS
+
+GROQ_URL = 'https://api.groq.com/openai/v1/audio/transcriptions'
+MAX_BYTES = 24 * 1024 * 1024   # stay under Groq's 25 MB free-tier limit
+
+# A short mixed Egyptian Arabic + English example. Whisper copies the style of
+# its prompt, so English words are more likely to stay in Latin letters.
+MIXED_PROMPT = ('وبعدين الـ startup دي قفلت بعد 3 شهور، والـ feedback من الـ users كان مهم جدًا. '
+                'So we changed the product.')
+
+
+# ---------- Chunking ----------
+def plan_chunks(duration, silences=(), chunk_seconds=600, search=None):
+    """Return [(start, end), ...] covering 0..duration. Each cut is moved to the middle
+    of the longest silence within `search` seconds of the target, when there is one."""
+    if search is None:
+        search = min(30.0, chunk_seconds / 4)
+    cuts, t = [], chunk_seconds
+    while t < duration - search:
+        near = [s for s in silences if s['end'] > t - search and s['start'] < t + search]
+        if near:
+            best = max(near, key=lambda s: s['end'] - s['start'])
+            cut = (max(best['start'], t - search) + min(best['end'], t + search)) / 2
+        else:
+            cut = t
+        cuts.append(round(cut, 3))
+        t = cut + chunk_seconds
+    bounds = [0.0, *cuts, round(duration, 3)]
+    return list(zip(bounds[:-1], bounds[1:]))
+
+
+def cut_chunk(audio_path, start, end, dst):
+    run_ffmpeg(['-ss', f'{start:.3f}', '-t', f'{end - start:.3f}', '-i', str(audio_path), *AUDIO_ARGS, str(dst)])
+
+
+# ---------- Groq ----------
+def call_groq(path, *, api_key, model='whisper-large-v3', language=None, prompt=None,
+              post=None, sleep=time.sleep, max_retries=5):
+    """One transcription request. Waits and retries when Groq says the rate limit was hit."""
+    if post is None:
+        import requests
+        post = requests.post
+    if Path(path).stat().st_size > MAX_BYTES:
+        raise ValueError(f'{path} is over 24 MB; use shorter chunks.')
+    data = [('model', model), ('response_format', 'verbose_json'), ('temperature', '0'),
+            ('timestamp_granularities[]', 'word'), ('timestamp_granularities[]', 'segment')]
+    if language:
+        data.append(('language', language))
+    if prompt:
+        data.append(('prompt', prompt))
+    for attempt in range(max_retries):
+        with open(path, 'rb') as fh:
+            resp = post(GROQ_URL, headers={'Authorization': f'Bearer {api_key}'},
+                        data=data, files={'file': (Path(path).name, fh, 'audio/mpeg')}, timeout=300)
+        if resp.status_code == 200:
+            return resp.json()
+        if resp.status_code == 429 or resp.status_code >= 500:
+            wait = float(resp.headers.get('retry-after') or 20 * (attempt + 1))
+            print(f'Groq said {resp.status_code}; waiting {wait:.0f} s before retrying (free-tier limit).')
+            sleep(wait)
+            continue
+        raise RuntimeError(f'Groq error {resp.status_code}: {resp.text[:400]}')
+    raise RuntimeError('Groq kept refusing after several retries. Try again later or use --local-whisper.')
+
+
+def normalize_groq(resp):
+    """Groq returns words and segments as two lists; nest each word in the segment holding its midpoint."""
+    segments = []
+    for s in resp.get('segments') or []:
+        lp = s.get('avg_logprob')
+        segments.append({'start': float(s['start']), 'end': float(s['end']), 'text': s.get('text', '').strip(),
+                         'confidence': round(math.exp(lp), 4) if lp is not None else None, 'words': []})
+    segments.sort(key=lambda s: s['start'])
+    words = sorted((w for w in resp.get('words') or []), key=lambda w: float(w['start']))
+    for w in words:
+        word = {'word': w['word'], 'start': float(w['start']), 'end': float(w['end']), 'probability': None}
+        if not segments:
+            segments.append({'start': word['start'], 'end': word['end'], 'text': '', 'confidence': None, 'words': []})
+        mid = (word['start'] + word['end']) / 2
+        # The last segment that started before the word's middle. Moving forward only keeps
+        # words in time order even when Groq's segments overlap a little.
+        home = segments[0]
+        for seg in segments:
+            if seg['start'] <= mid:
+                home = seg
+            else:
+                break
+        home['words'].append(word)
+    return {'language': resp.get('language'), 'segments': [s for s in segments if s['words']]}
+
+
+def shift(result, offset):
+    for s in result['segments']:
+        s['start'] += offset; s['end'] += offset
+        for w in s['words']:
+            w['start'] += offset; w['end'] += offset
+    return result
+
+
+def merge(results):
+    """Join chunk results that are already shifted to episode time."""
+    langs = [r.get('language') for r in results if r.get('language')]
+    return {'language': max(set(langs), key=langs.count) if langs else None,
+            'segments': [s for r in results for s in r['segments']]}
+
+
+def transcribe_groq(audio_path, *, duration, api_key, cache_dir, silences=(), language=None,
+                    prompt=None, model='whisper-large-v3', chunk_seconds=600, call=call_groq):
+    """Transcribe the whole episode. Returns (result, chunk_edges)."""
+    cache_dir = Path(cache_dir); cache_dir.mkdir(parents=True, exist_ok=True)
+    chunks = plan_chunks(duration, silences, chunk_seconds)
+    settings = {'model': model, 'language': language, 'prompt': prompt}
+    parts = []
+    for i, (start, end) in enumerate(chunks):
+        cached = cache_dir / f'chunk_{i:03d}.json'
+        if cached.exists():
+            saved = json.loads(cached.read_text(encoding='utf-8'))
+            if saved.get('settings') == settings and saved.get('window') == [start, end]:
+                parts.append(shift(normalize_groq(saved['response']), start)); continue
+        piece = cache_dir / f'chunk_{i:03d}.mp3'
+        cut_chunk(audio_path, start, end, piece)
+        print(f'Transcribing chunk {i + 1}/{len(chunks)} ({start:.0f}-{end:.0f} s) with Groq {model}...')
+        resp = call(piece, api_key=api_key, model=model, language=language, prompt=prompt)
+        cached.write_text(json.dumps({'settings': settings, 'window': [start, end], 'response': resp},
+                                     ensure_ascii=False), encoding='utf-8')
+        piece.unlink(missing_ok=True)
+        parts.append(shift(normalize_groq(resp), start))
+    return clamp(merge(parts), duration), [c[0] for c in chunks[1:]]
+
+
+def clamp(result, duration):
+    """Whisper sometimes stamps the last words a little past the end of the audio."""
+    for s in result['segments']:
+        for w in s['words']:
+            w['start'] = min(max(w['start'], 0.0), duration)
+            w['end'] = min(max(w['end'], w['start']), duration)
+        s['start'] = min(max(s['start'], 0.0), duration)
+        s['end'] = min(max(s['end'], s['start']), duration)
+    return result
+
+
+def transcribe_local(audio_path, *, language=None, prompt=None, model_size='large-v3'):
+    """Fallback on your own computer with faster-whisper (free, slow on CPU)."""
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError as err:
+        raise RuntimeError('pip install faster-whisper to use the local fallback') from err
+    model = WhisperModel(model_size, device='cpu', compute_type='int8')
+    segs, info = model.transcribe(str(audio_path), language=language, initial_prompt=prompt,
+                                  word_timestamps=True, vad_filter=True)
+    segments = [{'start': s.start, 'end': s.end, 'text': s.text.strip(),
+                 'confidence': round(math.exp(s.avg_logprob), 4),
+                 'words': [{'word': w.word, 'start': w.start, 'end': w.end, 'probability': w.probability} for w in s.words]}
+                for s in segs]
+    return {'language': info.language, 'segments': [s for s in segments if s['words']]}, []
