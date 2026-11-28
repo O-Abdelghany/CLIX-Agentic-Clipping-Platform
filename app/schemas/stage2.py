@@ -1,0 +1,129 @@
+"""Pydantic formats for what each Stage 2 model pass returns.
+
+Fields follow the tables in MDs/CLIX Stage 2 Video understanding.md.
+Rule "allow empty answers": any field whose true answer may be "none" is
+nullable or an empty list, so the model is never forced to invent something.
+These models check types and allowed values only. Code in app/stage2/validate.py
+checks that every ID exists and that things are in order.
+"""
+
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict
+
+SEGMENT_KINDS = ("main", "tangent", "ad", "intro", "outro", "other")
+MOMENT_TYPES = ("story", "joke", "advice", "opinion", "debate", "fact")
+LINK_TYPES = ("refers_to", "answers", "continues", "sets_up")
+
+
+class _Out(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+
+# ---------- Pass 1: skeleton ----------
+
+class SkeletonSegment(_Out):
+    start_id: str
+    end_id: str
+    title: str
+    summary: str
+    thread: str | None = None  # topic name; segments on the same topic share it
+    kind: Literal["main", "tangent", "ad", "intro", "outro", "other"]
+    unfinished: bool = False  # window mode only: may continue past the window
+
+
+class Entity(_Out):
+    name: str
+    first_mention_id: str
+    intro: str
+
+
+class Pass1Output(_Out):
+    segments: list[SkeletonSegment]
+    entities: list[Entity] = []
+    episode_summary: str | None = None
+
+
+# ---------- Pass 2: detail (one worker per segment) ----------
+
+class Span(_Out):
+    start_id: str
+    end_id: str
+
+
+class Parts(_Out):
+    setup: Span | None = None
+    point: Span | None = None
+    landing: Span | None = None
+
+
+class Question(_Out):
+    question_id: str
+    answer_start_id: str | None = None  # None when the answer is not in this segment
+    answer_end_id: str | None = None
+
+
+class Hook(_Out):
+    sentence_id: str
+    why: str
+    makes_sense_alone: bool
+    gives_away_answer: bool
+
+
+class NeedsContext(_Out):
+    phrase: str
+    sentence_id: str
+    points_to: str | None = None  # None when unknown; Pass 3 may fill it
+
+
+class Reaction(_Out):
+    type: str  # e.g. laughter, challenge
+    who: str | None = None
+    sentence_id: str | None = None
+    event_id: str | None = None
+    trigger_ids: list[str] = []
+
+
+class Moment(_Out):
+    type: Literal["story", "joke", "advice", "opinion", "debate", "fact"]
+    start_id: str
+    end_id: str
+    confidence: float | None = None
+    parts: Parts = Parts()
+    complete: bool
+    cut_at_start: bool = False
+    cut_at_end: bool = False
+    hook_candidates: list[Hook] = []
+    value: str | None = None
+    needs_context: list[NeedsContext] = []
+    reactions: list[Reaction] = []
+
+
+class UnresolvedReference(_Out):
+    ref_id: str
+    phrase: str
+    sentence_id: str
+
+
+class Pass2Output(_Out):
+    ad: bool
+    questions: list[Question] = []
+    moments: list[Moment] = []
+    unresolved_references: list[UnresolvedReference] = []
+
+
+# ---------- Pass 3: links ----------
+
+class Link(_Out):
+    type: Literal["refers_to", "answers", "continues", "sets_up"]
+    # A link joins two sentences (preferred) or two segments.
+    source_id: str | None = None
+    target_id: str | None = None
+    source_segment: str | None = None
+    target_segment: str | None = None
+    ref_id: str | None = None
+    confidence: float | None = None
+
+
+class Pass3Output(_Out):
+    links: list[Link] = []
