@@ -1,6 +1,8 @@
 """The only place in CLIX that calls a language model.
 
-Provider and model come from environment variables (see LLMConfig.from_env):
+Provider and model come from environment variables, or from a `.env` file in the
+project folder (git-ignored; copy .env.example). Real environment variables win.
+See LLMConfig.from_env.
 the Google Gemini API free tier by default, local Ollama as the backup.
 
     from app.llm import call_model
@@ -30,6 +32,7 @@ import time
 import urllib.error
 import urllib.request
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import TypeVar
 
 from pydantic import BaseModel, ValidationError
@@ -63,6 +66,28 @@ class HTTPStatusError(LLMError):
 
 # ---------------- config ----------------
 
+# The project's .env file. Tests set this to None so they never read a real key.
+ENV_FILE: Path | None = Path(__file__).resolve().parent.parent / ".env"
+
+
+def read_env_file(path: Path) -> dict[str, str]:
+    """Read KEY=VALUE lines. Skips comments, blank lines and empty values; strips quotes."""
+    values = {}
+    try:
+        lines = path.read_text(encoding="utf-8-sig").splitlines()
+    except (OSError, UnicodeDecodeError):
+        return values
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        value = value.strip().strip('"').strip("'")
+        if value:
+            values[key.strip()] = value
+    return values
+
+
 def _flag(value: str | None) -> bool:
     return (value or "").strip().lower() in ("1", "true", "yes", "on")
 
@@ -81,8 +106,11 @@ class LLMConfig:
     timeout: float = 300.0
 
     @classmethod
-    def from_env(cls) -> "LLMConfig":
-        env = os.environ.get
+    def from_env(cls, env_file: Path | None = None) -> "LLMConfig":
+        """Settings from the environment, then from the .env file (ENV_FILE by default)."""
+        path = env_file if env_file is not None else ENV_FILE
+        merged = {**(read_env_file(path) if path else {}), **os.environ}
+        env = merged.get
 
         def number(name, kind, default):
             raw = env(name)

@@ -94,7 +94,7 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Run all tests: `python -m unittest discover tests`
 - Check a Stage 1 delivery (checks 1–11): `python -m app.stage2.prep data/episodes/<episode_id>` (exit code 1 on errors). Try it on the synthetic fixture: `python -m app.stage2.prep tests/fixtures/synthetic_001`
 - Estimated Pass 1 size of an episode (rough until a model is chosen): `python -m app.stage2.lines data/episodes/<episode_id>`
-- Model setup (once per person): make a free key in Google AI Studio, then in PowerShell `$env:GEMINI_API_KEY = "..."`. Other settings are in `.env.example`. Check it works: `python -m app.llm check`
+- Model setup (once per person): make a free key in Google AI Studio, copy `.env.example` to `.env` and put the key in `.env` (git-ignored; never put a key in `.env.example`). Check it works: `python -m app.llm check`
 - Run Stage 2 on the sample episode: add the command here once it exists.
 
 ## How to work
