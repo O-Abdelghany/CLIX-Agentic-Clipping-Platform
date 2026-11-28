@@ -1,0 +1,55 @@
+{
+ "ar_mixed": {
+  "checks": {
+   "pass": 9,
+   "warn": 0,
+   "fail": 0,
+   "skipped": 2,
+   "manual": 6
+  },
+  "not_implemented": [],
+  "tools": {
+   "transcription": "Groq whisper-large-v3 (language=auto, prompt=mixed)",
+   "sentences": "clix stage1 punctuation/segment grouping",
+   "speakers": "pyannote speaker-diarization-community-1",
+   "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+   "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s) + PANNs sound event detection"
+  },
+  "events": {
+   "silence": 1,
+   "laughter": 0,
+   "music": 0
+  },
+  "speakers": [
+   "SPK1",
+   "SPK2"
+  ],
+  "turns": 13
+ },
+ "en_richard": {
+  "checks": {
+   "pass": 8,
+   "warn": 1,
+   "fail": 0,
+   "skipped": 2,
+   "manual": 6
+  },
+  "not_implemented": [],
+  "tools": {
+   "transcription": "Groq whisper-large-v3 (language=en, prompt=none)",
+   "sentences": "clix stage1 punctuation/segment grouping",
+   "speakers": "pyannote speaker-diarization-community-1",
+   "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+   "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s) + PANNs sound event detection"
+  },
+  "events": {
+   "silence": 3,
+   "laughter": 0,
+   "music": 3
+  },
+  "speakers": [
+   "SPK1"
+  ],
+  "turns": 30
+ }
+}

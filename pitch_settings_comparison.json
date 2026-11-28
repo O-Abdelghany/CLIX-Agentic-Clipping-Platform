@@ -1,0 +1,218 @@
+[
+  {
+    "frame_length": 512,
+    "threshold": 0.1,
+    "speech_coverage_percent": 41.67,
+    "mean_hz": 183.51,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 43.55
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 36.99
+      }
+    ]
+  },
+  {
+    "frame_length": 512,
+    "threshold": 0.3,
+    "speech_coverage_percent": 23.93,
+    "mean_hz": 194.83,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 25.48
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 23.7
+      }
+    ]
+  },
+  {
+    "frame_length": 512,
+    "threshold": 0.5,
+    "speech_coverage_percent": 6.16,
+    "mean_hz": 217.33,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 12.26
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 3.18
+      }
+    ]
+  },
+  {
+    "frame_length": 1024,
+    "threshold": 0.1,
+    "speech_coverage_percent": 40.32,
+    "mean_hz": 184.03,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 41.29
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 37.28
+      }
+    ]
+  },
+  {
+    "frame_length": 1024,
+    "threshold": 0.3,
+    "speech_coverage_percent": 26.23,
+    "mean_hz": 188.61,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 25.16
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 27.17
+      }
+    ]
+  },
+  {
+    "frame_length": 1024,
+    "threshold": 0.5,
+    "speech_coverage_percent": 14.65,
+    "mean_hz": 192.49,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 16.13
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 13.01
+      }
+    ]
+  },
+  {
+    "frame_length": 2048,
+    "threshold": 0.1,
+    "speech_coverage_percent": 36.28,
+    "mean_hz": 187.0,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 32.58
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 37.28
+      }
+    ]
+  },
+  {
+    "frame_length": 2048,
+    "threshold": 0.3,
+    "speech_coverage_percent": 20.68,
+    "mean_hz": 189.89,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 18.06
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 23.41
+      }
+    ]
+  },
+  {
+    "frame_length": 2048,
+    "threshold": 0.5,
+    "speech_coverage_percent": 10.66,
+    "mean_hz": 190.64,
+    "large_adjacent_jump_count": 0,
+    "sections": [
+      {
+        "start": 10,
+        "end": 20,
+        "speech_coverage_percent": 0.0
+      },
+      {
+        "start": 90,
+        "end": 100,
+        "speech_coverage_percent": 11.94
+      },
+      {
+        "start": 180,
+        "end": 190,
+        "speech_coverage_percent": 9.83
+      }
+    ]
+  }
+]

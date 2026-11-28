@@ -1,0 +1,16 @@
+{
+ "episode_id": "en_richard",
+ "duration": 226.348,
+ "source": "Secrets of success in 8 words, 3 minutes   Richard St. John",
+ "created_at": "2026-11-28T22:04:59+00:00",
+ "tools": {
+  "transcription": "Groq whisper-large-v3 (language=en, prompt=none)",
+  "sentences": "clix stage1 punctuation/segment grouping",
+  "speakers": "pyannote speaker-diarization-community-1",
+  "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+  "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s) + PANNs sound event detection"
+ },
+ "chunk_edges": [],
+ "not_implemented": [],
+ "transcript_language": "English"
+}

@@ -1,0 +1,5838 @@
+{
+  "text": " If you watch TV, you will see a lot of news about war in conflict pretty much everywhere. It's depressing. That's why I turned off the news and escaped to a country that doesn't make the news. Because this is the most peaceful country in the world and it's cold, Iceland. Iceland has no military. It has full gender equality. Great air quality. Great healthcare. Very high wages. Very low crime rate. It has no corruption, no McDonald's and no mosquitoes. This can be the best place to live in despite the ridiculous weather. It's cold, cold, really cold. This is just a story of one peaceful country. Imagine how the world would look like if every country was as peaceful as Iceland. That's one minute. See tomorrow. Hi. What I'm holding right now is probably one of the most interesting tomatoes in the world. Because this tomato is grown in a place where it shouldn't grow. Cold, cold, Iceland. Really cold. People in Iceland want it to eat vegetables. So they use Iceland's really hard volcanic water to eat a greenhouse and use Iceland's really cold clean water to water the greenhouse and grow to meters a hundred percent from green energy. No fossil fuels, no warmth to the environment, just tomatoes growing near a glacier with the help of water. The even made a tomato beer out of it. This is how half of Iceland's vegetables are grown and how humans eat from the planet without hurting the planet. So now in Iceland and hopefully all over the world. That's one minute. See you tomorrow. This is my sister. Hi, I'm Naya. In her bank account she has a $300 total but she came to Iceland for a 20 hour layover. Only to realize that Iceland will get her broke. She took a bus to see the city 40 bucks. She ate lunch 30 bucks. She wanted clothes. Oh, that's... Two expense. To see the nearest attraction, the blue lagoon. She has to pay a hundred bucks. To buy the cheap groceries, $4, $6, $12 are normal prices here. This is why Iceland is one of the most expensive countries in the world for tourists. Where at 20 hour layover can break your bank. At the end of her 20 hours layover, she was sent with a little bit of an Icelandic souvenir. Not that $10 mini snowman. But the $5 Icelandic air. $5 for air. That's one minute. See you tomorrow. I hope you fell in love with Iceland as much as I did. It was a very hard country to visit and make those videos. You had to be productive all the damn time. That's why I recommend you actually take a productivity class on Skillshare. What is Skillshare? It's the sponsor of this video. Essentially it's a place with thousands and thousands of courses and projects that you can take to learn any skill that you want. And most classes are 60 minutes or less. So you can learn at your own pace. You can get feedback from the Unity members. You can engage in projects and learn a new skill. For example, you can learn about productivity. Take this class. Real productivity. How could build habits that last? Maybe after you take that video, you can actually make a thousand videos in a thousand days because really it's all about efficient time management and productivity. Skillshare not only sponsored me but also sponsored you. So if you click on this link below, you will get two months free of free membership. I highly recommend that you have nothing to lose at the end of the day. Skillshare is a net positive in your life. That's more than a minute. See you tomorrow.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 5.06,
+      "end": 11.1,
+      "text": " If you watch TV, you will see a lot of news about war in conflict pretty much everywhere.",
+      "tokens": [
+        50364,
+        759,
+        291,
+        1159,
+        3558,
+        11,
+        291,
+        486,
+        536,
+        257,
+        688,
+        295,
+        2583,
+        466,
+        1516,
+        294,
+        6596,
+        1238,
+        709,
+        5315,
+        13,
+        50928
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3799937321589543,
+      "compression_ratio": 1.5257731958762886,
+      "no_speech_prob": 0.16232046484947205,
+      "words": [
+        {
+          "word": " If",
+          "start": 5.06,
+          "end": 5.7,
+          "probability": 0.46020305156707764
+        },
+        {
+          "word": " you",
+          "start": 5.7,
+          "end": 6.0,
+          "probability": 0.9931256771087646
+        },
+        {
+          "word": " watch",
+          "start": 6.0,
+          "end": 6.28,
+          "probability": 0.9165600538253784
+        },
+        {
+          "word": " TV,",
+          "start": 6.28,
+          "end": 6.78,
+          "probability": 0.8674212694168091
+        },
+        {
+          "word": " you",
+          "start": 6.92,
+          "end": 7.12,
+          "probability": 0.98233562707901
+        },
+        {
+          "word": " will",
+          "start": 7.12,
+          "end": 7.3,
+          "probability": 0.5001372694969177
+        },
+        {
+          "word": " see",
+          "start": 7.3,
+          "end": 7.42,
+          "probability": 0.998130738735199
+        },
+        {
+          "word": " a",
+          "start": 7.42,
+          "end": 7.7,
+          "probability": 0.9409408569335938
+        },
+        {
+          "word": " lot",
+          "start": 7.7,
+          "end": 7.84,
+          "probability": 0.9981289505958557
+        },
+        {
+          "word": " of",
+          "start": 7.84,
+          "end": 8.1,
+          "probability": 0.976994514465332
+        },
+        {
+          "word": " news",
+          "start": 8.1,
+          "end": 8.36,
+          "probability": 0.9981877207756042
+        },
+        {
+          "word": " about",
+          "start": 8.36,
+          "end": 8.72,
+          "probability": 0.9931754469871521
+        },
+        {
+          "word": " war",
+          "start": 8.72,
+          "end": 9.16,
+          "probability": 0.7642636895179749
+        },
+        {
+          "word": " in",
+          "start": 9.16,
+          "end": 9.46,
+          "probability": 0.9039701819419861
+        },
+        {
+          "word": " conflict",
+          "start": 9.46,
+          "end": 9.88,
+          "probability": 0.9295257329940796
+        },
+        {
+          "word": " pretty",
+          "start": 9.88,
+          "end": 10.12,
+          "probability": 0.6142657995223999
+        },
+        {
+          "word": " much",
+          "start": 10.12,
+          "end": 10.5,
+          "probability": 0.9993162155151367
+        },
+        {
+          "word": " everywhere.",
+          "start": 10.5,
+          "end": 11.1,
+          "probability": 0.9942413568496704
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 11.52,
+      "end": 12.64,
+      "text": " It's depressing.",
+      "tokens": [
+        50928,
+        467,
+        311,
+        36355,
+        13,
+        50988
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3799937321589543,
+      "compression_ratio": 1.5257731958762886,
+      "no_speech_prob": 0.16232046484947205,
+      "words": [
+        {
+          "word": " It's",
+          "start": 11.52,
+          "end": 11.96,
+          "probability": 0.8921412229537964
+        },
+        {
+          "word": " depressing.",
+          "start": 11.96,
+          "end": 12.64,
+          "probability": 0.7467399835586548
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 13.76,
+      "end": 18.76,
+      "text": " That's why I turned off the news and escaped to a country that doesn't make the news.",
+      "tokens": [
+        50988,
+        663,
+        311,
+        983,
+        286,
+        3574,
+        766,
+        264,
+        2583,
+        293,
+        20397,
+        281,
+        257,
+        1941,
+        300,
+        1177,
+        380,
+        652,
+        264,
+        2583,
+        13,
+        51372
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3799937321589543,
+      "compression_ratio": 1.5257731958762886,
+      "no_speech_prob": 0.16232046484947205,
+      "words": [
+        {
+          "word": " That's",
+          "start": 13.76,
+          "end": 13.88,
+          "probability": 0.9540697038173676
+        },
+        {
+          "word": " why",
+          "start": 13.88,
+          "end": 14.06,
+          "probability": 0.995800793170929
+        },
+        {
+          "word": " I",
+          "start": 14.06,
+          "end": 14.3,
+          "probability": 0.956667959690094
+        },
+        {
+          "word": " turned",
+          "start": 14.3,
+          "end": 14.52,
+          "probability": 0.5748651623725891
+        },
+        {
+          "word": " off",
+          "start": 14.52,
+          "end": 14.82,
+          "probability": 0.8584566116333008
+        },
+        {
+          "word": " the",
+          "start": 14.82,
+          "end": 14.94,
+          "probability": 0.9721363186836243
+        },
+        {
+          "word": " news",
+          "start": 14.94,
+          "end": 15.16,
+          "probability": 0.9964973330497742
+        },
+        {
+          "word": " and",
+          "start": 15.16,
+          "end": 15.48,
+          "probability": 0.9404681324958801
+        },
+        {
+          "word": " escaped",
+          "start": 15.48,
+          "end": 15.78,
+          "probability": 0.8903406262397766
+        },
+        {
+          "word": " to",
+          "start": 15.78,
+          "end": 16.06,
+          "probability": 0.8016520142555237
+        },
+        {
+          "word": " a",
+          "start": 16.06,
+          "end": 16.1,
+          "probability": 0.8857093453407288
+        },
+        {
+          "word": " country",
+          "start": 16.1,
+          "end": 16.44,
+          "probability": 0.9979366064071655
+        },
+        {
+          "word": " that",
+          "start": 16.44,
+          "end": 16.78,
+          "probability": 0.9913164377212524
+        },
+        {
+          "word": " doesn't",
+          "start": 16.78,
+          "end": 17.34,
+          "probability": 0.9937343001365662
+        },
+        {
+          "word": " make",
+          "start": 17.34,
+          "end": 17.68,
+          "probability": 0.9865873456001282
+        },
+        {
+          "word": " the",
+          "start": 17.68,
+          "end": 18.04,
+          "probability": 0.9711417555809021
+        },
+        {
+          "word": " news.",
+          "start": 18.04,
+          "end": 18.76,
+          "probability": 0.896523118019104
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 19.78,
+      "end": 24.76,
+      "text": " Because this is the most peaceful country in the world and it's cold, Iceland.",
+      "tokens": [
+        51372,
+        1436,
+        341,
+        307,
+        264,
+        881,
+        13962,
+        1941,
+        294,
+        264,
+        1002,
+        293,
+        309,
+        311,
+        3554,
+        11,
+        28004,
+        13,
+        51662
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3799937321589543,
+      "compression_ratio": 1.5257731958762886,
+      "no_speech_prob": 0.16232046484947205,
+      "words": [
+        {
+          "word": " Because",
+          "start": 19.78,
+          "end": 20.18,
+          "probability": 0.9566000699996948
+        },
+        {
+          "word": " this",
+          "start": 20.18,
+          "end": 20.56,
+          "probability": 0.9901755452156067
+        },
+        {
+          "word": " is",
+          "start": 20.56,
+          "end": 20.84,
+          "probability": 0.9960992336273193
+        },
+        {
+          "word": " the",
+          "start": 20.84,
+          "end": 21.0,
+          "probability": 0.9973011612892151
+        },
+        {
+          "word": " most",
+          "start": 21.0,
+          "end": 21.16,
+          "probability": 0.9936808347702026
+        },
+        {
+          "word": " peaceful",
+          "start": 21.16,
+          "end": 21.54,
+          "probability": 0.9861115217208862
+        },
+        {
+          "word": " country",
+          "start": 21.54,
+          "end": 21.98,
+          "probability": 0.9960058331489563
+        },
+        {
+          "word": " in",
+          "start": 21.98,
+          "end": 22.24,
+          "probability": 0.9970411658287048
+        },
+        {
+          "word": " the",
+          "start": 22.24,
+          "end": 22.38,
+          "probability": 0.9955917000770569
+        },
+        {
+          "word": " world",
+          "start": 22.38,
+          "end": 22.78,
+          "probability": 0.9973843693733215
+        },
+        {
+          "word": " and",
+          "start": 22.78,
+          "end": 23.1,
+          "probability": 0.6850977540016174
+        },
+        {
+          "word": " it's",
+          "start": 23.1,
+          "end": 23.4,
+          "probability": 0.9054948091506958
+        },
+        {
+          "word": " cold,",
+          "start": 23.4,
+          "end": 23.72,
+          "probability": 0.5406171679496765
+        },
+        {
+          "word": " Iceland.",
+          "start": 24.2,
+          "end": 24.76,
+          "probability": 0.41556960344314575
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 25.86,
+      "end": 27.48,
+      "text": " Iceland has no military.",
+      "tokens": [
+        51662,
+        28004,
+        575,
+        572,
+        4632,
+        13,
+        51820
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.3799937321589543,
+      "compression_ratio": 1.5257731958762886,
+      "no_speech_prob": 0.16232046484947205,
+      "words": [
+        {
+          "word": " Iceland",
+          "start": 25.86,
+          "end": 26.32,
+          "probability": 0.9935317635536194
+        },
+        {
+          "word": " has",
+          "start": 26.32,
+          "end": 26.62,
+          "probability": 0.9968409538269043
+        },
+        {
+          "word": " no",
+          "start": 26.62,
+          "end": 27.04,
+          "probability": 0.9912993311882019
+        },
+        {
+          "word": " military.",
+          "start": 27.04,
+          "end": 27.48,
+          "probability": 0.4990341365337372
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 2748,
+      "start": 28.42,
+      "end": 30.72,
+      "text": " It has full gender equality.",
+      "tokens": [
+        50376,
+        467,
+        575,
+        1577,
+        7898,
+        14949,
+        13,
+        50588
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " It",
+          "start": 28.42,
+          "end": 29.14,
+          "probability": 0.2752223014831543
+        },
+        {
+          "word": " has",
+          "start": 29.14,
+          "end": 29.46,
+          "probability": 0.9847899079322815
+        },
+        {
+          "word": " full",
+          "start": 29.46,
+          "end": 29.82,
+          "probability": 0.9478882551193237
+        },
+        {
+          "word": " gender",
+          "start": 29.82,
+          "end": 30.14,
+          "probability": 0.8285359144210815
+        },
+        {
+          "word": " equality.",
+          "start": 30.14,
+          "end": 30.72,
+          "probability": 0.9948691129684448
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 2748,
+      "start": 31.700000000000003,
+      "end": 33.68,
+      "text": " Great air quality.",
+      "tokens": [
+        50588,
+        3769,
+        1988,
+        3125,
+        13,
+        50696
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " Great",
+          "start": 31.700000000000003,
+          "end": 32.42,
+          "probability": 0.7686686515808105
+        },
+        {
+          "word": " air",
+          "start": 32.42,
+          "end": 33.08,
+          "probability": 0.7819057106971741
+        },
+        {
+          "word": " quality.",
+          "start": 33.08,
+          "end": 33.68,
+          "probability": 0.8721573948860168
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 2748,
+      "start": 34.38,
+      "end": 35.18,
+      "text": " Great healthcare.",
+      "tokens": [
+        50696,
+        3769,
+        8884,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " Great",
+          "start": 34.38,
+          "end": 34.6,
+          "probability": 0.9642340540885925
+        },
+        {
+          "word": " healthcare.",
+          "start": 34.6,
+          "end": 35.18,
+          "probability": 0.5218050479888916
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 2748,
+      "start": 35.6,
+      "end": 36.5,
+      "text": " Very high wages.",
+      "tokens": [
+        50764,
+        4372,
+        1090,
+        20097,
+        13,
+        50828
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " Very",
+          "start": 35.6,
+          "end": 35.94,
+          "probability": 0.9743723273277283
+        },
+        {
+          "word": " high",
+          "start": 35.94,
+          "end": 36.22,
+          "probability": 0.9890711307525635
+        },
+        {
+          "word": " wages.",
+          "start": 36.22,
+          "end": 36.5,
+          "probability": 0.974965512752533
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 2748,
+      "start": 36.9,
+      "end": 38.06,
+      "text": " Very low crime rate.",
+      "tokens": [
+        50828,
+        4372,
+        2295,
+        7206,
+        3314,
+        13,
+        50892
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " Very",
+          "start": 36.9,
+          "end": 37.18,
+          "probability": 0.9705846905708313
+        },
+        {
+          "word": " low",
+          "start": 37.18,
+          "end": 37.46,
+          "probability": 0.9991752505302429
+        },
+        {
+          "word": " crime",
+          "start": 37.46,
+          "end": 37.74,
+          "probability": 0.9430570006370544
+        },
+        {
+          "word": " rate.",
+          "start": 37.74,
+          "end": 38.06,
+          "probability": 0.8123968839645386
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 2748,
+      "start": 38.18,
+      "end": 41.9,
+      "text": " It has no corruption, no McDonald's and no mosquitoes.",
+      "tokens": [
+        50892,
+        467,
+        575,
+        572,
+        17959,
+        11,
+        572,
+        16889,
+        311,
+        293,
+        572,
+        39394,
+        13,
+        51128
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " It",
+          "start": 38.18,
+          "end": 38.28,
+          "probability": 0.9858139157295227
+        },
+        {
+          "word": " has",
+          "start": 38.28,
+          "end": 38.7,
+          "probability": 0.9981880784034729
+        },
+        {
+          "word": " no",
+          "start": 38.7,
+          "end": 39.12,
+          "probability": 0.9777498841285706
+        },
+        {
+          "word": " corruption,",
+          "start": 39.12,
+          "end": 39.62,
+          "probability": 0.9870150089263916
+        },
+        {
+          "word": " no",
+          "start": 40.08,
+          "end": 40.24,
+          "probability": 0.9475787878036499
+        },
+        {
+          "word": " McDonald's",
+          "start": 40.24,
+          "end": 40.9,
+          "probability": 0.7566346824169159
+        },
+        {
+          "word": " and",
+          "start": 40.9,
+          "end": 41.2,
+          "probability": 0.7433569431304932
+        },
+        {
+          "word": " no",
+          "start": 41.2,
+          "end": 41.48,
+          "probability": 0.7561647295951843
+        },
+        {
+          "word": " mosquitoes.",
+          "start": 41.48,
+          "end": 41.9,
+          "probability": 0.4374765157699585
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 2748,
+      "start": 42.92,
+      "end": 47.26,
+      "text": " This can be the best place to live in despite the ridiculous weather.",
+      "tokens": [
+        51128,
+        639,
+        393,
+        312,
+        264,
+        1151,
+        1081,
+        281,
+        1621,
+        294,
+        7228,
+        264,
+        11083,
+        5503,
+        13,
+        51336
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " This",
+          "start": 42.92,
+          "end": 43.22,
+          "probability": 0.9888355135917664
+        },
+        {
+          "word": " can",
+          "start": 43.22,
+          "end": 43.46,
+          "probability": 0.9958446621894836
+        },
+        {
+          "word": " be",
+          "start": 43.46,
+          "end": 43.66,
+          "probability": 0.9971188306808472
+        },
+        {
+          "word": " the",
+          "start": 43.66,
+          "end": 43.86,
+          "probability": 0.997541069984436
+        },
+        {
+          "word": " best",
+          "start": 43.86,
+          "end": 44.2,
+          "probability": 0.9990326166152954
+        },
+        {
+          "word": " place",
+          "start": 44.2,
+          "end": 44.56,
+          "probability": 0.9969989061355591
+        },
+        {
+          "word": " to",
+          "start": 44.56,
+          "end": 44.76,
+          "probability": 0.9983612895011902
+        },
+        {
+          "word": " live",
+          "start": 44.76,
+          "end": 45.0,
+          "probability": 0.9967049956321716
+        },
+        {
+          "word": " in",
+          "start": 45.0,
+          "end": 45.4,
+          "probability": 0.9933763146400452
+        },
+        {
+          "word": " despite",
+          "start": 45.4,
+          "end": 45.82,
+          "probability": 0.6058495044708252
+        },
+        {
+          "word": " the",
+          "start": 45.82,
+          "end": 46.06,
+          "probability": 0.8237671852111816
+        },
+        {
+          "word": " ridiculous",
+          "start": 46.06,
+          "end": 46.42,
+          "probability": 0.332832932472229
+        },
+        {
+          "word": " weather.",
+          "start": 46.42,
+          "end": 47.26,
+          "probability": 0.9992808699607849
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 2748,
+      "start": 48.24,
+      "end": 51.32,
+      "text": " It's cold, cold, really cold.",
+      "tokens": [
+        51392,
+        467,
+        311,
+        3554,
+        11,
+        3554,
+        11,
+        534,
+        3554,
+        13,
+        51572
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " It's",
+          "start": 48.24,
+          "end": 48.96,
+          "probability": 0.9366388916969299
+        },
+        {
+          "word": " cold,",
+          "start": 48.96,
+          "end": 49.3,
+          "probability": 0.2693662941455841
+        },
+        {
+          "word": " cold,",
+          "start": 50.16,
+          "end": 50.18,
+          "probability": 0.9097141623497009
+        },
+        {
+          "word": " really",
+          "start": 50.22,
+          "end": 50.8,
+          "probability": 0.9639813303947449
+        },
+        {
+          "word": " cold.",
+          "start": 50.8,
+          "end": 51.32,
+          "probability": 0.9914847016334534
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 2748,
+      "start": 51.82,
+      "end": 55.34,
+      "text": " This is just a story of one peaceful country.",
+      "tokens": [
+        51572,
+        639,
+        307,
+        445,
+        257,
+        1657,
+        295,
+        472,
+        13962,
+        1941,
+        13,
+        51760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.31409577117569143,
+      "compression_ratio": 1.5276381909547738,
+      "no_speech_prob": 0.048179835081100464,
+      "words": [
+        {
+          "word": " This",
+          "start": 51.82,
+          "end": 52.2,
+          "probability": 0.9928138852119446
+        },
+        {
+          "word": " is",
+          "start": 52.2,
+          "end": 52.56,
+          "probability": 0.99678635597229
+        },
+        {
+          "word": " just",
+          "start": 52.56,
+          "end": 52.92,
+          "probability": 0.9891675710678101
+        },
+        {
+          "word": " a",
+          "start": 52.92,
+          "end": 53.2,
+          "probability": 0.7396239638328552
+        },
+        {
+          "word": " story",
+          "start": 53.2,
+          "end": 53.5,
+          "probability": 0.997957706451416
+        },
+        {
+          "word": " of",
+          "start": 53.5,
+          "end": 53.86,
+          "probability": 0.994731068611145
+        },
+        {
+          "word": " one",
+          "start": 53.86,
+          "end": 54.24,
+          "probability": 0.9832272529602051
+        },
+        {
+          "word": " peaceful",
+          "start": 54.24,
+          "end": 54.66,
+          "probability": 0.9887668490409851
+        },
+        {
+          "word": " country.",
+          "start": 54.66,
+          "end": 55.34,
+          "probability": 0.999332845211029
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 5534,
+      "start": 55.34,
+      "end": 61.7,
+      "text": " Imagine how the world would look like if every country was as peaceful as Iceland.",
+      "tokens": [
+        50364,
+        11739,
+        577,
+        264,
+        1002,
+        576,
+        574,
+        411,
+        498,
+        633,
+        1941,
+        390,
+        382,
+        13962,
+        382,
+        28004,
+        13,
+        50704
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " Imagine",
+          "start": 55.34,
+          "end": 55.92,
+          "probability": 0.9073951840400696
+        },
+        {
+          "word": " how",
+          "start": 55.92,
+          "end": 56.2,
+          "probability": 0.9894098043441772
+        },
+        {
+          "word": " the",
+          "start": 56.2,
+          "end": 56.42,
+          "probability": 0.9906394481658936
+        },
+        {
+          "word": " world",
+          "start": 56.42,
+          "end": 56.54,
+          "probability": 0.9648621678352356
+        },
+        {
+          "word": " would",
+          "start": 56.54,
+          "end": 56.78,
+          "probability": 0.9918861389160156
+        },
+        {
+          "word": " look",
+          "start": 56.78,
+          "end": 56.98,
+          "probability": 0.9967888593673706
+        },
+        {
+          "word": " like",
+          "start": 56.98,
+          "end": 57.42,
+          "probability": 0.9946473240852356
+        },
+        {
+          "word": " if",
+          "start": 57.42,
+          "end": 57.86,
+          "probability": 0.8506811857223511
+        },
+        {
+          "word": " every",
+          "start": 57.86,
+          "end": 58.36,
+          "probability": 0.9738616943359375
+        },
+        {
+          "word": " country",
+          "start": 58.36,
+          "end": 58.92,
+          "probability": 0.9961650371551514
+        },
+        {
+          "word": " was",
+          "start": 58.92,
+          "end": 59.38,
+          "probability": 0.9878050088882446
+        },
+        {
+          "word": " as",
+          "start": 59.38,
+          "end": 59.66,
+          "probability": 0.9979378581047058
+        },
+        {
+          "word": " peaceful",
+          "start": 59.66,
+          "end": 60.18,
+          "probability": 0.9965105652809143
+        },
+        {
+          "word": " as",
+          "start": 60.18,
+          "end": 61.14,
+          "probability": 0.9937790036201477
+        },
+        {
+          "word": " Iceland.",
+          "start": 61.14,
+          "end": 61.7,
+          "probability": 0.9776036739349365
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 5534,
+      "start": 62.36,
+      "end": 62.9,
+      "text": " That's one minute.",
+      "tokens": [
+        50704,
+        663,
+        311,
+        472,
+        3456,
+        13,
+        50760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " That's",
+          "start": 62.36,
+          "end": 62.5,
+          "probability": 0.9602366387844086
+        },
+        {
+          "word": " one",
+          "start": 62.5,
+          "end": 62.6,
+          "probability": 0.8333903551101685
+        },
+        {
+          "word": " minute.",
+          "start": 62.6,
+          "end": 62.9,
+          "probability": 0.9972900152206421
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 5534,
+      "start": 63.58,
+      "end": 64.1,
+      "text": " See tomorrow.",
+      "tokens": [
+        50760,
+        3008,
+        4153,
+        13,
+        50792
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " See",
+          "start": 63.58,
+          "end": 63.62,
+          "probability": 0.851265549659729
+        },
+        {
+          "word": " tomorrow.",
+          "start": 63.62,
+          "end": 64.1,
+          "probability": 0.9495749473571777
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 5534,
+      "start": 68.62,
+      "end": 68.9,
+      "text": " Hi.",
+      "tokens": [
+        51016,
+        2421,
+        13,
+        51068
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " Hi.",
+          "start": 68.62,
+          "end": 68.9,
+          "probability": 0.7027985453605652
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 5534,
+      "start": 69.48,
+      "end": 75.4,
+      "text": " What I'm holding right now is probably one of the most interesting tomatoes in the world.",
+      "tokens": [
+        51068,
+        708,
+        286,
+        478,
+        5061,
+        558,
+        586,
+        307,
+        1391,
+        472,
+        295,
+        264,
+        881,
+        1880,
+        15135,
+        294,
+        264,
+        1002,
+        13,
+        51348
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " What",
+          "start": 69.48,
+          "end": 69.76,
+          "probability": 0.9794490337371826
+        },
+        {
+          "word": " I'm",
+          "start": 69.76,
+          "end": 69.94,
+          "probability": 0.9760260879993439
+        },
+        {
+          "word": " holding",
+          "start": 69.94,
+          "end": 70.16,
+          "probability": 0.9876793026924133
+        },
+        {
+          "word": " right",
+          "start": 70.16,
+          "end": 70.52,
+          "probability": 0.9957022070884705
+        },
+        {
+          "word": " now",
+          "start": 70.52,
+          "end": 70.78,
+          "probability": 0.9994142055511475
+        },
+        {
+          "word": " is",
+          "start": 70.78,
+          "end": 71.06,
+          "probability": 0.9567705392837524
+        },
+        {
+          "word": " probably",
+          "start": 71.06,
+          "end": 71.48,
+          "probability": 0.9972493052482605
+        },
+        {
+          "word": " one",
+          "start": 71.48,
+          "end": 71.84,
+          "probability": 0.9897361993789673
+        },
+        {
+          "word": " of",
+          "start": 71.84,
+          "end": 71.98,
+          "probability": 0.9959366321563721
+        },
+        {
+          "word": " the",
+          "start": 71.98,
+          "end": 72.04,
+          "probability": 0.9990777969360352
+        },
+        {
+          "word": " most",
+          "start": 72.04,
+          "end": 72.5,
+          "probability": 0.996852695941925
+        },
+        {
+          "word": " interesting",
+          "start": 72.5,
+          "end": 72.98,
+          "probability": 0.998462438583374
+        },
+        {
+          "word": " tomatoes",
+          "start": 72.98,
+          "end": 73.54,
+          "probability": 0.9123201966285706
+        },
+        {
+          "word": " in",
+          "start": 73.54,
+          "end": 74.54,
+          "probability": 0.9947927594184875
+        },
+        {
+          "word": " the",
+          "start": 74.54,
+          "end": 74.86,
+          "probability": 0.9916104674339294
+        },
+        {
+          "word": " world.",
+          "start": 74.86,
+          "end": 75.4,
+          "probability": 0.9915761351585388
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 5534,
+      "start": 76.0,
+      "end": 80.06,
+      "text": " Because this tomato is grown in a place where it shouldn't grow.",
+      "tokens": [
+        51388,
+        1436,
+        341,
+        9288,
+        307,
+        7709,
+        294,
+        257,
+        1081,
+        689,
+        309,
+        4659,
+        380,
+        1852,
+        13,
+        51604
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " Because",
+          "start": 76.0,
+          "end": 76.32,
+          "probability": 0.961365282535553
+        },
+        {
+          "word": " this",
+          "start": 76.32,
+          "end": 76.92,
+          "probability": 0.9841068983078003
+        },
+        {
+          "word": " tomato",
+          "start": 76.92,
+          "end": 77.34,
+          "probability": 0.8931861519813538
+        },
+        {
+          "word": " is",
+          "start": 77.34,
+          "end": 77.78,
+          "probability": 0.9811820387840271
+        },
+        {
+          "word": " grown",
+          "start": 77.78,
+          "end": 78.04,
+          "probability": 0.7178784608840942
+        },
+        {
+          "word": " in",
+          "start": 78.04,
+          "end": 78.24,
+          "probability": 0.9725602269172668
+        },
+        {
+          "word": " a",
+          "start": 78.24,
+          "end": 78.48,
+          "probability": 0.975226640701294
+        },
+        {
+          "word": " place",
+          "start": 78.48,
+          "end": 78.72,
+          "probability": 0.9995263814926147
+        },
+        {
+          "word": " where",
+          "start": 78.72,
+          "end": 79.0,
+          "probability": 0.9968249797821045
+        },
+        {
+          "word": " it",
+          "start": 79.0,
+          "end": 79.24,
+          "probability": 0.9955092668533325
+        },
+        {
+          "word": " shouldn't",
+          "start": 79.24,
+          "end": 79.7,
+          "probability": 0.9169407486915588
+        },
+        {
+          "word": " grow.",
+          "start": 79.7,
+          "end": 80.06,
+          "probability": 0.9943846464157104
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seek": 5534,
+      "start": 80.4,
+      "end": 82.06,
+      "text": " Cold, cold, Iceland.",
+      "tokens": [
+        51604,
+        16918,
+        11,
+        3554,
+        11,
+        28004,
+        13,
+        51712
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " Cold,",
+          "start": 80.4,
+          "end": 80.76,
+          "probability": 0.3617773652076721
+        },
+        {
+          "word": " cold,",
+          "start": 80.76,
+          "end": 81.52,
+          "probability": 0.9946082830429077
+        },
+        {
+          "word": " Iceland.",
+          "start": 81.8,
+          "end": 82.06,
+          "probability": 0.8004859685897827
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "seek": 5534,
+      "start": 82.58,
+      "end": 83.56,
+      "text": " Really cold.",
+      "tokens": [
+        51712,
+        4083,
+        3554,
+        13,
+        51788
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.22424132403205424,
+      "compression_ratio": 1.4951456310679612,
+      "no_speech_prob": 0.002653591800481081,
+      "words": [
+        {
+          "word": " Really",
+          "start": 82.58,
+          "end": 82.88,
+          "probability": 0.8076664805412292
+        },
+        {
+          "word": " cold.",
+          "start": 82.88,
+          "end": 83.56,
+          "probability": 0.5790229439735413
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "seek": 8356,
+      "start": 83.56,
+      "end": 86.38,
+      "text": " People in Iceland want it to eat vegetables.",
+      "tokens": [
+        50376,
+        3432,
+        294,
+        28004,
+        528,
+        309,
+        281,
+        1862,
+        9320,
+        13,
+        50520
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2574424957961179,
+      "compression_ratio": 1.7130044843049328,
+      "no_speech_prob": 0.030203677713871002,
+      "words": [
+        {
+          "word": " People",
+          "start": 83.56,
+          "end": 84.3,
+          "probability": 0.6561043858528137
+        },
+        {
+          "word": " in",
+          "start": 84.3,
+          "end": 84.58,
+          "probability": 0.9926360249519348
+        },
+        {
+          "word": " Iceland",
+          "start": 84.58,
+          "end": 84.86,
+          "probability": 0.9951543807983398
+        },
+        {
+          "word": " want",
+          "start": 84.86,
+          "end": 85.24,
+          "probability": 0.7089611291885376
+        },
+        {
+          "word": " it",
+          "start": 85.24,
+          "end": 85.48,
+          "probability": 0.18884171545505524
+        },
+        {
+          "word": " to",
+          "start": 85.48,
+          "end": 85.58,
+          "probability": 0.9962246417999268
+        },
+        {
+          "word": " eat",
+          "start": 85.58,
+          "end": 85.88,
+          "probability": 0.9766457676887512
+        },
+        {
+          "word": " vegetables.",
+          "start": 85.88,
+          "end": 86.38,
+          "probability": 0.987834095954895
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "seek": 8356,
+      "start": 86.96,
+      "end": 93.4,
+      "text": " So they use Iceland's really hard volcanic water to eat a greenhouse and use Iceland's really cold",
+      "tokens": [
+        50520,
+        407,
+        436,
+        764,
+        28004,
+        311,
+        534,
+        1152,
+        35813,
+        1281,
+        281,
+        1862,
+        257,
+        22126,
+        293,
+        764,
+        28004,
+        311,
+        534,
+        3554,
+        50856
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2574424957961179,
+      "compression_ratio": 1.7130044843049328,
+      "no_speech_prob": 0.030203677713871002,
+      "words": [
+        {
+          "word": " So",
+          "start": 86.96,
+          "end": 87.04,
+          "probability": 0.9461119771003723
+        },
+        {
+          "word": " they",
+          "start": 87.04,
+          "end": 87.22,
+          "probability": 0.9561872482299805
+        },
+        {
+          "word": " use",
+          "start": 87.22,
+          "end": 87.54,
+          "probability": 0.8226966857910156
+        },
+        {
+          "word": " Iceland's",
+          "start": 87.54,
+          "end": 88.34,
+          "probability": 0.8809888660907745
+        },
+        {
+          "word": " really",
+          "start": 88.34,
+          "end": 88.56,
+          "probability": 0.9750664830207825
+        },
+        {
+          "word": " hard",
+          "start": 88.56,
+          "end": 88.96,
+          "probability": 0.35625651478767395
+        },
+        {
+          "word": " volcanic",
+          "start": 88.96,
+          "end": 89.42,
+          "probability": 0.9844003319740295
+        },
+        {
+          "word": " water",
+          "start": 89.42,
+          "end": 89.92,
+          "probability": 0.9968785047531128
+        },
+        {
+          "word": " to",
+          "start": 89.92,
+          "end": 90.38,
+          "probability": 0.9515798091888428
+        },
+        {
+          "word": " eat",
+          "start": 90.38,
+          "end": 90.52,
+          "probability": 0.5635846257209778
+        },
+        {
+          "word": " a",
+          "start": 90.52,
+          "end": 90.7,
+          "probability": 0.5444143414497375
+        },
+        {
+          "word": " greenhouse",
+          "start": 90.7,
+          "end": 91.06,
+          "probability": 0.9361045360565186
+        },
+        {
+          "word": " and",
+          "start": 91.06,
+          "end": 91.62,
+          "probability": 0.8203698992729187
+        },
+        {
+          "word": " use",
+          "start": 91.62,
+          "end": 91.84,
+          "probability": 0.9453964829444885
+        },
+        {
+          "word": " Iceland's",
+          "start": 91.84,
+          "end": 92.74,
+          "probability": 0.9939183592796326
+        },
+        {
+          "word": " really",
+          "start": 92.74,
+          "end": 92.92,
+          "probability": 0.9946944117546082
+        },
+        {
+          "word": " cold",
+          "start": 92.92,
+          "end": 93.4,
+          "probability": 0.9620857834815979
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "seek": 8356,
+      "start": 93.4,
+      "end": 100.04,
+      "text": " clean water to water the greenhouse and grow to meters a hundred percent from green energy.",
+      "tokens": [
+        50856,
+        2541,
+        1281,
+        281,
+        1281,
+        264,
+        22126,
+        293,
+        1852,
+        281,
+        8146,
+        257,
+        3262,
+        3043,
+        490,
+        3092,
+        2281,
+        13,
+        51188
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2574424957961179,
+      "compression_ratio": 1.7130044843049328,
+      "no_speech_prob": 0.030203677713871002,
+      "words": [
+        {
+          "word": " clean",
+          "start": 93.4,
+          "end": 93.92,
+          "probability": 0.5887656211853027
+        },
+        {
+          "word": " water",
+          "start": 93.92,
+          "end": 94.4,
+          "probability": 0.9980521202087402
+        },
+        {
+          "word": " to",
+          "start": 94.4,
+          "end": 94.88,
+          "probability": 0.9598153829574585
+        },
+        {
+          "word": " water",
+          "start": 94.88,
+          "end": 95.22,
+          "probability": 0.9964432120323181
+        },
+        {
+          "word": " the",
+          "start": 95.22,
+          "end": 95.48,
+          "probability": 0.9696579575538635
+        },
+        {
+          "word": " greenhouse",
+          "start": 95.48,
+          "end": 95.86,
+          "probability": 0.9963524341583252
+        },
+        {
+          "word": " and",
+          "start": 95.86,
+          "end": 96.52,
+          "probability": 0.9173933267593384
+        },
+        {
+          "word": " grow",
+          "start": 96.52,
+          "end": 96.72,
+          "probability": 0.7701393961906433
+        },
+        {
+          "word": " to",
+          "start": 96.72,
+          "end": 96.92,
+          "probability": 0.4991392493247986
+        },
+        {
+          "word": " meters",
+          "start": 96.92,
+          "end": 97.26,
+          "probability": 0.6417878866195679
+        },
+        {
+          "word": " a",
+          "start": 97.26,
+          "end": 97.72,
+          "probability": 0.6212770342826843
+        },
+        {
+          "word": " hundred",
+          "start": 97.72,
+          "end": 98.06,
+          "probability": 0.735710859298706
+        },
+        {
+          "word": " percent",
+          "start": 98.06,
+          "end": 98.64,
+          "probability": 0.9917265176773071
+        },
+        {
+          "word": " from",
+          "start": 98.64,
+          "end": 99.14,
+          "probability": 0.867275059223175
+        },
+        {
+          "word": " green",
+          "start": 99.14,
+          "end": 99.58,
+          "probability": 0.9371106624603271
+        },
+        {
+          "word": " energy.",
+          "start": 99.58,
+          "end": 100.04,
+          "probability": 0.9990749359130859
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 8356,
+      "start": 102.38,
+      "end": 108.66,
+      "text": " No fossil fuels, no warmth to the environment, just tomatoes growing near a glacier with the help of water.",
+      "tokens": [
+        51292,
+        883,
+        18737,
+        24616,
+        11,
+        572,
+        24737,
+        281,
+        264,
+        2823,
+        11,
+        445,
+        15135,
+        4194,
+        2651,
+        257,
+        48021,
+        365,
+        264,
+        854,
+        295,
+        1281,
+        13,
+        51628
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2574424957961179,
+      "compression_ratio": 1.7130044843049328,
+      "no_speech_prob": 0.030203677713871002,
+      "words": [
+        {
+          "word": " No",
+          "start": 102.38,
+          "end": 102.56,
+          "probability": 0.8422897458076477
+        },
+        {
+          "word": " fossil",
+          "start": 102.56,
+          "end": 102.9,
+          "probability": 0.9955915808677673
+        },
+        {
+          "word": " fuels,",
+          "start": 102.9,
+          "end": 103.3,
+          "probability": 0.9985357522964478
+        },
+        {
+          "word": " no",
+          "start": 103.64,
+          "end": 103.8,
+          "probability": 0.9806062579154968
+        },
+        {
+          "word": " warmth",
+          "start": 103.8,
+          "end": 104.06,
+          "probability": 0.21851228177547455
+        },
+        {
+          "word": " to",
+          "start": 104.06,
+          "end": 104.14,
+          "probability": 0.846748948097229
+        },
+        {
+          "word": " the",
+          "start": 104.14,
+          "end": 104.26,
+          "probability": 0.9921948909759521
+        },
+        {
+          "word": " environment,",
+          "start": 104.26,
+          "end": 104.74,
+          "probability": 0.9983715415000916
+        },
+        {
+          "word": " just",
+          "start": 105.1,
+          "end": 105.38,
+          "probability": 0.975969135761261
+        },
+        {
+          "word": " tomatoes",
+          "start": 105.38,
+          "end": 105.84,
+          "probability": 0.6726222038269043
+        },
+        {
+          "word": " growing",
+          "start": 105.84,
+          "end": 106.4,
+          "probability": 0.8121318221092224
+        },
+        {
+          "word": " near",
+          "start": 106.4,
+          "end": 106.72,
+          "probability": 0.6346712708473206
+        },
+        {
+          "word": " a",
+          "start": 106.72,
+          "end": 106.86,
+          "probability": 0.7375410795211792
+        },
+        {
+          "word": " glacier",
+          "start": 106.86,
+          "end": 107.2,
+          "probability": 0.9568520188331604
+        },
+        {
+          "word": " with",
+          "start": 107.2,
+          "end": 107.72,
+          "probability": 0.9743479490280151
+        },
+        {
+          "word": " the",
+          "start": 107.72,
+          "end": 107.92,
+          "probability": 0.9704661965370178
+        },
+        {
+          "word": " help",
+          "start": 107.92,
+          "end": 108.06,
+          "probability": 0.9009146094322205
+        },
+        {
+          "word": " of",
+          "start": 108.06,
+          "end": 108.2,
+          "probability": 0.9995527863502502
+        },
+        {
+          "word": " water.",
+          "start": 108.2,
+          "end": 108.66,
+          "probability": 0.9878580570220947
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "seek": 8356,
+      "start": 109.1,
+      "end": 111.88,
+      "text": " The even made a tomato beer out of it.",
+      "tokens": [
+        51628,
+        440,
+        754,
+        1027,
+        257,
+        9288,
+        8795,
+        484,
+        295,
+        309,
+        13,
+        51760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2574424957961179,
+      "compression_ratio": 1.7130044843049328,
+      "no_speech_prob": 0.030203677713871002,
+      "words": [
+        {
+          "word": " The",
+          "start": 109.1,
+          "end": 109.28,
+          "probability": 0.6722931861877441
+        },
+        {
+          "word": " even",
+          "start": 109.28,
+          "end": 109.5,
+          "probability": 0.25154075026512146
+        },
+        {
+          "word": " made",
+          "start": 109.5,
+          "end": 109.8,
+          "probability": 0.9338680505752563
+        },
+        {
+          "word": " a",
+          "start": 109.8,
+          "end": 109.9,
+          "probability": 0.3114229440689087
+        },
+        {
+          "word": " tomato",
+          "start": 109.9,
+          "end": 110.2,
+          "probability": 0.9601894617080688
+        },
+        {
+          "word": " beer",
+          "start": 110.2,
+          "end": 110.74,
+          "probability": 0.9766119122505188
+        },
+        {
+          "word": " out",
+          "start": 110.74,
+          "end": 111.2,
+          "probability": 0.9602414965629578
+        },
+        {
+          "word": " of",
+          "start": 111.2,
+          "end": 111.48,
+          "probability": 0.9783204793930054
+        },
+        {
+          "word": " it.",
+          "start": 111.48,
+          "end": 111.88,
+          "probability": 0.9983579516410828
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "seek": 11188,
+      "start": 112.52,
+      "end": 119.74,
+      "text": " This is how half of Iceland's vegetables are grown and how humans eat from the planet without",
+      "tokens": [
+        50396,
+        639,
+        307,
+        577,
+        1922,
+        295,
+        28004,
+        311,
+        9320,
+        366,
+        7709,
+        293,
+        577,
+        6255,
+        1862,
+        490,
+        264,
+        5054,
+        1553,
+        50760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " This",
+          "start": 112.52,
+          "end": 112.92,
+          "probability": 0.6487130522727966
+        },
+        {
+          "word": " is",
+          "start": 112.92,
+          "end": 113.32,
+          "probability": 0.9903635382652283
+        },
+        {
+          "word": " how",
+          "start": 113.32,
+          "end": 113.62,
+          "probability": 0.9774389863014221
+        },
+        {
+          "word": " half",
+          "start": 113.62,
+          "end": 114.1,
+          "probability": 0.8386939167976379
+        },
+        {
+          "word": " of",
+          "start": 114.1,
+          "end": 114.4,
+          "probability": 0.9375540018081665
+        },
+        {
+          "word": " Iceland's",
+          "start": 114.4,
+          "end": 115.0,
+          "probability": 0.9218744933605194
+        },
+        {
+          "word": " vegetables",
+          "start": 115.0,
+          "end": 115.28,
+          "probability": 0.9525153040885925
+        },
+        {
+          "word": " are",
+          "start": 115.28,
+          "end": 116.0,
+          "probability": 0.9981372356414795
+        },
+        {
+          "word": " grown",
+          "start": 116.0,
+          "end": 116.5,
+          "probability": 0.9454600811004639
+        },
+        {
+          "word": " and",
+          "start": 116.5,
+          "end": 116.96,
+          "probability": 0.6788079142570496
+        },
+        {
+          "word": " how",
+          "start": 116.96,
+          "end": 117.24,
+          "probability": 0.9943928718566895
+        },
+        {
+          "word": " humans",
+          "start": 117.24,
+          "end": 117.76,
+          "probability": 0.9814292788505554
+        },
+        {
+          "word": " eat",
+          "start": 117.76,
+          "end": 118.4,
+          "probability": 0.9643020033836365
+        },
+        {
+          "word": " from",
+          "start": 118.4,
+          "end": 118.68,
+          "probability": 0.9963002800941467
+        },
+        {
+          "word": " the",
+          "start": 118.68,
+          "end": 118.9,
+          "probability": 0.988330602645874
+        },
+        {
+          "word": " planet",
+          "start": 118.9,
+          "end": 119.24,
+          "probability": 0.9738672375679016
+        },
+        {
+          "word": " without",
+          "start": 119.24,
+          "end": 119.74,
+          "probability": 0.9895005822181702
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "seek": 11188,
+      "start": 119.74,
+      "end": 121.08,
+      "text": " hurting the planet.",
+      "tokens": [
+        50760,
+        17744,
+        264,
+        5054,
+        13,
+        50824
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " hurting",
+          "start": 119.74,
+          "end": 120.34,
+          "probability": 0.9649115204811096
+        },
+        {
+          "word": " the",
+          "start": 120.34,
+          "end": 120.66,
+          "probability": 0.9948609471321106
+        },
+        {
+          "word": " planet.",
+          "start": 120.66,
+          "end": 121.08,
+          "probability": 0.9985829591751099
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "seek": 11188,
+      "start": 121.42,
+      "end": 125.3,
+      "text": " So now in Iceland and hopefully all over the world.",
+      "tokens": [
+        50824,
+        407,
+        586,
+        294,
+        28004,
+        293,
+        4696,
+        439,
+        670,
+        264,
+        1002,
+        13,
+        51040
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " So",
+          "start": 121.42,
+          "end": 121.44,
+          "probability": 0.6848875880241394
+        },
+        {
+          "word": " now",
+          "start": 121.44,
+          "end": 121.7,
+          "probability": 0.9662048816680908
+        },
+        {
+          "word": " in",
+          "start": 121.7,
+          "end": 121.96,
+          "probability": 0.928656816482544
+        },
+        {
+          "word": " Iceland",
+          "start": 121.96,
+          "end": 122.34,
+          "probability": 0.998494029045105
+        },
+        {
+          "word": " and",
+          "start": 122.34,
+          "end": 122.88,
+          "probability": 0.8292765021324158
+        },
+        {
+          "word": " hopefully",
+          "start": 122.88,
+          "end": 123.24,
+          "probability": 0.9939277172088623
+        },
+        {
+          "word": " all",
+          "start": 123.24,
+          "end": 124.04,
+          "probability": 0.9347777962684631
+        },
+        {
+          "word": " over",
+          "start": 124.04,
+          "end": 124.56,
+          "probability": 0.9968170523643494
+        },
+        {
+          "word": " the",
+          "start": 124.56,
+          "end": 124.92,
+          "probability": 0.9944998025894165
+        },
+        {
+          "word": " world.",
+          "start": 124.92,
+          "end": 125.3,
+          "probability": 0.9973334074020386
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "seek": 11188,
+      "start": 125.56,
+      "end": 126.3,
+      "text": " That's one minute.",
+      "tokens": [
+        51040,
+        663,
+        311,
+        472,
+        3456,
+        13,
+        51092
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " That's",
+          "start": 125.56,
+          "end": 125.78,
+          "probability": 0.9695120453834534
+        },
+        {
+          "word": " one",
+          "start": 125.78,
+          "end": 125.9,
+          "probability": 0.46913963556289673
+        },
+        {
+          "word": " minute.",
+          "start": 125.9,
+          "end": 126.3,
+          "probability": 0.9903563857078552
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 11188,
+      "start": 126.78,
+      "end": 127.4,
+      "text": " See you tomorrow.",
+      "tokens": [
+        51092,
+        3008,
+        291,
+        4153,
+        13,
+        51128
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " See",
+          "start": 126.78,
+          "end": 126.8,
+          "probability": 0.9830731153488159
+        },
+        {
+          "word": " you",
+          "start": 126.8,
+          "end": 126.88,
+          "probability": 0.984574019908905
+        },
+        {
+          "word": " tomorrow.",
+          "start": 126.88,
+          "end": 127.4,
+          "probability": 0.9997298121452332
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 11188,
+      "start": 133.5,
+      "end": 135.08,
+      "text": " This is my sister.",
+      "tokens": [
+        51436,
+        639,
+        307,
+        452,
+        4892,
+        13,
+        51524
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " This",
+          "start": 133.5,
+          "end": 133.8,
+          "probability": 0.8099599480628967
+        },
+        {
+          "word": " is",
+          "start": 133.8,
+          "end": 134.36,
+          "probability": 0.9846952557563782
+        },
+        {
+          "word": " my",
+          "start": 134.36,
+          "end": 134.64,
+          "probability": 0.9167537093162537
+        },
+        {
+          "word": " sister.",
+          "start": 134.64,
+          "end": 135.08,
+          "probability": 0.8775330781936646
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 11188,
+      "start": 135.24,
+      "end": 136.42,
+      "text": " Hi, I'm Naya.",
+      "tokens": [
+        51524,
+        2421,
+        11,
+        286,
+        478,
+        426,
+        4427,
+        13,
+        51604
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " Hi,",
+          "start": 135.24,
+          "end": 135.58,
+          "probability": 0.8620434999465942
+        },
+        {
+          "word": " I'm",
+          "start": 135.82,
+          "end": 135.98,
+          "probability": 0.979129821062088
+        },
+        {
+          "word": " Naya.",
+          "start": 135.98,
+          "end": 136.42,
+          "probability": 0.7317297756671906
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 11188,
+      "start": 136.92,
+      "end": 141.76,
+      "text": " In her bank account she has a $300 total but she came to Iceland",
+      "tokens": [
+        51604,
+        682,
+        720,
+        3765,
+        2696,
+        750,
+        575,
+        257,
+        1848,
+        12566,
+        3217,
+        457,
+        750,
+        1361,
+        281,
+        28004,
+        51860
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1865246652186602,
+      "compression_ratio": 1.5075376884422111,
+      "no_speech_prob": 0.021837029606103897,
+      "words": [
+        {
+          "word": " In",
+          "start": 136.92,
+          "end": 137.02,
+          "probability": 0.9381550550460815
+        },
+        {
+          "word": " her",
+          "start": 137.02,
+          "end": 137.18,
+          "probability": 0.9476611018180847
+        },
+        {
+          "word": " bank",
+          "start": 137.18,
+          "end": 137.4,
+          "probability": 0.7611093521118164
+        },
+        {
+          "word": " account",
+          "start": 137.4,
+          "end": 137.84,
+          "probability": 0.9934831261634827
+        },
+        {
+          "word": " she",
+          "start": 137.84,
+          "end": 138.08,
+          "probability": 0.5959938168525696
+        },
+        {
+          "word": " has",
+          "start": 138.08,
+          "end": 138.38,
+          "probability": 0.9977214932441711
+        },
+        {
+          "word": " a",
+          "start": 138.38,
+          "end": 138.56,
+          "probability": 0.5716301798820496
+        },
+        {
+          "word": " $300",
+          "start": 138.56,
+          "end": 139.16,
+          "probability": 0.9008192420005798
+        },
+        {
+          "word": " total",
+          "start": 139.16,
+          "end": 140.0,
+          "probability": 0.9777963757514954
+        },
+        {
+          "word": " but",
+          "start": 140.0,
+          "end": 140.64,
+          "probability": 0.6959331631660461
+        },
+        {
+          "word": " she",
+          "start": 140.64,
+          "end": 140.74,
+          "probability": 0.9925328493118286
+        },
+        {
+          "word": " came",
+          "start": 140.74,
+          "end": 140.96,
+          "probability": 0.995780348777771
+        },
+        {
+          "word": " to",
+          "start": 140.96,
+          "end": 141.26,
+          "probability": 0.9962732791900635
+        },
+        {
+          "word": " Iceland",
+          "start": 141.26,
+          "end": 141.76,
+          "probability": 0.9978750944137573
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "seek": 14176,
+      "start": 141.76,
+      "end": 144.28,
+      "text": " for a 20 hour layover.",
+      "tokens": [
+        50376,
+        337,
+        257,
+        945,
+        1773,
+        2360,
+        3570,
+        13,
+        50492
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " for",
+          "start": 141.76,
+          "end": 142.28,
+          "probability": 0.20394989848136902
+        },
+        {
+          "word": " a",
+          "start": 142.28,
+          "end": 142.46,
+          "probability": 0.6370237469673157
+        },
+        {
+          "word": " 20",
+          "start": 142.46,
+          "end": 142.86,
+          "probability": 0.7291110157966614
+        },
+        {
+          "word": " hour",
+          "start": 142.86,
+          "end": 143.34,
+          "probability": 0.5695139765739441
+        },
+        {
+          "word": " layover.",
+          "start": 143.34,
+          "end": 144.28,
+          "probability": 0.5665177926421165
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "seek": 14176,
+      "start": 144.48,
+      "end": 147.88,
+      "text": " Only to realize that Iceland will get her broke.",
+      "tokens": [
+        50492,
+        5686,
+        281,
+        4325,
+        300,
+        28004,
+        486,
+        483,
+        720,
+        6902,
+        13,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " Only",
+          "start": 144.48,
+          "end": 144.8,
+          "probability": 0.801480770111084
+        },
+        {
+          "word": " to",
+          "start": 144.8,
+          "end": 145.02,
+          "probability": 0.8074951767921448
+        },
+        {
+          "word": " realize",
+          "start": 145.02,
+          "end": 145.42,
+          "probability": 0.8441652059555054
+        },
+        {
+          "word": " that",
+          "start": 145.42,
+          "end": 145.94,
+          "probability": 0.9559770822525024
+        },
+        {
+          "word": " Iceland",
+          "start": 145.94,
+          "end": 146.2,
+          "probability": 0.9692203402519226
+        },
+        {
+          "word": " will",
+          "start": 146.2,
+          "end": 146.62,
+          "probability": 0.9919816851615906
+        },
+        {
+          "word": " get",
+          "start": 146.62,
+          "end": 146.92,
+          "probability": 0.989264190196991
+        },
+        {
+          "word": " her",
+          "start": 146.92,
+          "end": 147.44,
+          "probability": 0.9619863033294678
+        },
+        {
+          "word": " broke.",
+          "start": 147.44,
+          "end": 147.88,
+          "probability": 0.9152277708053589
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "seek": 14176,
+      "start": 148.48,
+      "end": 150.92,
+      "text": " She took a bus to see the city 40 bucks.",
+      "tokens": [
+        50692,
+        1240,
+        1890,
+        257,
+        1255,
+        281,
+        536,
+        264,
+        2307,
+        3356,
+        11829,
+        13,
+        50820
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " She",
+          "start": 148.48,
+          "end": 148.66,
+          "probability": 0.9653804898262024
+        },
+        {
+          "word": " took",
+          "start": 148.66,
+          "end": 148.86,
+          "probability": 0.9993454813957214
+        },
+        {
+          "word": " a",
+          "start": 148.86,
+          "end": 149.12,
+          "probability": 0.8611244559288025
+        },
+        {
+          "word": " bus",
+          "start": 149.12,
+          "end": 149.24,
+          "probability": 0.9894969463348389
+        },
+        {
+          "word": " to",
+          "start": 149.24,
+          "end": 149.46,
+          "probability": 0.994671642780304
+        },
+        {
+          "word": " see",
+          "start": 149.46,
+          "end": 149.54,
+          "probability": 0.9537432789802551
+        },
+        {
+          "word": " the",
+          "start": 149.54,
+          "end": 149.8,
+          "probability": 0.977756917476654
+        },
+        {
+          "word": " city",
+          "start": 149.8,
+          "end": 150.14,
+          "probability": 0.9565012454986572
+        },
+        {
+          "word": " 40",
+          "start": 150.14,
+          "end": 150.48,
+          "probability": 0.6345481872558594
+        },
+        {
+          "word": " bucks.",
+          "start": 150.48,
+          "end": 150.92,
+          "probability": 0.9512600898742676
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "seek": 14176,
+      "start": 151.2,
+      "end": 152.72,
+      "text": " She ate lunch 30 bucks.",
+      "tokens": [
+        50820,
+        1240,
+        8468,
+        6349,
+        2217,
+        11829,
+        13,
+        50912
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " She",
+          "start": 151.2,
+          "end": 151.26,
+          "probability": 0.9485699534416199
+        },
+        {
+          "word": " ate",
+          "start": 151.26,
+          "end": 151.5,
+          "probability": 0.8406476974487305
+        },
+        {
+          "word": " lunch",
+          "start": 151.5,
+          "end": 151.78,
+          "probability": 0.9987959861755371
+        },
+        {
+          "word": " 30",
+          "start": 151.78,
+          "end": 152.32,
+          "probability": 0.793368935585022
+        },
+        {
+          "word": " bucks.",
+          "start": 152.32,
+          "end": 152.72,
+          "probability": 0.9838237762451172
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "seek": 14176,
+      "start": 153.0,
+      "end": 153.7,
+      "text": " She wanted clothes.",
+      "tokens": [
+        50912,
+        1240,
+        1415,
+        5534,
+        13,
+        50960
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " She",
+          "start": 153.0,
+          "end": 153.1,
+          "probability": 0.990598738193512
+        },
+        {
+          "word": " wanted",
+          "start": 153.1,
+          "end": 153.34,
+          "probability": 0.5702568292617798
+        },
+        {
+          "word": " clothes.",
+          "start": 153.34,
+          "end": 153.7,
+          "probability": 0.9562052488327026
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "seek": 14176,
+      "start": 154.3,
+      "end": 154.95999999999998,
+      "text": " Oh, that's...",
+      "tokens": [
+        50960,
+        876,
+        11,
+        300,
+        311,
+        485,
+        51024
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " Oh,",
+          "start": 154.3,
+          "end": 154.32,
+          "probability": 0.8678086400032043
+        },
+        {
+          "word": " that's...",
+          "start": 154.58,
+          "end": 154.95999999999998,
+          "probability": 0.7251189649105072
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "seek": 14176,
+      "start": 157.46,
+      "end": 158.18,
+      "text": " Two expense.",
+      "tokens": [
+        51144,
+        4453,
+        18406,
+        13,
+        51208
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " Two",
+          "start": 157.46,
+          "end": 157.8,
+          "probability": 0.1560055911540985
+        },
+        {
+          "word": " expense.",
+          "start": 157.8,
+          "end": 158.18,
+          "probability": 0.3188067674636841
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "seek": 14176,
+      "start": 158.74,
+      "end": 161.14,
+      "text": " To see the nearest attraction, the blue lagoon.",
+      "tokens": [
+        51208,
+        1407,
+        536,
+        264,
+        23831,
+        17672,
+        11,
+        264,
+        3344,
+        8953,
+        4106,
+        13,
+        51336
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " To",
+          "start": 158.74,
+          "end": 159.0,
+          "probability": 0.9705332517623901
+        },
+        {
+          "word": " see",
+          "start": 159.0,
+          "end": 159.18,
+          "probability": 0.9989935755729675
+        },
+        {
+          "word": " the",
+          "start": 159.18,
+          "end": 159.34,
+          "probability": 0.9802767038345337
+        },
+        {
+          "word": " nearest",
+          "start": 159.34,
+          "end": 159.5,
+          "probability": 0.6504088640213013
+        },
+        {
+          "word": " attraction,",
+          "start": 159.5,
+          "end": 160.02,
+          "probability": 0.9910596013069153
+        },
+        {
+          "word": " the",
+          "start": 160.32,
+          "end": 160.34,
+          "probability": 0.9535121321678162
+        },
+        {
+          "word": " blue",
+          "start": 160.34,
+          "end": 160.66,
+          "probability": 0.36811041831970215
+        },
+        {
+          "word": " lagoon.",
+          "start": 160.66,
+          "end": 161.14,
+          "probability": 0.9362525939941406
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "seek": 14176,
+      "start": 161.3,
+      "end": 163.08,
+      "text": " She has to pay a hundred bucks.",
+      "tokens": [
+        51336,
+        1240,
+        575,
+        281,
+        1689,
+        257,
+        3262,
+        11829,
+        13,
+        51436
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " She",
+          "start": 161.3,
+          "end": 161.48,
+          "probability": 0.9916679859161377
+        },
+        {
+          "word": " has",
+          "start": 161.48,
+          "end": 161.7,
+          "probability": 0.9944837689399719
+        },
+        {
+          "word": " to",
+          "start": 161.7,
+          "end": 161.84,
+          "probability": 0.9984317421913147
+        },
+        {
+          "word": " pay",
+          "start": 161.84,
+          "end": 162.0,
+          "probability": 0.9846010804176331
+        },
+        {
+          "word": " a",
+          "start": 162.0,
+          "end": 162.26,
+          "probability": 0.6451456546783447
+        },
+        {
+          "word": " hundred",
+          "start": 162.26,
+          "end": 162.52,
+          "probability": 0.9077592492103577
+        },
+        {
+          "word": " bucks.",
+          "start": 162.52,
+          "end": 163.08,
+          "probability": 0.9991542100906372
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "seek": 14176,
+      "start": 163.38,
+      "end": 169.22,
+      "text": " To buy the cheap groceries, $4, $6, $12 are normal prices here.",
+      "tokens": [
+        51436,
+        1407,
+        2256,
+        264,
+        7084,
+        31391,
+        11,
+        1848,
+        19,
+        11,
+        1848,
+        21,
+        11,
+        1848,
+        4762,
+        366,
+        2710,
+        7901,
+        510,
+        13,
+        51748
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2626969319469524,
+      "compression_ratio": 1.4863636363636363,
+      "no_speech_prob": 0.03494568169116974,
+      "words": [
+        {
+          "word": " To",
+          "start": 163.38,
+          "end": 163.56,
+          "probability": 0.839442253112793
+        },
+        {
+          "word": " buy",
+          "start": 163.56,
+          "end": 163.82,
+          "probability": 0.9974445104598999
+        },
+        {
+          "word": " the",
+          "start": 163.82,
+          "end": 164.12,
+          "probability": 0.9351650476455688
+        },
+        {
+          "word": " cheap",
+          "start": 164.12,
+          "end": 164.4,
+          "probability": 0.9882837533950806
+        },
+        {
+          "word": " groceries,",
+          "start": 164.4,
+          "end": 164.78,
+          "probability": 0.9957173466682434
+        },
+        {
+          "word": " $4,",
+          "start": 165.48,
+          "end": 165.74,
+          "probability": 0.8112930953502655
+        },
+        {
+          "word": " $6,",
+          "start": 166.14,
+          "end": 166.52,
+          "probability": 0.9864729940891266
+        },
+        {
+          "word": " $12",
+          "start": 166.94,
+          "end": 167.34,
+          "probability": 0.9493826627731323
+        },
+        {
+          "word": " are",
+          "start": 167.34,
+          "end": 167.9,
+          "probability": 0.7967917323112488
+        },
+        {
+          "word": " normal",
+          "start": 167.9,
+          "end": 168.32,
+          "probability": 0.865403950214386
+        },
+        {
+          "word": " prices",
+          "start": 168.32,
+          "end": 168.84,
+          "probability": 0.986009418964386
+        },
+        {
+          "word": " here.",
+          "start": 168.84,
+          "end": 169.22,
+          "probability": 0.9706897735595703
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "seek": 16922,
+      "start": 169.22,
+      "end": 174.14,
+      "text": " This is why Iceland is one of the most expensive countries in the world for tourists.",
+      "tokens": [
+        50376,
+        639,
+        307,
+        983,
+        28004,
+        307,
+        472,
+        295,
+        264,
+        881,
+        5124,
+        3517,
+        294,
+        264,
+        1002,
+        337,
+        20273,
+        13,
+        50608
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " This",
+          "start": 169.22,
+          "end": 169.94,
+          "probability": 0.7807298302650452
+        },
+        {
+          "word": " is",
+          "start": 169.94,
+          "end": 170.3,
+          "probability": 0.9835554957389832
+        },
+        {
+          "word": " why",
+          "start": 170.3,
+          "end": 170.5,
+          "probability": 0.9901588559150696
+        },
+        {
+          "word": " Iceland",
+          "start": 170.5,
+          "end": 170.82,
+          "probability": 0.9664642214775085
+        },
+        {
+          "word": " is",
+          "start": 170.82,
+          "end": 171.12,
+          "probability": 0.9955058097839355
+        },
+        {
+          "word": " one",
+          "start": 171.12,
+          "end": 171.34,
+          "probability": 0.9984814524650574
+        },
+        {
+          "word": " of",
+          "start": 171.34,
+          "end": 171.42,
+          "probability": 0.9967622756958008
+        },
+        {
+          "word": " the",
+          "start": 171.42,
+          "end": 171.56,
+          "probability": 0.9976015686988831
+        },
+        {
+          "word": " most",
+          "start": 171.56,
+          "end": 171.78,
+          "probability": 0.9981538653373718
+        },
+        {
+          "word": " expensive",
+          "start": 171.78,
+          "end": 172.22,
+          "probability": 0.9972882270812988
+        },
+        {
+          "word": " countries",
+          "start": 172.22,
+          "end": 172.66,
+          "probability": 0.9842272400856018
+        },
+        {
+          "word": " in",
+          "start": 172.66,
+          "end": 173.04,
+          "probability": 0.9979077577590942
+        },
+        {
+          "word": " the",
+          "start": 173.04,
+          "end": 173.22,
+          "probability": 0.9952898025512695
+        },
+        {
+          "word": " world",
+          "start": 173.22,
+          "end": 173.42,
+          "probability": 0.9979967474937439
+        },
+        {
+          "word": " for",
+          "start": 173.42,
+          "end": 173.7,
+          "probability": 0.9686706066131592
+        },
+        {
+          "word": " tourists.",
+          "start": 173.7,
+          "end": 174.14,
+          "probability": 0.9402877688407898
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "seek": 16922,
+      "start": 174.4,
+      "end": 177.76,
+      "text": " Where at 20 hour layover can break your bank.",
+      "tokens": [
+        50608,
+        2305,
+        412,
+        945,
+        1773,
+        2360,
+        3570,
+        393,
+        1821,
+        428,
+        3765,
+        13,
+        50768
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " Where",
+          "start": 174.4,
+          "end": 174.5,
+          "probability": 0.37587326765060425
+        },
+        {
+          "word": " at",
+          "start": 174.5,
+          "end": 174.7,
+          "probability": 0.9817381501197815
+        },
+        {
+          "word": " 20",
+          "start": 174.7,
+          "end": 175.0,
+          "probability": 0.7638834714889526
+        },
+        {
+          "word": " hour",
+          "start": 175.0,
+          "end": 175.42,
+          "probability": 0.33919280767440796
+        },
+        {
+          "word": " layover",
+          "start": 175.42,
+          "end": 175.98,
+          "probability": 0.4863669415935874
+        },
+        {
+          "word": " can",
+          "start": 175.98,
+          "end": 176.26,
+          "probability": 0.7824325561523438
+        },
+        {
+          "word": " break",
+          "start": 176.26,
+          "end": 176.6,
+          "probability": 0.4918212294578552
+        },
+        {
+          "word": " your",
+          "start": 176.6,
+          "end": 177.14,
+          "probability": 0.9772802591323853
+        },
+        {
+          "word": " bank.",
+          "start": 177.14,
+          "end": 177.76,
+          "probability": 0.7347613573074341
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "seek": 16922,
+      "start": 178.3,
+      "end": 183.88,
+      "text": " At the end of her 20 hours layover, she was sent with a little bit of an Icelandic souvenir.",
+      "tokens": [
+        50804,
+        1711,
+        264,
+        917,
+        295,
+        720,
+        945,
+        2496,
+        2360,
+        3570,
+        11,
+        750,
+        390,
+        2279,
+        365,
+        257,
+        707,
+        857,
+        295,
+        364,
+        28004,
+        299,
+        44361,
+        13,
+        51100
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " At",
+          "start": 178.3,
+          "end": 178.48,
+          "probability": 0.8254178166389465
+        },
+        {
+          "word": " the",
+          "start": 178.48,
+          "end": 178.66,
+          "probability": 0.988740861415863
+        },
+        {
+          "word": " end",
+          "start": 178.66,
+          "end": 178.8,
+          "probability": 0.999581515789032
+        },
+        {
+          "word": " of",
+          "start": 178.8,
+          "end": 179.02,
+          "probability": 0.9836920499801636
+        },
+        {
+          "word": " her",
+          "start": 179.02,
+          "end": 179.2,
+          "probability": 0.8184031248092651
+        },
+        {
+          "word": " 20",
+          "start": 179.2,
+          "end": 179.52,
+          "probability": 0.9233278632164001
+        },
+        {
+          "word": " hours",
+          "start": 179.52,
+          "end": 179.92,
+          "probability": 0.9440140724182129
+        },
+        {
+          "word": " layover,",
+          "start": 179.92,
+          "end": 180.6,
+          "probability": 0.9907147288322449
+        },
+        {
+          "word": " she",
+          "start": 181.0,
+          "end": 181.04,
+          "probability": 0.9707905650138855
+        },
+        {
+          "word": " was",
+          "start": 181.04,
+          "end": 181.38,
+          "probability": 0.9608687162399292
+        },
+        {
+          "word": " sent",
+          "start": 181.38,
+          "end": 181.56,
+          "probability": 0.9774922728538513
+        },
+        {
+          "word": " with",
+          "start": 181.56,
+          "end": 181.82,
+          "probability": 0.9839973449707031
+        },
+        {
+          "word": " a",
+          "start": 181.82,
+          "end": 182.04,
+          "probability": 0.9793938398361206
+        },
+        {
+          "word": " little",
+          "start": 182.04,
+          "end": 182.26,
+          "probability": 0.7530475854873657
+        },
+        {
+          "word": " bit",
+          "start": 182.26,
+          "end": 182.5,
+          "probability": 0.9973015785217285
+        },
+        {
+          "word": " of",
+          "start": 182.5,
+          "end": 182.66,
+          "probability": 0.9978189468383789
+        },
+        {
+          "word": " an",
+          "start": 182.66,
+          "end": 182.84,
+          "probability": 0.7921246290206909
+        },
+        {
+          "word": " Icelandic",
+          "start": 182.84,
+          "end": 183.44,
+          "probability": 0.9576265811920166
+        },
+        {
+          "word": " souvenir.",
+          "start": 183.44,
+          "end": 183.88,
+          "probability": 0.8420881032943726
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "seek": 16922,
+      "start": 184.34,
+      "end": 186.58,
+      "text": " Not that $10 mini snowman.",
+      "tokens": [
+        51100,
+        1726,
+        300,
+        1848,
+        3279,
+        8382,
+        5756,
+        1601,
+        13,
+        51220
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " Not",
+          "start": 184.34,
+          "end": 184.4,
+          "probability": 0.9155818223953247
+        },
+        {
+          "word": " that",
+          "start": 184.4,
+          "end": 184.7,
+          "probability": 0.4704505205154419
+        },
+        {
+          "word": " $10",
+          "start": 184.7,
+          "end": 185.2,
+          "probability": 0.7887086868286133
+        },
+        {
+          "word": " mini",
+          "start": 185.2,
+          "end": 185.72,
+          "probability": 0.36072689294815063
+        },
+        {
+          "word": " snowman.",
+          "start": 185.72,
+          "end": 186.58,
+          "probability": 0.692178875207901
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "seek": 16922,
+      "start": 187.86,
+      "end": 190.36,
+      "text": " But the $5 Icelandic air.",
+      "tokens": [
+        51288,
+        583,
+        264,
+        1848,
+        20,
+        28004,
+        299,
+        1988,
+        13,
+        51428
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " But",
+          "start": 187.86,
+          "end": 188.04,
+          "probability": 0.8056946992874146
+        },
+        {
+          "word": " the",
+          "start": 188.04,
+          "end": 188.4,
+          "probability": 0.9401498436927795
+        },
+        {
+          "word": " $5",
+          "start": 188.4,
+          "end": 188.86,
+          "probability": 0.900347501039505
+        },
+        {
+          "word": " Icelandic",
+          "start": 188.86,
+          "end": 189.98,
+          "probability": 0.9802383482456207
+        },
+        {
+          "word": " air.",
+          "start": 189.98,
+          "end": 190.36,
+          "probability": 0.5698181390762329
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "seek": 16922,
+      "start": 190.64,
+      "end": 193.32,
+      "text": " $5 for air.",
+      "tokens": [
+        51428,
+        1848,
+        20,
+        337,
+        1988,
+        13,
+        51568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " $5",
+          "start": 190.64,
+          "end": 191.26,
+          "probability": 0.8915599882602692
+        },
+        {
+          "word": " for",
+          "start": 191.26,
+          "end": 192.14,
+          "probability": 0.6491661667823792
+        },
+        {
+          "word": " air.",
+          "start": 192.14,
+          "end": 193.32,
+          "probability": 0.9439849257469177
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "seek": 16922,
+      "start": 193.66,
+      "end": 194.44,
+      "text": " That's one minute.",
+      "tokens": [
+        51568,
+        663,
+        311,
+        472,
+        3456,
+        13,
+        51640
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " That's",
+          "start": 193.66,
+          "end": 193.88,
+          "probability": 0.9201543927192688
+        },
+        {
+          "word": " one",
+          "start": 193.88,
+          "end": 194.02,
+          "probability": 0.870395302772522
+        },
+        {
+          "word": " minute.",
+          "start": 194.02,
+          "end": 194.44,
+          "probability": 0.9816426038742065
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "seek": 16922,
+      "start": 195.04,
+      "end": 195.52,
+      "text": " See you tomorrow.",
+      "tokens": [
+        51640,
+        3008,
+        291,
+        4153,
+        13,
+        51684
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2297615089801827,
+      "compression_ratio": 1.5092592592592593,
+      "no_speech_prob": 0.022919893264770508,
+      "words": [
+        {
+          "word": " See",
+          "start": 195.04,
+          "end": 195.08,
+          "probability": 0.8875024914741516
+        },
+        {
+          "word": " you",
+          "start": 195.08,
+          "end": 195.28,
+          "probability": 0.985076367855072
+        },
+        {
+          "word": " tomorrow.",
+          "start": 195.28,
+          "end": 195.52,
+          "probability": 0.999108612537384
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "seek": 19552,
+      "start": 196.5,
+      "end": 200.3,
+      "text": " I hope you fell in love with Iceland as much as I did.",
+      "tokens": [
+        50412,
+        286,
+        1454,
+        291,
+        5696,
+        294,
+        959,
+        365,
+        28004,
+        382,
+        709,
+        382,
+        286,
+        630,
+        13,
+        50600
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " I",
+          "start": 196.5,
+          "end": 197.1,
+          "probability": 0.5729746222496033
+        },
+        {
+          "word": " hope",
+          "start": 197.1,
+          "end": 197.46,
+          "probability": 0.9835200905799866
+        },
+        {
+          "word": " you",
+          "start": 197.46,
+          "end": 197.66,
+          "probability": 0.9716946482658386
+        },
+        {
+          "word": " fell",
+          "start": 197.66,
+          "end": 197.84,
+          "probability": 0.8347428441047668
+        },
+        {
+          "word": " in",
+          "start": 197.84,
+          "end": 198.06,
+          "probability": 0.9986851811408997
+        },
+        {
+          "word": " love",
+          "start": 198.06,
+          "end": 198.3,
+          "probability": 0.9993502497673035
+        },
+        {
+          "word": " with",
+          "start": 198.3,
+          "end": 198.62,
+          "probability": 0.9890633225440979
+        },
+        {
+          "word": " Iceland",
+          "start": 198.62,
+          "end": 198.98,
+          "probability": 0.9833785891532898
+        },
+        {
+          "word": " as",
+          "start": 198.98,
+          "end": 199.38,
+          "probability": 0.9726638197898865
+        },
+        {
+          "word": " much",
+          "start": 199.38,
+          "end": 199.6,
+          "probability": 0.9966366291046143
+        },
+        {
+          "word": " as",
+          "start": 199.6,
+          "end": 199.82,
+          "probability": 0.999283492565155
+        },
+        {
+          "word": " I",
+          "start": 199.82,
+          "end": 200.0,
+          "probability": 0.9877448678016663
+        },
+        {
+          "word": " did.",
+          "start": 200.0,
+          "end": 200.3,
+          "probability": 0.9951516389846802
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "seek": 19552,
+      "start": 200.5,
+      "end": 203.5,
+      "text": " It was a very hard country to visit and make those videos.",
+      "tokens": [
+        50600,
+        467,
+        390,
+        257,
+        588,
+        1152,
+        1941,
+        281,
+        3441,
+        293,
+        652,
+        729,
+        2145,
+        13,
+        50760
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " It",
+          "start": 200.5,
+          "end": 200.56,
+          "probability": 0.9742894768714905
+        },
+        {
+          "word": " was",
+          "start": 200.56,
+          "end": 200.8,
+          "probability": 0.9961569905281067
+        },
+        {
+          "word": " a",
+          "start": 200.8,
+          "end": 201.1,
+          "probability": 0.9989550113677979
+        },
+        {
+          "word": " very",
+          "start": 201.1,
+          "end": 201.44,
+          "probability": 0.9924444556236267
+        },
+        {
+          "word": " hard",
+          "start": 201.44,
+          "end": 201.72,
+          "probability": 0.9735606908798218
+        },
+        {
+          "word": " country",
+          "start": 201.72,
+          "end": 202.06,
+          "probability": 0.4592442512512207
+        },
+        {
+          "word": " to",
+          "start": 202.06,
+          "end": 202.2,
+          "probability": 0.9961001873016357
+        },
+        {
+          "word": " visit",
+          "start": 202.2,
+          "end": 202.48,
+          "probability": 0.9988180994987488
+        },
+        {
+          "word": " and",
+          "start": 202.48,
+          "end": 202.72,
+          "probability": 0.9833498001098633
+        },
+        {
+          "word": " make",
+          "start": 202.72,
+          "end": 202.94,
+          "probability": 0.8720221519470215
+        },
+        {
+          "word": " those",
+          "start": 202.94,
+          "end": 203.2,
+          "probability": 0.9929183125495911
+        },
+        {
+          "word": " videos.",
+          "start": 203.2,
+          "end": 203.5,
+          "probability": 0.996976375579834
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "seek": 19552,
+      "start": 203.72,
+      "end": 206.8,
+      "text": " You had to be productive all the damn time.",
+      "tokens": [
+        50760,
+        509,
+        632,
+        281,
+        312,
+        13304,
+        439,
+        264,
+        8151,
+        565,
+        13,
+        50928
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " You",
+          "start": 203.72,
+          "end": 203.72,
+          "probability": 0.9895525574684143
+        },
+        {
+          "word": " had",
+          "start": 203.72,
+          "end": 203.98,
+          "probability": 0.9106177687644958
+        },
+        {
+          "word": " to",
+          "start": 203.98,
+          "end": 204.1,
+          "probability": 0.9985857009887695
+        },
+        {
+          "word": " be",
+          "start": 204.1,
+          "end": 204.28,
+          "probability": 0.9956958293914795
+        },
+        {
+          "word": " productive",
+          "start": 204.28,
+          "end": 204.6,
+          "probability": 0.9831327795982361
+        },
+        {
+          "word": " all",
+          "start": 204.6,
+          "end": 205.32,
+          "probability": 0.9665738940238953
+        },
+        {
+          "word": " the",
+          "start": 205.32,
+          "end": 205.82,
+          "probability": 0.9803623557090759
+        },
+        {
+          "word": " damn",
+          "start": 205.82,
+          "end": 206.18,
+          "probability": 0.8941036462783813
+        },
+        {
+          "word": " time.",
+          "start": 206.18,
+          "end": 206.8,
+          "probability": 0.9929856657981873
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "seek": 19552,
+      "start": 207.06,
+      "end": 211.16,
+      "text": " That's why I recommend you actually take a productivity class on Skillshare.",
+      "tokens": [
+        50928,
+        663,
+        311,
+        983,
+        286,
+        2748,
+        291,
+        767,
+        747,
+        257,
+        15604,
+        1508,
+        322,
+        42991,
+        13,
+        51156
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " That's",
+          "start": 207.06,
+          "end": 207.32,
+          "probability": 0.9812204241752625
+        },
+        {
+          "word": " why",
+          "start": 207.32,
+          "end": 207.54,
+          "probability": 0.9987730383872986
+        },
+        {
+          "word": " I",
+          "start": 207.54,
+          "end": 207.78,
+          "probability": 0.9798606038093567
+        },
+        {
+          "word": " recommend",
+          "start": 207.78,
+          "end": 208.08,
+          "probability": 0.9896302819252014
+        },
+        {
+          "word": " you",
+          "start": 208.08,
+          "end": 208.48,
+          "probability": 0.9843837022781372
+        },
+        {
+          "word": " actually",
+          "start": 208.48,
+          "end": 208.72,
+          "probability": 0.9606575965881348
+        },
+        {
+          "word": " take",
+          "start": 208.72,
+          "end": 209.0,
+          "probability": 0.9924855828285217
+        },
+        {
+          "word": " a",
+          "start": 209.0,
+          "end": 209.24,
+          "probability": 0.926173210144043
+        },
+        {
+          "word": " productivity",
+          "start": 209.24,
+          "end": 209.7,
+          "probability": 0.9887808561325073
+        },
+        {
+          "word": " class",
+          "start": 209.7,
+          "end": 210.26,
+          "probability": 0.987517774105072
+        },
+        {
+          "word": " on",
+          "start": 210.26,
+          "end": 210.64,
+          "probability": 0.9960926175117493
+        },
+        {
+          "word": " Skillshare.",
+          "start": 210.64,
+          "end": 211.16,
+          "probability": 0.978001594543457
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "seek": 19552,
+      "start": 211.8,
+      "end": 212.46,
+      "text": " What is Skillshare?",
+      "tokens": [
+        51156,
+        708,
+        307,
+        42991,
+        30,
+        51224
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " What",
+          "start": 211.8,
+          "end": 211.86,
+          "probability": 0.9581252336502075
+        },
+        {
+          "word": " is",
+          "start": 211.86,
+          "end": 212.06,
+          "probability": 0.9438580274581909
+        },
+        {
+          "word": " Skillshare?",
+          "start": 212.06,
+          "end": 212.46,
+          "probability": 0.9964285492897034
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "seek": 19552,
+      "start": 212.94,
+      "end": 214.9,
+      "text": " It's the sponsor of this video.",
+      "tokens": [
+        51224,
+        467,
+        311,
+        264,
+        16198,
+        295,
+        341,
+        960,
+        13,
+        51332
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " It's",
+          "start": 212.94,
+          "end": 213.24,
+          "probability": 0.560021348297596
+        },
+        {
+          "word": " the",
+          "start": 213.24,
+          "end": 213.26,
+          "probability": 0.979197084903717
+        },
+        {
+          "word": " sponsor",
+          "start": 213.26,
+          "end": 213.68,
+          "probability": 0.9901325702667236
+        },
+        {
+          "word": " of",
+          "start": 213.68,
+          "end": 214.08,
+          "probability": 0.9960833787918091
+        },
+        {
+          "word": " this",
+          "start": 214.08,
+          "end": 214.3,
+          "probability": 0.9971120357513428
+        },
+        {
+          "word": " video.",
+          "start": 214.3,
+          "end": 214.9,
+          "probability": 0.9941449761390686
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "seek": 19552,
+      "start": 215.26,
+      "end": 220.64,
+      "text": " Essentially it's a place with thousands and thousands of courses and projects that you can take",
+      "tokens": [
+        51332,
+        23596,
+        309,
+        311,
+        257,
+        1081,
+        365,
+        5383,
+        293,
+        5383,
+        295,
+        7712,
+        293,
+        4455,
+        300,
+        291,
+        393,
+        747,
+        51624
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " Essentially",
+          "start": 215.26,
+          "end": 215.48,
+          "probability": 0.9848527312278748
+        },
+        {
+          "word": " it's",
+          "start": 215.48,
+          "end": 215.84,
+          "probability": 0.8313611447811127
+        },
+        {
+          "word": " a",
+          "start": 215.84,
+          "end": 215.9,
+          "probability": 0.8886043429374695
+        },
+        {
+          "word": " place",
+          "start": 215.9,
+          "end": 216.2,
+          "probability": 0.9991650581359863
+        },
+        {
+          "word": " with",
+          "start": 216.2,
+          "end": 216.52,
+          "probability": 0.8613684177398682
+        },
+        {
+          "word": " thousands",
+          "start": 216.52,
+          "end": 216.86,
+          "probability": 0.971402108669281
+        },
+        {
+          "word": " and",
+          "start": 216.86,
+          "end": 217.24,
+          "probability": 0.9652752876281738
+        },
+        {
+          "word": " thousands",
+          "start": 217.24,
+          "end": 217.66,
+          "probability": 0.9967240691184998
+        },
+        {
+          "word": " of",
+          "start": 217.66,
+          "end": 218.08,
+          "probability": 0.9988425374031067
+        },
+        {
+          "word": " courses",
+          "start": 218.08,
+          "end": 218.48,
+          "probability": 0.9943260550498962
+        },
+        {
+          "word": " and",
+          "start": 218.48,
+          "end": 219.06,
+          "probability": 0.985517680644989
+        },
+        {
+          "word": " projects",
+          "start": 219.06,
+          "end": 219.44,
+          "probability": 0.9975073933601379
+        },
+        {
+          "word": " that",
+          "start": 219.44,
+          "end": 219.82,
+          "probability": 0.9680667519569397
+        },
+        {
+          "word": " you",
+          "start": 219.82,
+          "end": 219.98,
+          "probability": 0.9981852173805237
+        },
+        {
+          "word": " can",
+          "start": 219.98,
+          "end": 220.22,
+          "probability": 0.998417854309082
+        },
+        {
+          "word": " take",
+          "start": 220.22,
+          "end": 220.64,
+          "probability": 0.9905040860176086
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "seek": 19552,
+      "start": 220.64,
+      "end": 222.88,
+      "text": " to learn any skill that you want.",
+      "tokens": [
+        51624,
+        281,
+        1466,
+        604,
+        5389,
+        300,
+        291,
+        528,
+        13,
+        51736
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.14203812041372624,
+      "compression_ratio": 1.657370517928287,
+      "no_speech_prob": 0.11947174370288849,
+      "words": [
+        {
+          "word": " to",
+          "start": 220.64,
+          "end": 221.0,
+          "probability": 0.9845203757286072
+        },
+        {
+          "word": " learn",
+          "start": 221.0,
+          "end": 221.3,
+          "probability": 0.9959102869033813
+        },
+        {
+          "word": " any",
+          "start": 221.3,
+          "end": 221.78,
+          "probability": 0.9879768490791321
+        },
+        {
+          "word": " skill",
+          "start": 221.78,
+          "end": 222.14,
+          "probability": 0.9067175388336182
+        },
+        {
+          "word": " that",
+          "start": 222.14,
+          "end": 222.38,
+          "probability": 0.9862396121025085
+        },
+        {
+          "word": " you",
+          "start": 222.38,
+          "end": 222.54,
+          "probability": 0.9997523427009583
+        },
+        {
+          "word": " want.",
+          "start": 222.54,
+          "end": 222.88,
+          "probability": 0.9977741837501526
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "seek": 22288,
+      "start": 222.88,
+      "end": 226.1,
+      "text": " And most classes are 60 minutes or less.",
+      "tokens": [
+        50372,
+        400,
+        881,
+        5359,
+        366,
+        4060,
+        2077,
+        420,
+        1570,
+        13,
+        50528
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " And",
+          "start": 222.88,
+          "end": 223.48,
+          "probability": 0.5962157845497131
+        },
+        {
+          "word": " most",
+          "start": 223.48,
+          "end": 223.78,
+          "probability": 0.9800434112548828
+        },
+        {
+          "word": " classes",
+          "start": 223.78,
+          "end": 224.26,
+          "probability": 0.9810158610343933
+        },
+        {
+          "word": " are",
+          "start": 224.26,
+          "end": 224.68,
+          "probability": 0.9959061145782471
+        },
+        {
+          "word": " 60",
+          "start": 224.68,
+          "end": 225.06,
+          "probability": 0.9043858051300049
+        },
+        {
+          "word": " minutes",
+          "start": 225.06,
+          "end": 225.36,
+          "probability": 0.9687397480010986
+        },
+        {
+          "word": " or",
+          "start": 225.36,
+          "end": 225.68,
+          "probability": 0.9950537085533142
+        },
+        {
+          "word": " less.",
+          "start": 225.68,
+          "end": 226.1,
+          "probability": 0.9985206723213196
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "seek": 22288,
+      "start": 226.4,
+      "end": 228.38,
+      "text": " So you can learn at your own pace.",
+      "tokens": [
+        50528,
+        407,
+        291,
+        393,
+        1466,
+        412,
+        428,
+        1065,
+        11638,
+        13,
+        50640
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " So",
+          "start": 226.4,
+          "end": 226.52,
+          "probability": 0.9758811593055725
+        },
+        {
+          "word": " you",
+          "start": 226.52,
+          "end": 226.58,
+          "probability": 0.93784499168396
+        },
+        {
+          "word": " can",
+          "start": 226.58,
+          "end": 226.78,
+          "probability": 0.9883708953857422
+        },
+        {
+          "word": " learn",
+          "start": 226.78,
+          "end": 227.12,
+          "probability": 0.9816733598709106
+        },
+        {
+          "word": " at",
+          "start": 227.12,
+          "end": 227.52,
+          "probability": 0.9782543182373047
+        },
+        {
+          "word": " your",
+          "start": 227.52,
+          "end": 227.78,
+          "probability": 0.9972467422485352
+        },
+        {
+          "word": " own",
+          "start": 227.78,
+          "end": 228.02,
+          "probability": 0.9940844178199768
+        },
+        {
+          "word": " pace.",
+          "start": 228.02,
+          "end": 228.38,
+          "probability": 0.9983386993408203
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "seek": 22288,
+      "start": 228.66,
+      "end": 230.76,
+      "text": " You can get feedback from the Unity members.",
+      "tokens": [
+        50640,
+        509,
+        393,
+        483,
+        5824,
+        490,
+        264,
+        27913,
+        2679,
+        13,
+        50764
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " You",
+          "start": 228.66,
+          "end": 228.7,
+          "probability": 0.9903023838996887
+        },
+        {
+          "word": " can",
+          "start": 228.7,
+          "end": 228.86,
+          "probability": 0.992341160774231
+        },
+        {
+          "word": " get",
+          "start": 228.86,
+          "end": 229.14,
+          "probability": 0.9960082769393921
+        },
+        {
+          "word": " feedback",
+          "start": 229.14,
+          "end": 229.62,
+          "probability": 0.9962741136550903
+        },
+        {
+          "word": " from",
+          "start": 229.62,
+          "end": 230.1,
+          "probability": 0.9325945973396301
+        },
+        {
+          "word": " the",
+          "start": 230.1,
+          "end": 230.16,
+          "probability": 0.1995031088590622
+        },
+        {
+          "word": " Unity",
+          "start": 230.16,
+          "end": 230.38,
+          "probability": 0.5698939561843872
+        },
+        {
+          "word": " members.",
+          "start": 230.38,
+          "end": 230.76,
+          "probability": 0.745013952255249
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "seek": 22288,
+      "start": 231.16,
+      "end": 234.44,
+      "text": " You can engage in projects and learn a new skill.",
+      "tokens": [
+        50764,
+        509,
+        393,
+        4683,
+        294,
+        4455,
+        293,
+        1466,
+        257,
+        777,
+        5389,
+        13,
+        50952
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " You",
+          "start": 231.16,
+          "end": 231.16,
+          "probability": 0.9882670044898987
+        },
+        {
+          "word": " can",
+          "start": 231.16,
+          "end": 231.36,
+          "probability": 0.9991014003753662
+        },
+        {
+          "word": " engage",
+          "start": 231.36,
+          "end": 231.76,
+          "probability": 0.9935938715934753
+        },
+        {
+          "word": " in",
+          "start": 231.76,
+          "end": 232.18,
+          "probability": 0.9986324906349182
+        },
+        {
+          "word": " projects",
+          "start": 232.18,
+          "end": 232.5,
+          "probability": 0.9927073121070862
+        },
+        {
+          "word": " and",
+          "start": 232.5,
+          "end": 233.36,
+          "probability": 0.8483886122703552
+        },
+        {
+          "word": " learn",
+          "start": 233.36,
+          "end": 233.7,
+          "probability": 0.9942268133163452
+        },
+        {
+          "word": " a",
+          "start": 233.7,
+          "end": 233.88,
+          "probability": 0.9636255502700806
+        },
+        {
+          "word": " new",
+          "start": 233.88,
+          "end": 234.04,
+          "probability": 0.9962588548660278
+        },
+        {
+          "word": " skill.",
+          "start": 234.04,
+          "end": 234.44,
+          "probability": 0.9743010401725769
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "seek": 22288,
+      "start": 234.8,
+      "end": 237.22,
+      "text": " For example, you can learn about productivity.",
+      "tokens": [
+        50952,
+        1171,
+        1365,
+        11,
+        291,
+        393,
+        1466,
+        466,
+        15604,
+        13,
+        51096
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " For",
+          "start": 234.8,
+          "end": 235.06,
+          "probability": 0.995111882686615
+        },
+        {
+          "word": " example,",
+          "start": 235.06,
+          "end": 235.64,
+          "probability": 0.9987059831619263
+        },
+        {
+          "word": " you",
+          "start": 236.0,
+          "end": 236.04,
+          "probability": 0.9856707453727722
+        },
+        {
+          "word": " can",
+          "start": 236.04,
+          "end": 236.24,
+          "probability": 0.9972847700119019
+        },
+        {
+          "word": " learn",
+          "start": 236.24,
+          "end": 236.42,
+          "probability": 0.9980323910713196
+        },
+        {
+          "word": " about",
+          "start": 236.42,
+          "end": 236.8,
+          "probability": 0.9845162630081177
+        },
+        {
+          "word": " productivity.",
+          "start": 236.8,
+          "end": 237.22,
+          "probability": 0.9880964756011963
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "seek": 22288,
+      "start": 237.72,
+      "end": 238.8,
+      "text": " Take this class.",
+      "tokens": [
+        51096,
+        3664,
+        341,
+        1508,
+        13,
+        51160
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " Take",
+          "start": 237.72,
+          "end": 237.94,
+          "probability": 0.9867843985557556
+        },
+        {
+          "word": " this",
+          "start": 237.94,
+          "end": 238.28,
+          "probability": 0.993062436580658
+        },
+        {
+          "word": " class.",
+          "start": 238.28,
+          "end": 238.8,
+          "probability": 0.9949323534965515
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "seek": 22288,
+      "start": 239.1,
+      "end": 239.9,
+      "text": " Real productivity.",
+      "tokens": [
+        51160,
+        8467,
+        15604,
+        13,
+        51232
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " Real",
+          "start": 239.1,
+          "end": 239.28,
+          "probability": 0.852765679359436
+        },
+        {
+          "word": " productivity.",
+          "start": 239.28,
+          "end": 239.9,
+          "probability": 0.9824901223182678
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "seek": 22288,
+      "start": 240.42,
+      "end": 243.04,
+      "text": " How could build habits that last?",
+      "tokens": [
+        51232,
+        1012,
+        727,
+        1322,
+        14100,
+        300,
+        1036,
+        30,
+        51376
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " How",
+          "start": 240.42,
+          "end": 240.74,
+          "probability": 0.991529107093811
+        },
+        {
+          "word": " could",
+          "start": 240.74,
+          "end": 240.96,
+          "probability": 0.5263190865516663
+        },
+        {
+          "word": " build",
+          "start": 240.96,
+          "end": 241.32,
+          "probability": 0.9796623587608337
+        },
+        {
+          "word": " habits",
+          "start": 241.32,
+          "end": 241.92,
+          "probability": 0.9786316156387329
+        },
+        {
+          "word": " that",
+          "start": 241.92,
+          "end": 242.54,
+          "probability": 0.9871636629104614
+        },
+        {
+          "word": " last?",
+          "start": 242.54,
+          "end": 243.04,
+          "probability": 0.9379929900169373
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "seek": 22288,
+      "start": 243.32,
+      "end": 248.06,
+      "text": " Maybe after you take that video, you can actually make a thousand videos in a thousand days",
+      "tokens": [
+        51376,
+        2704,
+        934,
+        291,
+        747,
+        300,
+        960,
+        11,
+        291,
+        393,
+        767,
+        652,
+        257,
+        4714,
+        2145,
+        294,
+        257,
+        4714,
+        1708,
+        51620
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " Maybe",
+          "start": 243.32,
+          "end": 243.64,
+          "probability": 0.9819886088371277
+        },
+        {
+          "word": " after",
+          "start": 243.64,
+          "end": 243.96,
+          "probability": 0.9910607933998108
+        },
+        {
+          "word": " you",
+          "start": 243.96,
+          "end": 244.14,
+          "probability": 0.9964359998703003
+        },
+        {
+          "word": " take",
+          "start": 244.14,
+          "end": 244.3,
+          "probability": 0.9698607921600342
+        },
+        {
+          "word": " that",
+          "start": 244.3,
+          "end": 244.52,
+          "probability": 0.9530026912689209
+        },
+        {
+          "word": " video,",
+          "start": 244.52,
+          "end": 244.86,
+          "probability": 0.9978012442588806
+        },
+        {
+          "word": " you",
+          "start": 245.1,
+          "end": 245.14,
+          "probability": 0.9920708537101746
+        },
+        {
+          "word": " can",
+          "start": 245.14,
+          "end": 245.46,
+          "probability": 0.9834092855453491
+        },
+        {
+          "word": " actually",
+          "start": 245.46,
+          "end": 245.76,
+          "probability": 0.989162802696228
+        },
+        {
+          "word": " make",
+          "start": 245.76,
+          "end": 246.0,
+          "probability": 0.9979361295700073
+        },
+        {
+          "word": " a",
+          "start": 246.0,
+          "end": 246.22,
+          "probability": 0.5569355487823486
+        },
+        {
+          "word": " thousand",
+          "start": 246.22,
+          "end": 246.54,
+          "probability": 0.9143456220626831
+        },
+        {
+          "word": " videos",
+          "start": 246.54,
+          "end": 246.86,
+          "probability": 0.995060384273529
+        },
+        {
+          "word": " in",
+          "start": 246.86,
+          "end": 247.12,
+          "probability": 0.9837146401405334
+        },
+        {
+          "word": " a",
+          "start": 247.12,
+          "end": 247.3,
+          "probability": 0.9296714067459106
+        },
+        {
+          "word": " thousand",
+          "start": 247.3,
+          "end": 247.56,
+          "probability": 0.9889686107635498
+        },
+        {
+          "word": " days",
+          "start": 247.56,
+          "end": 248.06,
+          "probability": 0.997894823551178
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "seek": 22288,
+      "start": 248.06,
+      "end": 252.5,
+      "text": " because really it's all about efficient time management and productivity.",
+      "tokens": [
+        51620,
+        570,
+        534,
+        309,
+        311,
+        439,
+        466,
+        7148,
+        565,
+        4592,
+        293,
+        15604,
+        13,
+        51856
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15126808976705095,
+      "compression_ratio": 1.7030075187969924,
+      "no_speech_prob": 0.015993228182196617,
+      "words": [
+        {
+          "word": " because",
+          "start": 248.06,
+          "end": 248.42,
+          "probability": 0.5263327956199646
+        },
+        {
+          "word": " really",
+          "start": 248.42,
+          "end": 248.76,
+          "probability": 0.9370648264884949
+        },
+        {
+          "word": " it's",
+          "start": 248.76,
+          "end": 249.22,
+          "probability": 0.874579668045044
+        },
+        {
+          "word": " all",
+          "start": 249.22,
+          "end": 249.46,
+          "probability": 0.9988897442817688
+        },
+        {
+          "word": " about",
+          "start": 249.46,
+          "end": 249.9,
+          "probability": 0.9992259740829468
+        },
+        {
+          "word": " efficient",
+          "start": 249.9,
+          "end": 250.34,
+          "probability": 0.7391831278800964
+        },
+        {
+          "word": " time",
+          "start": 250.34,
+          "end": 250.76,
+          "probability": 0.9727364778518677
+        },
+        {
+          "word": " management",
+          "start": 250.76,
+          "end": 251.18,
+          "probability": 0.9929003715515137
+        },
+        {
+          "word": " and",
+          "start": 251.18,
+          "end": 252.04,
+          "probability": 0.9815670847892761
+        },
+        {
+          "word": " productivity.",
+          "start": 252.04,
+          "end": 252.5,
+          "probability": 0.9998213648796082
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "seek": 25250,
+      "start": 252.5,
+      "end": 256.38,
+      "text": " Skillshare not only sponsored me but also sponsored you.",
+      "tokens": [
+        50380,
+        42991,
+        406,
+        787,
+        16621,
+        385,
+        457,
+        611,
+        16621,
+        291,
+        13,
+        50556
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " Skillshare",
+          "start": 252.5,
+          "end": 253.28,
+          "probability": 0.5482731461524963
+        },
+        {
+          "word": " not",
+          "start": 253.28,
+          "end": 253.78,
+          "probability": 0.5506407022476196
+        },
+        {
+          "word": " only",
+          "start": 253.78,
+          "end": 254.14,
+          "probability": 0.9907872080802917
+        },
+        {
+          "word": " sponsored",
+          "start": 254.14,
+          "end": 254.48,
+          "probability": 0.9832221865653992
+        },
+        {
+          "word": " me",
+          "start": 254.48,
+          "end": 254.96,
+          "probability": 0.9903895258903503
+        },
+        {
+          "word": " but",
+          "start": 254.96,
+          "end": 255.24,
+          "probability": 0.5071062445640564
+        },
+        {
+          "word": " also",
+          "start": 255.24,
+          "end": 255.5,
+          "probability": 0.9957824945449829
+        },
+        {
+          "word": " sponsored",
+          "start": 255.5,
+          "end": 255.88,
+          "probability": 0.9854873418807983
+        },
+        {
+          "word": " you.",
+          "start": 255.88,
+          "end": 256.38,
+          "probability": 0.9838454723358154
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "seek": 25250,
+      "start": 256.64,
+      "end": 261.56,
+      "text": " So if you click on this link below, you will get two months free of free membership.",
+      "tokens": [
+        50556,
+        407,
+        498,
+        291,
+        2052,
+        322,
+        341,
+        2113,
+        2507,
+        11,
+        291,
+        486,
+        483,
+        732,
+        2493,
+        1737,
+        295,
+        1737,
+        16560,
+        13,
+        50824
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " So",
+          "start": 256.64,
+          "end": 256.72,
+          "probability": 0.9270220994949341
+        },
+        {
+          "word": " if",
+          "start": 256.72,
+          "end": 256.86,
+          "probability": 0.9518722891807556
+        },
+        {
+          "word": " you",
+          "start": 256.86,
+          "end": 256.98,
+          "probability": 0.9966853260993958
+        },
+        {
+          "word": " click",
+          "start": 256.98,
+          "end": 257.22,
+          "probability": 0.9713927507400513
+        },
+        {
+          "word": " on",
+          "start": 257.22,
+          "end": 257.54,
+          "probability": 0.9958736300468445
+        },
+        {
+          "word": " this",
+          "start": 257.54,
+          "end": 258.0,
+          "probability": 0.9024376273155212
+        },
+        {
+          "word": " link",
+          "start": 258.0,
+          "end": 258.28,
+          "probability": 0.987662672996521
+        },
+        {
+          "word": " below,",
+          "start": 258.28,
+          "end": 258.84,
+          "probability": 0.998410701751709
+        },
+        {
+          "word": " you",
+          "start": 259.3,
+          "end": 259.32,
+          "probability": 0.973289966583252
+        },
+        {
+          "word": " will",
+          "start": 259.32,
+          "end": 259.5,
+          "probability": 0.9932321310043335
+        },
+        {
+          "word": " get",
+          "start": 259.5,
+          "end": 259.76,
+          "probability": 0.9984009861946106
+        },
+        {
+          "word": " two",
+          "start": 259.76,
+          "end": 260.1,
+          "probability": 0.5889542698860168
+        },
+        {
+          "word": " months",
+          "start": 260.1,
+          "end": 260.36,
+          "probability": 0.9793158173561096
+        },
+        {
+          "word": " free",
+          "start": 260.36,
+          "end": 260.72,
+          "probability": 0.953323483467102
+        },
+        {
+          "word": " of",
+          "start": 260.72,
+          "end": 261.0,
+          "probability": 0.9760547876358032
+        },
+        {
+          "word": " free",
+          "start": 261.0,
+          "end": 261.1,
+          "probability": 0.14000993967056274
+        },
+        {
+          "word": " membership.",
+          "start": 261.1,
+          "end": 261.56,
+          "probability": 0.883791983127594
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "seek": 25250,
+      "start": 261.98,
+      "end": 265.28,
+      "text": " I highly recommend that you have nothing to lose at the end of the day.",
+      "tokens": [
+        50824,
+        286,
+        5405,
+        2748,
+        300,
+        291,
+        362,
+        1825,
+        281,
+        3624,
+        412,
+        264,
+        917,
+        295,
+        264,
+        786,
+        13,
+        51000
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " I",
+          "start": 261.98,
+          "end": 262.08,
+          "probability": 0.9945230484008789
+        },
+        {
+          "word": " highly",
+          "start": 262.08,
+          "end": 262.32,
+          "probability": 0.9970698356628418
+        },
+        {
+          "word": " recommend",
+          "start": 262.32,
+          "end": 262.66,
+          "probability": 0.9860527515411377
+        },
+        {
+          "word": " that",
+          "start": 262.66,
+          "end": 262.92,
+          "probability": 0.7722871899604797
+        },
+        {
+          "word": " you",
+          "start": 262.92,
+          "end": 262.96,
+          "probability": 0.997521698474884
+        },
+        {
+          "word": " have",
+          "start": 262.96,
+          "end": 263.26,
+          "probability": 0.9954665899276733
+        },
+        {
+          "word": " nothing",
+          "start": 263.26,
+          "end": 263.56,
+          "probability": 0.9940646290779114
+        },
+        {
+          "word": " to",
+          "start": 263.56,
+          "end": 263.76,
+          "probability": 0.9976099729537964
+        },
+        {
+          "word": " lose",
+          "start": 263.76,
+          "end": 264.12,
+          "probability": 0.9974135756492615
+        },
+        {
+          "word": " at",
+          "start": 264.12,
+          "end": 264.52,
+          "probability": 0.6228271722793579
+        },
+        {
+          "word": " the",
+          "start": 264.52,
+          "end": 264.66,
+          "probability": 0.995776891708374
+        },
+        {
+          "word": " end",
+          "start": 264.66,
+          "end": 264.76,
+          "probability": 0.9991412162780762
+        },
+        {
+          "word": " of",
+          "start": 264.76,
+          "end": 264.88,
+          "probability": 0.9975390434265137
+        },
+        {
+          "word": " the",
+          "start": 264.88,
+          "end": 264.98,
+          "probability": 0.9957383871078491
+        },
+        {
+          "word": " day.",
+          "start": 264.98,
+          "end": 265.28,
+          "probability": 0.9992722868919373
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "seek": 25250,
+      "start": 265.58,
+      "end": 268.62,
+      "text": " Skillshare is a net positive in your life.",
+      "tokens": [
+        51000,
+        42991,
+        307,
+        257,
+        2533,
+        3353,
+        294,
+        428,
+        993,
+        13,
+        51172
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " Skillshare",
+          "start": 265.58,
+          "end": 265.88,
+          "probability": 0.9939362406730652
+        },
+        {
+          "word": " is",
+          "start": 265.88,
+          "end": 266.36,
+          "probability": 0.9935293793678284
+        },
+        {
+          "word": " a",
+          "start": 266.36,
+          "end": 266.62,
+          "probability": 0.9637949466705322
+        },
+        {
+          "word": " net",
+          "start": 266.62,
+          "end": 266.88,
+          "probability": 0.7588345408439636
+        },
+        {
+          "word": " positive",
+          "start": 266.88,
+          "end": 267.58,
+          "probability": 0.9753187298774719
+        },
+        {
+          "word": " in",
+          "start": 267.58,
+          "end": 268.06,
+          "probability": 0.9979774355888367
+        },
+        {
+          "word": " your",
+          "start": 268.06,
+          "end": 268.3,
+          "probability": 0.9955574870109558
+        },
+        {
+          "word": " life.",
+          "start": 268.3,
+          "end": 268.62,
+          "probability": 0.9973013997077942
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "seek": 25250,
+      "start": 268.84,
+      "end": 269.84,
+      "text": " That's more than a minute.",
+      "tokens": [
+        51172,
+        663,
+        311,
+        544,
+        813,
+        257,
+        3456,
+        13,
+        51240
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " That's",
+          "start": 268.84,
+          "end": 269.1,
+          "probability": 0.976341187953949
+        },
+        {
+          "word": " more",
+          "start": 269.1,
+          "end": 269.26,
+          "probability": 0.9957093000411987
+        },
+        {
+          "word": " than",
+          "start": 269.26,
+          "end": 269.42,
+          "probability": 0.990592896938324
+        },
+        {
+          "word": " a",
+          "start": 269.42,
+          "end": 269.5,
+          "probability": 0.9954410791397095
+        },
+        {
+          "word": " minute.",
+          "start": 269.5,
+          "end": 269.84,
+          "probability": 0.9730839133262634
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "seek": 25250,
+      "start": 270.3,
+      "end": 270.84,
+      "text": " See you tomorrow.",
+      "tokens": [
+        51240,
+        3008,
+        291,
+        4153,
+        13,
+        51348
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19074675975701746,
+      "compression_ratio": 1.5435897435897437,
+      "no_speech_prob": 0.012433752417564392,
+      "words": [
+        {
+          "word": " See",
+          "start": 270.3,
+          "end": 270.44,
+          "probability": 0.9860337376594543
+        },
+        {
+          "word": " you",
+          "start": 270.44,
+          "end": 270.56,
+          "probability": 0.9936698079109192
+        },
+        {
+          "word": " tomorrow.",
+          "start": 270.56,
+          "end": 270.84,
+          "probability": 0.9997527003288269
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

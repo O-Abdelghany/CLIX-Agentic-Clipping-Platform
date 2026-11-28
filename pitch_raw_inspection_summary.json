@@ -1,0 +1,146 @@
+[
+  {
+    "duration_seconds": 273.507875,
+    "mean_pitch_hz": 236.0007199878059,
+    "variation_percent": 25.95483701934039,
+    "voiced_fraction": 0.017475870137467094,
+    "speech_pitch_coverage": 0.02248565246025026,
+    "speech_frame_count": 10629,
+    "coverage_basis": "provided_speech_intervals",
+    "quality_status": "limited_coverage",
+    "accepted_frame_count": 239,
+    "raw_pitch_frame_count": 5770,
+    "rejected_frame_count": 13437,
+    "rejection_reason_counts": {
+      "no_pitch_estimate": 7906,
+      "detector_unvoiced": 7906,
+      "low_voiced_probability": 13425,
+      "too_quiet": 9,
+      "outside_speech_interval": 3047
+    },
+    "total_frame_count": 13676,
+    "settings": {
+      "minimum_pitch_hz": 65,
+      "maximum_pitch_hz": 500,
+      "minimum_voiced_probability": 0.5,
+      "frame_length_samples": 1024,
+      "minimum_rms": 0.001
+    },
+    "baseline": "recording_mean_voiced_pitch",
+    "video": "Iceland in 3 Minutes.mp4",
+    "inspected_section": {
+      "start": 30.14,
+      "end": 35.14,
+      "examples": {
+        "no_estimate": {
+          "time_seconds": 30.14,
+          "raw_pitch_hz": null,
+          "pitch_hz": null,
+          "accepted": false,
+          "rejection_reasons": [
+            "no_pitch_estimate",
+            "detector_unvoiced",
+            "low_voiced_probability"
+          ],
+          "detector_voiced": false,
+          "rms": 0.09894374012947083,
+          "relative_change_percent": null,
+          "voiced_probability": 0.010000005216229449,
+          "in_speech_interval": true
+        },
+        "estimate_rejected": {
+          "time_seconds": 30.16,
+          "raw_pitch_hz": 191.43371755306833,
+          "pitch_hz": null,
+          "accepted": false,
+          "rejection_reasons": [
+            "low_voiced_probability"
+          ],
+          "detector_voiced": true,
+          "rms": 0.18311990797519684,
+          "relative_change_percent": null,
+          "voiced_probability": 0.010191075496968311,
+          "in_speech_interval": true
+        }
+      }
+    }
+  },
+  {
+    "duration_seconds": 686.9855625,
+    "mean_pitch_hz": 223.62044723004794,
+    "variation_percent": 22.699920129020704,
+    "voiced_fraction": 0.12614264919941776,
+    "speech_pitch_coverage": 0.16217531252339246,
+    "speech_frame_count": 26718,
+    "coverage_basis": "provided_speech_intervals",
+    "quality_status": "limited_coverage",
+    "accepted_frame_count": 4333,
+    "raw_pitch_frame_count": 23431,
+    "rejected_frame_count": 30017,
+    "rejection_reason_counts": {
+      "no_pitch_estimate": 10919,
+      "detector_unvoiced": 10919,
+      "low_voiced_probability": 29087,
+      "too_quiet": 23,
+      "outside_speech_interval": 7632
+    },
+    "total_frame_count": 34350,
+    "settings": {
+      "minimum_pitch_hz": 65,
+      "maximum_pitch_hz": 500,
+      "minimum_voiced_probability": 0.5,
+      "frame_length_samples": 1024,
+      "minimum_rms": 0.001
+    },
+    "baseline": "recording_mean_voiced_pitch",
+    "video": "She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من.mp4",
+    "inspected_section": {
+      "start": 30.44,
+      "end": 35.44,
+      "examples": {
+        "no_estimate": {
+          "time_seconds": 30.44,
+          "raw_pitch_hz": null,
+          "pitch_hz": null,
+          "accepted": false,
+          "rejection_reasons": [
+            "no_pitch_estimate",
+            "detector_unvoiced",
+            "low_voiced_probability"
+          ],
+          "detector_voiced": false,
+          "rms": 0.014900370500981808,
+          "relative_change_percent": null,
+          "voiced_probability": 0.010004191052795269,
+          "in_speech_interval": true
+        },
+        "estimate_rejected": {
+          "time_seconds": 30.54,
+          "raw_pitch_hz": 263.0210544784999,
+          "pitch_hz": null,
+          "accepted": false,
+          "rejection_reasons": [
+            "low_voiced_probability"
+          ],
+          "detector_voiced": true,
+          "rms": 0.0975605845451355,
+          "relative_change_percent": null,
+          "voiced_probability": 0.013980210380185928,
+          "in_speech_interval": true
+        },
+        "accepted": {
+          "time_seconds": 31.44,
+          "raw_pitch_hz": 202.8169587634771,
+          "pitch_hz": 202.8169587634771,
+          "accepted": true,
+          "rejection_reasons": [],
+          "detector_voiced": true,
+          "rms": 0.14890652894973755,
+          "relative_change_percent": -9.303034997139337,
+          "voiced_probability": 0.6860828109301791,
+          "in_speech_interval": true
+        }
+      }
+    }
+  }
+]

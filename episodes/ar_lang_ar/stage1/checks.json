@@ -1,0 +1,141 @@
+{
+ "stage": 1,
+ "stopped_early": false,
+ "summary": {
+  "pass": 9,
+  "warn": 0,
+  "fail": 0,
+  "skipped": 2,
+  "manual": 6
+ },
+ "checks": [
+  {
+   "number": 1,
+   "check": "All five files exist and open as valid JSON",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 2,
+   "check": "Every record has all its required fields",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 3,
+   "check": "Times are inside the episode, and each end is after its start",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 4,
+   "check": "IDs are unique, and sentences are in time order",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 5,
+   "check": "Confidence is between 0 and 1, or null",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 6,
+   "check": "Every speaker_id used in other files exists in speakers.json",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 7,
+   "check": "Word times fall inside their sentence times",
+   "method": "code",
+   "status": "pass",
+   "details": []
+  },
+  {
+   "number": 8,
+   "check": "Words without times are counted and reported",
+   "method": "code",
+   "status": "pass",
+   "details": [
+    "0 of 614 words have no times"
+   ]
+  },
+  {
+   "number": 9,
+   "check": "Voice points come about every second during speech, with units stated",
+   "method": "code",
+   "status": "pass",
+   "details": [
+    "299 points for about 305 s of speech",
+    "pitch_variation is null in 299 of 299 points"
+   ]
+  },
+  {
+   "number": 10,
+   "check": "No sentence is repeated or broken at a chunk edge",
+   "method": "code",
+   "status": "skipped",
+   "details": [
+    "No chunk edges reported (the tool chunked internally or not at all). The ear check still applies."
+   ]
+  },
+  {
+   "number": 11,
+   "check": "No event is split at a chunk edge",
+   "method": "code",
+   "status": "skipped",
+   "details": [
+    "No chunk edges reported."
+   ]
+  },
+  {
+   "number": 12,
+   "check": "One person keeps one ID at the start, middle and end",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  },
+  {
+   "number": 13,
+   "check": "Text and times match the audio",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  },
+  {
+   "number": 14,
+   "check": "Language tags are correct, including mixed speech",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  },
+  {
+   "number": 15,
+   "check": "Laughter is detected and given to the right person",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  },
+  {
+   "number": 16,
+   "check": "Silence and music events are real",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  },
+  {
+   "number": 17,
+   "check": "Overlapping speech shows the right speakers and times",
+   "method": "ear",
+   "status": "manual",
+   "details": []
+  }
+ ]
+}

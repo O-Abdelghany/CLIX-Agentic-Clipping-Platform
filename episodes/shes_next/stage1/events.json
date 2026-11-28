@@ -1,0 +1,18 @@
+[
+ {
+  "event_id": "E0001",
+  "type": "silence",
+  "start": 457.15,
+  "end": 458.0,
+  "speaker_id": null,
+  "confidence": null
+ },
+ {
+  "event_id": "E0002",
+  "type": "silence",
+  "start": 686.2,
+  "end": 686.95,
+  "speaker_id": null,
+  "confidence": null
+ }
+]

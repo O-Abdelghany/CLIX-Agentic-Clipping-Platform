@@ -1,0 +1,50 @@
+[
+ {
+  "event_id": "E0001",
+  "type": "music",
+  "start": 5.759,
+  "end": 8.959,
+  "speaker_id": null,
+  "confidence": 0.5814
+ },
+ {
+  "event_id": "E0002",
+  "type": "music",
+  "start": 11.198,
+  "end": 16.957,
+  "speaker_id": null,
+  "confidence": 0.5812
+ },
+ {
+  "event_id": "E0003",
+  "type": "silence",
+  "start": 35.6,
+  "end": 36.3,
+  "speaker_id": null,
+  "confidence": null
+ },
+ {
+  "event_id": "E0004",
+  "type": "silence",
+  "start": 162.85,
+  "end": 163.35,
+  "speaker_id": null,
+  "confidence": null
+ },
+ {
+  "event_id": "E0005",
+  "type": "music",
+  "start": 218.718,
+  "end": 220.958,
+  "speaker_id": null,
+  "confidence": 0.5693
+ },
+ {
+  "event_id": "E0006",
+  "type": "silence",
+  "start": 220.9,
+  "end": 226.3,
+  "speaker_id": null,
+  "confidence": null
+ }
+]

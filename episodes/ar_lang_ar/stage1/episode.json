@@ -1,0 +1,21 @@
+{
+ "episode_id": "ar_lang_ar",
+ "duration": 300.0,
+ "source": "She's Next إزاي تحمي أطفالك وتتواصل معاهم بسهولة؟   الحلقة الثالثة من",
+ "created_at": "2026-11-28T21:26:06+00:00",
+ "tools": {
+  "transcription": "Groq whisper-large-v3 (language=ar, prompt=none)",
+  "sentences": "clix stage1 punctuation/segment grouping",
+  "speakers": "none: single-speaker placeholder",
+  "voice": "numpy RMS + word timestamps + clix pitch.py (librosa pYIN)",
+  "events": "numpy RMS silence detector (-45 dBFS, >= 0.5 s)"
+ },
+ "chunk_edges": [],
+ "not_implemented": [
+  "speaker_labeling (single-speaker placeholder)",
+  "laughter_detection",
+  "music_detection",
+  "pitch_variation"
+ ],
+ "transcript_language": "Arabic"
+}

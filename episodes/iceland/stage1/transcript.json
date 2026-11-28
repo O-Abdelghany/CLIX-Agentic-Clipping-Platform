@@ -1,0 +1,4617 @@
+[
+ {
+  "sentence_id": "S0001",
+  "speaker_id": "SPK1",
+  "start": 5.06,
+  "end": 11.1,
+  "text": "If you watch TV, you will see a lot of news about war in conflict pretty much everywhere.",
+  "language": "en",
+  "confidence": 0.8795,
+  "words": [
+   {
+    "text": "If",
+    "start": 5.06,
+    "end": 5.7,
+    "confidence": 0.4602
+   },
+   {
+    "text": "you",
+    "start": 5.7,
+    "end": 6.0,
+    "confidence": 0.9931
+   },
+   {
+    "text": "watch",
+    "start": 6.0,
+    "end": 6.28,
+    "confidence": 0.9166
+   },
+   {
+    "text": "TV,",
+    "start": 6.28,
+    "end": 6.78,
+    "confidence": 0.8674
+   },
+   {
+    "text": "you",
+    "start": 6.92,
+    "end": 7.12,
+    "confidence": 0.9823
+   },
+   {
+    "text": "will",
+    "start": 7.12,
+    "end": 7.3,
+    "confidence": 0.5001
+   },
+   {
+    "text": "see",
+    "start": 7.3,
+    "end": 7.42,
+    "confidence": 0.9981
+   },
+   {
+    "text": "a",
+    "start": 7.42,
+    "end": 7.7,
+    "confidence": 0.9409
+   },
+   {
+    "text": "lot",
+    "start": 7.7,
+    "end": 7.84,
+    "confidence": 0.9981
+   },
+   {
+    "text": "of",
+    "start": 7.84,
+    "end": 8.1,
+    "confidence": 0.977
+   },
+   {
+    "text": "news",
+    "start": 8.1,
+    "end": 8.36,
+    "confidence": 0.9982
+   },
+   {
+    "text": "about",
+    "start": 8.36,
+    "end": 8.72,
+    "confidence": 0.9932
+   },
+   {
+    "text": "war",
+    "start": 8.72,
+    "end": 9.16,
+    "confidence": 0.7643
+   },
+   {
+    "text": "in",
+    "start": 9.16,
+    "end": 9.46,
+    "confidence": 0.904
+   },
+   {
+    "text": "conflict",
+    "start": 9.46,
+    "end": 9.88,
+    "confidence": 0.9295
+   },
+   {
+    "text": "pretty",
+    "start": 9.88,
+    "end": 10.12,
+    "confidence": 0.6143
+   },
+   {
+    "text": "much",
+    "start": 10.12,
+    "end": 10.5,
+    "confidence": 0.9993
+   },
+   {
+    "text": "everywhere.",
+    "start": 10.5,
+    "end": 11.1,
+    "confidence": 0.9942
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0002",
+  "speaker_id": "SPK1",
+  "start": 11.52,
+  "end": 12.64,
+  "text": "It's depressing.",
+  "language": "en",
+  "confidence": 0.8194,
+  "words": [
+   {
+    "text": "It's",
+    "start": 11.52,
+    "end": 11.96,
+    "confidence": 0.8921
+   },
+   {
+    "text": "depressing.",
+    "start": 11.96,
+    "end": 12.64,
+    "confidence": 0.7467
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0003",
+  "speaker_id": "SPK1",
+  "start": 13.76,
+  "end": 18.76,
+  "text": "That's why I turned off the news and escaped to a country that doesn't make the news.",
+  "language": "en",
+  "confidence": 0.9214,
+  "words": [
+   {
+    "text": "That's",
+    "start": 13.76,
+    "end": 13.88,
+    "confidence": 0.9541
+   },
+   {
+    "text": "why",
+    "start": 13.88,
+    "end": 14.06,
+    "confidence": 0.9958
+   },
+   {
+    "text": "I",
+    "start": 14.06,
+    "end": 14.3,
+    "confidence": 0.9567
+   },
+   {
+    "text": "turned",
+    "start": 14.3,
+    "end": 14.52,
+    "confidence": 0.5749
+   },
+   {
+    "text": "off",
+    "start": 14.52,
+    "end": 14.82,
+    "confidence": 0.8585
+   },
+   {
+    "text": "the",
+    "start": 14.82,
+    "end": 14.94,
+    "confidence": 0.9721
+   },
+   {
+    "text": "news",
+    "start": 14.94,
+    "end": 15.16,
+    "confidence": 0.9965
+   },
+   {
+    "text": "and",
+    "start": 15.16,
+    "end": 15.48,
+    "confidence": 0.9405
+   },
+   {
+    "text": "escaped",
+    "start": 15.48,
+    "end": 15.78,
+    "confidence": 0.8903
+   },
+   {
+    "text": "to",
+    "start": 15.78,
+    "end": 16.06,
+    "confidence": 0.8017
+   },
+   {
+    "text": "a",
+    "start": 16.06,
+    "end": 16.1,
+    "confidence": 0.8857
+   },
+   {
+    "text": "country",
+    "start": 16.1,
+    "end": 16.44,
+    "confidence": 0.9979
+   },
+   {
+    "text": "that",
+    "start": 16.44,
+    "end": 16.78,
+    "confidence": 0.9913
+   },
+   {
+    "text": "doesn't",
+    "start": 16.78,
+    "end": 17.34,
+    "confidence": 0.9937
+   },
+   {
+    "text": "make",
+    "start": 17.34,
+    "end": 17.68,
+    "confidence": 0.9866
+   },
+   {
+    "text": "the",
+    "start": 17.68,
+    "end": 18.04,
+    "confidence": 0.9711
+   },
+   {
+    "text": "news.",
+    "start": 18.04,
+    "end": 18.76,
+    "confidence": 0.8965
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0004",
+  "speaker_id": "SPK1",
+  "start": 19.78,
+  "end": 24.76,
+  "text": "Because this is the most peaceful country in the world and it's cold, Iceland.",
+  "language": "en",
+  "confidence": 0.8895,
+  "words": [
+   {
+    "text": "Because",
+    "start": 19.78,
+    "end": 20.18,
+    "confidence": 0.9566
+   },
+   {
+    "text": "this",
+    "start": 20.18,
+    "end": 20.56,
+    "confidence": 0.9902
+   },
+   {
+    "text": "is",
+    "start": 20.56,
+    "end": 20.84,
+    "confidence": 0.9961
+   },
+   {
+    "text": "the",
+    "start": 20.84,
+    "end": 21.0,
+    "confidence": 0.9973
+   },
+   {
+    "text": "most",
+    "start": 21.0,
+    "end": 21.16,
+    "confidence": 0.9937
+   },
+   {
+    "text": "peaceful",
+    "start": 21.16,
+    "end": 21.54,
+    "confidence": 0.9861
+   },
+   {
+    "text": "country",
+    "start": 21.54,
+    "end": 21.98,
+    "confidence": 0.996
+   },
+   {
+    "text": "in",
+    "start": 21.98,
+    "end": 22.24,
+    "confidence": 0.997
+   },
+   {
+    "text": "the",
+    "start": 22.24,
+    "end": 22.38,
+    "confidence": 0.9956
+   },
+   {
+    "text": "world",
+    "start": 22.38,
+    "end": 22.78,
+    "confidence": 0.9974
+   },
+   {
+    "text": "and",
+    "start": 22.78,
+    "end": 23.1,
+    "confidence": 0.6851
+   },
+   {
+    "text": "it's",
+    "start": 23.1,
+    "end": 23.4,
+    "confidence": 0.9055
+   },
+   {
+    "text": "cold,",
+    "start": 23.4,
+    "end": 23.72,
+    "confidence": 0.5406
+   },
+   {
+    "text": "Iceland.",
+    "start": 24.2,
+    "end": 24.76,
+    "confidence": 0.4156
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0005",
+  "speaker_id": "SPK1",
+  "start": 25.86,
+  "end": 27.48,
+  "text": "Iceland has no military.",
+  "language": "en",
+  "confidence": 0.8701,
+  "words": [
+   {
+    "text": "Iceland",
+    "start": 25.86,
+    "end": 26.32,
+    "confidence": 0.9935
+   },
+   {
+    "text": "has",
+    "start": 26.32,
+    "end": 26.62,
+    "confidence": 0.9968
+   },
+   {
+    "text": "no",
+    "start": 26.62,
+    "end": 27.04,
+    "confidence": 0.9913
+   },
+   {
+    "text": "military.",
+    "start": 27.04,
+    "end": 27.48,
+    "confidence": 0.499
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0006",
+  "speaker_id": "SPK1",
+  "start": 28.42,
+  "end": 30.72,
+  "text": "It has full gender equality.",
+  "language": "en",
+  "confidence": 0.8063,
+  "words": [
+   {
+    "text": "It",
+    "start": 28.42,
+    "end": 29.14,
+    "confidence": 0.2752
+   },
+   {
+    "text": "has",
+    "start": 29.14,
+    "end": 29.46,
+    "confidence": 0.9848
+   },
+   {
+    "text": "full",
+    "start": 29.46,
+    "end": 29.82,
+    "confidence": 0.9479
+   },
+   {
+    "text": "gender",
+    "start": 29.82,
+    "end": 30.14,
+    "confidence": 0.8285
+   },
+   {
+    "text": "equality.",
+    "start": 30.14,
+    "end": 30.72,
+    "confidence": 0.9949
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0007",
+  "speaker_id": "SPK1",
+  "start": 31.7,
+  "end": 33.68,
+  "text": "Great air quality.",
+  "language": "en",
+  "confidence": 0.8076,
+  "words": [
+   {
+    "text": "Great",
+    "start": 31.7,
+    "end": 32.42,
+    "confidence": 0.7687
+   },
+   {
+    "text": "air",
+    "start": 32.42,
+    "end": 33.08,
+    "confidence": 0.7819
+   },
+   {
+    "text": "quality.",
+    "start": 33.08,
+    "end": 33.68,
+    "confidence": 0.8722
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0008",
+  "speaker_id": "SPK1",
+  "start": 34.38,
+  "end": 35.18,
+  "text": "Great healthcare.",
+  "language": "en",
+  "confidence": 0.743,
+  "words": [
+   {
+    "text": "Great",
+    "start": 34.38,
+    "end": 34.6,
+    "confidence": 0.9642
+   },
+   {
+    "text": "healthcare.",
+    "start": 34.6,
+    "end": 35.18,
+    "confidence": 0.5218
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0009",
+  "speaker_id": "SPK1",
+  "start": 35.6,
+  "end": 36.5,
+  "text": "Very high wages.",
+  "language": "en",
+  "confidence": 0.9795,
+  "words": [
+   {
+    "text": "Very",
+    "start": 35.6,
+    "end": 35.94,
+    "confidence": 0.9744
+   },
+   {
+    "text": "high",
+    "start": 35.94,
+    "end": 36.22,
+    "confidence": 0.9891
+   },
+   {
+    "text": "wages.",
+    "start": 36.22,
+    "end": 36.5,
+    "confidence": 0.975
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0010",
+  "speaker_id": "SPK1",
+  "start": 36.9,
+  "end": 38.06,
+  "text": "Very low crime rate.",
+  "language": "en",
+  "confidence": 0.9313,
+  "words": [
+   {
+    "text": "Very",
+    "start": 36.9,
+    "end": 37.18,
+    "confidence": 0.9706
+   },
+   {
+    "text": "low",
+    "start": 37.18,
+    "end": 37.46,
+    "confidence": 0.9992
+   },
+   {
+    "text": "crime",
+    "start": 37.46,
+    "end": 37.74,
+    "confidence": 0.9431
+   },
+   {
+    "text": "rate.",
+    "start": 37.74,
+    "end": 38.06,
+    "confidence": 0.8124
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0011",
+  "speaker_id": "SPK1",
+  "start": 38.18,
+  "end": 41.9,
+  "text": "It has no corruption, no McDonald's and no mosquitoes.",
+  "language": "en",
+  "confidence": 0.8433,
+  "words": [
+   {
+    "text": "It",
+    "start": 38.18,
+    "end": 38.28,
+    "confidence": 0.9858
+   },
+   {
+    "text": "has",
+    "start": 38.28,
+    "end": 38.7,
+    "confidence": 0.9982
+   },
+   {
+    "text": "no",
+    "start": 38.7,
+    "end": 39.12,
+    "confidence": 0.9777
+   },
+   {
+    "text": "corruption,",
+    "start": 39.12,
+    "end": 39.62,
+    "confidence": 0.987
+   },
+   {
+    "text": "no",
+    "start": 40.08,
+    "end": 40.24,
+    "confidence": 0.9476
+   },
+   {
+    "text": "McDonald's",
+    "start": 40.24,
+    "end": 40.9,
+    "confidence": 0.7566
+   },
+   {
+    "text": "and",
+    "start": 40.9,
+    "end": 41.2,
+    "confidence": 0.7434
+   },
+   {
+    "text": "no",
+    "start": 41.2,
+    "end": 41.48,
+    "confidence": 0.7562
+   },
+   {
+    "text": "mosquitoes.",
+    "start": 41.48,
+    "end": 41.9,
+    "confidence": 0.4375
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0012",
+  "speaker_id": "SPK1",
+  "start": 42.92,
+  "end": 47.26,
+  "text": "This can be the best place to live in despite the ridiculous weather.",
+  "language": "en",
+  "confidence": 0.902,
+  "words": [
+   {
+    "text": "This",
+    "start": 42.92,
+    "end": 43.22,
+    "confidence": 0.9888
+   },
+   {
+    "text": "can",
+    "start": 43.22,
+    "end": 43.46,
+    "confidence": 0.9958
+   },
+   {
+    "text": "be",
+    "start": 43.46,
+    "end": 43.66,
+    "confidence": 0.9971
+   },
+   {
+    "text": "the",
+    "start": 43.66,
+    "end": 43.86,
+    "confidence": 0.9975
+   },
+   {
+    "text": "best",
+    "start": 43.86,
+    "end": 44.2,
+    "confidence": 0.999
+   },
+   {
+    "text": "place",
+    "start": 44.2,
+    "end": 44.56,
+    "confidence": 0.997
+   },
+   {
+    "text": "to",
+    "start": 44.56,
+    "end": 44.76,
+    "confidence": 0.9984
+   },
+   {
+    "text": "live",
+    "start": 44.76,
+    "end": 45.0,
+    "confidence": 0.9967
+   },
+   {
+    "text": "in",
+    "start": 45.0,
+    "end": 45.4,
+    "confidence": 0.9934
+   },
+   {
+    "text": "despite",
+    "start": 45.4,
+    "end": 45.82,
+    "confidence": 0.6058
+   },
+   {
+    "text": "the",
+    "start": 45.82,
+    "end": 46.06,
+    "confidence": 0.8238
+   },
+   {
+    "text": "ridiculous",
+    "start": 46.06,
+    "end": 46.42,
+    "confidence": 0.3328
+   },
+   {
+    "text": "weather.",
+    "start": 46.42,
+    "end": 47.26,
+    "confidence": 0.9993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0013",
+  "speaker_id": "SPK1",
+  "start": 48.24,
+  "end": 51.32,
+  "text": "It's cold, cold, really cold.",
+  "language": "en",
+  "confidence": 0.8142,
+  "words": [
+   {
+    "text": "It's",
+    "start": 48.24,
+    "end": 48.96,
+    "confidence": 0.9366
+   },
+   {
+    "text": "cold,",
+    "start": 48.96,
+    "end": 49.3,
+    "confidence": 0.2694
+   },
+   {
+    "text": "cold,",
+    "start": 50.16,
+    "end": 50.18,
+    "confidence": 0.9097
+   },
+   {
+    "text": "really",
+    "start": 50.22,
+    "end": 50.8,
+    "confidence": 0.964
+   },
+   {
+    "text": "cold.",
+    "start": 50.8,
+    "end": 51.32,
+    "confidence": 0.9915
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0014",
+  "speaker_id": "SPK1",
+  "start": 51.82,
+  "end": 55.34,
+  "text": "This is just a story of one peaceful country.",
+  "language": "en",
+  "confidence": 0.9647,
+  "words": [
+   {
+    "text": "This",
+    "start": 51.82,
+    "end": 52.2,
+    "confidence": 0.9928
+   },
+   {
+    "text": "is",
+    "start": 52.2,
+    "end": 52.56,
+    "confidence": 0.9968
+   },
+   {
+    "text": "just",
+    "start": 52.56,
+    "end": 52.92,
+    "confidence": 0.9892
+   },
+   {
+    "text": "a",
+    "start": 52.92,
+    "end": 53.2,
+    "confidence": 0.7396
+   },
+   {
+    "text": "story",
+    "start": 53.2,
+    "end": 53.5,
+    "confidence": 0.998
+   },
+   {
+    "text": "of",
+    "start": 53.5,
+    "end": 53.86,
+    "confidence": 0.9947
+   },
+   {
+    "text": "one",
+    "start": 53.86,
+    "end": 54.24,
+    "confidence": 0.9832
+   },
+   {
+    "text": "peaceful",
+    "start": 54.24,
+    "end": 54.66,
+    "confidence": 0.9888
+   },
+   {
+    "text": "country.",
+    "start": 54.66,
+    "end": 55.34,
+    "confidence": 0.9993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0015",
+  "speaker_id": "SPK1",
+  "start": 55.34,
+  "end": 61.7,
+  "text": "Imagine how the world would look like if every country was as peaceful as Iceland.",
+  "language": "en",
+  "confidence": 0.974,
+  "words": [
+   {
+    "text": "Imagine",
+    "start": 55.34,
+    "end": 55.92,
+    "confidence": 0.9074
+   },
+   {
+    "text": "how",
+    "start": 55.92,
+    "end": 56.2,
+    "confidence": 0.9894
+   },
+   {
+    "text": "the",
+    "start": 56.2,
+    "end": 56.42,
+    "confidence": 0.9906
+   },
+   {
+    "text": "world",
+    "start": 56.42,
+    "end": 56.54,
+    "confidence": 0.9649
+   },
+   {
+    "text": "would",
+    "start": 56.54,
+    "end": 56.78,
+    "confidence": 0.9919
+   },
+   {
+    "text": "look",
+    "start": 56.78,
+    "end": 56.98,
+    "confidence": 0.9968
+   },
+   {
+    "text": "like",
+    "start": 56.98,
+    "end": 57.42,
+    "confidence": 0.9946
+   },
+   {
+    "text": "if",
+    "start": 57.42,
+    "end": 57.86,
+    "confidence": 0.8507
+   },
+   {
+    "text": "every",
+    "start": 57.86,
+    "end": 58.36,
+    "confidence": 0.9739
+   },
+   {
+    "text": "country",
+    "start": 58.36,
+    "end": 58.92,
+    "confidence": 0.9962
+   },
+   {
+    "text": "was",
+    "start": 58.92,
+    "end": 59.38,
+    "confidence": 0.9878
+   },
+   {
+    "text": "as",
+    "start": 59.38,
+    "end": 59.66,
+    "confidence": 0.9979
+   },
+   {
+    "text": "peaceful",
+    "start": 59.66,
+    "end": 60.18,
+    "confidence": 0.9965
+   },
+   {
+    "text": "as",
+    "start": 60.18,
+    "end": 61.14,
+    "confidence": 0.9938
+   },
+   {
+    "text": "Iceland.",
+    "start": 61.14,
+    "end": 61.7,
+    "confidence": 0.9776
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0016",
+  "speaker_id": "SPK1",
+  "start": 62.36,
+  "end": 62.9,
+  "text": "That's one minute.",
+  "language": "en",
+  "confidence": 0.9303,
+  "words": [
+   {
+    "text": "That's",
+    "start": 62.36,
+    "end": 62.5,
+    "confidence": 0.9602
+   },
+   {
+    "text": "one",
+    "start": 62.5,
+    "end": 62.6,
+    "confidence": 0.8334
+   },
+   {
+    "text": "minute.",
+    "start": 62.6,
+    "end": 62.9,
+    "confidence": 0.9973
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0017",
+  "speaker_id": "SPK1",
+  "start": 63.58,
+  "end": 64.1,
+  "text": "See tomorrow.",
+  "language": "en",
+  "confidence": 0.9004,
+  "words": [
+   {
+    "text": "See",
+    "start": 63.58,
+    "end": 63.62,
+    "confidence": 0.8513
+   },
+   {
+    "text": "tomorrow.",
+    "start": 63.62,
+    "end": 64.1,
+    "confidence": 0.9496
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0018",
+  "speaker_id": "SPK1",
+  "start": 68.62,
+  "end": 68.9,
+  "text": "Hi.",
+  "language": "en",
+  "confidence": 0.7028,
+  "words": [
+   {
+    "text": "Hi.",
+    "start": 68.62,
+    "end": 68.9,
+    "confidence": 0.7028
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0019",
+  "speaker_id": "SPK1",
+  "start": 69.48,
+  "end": 75.4,
+  "text": "What I'm holding right now is probably one of the most interesting tomatoes in the world.",
+  "language": "en",
+  "confidence": 0.9852,
+  "words": [
+   {
+    "text": "What",
+    "start": 69.48,
+    "end": 69.76,
+    "confidence": 0.9794
+   },
+   {
+    "text": "I'm",
+    "start": 69.76,
+    "end": 69.94,
+    "confidence": 0.976
+   },
+   {
+    "text": "holding",
+    "start": 69.94,
+    "end": 70.16,
+    "confidence": 0.9877
+   },
+   {
+    "text": "right",
+    "start": 70.16,
+    "end": 70.52,
+    "confidence": 0.9957
+   },
+   {
+    "text": "now",
+    "start": 70.52,
+    "end": 70.78,
+    "confidence": 0.9994
+   },
+   {
+    "text": "is",
+    "start": 70.78,
+    "end": 71.06,
+    "confidence": 0.9568
+   },
+   {
+    "text": "probably",
+    "start": 71.06,
+    "end": 71.48,
+    "confidence": 0.9972
+   },
+   {
+    "text": "one",
+    "start": 71.48,
+    "end": 71.84,
+    "confidence": 0.9897
+   },
+   {
+    "text": "of",
+    "start": 71.84,
+    "end": 71.98,
+    "confidence": 0.9959
+   },
+   {
+    "text": "the",
+    "start": 71.98,
+    "end": 72.04,
+    "confidence": 0.9991
+   },
+   {
+    "text": "most",
+    "start": 72.04,
+    "end": 72.5,
+    "confidence": 0.9969
+   },
+   {
+    "text": "interesting",
+    "start": 72.5,
+    "end": 72.98,
+    "confidence": 0.9985
+   },
+   {
+    "text": "tomatoes",
+    "start": 72.98,
+    "end": 73.54,
+    "confidence": 0.9123
+   },
+   {
+    "text": "in",
+    "start": 73.54,
+    "end": 74.54,
+    "confidence": 0.9948
+   },
+   {
+    "text": "the",
+    "start": 74.54,
+    "end": 74.86,
+    "confidence": 0.9916
+   },
+   {
+    "text": "world.",
+    "start": 74.86,
+    "end": 75.4,
+    "confidence": 0.9916
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0020",
+  "speaker_id": "SPK1",
+  "start": 76.0,
+  "end": 80.06,
+  "text": "Because this tomato is grown in a place where it shouldn't grow.",
+  "language": "en",
+  "confidence": 0.9491,
+  "words": [
+   {
+    "text": "Because",
+    "start": 76.0,
+    "end": 76.32,
+    "confidence": 0.9614
+   },
+   {
+    "text": "this",
+    "start": 76.32,
+    "end": 76.92,
+    "confidence": 0.9841
+   },
+   {
+    "text": "tomato",
+    "start": 76.92,
+    "end": 77.34,
+    "confidence": 0.8932
+   },
+   {
+    "text": "is",
+    "start": 77.34,
+    "end": 77.78,
+    "confidence": 0.9812
+   },
+   {
+    "text": "grown",
+    "start": 77.78,
+    "end": 78.04,
+    "confidence": 0.7179
+   },
+   {
+    "text": "in",
+    "start": 78.04,
+    "end": 78.24,
+    "confidence": 0.9726
+   },
+   {
+    "text": "a",
+    "start": 78.24,
+    "end": 78.48,
+    "confidence": 0.9752
+   },
+   {
+    "text": "place",
+    "start": 78.48,
+    "end": 78.72,
+    "confidence": 0.9995
+   },
+   {
+    "text": "where",
+    "start": 78.72,
+    "end": 79.0,
+    "confidence": 0.9968
+   },
+   {
+    "text": "it",
+    "start": 79.0,
+    "end": 79.24,
+    "confidence": 0.9955
+   },
+   {
+    "text": "shouldn't",
+    "start": 79.24,
+    "end": 79.7,
+    "confidence": 0.9169
+   },
+   {
+    "text": "grow.",
+    "start": 79.7,
+    "end": 80.06,
+    "confidence": 0.9944
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0021",
+  "speaker_id": "SPK1",
+  "start": 80.4,
+  "end": 82.06,
+  "text": "Cold, cold, Iceland.",
+  "language": "en",
+  "confidence": 0.719,
+  "words": [
+   {
+    "text": "Cold,",
+    "start": 80.4,
+    "end": 80.76,
+    "confidence": 0.3618
+   },
+   {
+    "text": "cold,",
+    "start": 80.76,
+    "end": 81.52,
+    "confidence": 0.9946
+   },
+   {
+    "text": "Iceland.",
+    "start": 81.8,
+    "end": 82.06,
+    "confidence": 0.8005
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0022",
+  "speaker_id": "SPK1",
+  "start": 82.58,
+  "end": 83.56,
+  "text": "Really cold.",
+  "language": "en",
+  "confidence": 0.6933,
+  "words": [
+   {
+    "text": "Really",
+    "start": 82.58,
+    "end": 82.88,
+    "confidence": 0.8077
+   },
+   {
+    "text": "cold.",
+    "start": 82.88,
+    "end": 83.56,
+    "confidence": 0.579
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0023",
+  "speaker_id": "SPK1",
+  "start": 83.56,
+  "end": 86.38,
+  "text": "People in Iceland want it to eat vegetables.",
+  "language": "en",
+  "confidence": 0.8128,
+  "words": [
+   {
+    "text": "People",
+    "start": 83.56,
+    "end": 84.3,
+    "confidence": 0.6561
+   },
+   {
+    "text": "in",
+    "start": 84.3,
+    "end": 84.58,
+    "confidence": 0.9926
+   },
+   {
+    "text": "Iceland",
+    "start": 84.58,
+    "end": 84.86,
+    "confidence": 0.9952
+   },
+   {
+    "text": "want",
+    "start": 84.86,
+    "end": 85.24,
+    "confidence": 0.709
+   },
+   {
+    "text": "it",
+    "start": 85.24,
+    "end": 85.48,
+    "confidence": 0.1888
+   },
+   {
+    "text": "to",
+    "start": 85.48,
+    "end": 85.58,
+    "confidence": 0.9962
+   },
+   {
+    "text": "eat",
+    "start": 85.58,
+    "end": 85.88,
+    "confidence": 0.9766
+   },
+   {
+    "text": "vegetables.",
+    "start": 85.88,
+    "end": 86.38,
+    "confidence": 0.9878
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0024",
+  "speaker_id": "SPK1",
+  "start": 86.96,
+  "end": 93.4,
+  "text": "So they use Iceland's really hard volcanic water to eat a greenhouse and use Iceland's really cold",
+  "language": "en",
+  "confidence": 0.8606,
+  "words": [
+   {
+    "text": "So",
+    "start": 86.96,
+    "end": 87.04,
+    "confidence": 0.9461
+   },
+   {
+    "text": "they",
+    "start": 87.04,
+    "end": 87.22,
+    "confidence": 0.9562
+   },
+   {
+    "text": "use",
+    "start": 87.22,
+    "end": 87.54,
+    "confidence": 0.8227
+   },
+   {
+    "text": "Iceland's",
+    "start": 87.54,
+    "end": 88.34,
+    "confidence": 0.881
+   },
+   {
+    "text": "really",
+    "start": 88.34,
+    "end": 88.56,
+    "confidence": 0.9751
+   },
+   {
+    "text": "hard",
+    "start": 88.56,
+    "end": 88.96,
+    "confidence": 0.3563
+   },
+   {
+    "text": "volcanic",
+    "start": 88.96,
+    "end": 89.42,
+    "confidence": 0.9844
+   },
+   {
+    "text": "water",
+    "start": 89.42,
+    "end": 89.92,
+    "confidence": 0.9969
+   },
+   {
+    "text": "to",
+    "start": 89.92,
+    "end": 90.38,
+    "confidence": 0.9516
+   },
+   {
+    "text": "eat",
+    "start": 90.38,
+    "end": 90.52,
+    "confidence": 0.5636
+   },
+   {
+    "text": "a",
+    "start": 90.52,
+    "end": 90.7,
+    "confidence": 0.5444
+   },
+   {
+    "text": "greenhouse",
+    "start": 90.7,
+    "end": 91.06,
+    "confidence": 0.9361
+   },
+   {
+    "text": "and",
+    "start": 91.06,
+    "end": 91.62,
+    "confidence": 0.8204
+   },
+   {
+    "text": "use",
+    "start": 91.62,
+    "end": 91.84,
+    "confidence": 0.9454
+   },
+   {
+    "text": "Iceland's",
+    "start": 91.84,
+    "end": 92.74,
+    "confidence": 0.9939
+   },
+   {
+    "text": "really",
+    "start": 92.74,
+    "end": 92.92,
+    "confidence": 0.9947
+   },
+   {
+    "text": "cold",
+    "start": 92.92,
+    "end": 93.4,
+    "confidence": 0.9621
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0025",
+  "speaker_id": "SPK1",
+  "start": 93.4,
+  "end": 100.04,
+  "text": "clean water to water the greenhouse and grow to meters a hundred percent from green energy.",
+  "language": "en",
+  "confidence": 0.8431,
+  "words": [
+   {
+    "text": "clean",
+    "start": 93.4,
+    "end": 93.92,
+    "confidence": 0.5888
+   },
+   {
+    "text": "water",
+    "start": 93.92,
+    "end": 94.4,
+    "confidence": 0.9981
+   },
+   {
+    "text": "to",
+    "start": 94.4,
+    "end": 94.88,
+    "confidence": 0.9598
+   },
+   {
+    "text": "water",
+    "start": 94.88,
+    "end": 95.22,
+    "confidence": 0.9964
+   },
+   {
+    "text": "the",
+    "start": 95.22,
+    "end": 95.48,
+    "confidence": 0.9697
+   },
+   {
+    "text": "greenhouse",
+    "start": 95.48,
+    "end": 95.86,
+    "confidence": 0.9964
+   },
+   {
+    "text": "and",
+    "start": 95.86,
+    "end": 96.52,
+    "confidence": 0.9174
+   },
+   {
+    "text": "grow",
+    "start": 96.52,
+    "end": 96.72,
+    "confidence": 0.7701
+   },
+   {
+    "text": "to",
+    "start": 96.72,
+    "end": 96.92,
+    "confidence": 0.4991
+   },
+   {
+    "text": "meters",
+    "start": 96.92,
+    "end": 97.26,
+    "confidence": 0.6418
+   },
+   {
+    "text": "a",
+    "start": 97.26,
+    "end": 97.72,
+    "confidence": 0.6213
+   },
+   {
+    "text": "hundred",
+    "start": 97.72,
+    "end": 98.06,
+    "confidence": 0.7357
+   },
+   {
+    "text": "percent",
+    "start": 98.06,
+    "end": 98.64,
+    "confidence": 0.9917
+   },
+   {
+    "text": "from",
+    "start": 98.64,
+    "end": 99.14,
+    "confidence": 0.8673
+   },
+   {
+    "text": "green",
+    "start": 99.14,
+    "end": 99.58,
+    "confidence": 0.9371
+   },
+   {
+    "text": "energy.",
+    "start": 99.58,
+    "end": 100.04,
+    "confidence": 0.9991
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0026",
+  "speaker_id": "SPK1",
+  "start": 102.38,
+  "end": 108.66,
+  "text": "No fossil fuels, no warmth to the environment, just tomatoes growing near a glacier with the help of water.",
+  "language": "en",
+  "confidence": 0.8682,
+  "words": [
+   {
+    "text": "No",
+    "start": 102.38,
+    "end": 102.56,
+    "confidence": 0.8423
+   },
+   {
+    "text": "fossil",
+    "start": 102.56,
+    "end": 102.9,
+    "confidence": 0.9956
+   },
+   {
+    "text": "fuels,",
+    "start": 102.9,
+    "end": 103.3,
+    "confidence": 0.9985
+   },
+   {
+    "text": "no",
+    "start": 103.64,
+    "end": 103.8,
+    "confidence": 0.9806
+   },
+   {
+    "text": "warmth",
+    "start": 103.8,
+    "end": 104.06,
+    "confidence": 0.2185
+   },
+   {
+    "text": "to",
+    "start": 104.06,
+    "end": 104.14,
+    "confidence": 0.8467
+   },
+   {
+    "text": "the",
+    "start": 104.14,
+    "end": 104.26,
+    "confidence": 0.9922
+   },
+   {
+    "text": "environment,",
+    "start": 104.26,
+    "end": 104.74,
+    "confidence": 0.9984
+   },
+   {
+    "text": "just",
+    "start": 105.1,
+    "end": 105.38,
+    "confidence": 0.976
+   },
+   {
+    "text": "tomatoes",
+    "start": 105.38,
+    "end": 105.84,
+    "confidence": 0.6726
+   },
+   {
+    "text": "growing",
+    "start": 105.84,
+    "end": 106.4,
+    "confidence": 0.8121
+   },
+   {
+    "text": "near",
+    "start": 106.4,
+    "end": 106.72,
+    "confidence": 0.6347
+   },
+   {
+    "text": "a",
+    "start": 106.72,
+    "end": 106.86,
+    "confidence": 0.7375
+   },
+   {
+    "text": "glacier",
+    "start": 106.86,
+    "end": 107.2,
+    "confidence": 0.9569
+   },
+   {
+    "text": "with",
+    "start": 107.2,
+    "end": 107.72,
+    "confidence": 0.9743
+   },
+   {
+    "text": "the",
+    "start": 107.72,
+    "end": 107.92,
+    "confidence": 0.9705
+   },
+   {
+    "text": "help",
+    "start": 107.92,
+    "end": 108.06,
+    "confidence": 0.9009
+   },
+   {
+    "text": "of",
+    "start": 108.06,
+    "end": 108.2,
+    "confidence": 0.9996
+   },
+   {
+    "text": "water.",
+    "start": 108.2,
+    "end": 108.66,
+    "confidence": 0.9879
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0027",
+  "speaker_id": "SPK1",
+  "start": 109.1,
+  "end": 111.88,
+  "text": "The even made a tomato beer out of it.",
+  "language": "en",
+  "confidence": 0.7825,
+  "words": [
+   {
+    "text": "The",
+    "start": 109.1,
+    "end": 109.28,
+    "confidence": 0.6723
+   },
+   {
+    "text": "even",
+    "start": 109.28,
+    "end": 109.5,
+    "confidence": 0.2515
+   },
+   {
+    "text": "made",
+    "start": 109.5,
+    "end": 109.8,
+    "confidence": 0.9339
+   },
+   {
+    "text": "a",
+    "start": 109.8,
+    "end": 109.9,
+    "confidence": 0.3114
+   },
+   {
+    "text": "tomato",
+    "start": 109.9,
+    "end": 110.2,
+    "confidence": 0.9602
+   },
+   {
+    "text": "beer",
+    "start": 110.2,
+    "end": 110.74,
+    "confidence": 0.9766
+   },
+   {
+    "text": "out",
+    "start": 110.74,
+    "end": 111.2,
+    "confidence": 0.9602
+   },
+   {
+    "text": "of",
+    "start": 111.2,
+    "end": 111.48,
+    "confidence": 0.9783
+   },
+   {
+    "text": "it.",
+    "start": 111.48,
+    "end": 111.88,
+    "confidence": 0.9984
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0028",
+  "speaker_id": "SPK1",
+  "start": 112.52,
+  "end": 119.74,
+  "text": "This is how half of Iceland's vegetables are grown and how humans eat from the planet without",
+  "language": "en",
+  "confidence": 0.9281,
+  "words": [
+   {
+    "text": "This",
+    "start": 112.52,
+    "end": 112.92,
+    "confidence": 0.6487
+   },
+   {
+    "text": "is",
+    "start": 112.92,
+    "end": 113.32,
+    "confidence": 0.9904
+   },
+   {
+    "text": "how",
+    "start": 113.32,
+    "end": 113.62,
+    "confidence": 0.9774
+   },
+   {
+    "text": "half",
+    "start": 113.62,
+    "end": 114.1,
+    "confidence": 0.8387
+   },
+   {
+    "text": "of",
+    "start": 114.1,
+    "end": 114.4,
+    "confidence": 0.9376
+   },
+   {
+    "text": "Iceland's",
+    "start": 114.4,
+    "end": 115.0,
+    "confidence": 0.9219
+   },
+   {
+    "text": "vegetables",
+    "start": 115.0,
+    "end": 115.28,
+    "confidence": 0.9525
+   },
+   {
+    "text": "are",
+    "start": 115.28,
+    "end": 116.0,
+    "confidence": 0.9981
+   },
+   {
+    "text": "grown",
+    "start": 116.0,
+    "end": 116.5,
+    "confidence": 0.9455
+   },
+   {
+    "text": "and",
+    "start": 116.5,
+    "end": 116.96,
+    "confidence": 0.6788
+   },
+   {
+    "text": "how",
+    "start": 116.96,
+    "end": 117.24,
+    "confidence": 0.9944
+   },
+   {
+    "text": "humans",
+    "start": 117.24,
+    "end": 117.76,
+    "confidence": 0.9814
+   },
+   {
+    "text": "eat",
+    "start": 117.76,
+    "end": 118.4,
+    "confidence": 0.9643
+   },
+   {
+    "text": "from",
+    "start": 118.4,
+    "end": 118.68,
+    "confidence": 0.9963
+   },
+   {
+    "text": "the",
+    "start": 118.68,
+    "end": 118.9,
+    "confidence": 0.9883
+   },
+   {
+    "text": "planet",
+    "start": 118.9,
+    "end": 119.24,
+    "confidence": 0.9739
+   },
+   {
+    "text": "without",
+    "start": 119.24,
+    "end": 119.74,
+    "confidence": 0.9895
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0029",
+  "speaker_id": "SPK1",
+  "start": 119.74,
+  "end": 121.08,
+  "text": "hurting the planet.",
+  "language": "en",
+  "confidence": 0.9861,
+  "words": [
+   {
+    "text": "hurting",
+    "start": 119.74,
+    "end": 120.34,
+    "confidence": 0.9649
+   },
+   {
+    "text": "the",
+    "start": 120.34,
+    "end": 120.66,
+    "confidence": 0.9949
+   },
+   {
+    "text": "planet.",
+    "start": 120.66,
+    "end": 121.08,
+    "confidence": 0.9986
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0030",
+  "speaker_id": "SPK1",
+  "start": 121.42,
+  "end": 125.3,
+  "text": "So now in Iceland and hopefully all over the world.",
+  "language": "en",
+  "confidence": 0.9325,
+  "words": [
+   {
+    "text": "So",
+    "start": 121.42,
+    "end": 121.44,
+    "confidence": 0.6849
+   },
+   {
+    "text": "now",
+    "start": 121.44,
+    "end": 121.7,
+    "confidence": 0.9662
+   },
+   {
+    "text": "in",
+    "start": 121.7,
+    "end": 121.96,
+    "confidence": 0.9287
+   },
+   {
+    "text": "Iceland",
+    "start": 121.96,
+    "end": 122.34,
+    "confidence": 0.9985
+   },
+   {
+    "text": "and",
+    "start": 122.34,
+    "end": 122.88,
+    "confidence": 0.8293
+   },
+   {
+    "text": "hopefully",
+    "start": 122.88,
+    "end": 123.24,
+    "confidence": 0.9939
+   },
+   {
+    "text": "all",
+    "start": 123.24,
+    "end": 124.04,
+    "confidence": 0.9348
+   },
+   {
+    "text": "over",
+    "start": 124.04,
+    "end": 124.56,
+    "confidence": 0.9968
+   },
+   {
+    "text": "the",
+    "start": 124.56,
+    "end": 124.92,
+    "confidence": 0.9945
+   },
+   {
+    "text": "world.",
+    "start": 124.92,
+    "end": 125.3,
+    "confidence": 0.9973
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0031",
+  "speaker_id": "SPK1",
+  "start": 125.56,
+  "end": 126.3,
+  "text": "That's one minute.",
+  "language": "en",
+  "confidence": 0.8097,
+  "words": [
+   {
+    "text": "That's",
+    "start": 125.56,
+    "end": 125.78,
+    "confidence": 0.9695
+   },
+   {
+    "text": "one",
+    "start": 125.78,
+    "end": 125.9,
+    "confidence": 0.4691
+   },
+   {
+    "text": "minute.",
+    "start": 125.9,
+    "end": 126.3,
+    "confidence": 0.9904
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0032",
+  "speaker_id": "SPK1",
+  "start": 126.78,
+  "end": 127.4,
+  "text": "See you tomorrow.",
+  "language": "en",
+  "confidence": 0.9891,
+  "words": [
+   {
+    "text": "See",
+    "start": 126.78,
+    "end": 126.8,
+    "confidence": 0.9831
+   },
+   {
+    "text": "you",
+    "start": 126.8,
+    "end": 126.88,
+    "confidence": 0.9846
+   },
+   {
+    "text": "tomorrow.",
+    "start": 126.88,
+    "end": 127.4,
+    "confidence": 0.9997
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0033",
+  "speaker_id": "SPK1",
+  "start": 133.5,
+  "end": 135.08,
+  "text": "This is my sister.",
+  "language": "en",
+  "confidence": 0.8972,
+  "words": [
+   {
+    "text": "This",
+    "start": 133.5,
+    "end": 133.8,
+    "confidence": 0.81
+   },
+   {
+    "text": "is",
+    "start": 133.8,
+    "end": 134.36,
+    "confidence": 0.9847
+   },
+   {
+    "text": "my",
+    "start": 134.36,
+    "end": 134.64,
+    "confidence": 0.9168
+   },
+   {
+    "text": "sister.",
+    "start": 134.64,
+    "end": 135.08,
+    "confidence": 0.8775
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0034",
+  "speaker_id": "SPK1",
+  "start": 135.24,
+  "end": 136.42,
+  "text": "Hi, I'm Naya.",
+  "language": "en",
+  "confidence": 0.8576,
+  "words": [
+   {
+    "text": "Hi,",
+    "start": 135.24,
+    "end": 135.58,
+    "confidence": 0.862
+   },
+   {
+    "text": "I'm",
+    "start": 135.82,
+    "end": 135.98,
+    "confidence": 0.9791
+   },
+   {
+    "text": "Naya.",
+    "start": 135.98,
+    "end": 136.42,
+    "confidence": 0.7317
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0035",
+  "speaker_id": "SPK1",
+  "start": 136.92,
+  "end": 141.76,
+  "text": "In her bank account she has a $300 total but she came to Iceland",
+  "language": "en",
+  "confidence": 0.8831,
+  "words": [
+   {
+    "text": "In",
+    "start": 136.92,
+    "end": 137.02,
+    "confidence": 0.9382
+   },
+   {
+    "text": "her",
+    "start": 137.02,
+    "end": 137.18,
+    "confidence": 0.9477
+   },
+   {
+    "text": "bank",
+    "start": 137.18,
+    "end": 137.4,
+    "confidence": 0.7611
+   },
+   {
+    "text": "account",
+    "start": 137.4,
+    "end": 137.84,
+    "confidence": 0.9935
+   },
+   {
+    "text": "she",
+    "start": 137.84,
+    "end": 138.08,
+    "confidence": 0.596
+   },
+   {
+    "text": "has",
+    "start": 138.08,
+    "end": 138.38,
+    "confidence": 0.9977
+   },
+   {
+    "text": "a",
+    "start": 138.38,
+    "end": 138.56,
+    "confidence": 0.5716
+   },
+   {
+    "text": "$300",
+    "start": 138.56,
+    "end": 139.16,
+    "confidence": 0.9008
+   },
+   {
+    "text": "total",
+    "start": 139.16,
+    "end": 140.0,
+    "confidence": 0.9778
+   },
+   {
+    "text": "but",
+    "start": 140.0,
+    "end": 140.64,
+    "confidence": 0.6959
+   },
+   {
+    "text": "she",
+    "start": 140.64,
+    "end": 140.74,
+    "confidence": 0.9925
+   },
+   {
+    "text": "came",
+    "start": 140.74,
+    "end": 140.96,
+    "confidence": 0.9958
+   },
+   {
+    "text": "to",
+    "start": 140.96,
+    "end": 141.26,
+    "confidence": 0.9963
+   },
+   {
+    "text": "Iceland",
+    "start": 141.26,
+    "end": 141.76,
+    "confidence": 0.9979
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0036",
+  "speaker_id": "SPK1",
+  "start": 141.76,
+  "end": 144.28,
+  "text": "for a 20 hour layover.",
+  "language": "en",
+  "confidence": 0.5412,
+  "words": [
+   {
+    "text": "for",
+    "start": 141.76,
+    "end": 142.28,
+    "confidence": 0.2039
+   },
+   {
+    "text": "a",
+    "start": 142.28,
+    "end": 142.46,
+    "confidence": 0.637
+   },
+   {
+    "text": "20",
+    "start": 142.46,
+    "end": 142.86,
+    "confidence": 0.7291
+   },
+   {
+    "text": "hour",
+    "start": 142.86,
+    "end": 143.34,
+    "confidence": 0.5695
+   },
+   {
+    "text": "layover.",
+    "start": 143.34,
+    "end": 144.28,
+    "confidence": 0.5665
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0037",
+  "speaker_id": "SPK1",
+  "start": 144.48,
+  "end": 147.88,
+  "text": "Only to realize that Iceland will get her broke.",
+  "language": "en",
+  "confidence": 0.9152,
+  "words": [
+   {
+    "text": "Only",
+    "start": 144.48,
+    "end": 144.8,
+    "confidence": 0.8015
+   },
+   {
+    "text": "to",
+    "start": 144.8,
+    "end": 145.02,
+    "confidence": 0.8075
+   },
+   {
+    "text": "realize",
+    "start": 145.02,
+    "end": 145.42,
+    "confidence": 0.8442
+   },
+   {
+    "text": "that",
+    "start": 145.42,
+    "end": 145.94,
+    "confidence": 0.956
+   },
+   {
+    "text": "Iceland",
+    "start": 145.94,
+    "end": 146.2,
+    "confidence": 0.9692
+   },
+   {
+    "text": "will",
+    "start": 146.2,
+    "end": 146.62,
+    "confidence": 0.992
+   },
+   {
+    "text": "get",
+    "start": 146.62,
+    "end": 146.92,
+    "confidence": 0.9893
+   },
+   {
+    "text": "her",
+    "start": 146.92,
+    "end": 147.44,
+    "confidence": 0.962
+   },
+   {
+    "text": "broke.",
+    "start": 147.44,
+    "end": 147.88,
+    "confidence": 0.9152
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0038",
+  "speaker_id": "SPK1",
+  "start": 148.48,
+  "end": 150.92,
+  "text": "She took a bus to see the city 40 bucks.",
+  "language": "en",
+  "confidence": 0.9284,
+  "words": [
+   {
+    "text": "She",
+    "start": 148.48,
+    "end": 148.66,
+    "confidence": 0.9654
+   },
+   {
+    "text": "took",
+    "start": 148.66,
+    "end": 148.86,
+    "confidence": 0.9993
+   },
+   {
+    "text": "a",
+    "start": 148.86,
+    "end": 149.12,
+    "confidence": 0.8611
+   },
+   {
+    "text": "bus",
+    "start": 149.12,
+    "end": 149.24,
+    "confidence": 0.9895
+   },
+   {
+    "text": "to",
+    "start": 149.24,
+    "end": 149.46,
+    "confidence": 0.9947
+   },
+   {
+    "text": "see",
+    "start": 149.46,
+    "end": 149.54,
+    "confidence": 0.9537
+   },
+   {
+    "text": "the",
+    "start": 149.54,
+    "end": 149.8,
+    "confidence": 0.9778
+   },
+   {
+    "text": "city",
+    "start": 149.8,
+    "end": 150.14,
+    "confidence": 0.9565
+   },
+   {
+    "text": "40",
+    "start": 150.14,
+    "end": 150.48,
+    "confidence": 0.6345
+   },
+   {
+    "text": "bucks.",
+    "start": 150.48,
+    "end": 150.92,
+    "confidence": 0.9513
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0039",
+  "speaker_id": "SPK1",
+  "start": 151.2,
+  "end": 152.72,
+  "text": "She ate lunch 30 bucks.",
+  "language": "en",
+  "confidence": 0.913,
+  "words": [
+   {
+    "text": "She",
+    "start": 151.2,
+    "end": 151.26,
+    "confidence": 0.9486
+   },
+   {
+    "text": "ate",
+    "start": 151.26,
+    "end": 151.5,
+    "confidence": 0.8406
+   },
+   {
+    "text": "lunch",
+    "start": 151.5,
+    "end": 151.78,
+    "confidence": 0.9988
+   },
+   {
+    "text": "30",
+    "start": 151.78,
+    "end": 152.32,
+    "confidence": 0.7934
+   },
+   {
+    "text": "bucks.",
+    "start": 152.32,
+    "end": 152.72,
+    "confidence": 0.9838
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0040",
+  "speaker_id": "SPK1",
+  "start": 153.0,
+  "end": 153.7,
+  "text": "She wanted clothes.",
+  "language": "en",
+  "confidence": 0.839,
+  "words": [
+   {
+    "text": "She",
+    "start": 153.0,
+    "end": 153.1,
+    "confidence": 0.9906
+   },
+   {
+    "text": "wanted",
+    "start": 153.1,
+    "end": 153.34,
+    "confidence": 0.5703
+   },
+   {
+    "text": "clothes.",
+    "start": 153.34,
+    "end": 153.7,
+    "confidence": 0.9562
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0041",
+  "speaker_id": "SPK1",
+  "start": 154.3,
+  "end": 154.96,
+  "text": "Oh, that's...",
+  "language": "en",
+  "confidence": 0.7964,
+  "words": [
+   {
+    "text": "Oh,",
+    "start": 154.3,
+    "end": 154.32,
+    "confidence": 0.8678
+   },
+   {
+    "text": "that's...",
+    "start": 154.58,
+    "end": 154.96,
+    "confidence": 0.7251
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0042",
+  "speaker_id": "SPK1",
+  "start": 157.46,
+  "end": 158.18,
+  "text": "Two expense.",
+  "language": "en",
+  "confidence": 0.2374,
+  "words": [
+   {
+    "text": "Two",
+    "start": 157.46,
+    "end": 157.8,
+    "confidence": 0.156
+   },
+   {
+    "text": "expense.",
+    "start": 157.8,
+    "end": 158.18,
+    "confidence": 0.3188
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0043",
+  "speaker_id": "SPK1",
+  "start": 158.74,
+  "end": 161.14,
+  "text": "To see the nearest attraction, the blue lagoon.",
+  "language": "en",
+  "confidence": 0.8561,
+  "words": [
+   {
+    "text": "To",
+    "start": 158.74,
+    "end": 159.0,
+    "confidence": 0.9705
+   },
+   {
+    "text": "see",
+    "start": 159.0,
+    "end": 159.18,
+    "confidence": 0.999
+   },
+   {
+    "text": "the",
+    "start": 159.18,
+    "end": 159.34,
+    "confidence": 0.9803
+   },
+   {
+    "text": "nearest",
+    "start": 159.34,
+    "end": 159.5,
+    "confidence": 0.6504
+   },
+   {
+    "text": "attraction,",
+    "start": 159.5,
+    "end": 160.02,
+    "confidence": 0.9911
+   },
+   {
+    "text": "the",
+    "start": 160.32,
+    "end": 160.34,
+    "confidence": 0.9535
+   },
+   {
+    "text": "blue",
+    "start": 160.34,
+    "end": 160.66,
+    "confidence": 0.3681
+   },
+   {
+    "text": "lagoon.",
+    "start": 160.66,
+    "end": 161.14,
+    "confidence": 0.9363
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0044",
+  "speaker_id": "SPK1",
+  "start": 161.3,
+  "end": 163.08,
+  "text": "She has to pay a hundred bucks.",
+  "language": "en",
+  "confidence": 0.9316,
+  "words": [
+   {
+    "text": "She",
+    "start": 161.3,
+    "end": 161.48,
+    "confidence": 0.9917
+   },
+   {
+    "text": "has",
+    "start": 161.48,
+    "end": 161.7,
+    "confidence": 0.9945
+   },
+   {
+    "text": "to",
+    "start": 161.7,
+    "end": 161.84,
+    "confidence": 0.9984
+   },
+   {
+    "text": "pay",
+    "start": 161.84,
+    "end": 162.0,
+    "confidence": 0.9846
+   },
+   {
+    "text": "a",
+    "start": 162.0,
+    "end": 162.26,
+    "confidence": 0.6451
+   },
+   {
+    "text": "hundred",
+    "start": 162.26,
+    "end": 162.52,
+    "confidence": 0.9078
+   },
+   {
+    "text": "bucks.",
+    "start": 162.52,
+    "end": 163.08,
+    "confidence": 0.9992
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0045",
+  "speaker_id": "SPK1",
+  "start": 163.38,
+  "end": 169.22,
+  "text": "To buy the cheap groceries, $4, $6, $12 are normal prices here.",
+  "language": "en",
+  "confidence": 0.9268,
+  "words": [
+   {
+    "text": "To",
+    "start": 163.38,
+    "end": 163.56,
+    "confidence": 0.8394
+   },
+   {
+    "text": "buy",
+    "start": 163.56,
+    "end": 163.82,
+    "confidence": 0.9974
+   },
+   {
+    "text": "the",
+    "start": 163.82,
+    "end": 164.12,
+    "confidence": 0.9352
+   },
+   {
+    "text": "cheap",
+    "start": 164.12,
+    "end": 164.4,
+    "confidence": 0.9883
+   },
+   {
+    "text": "groceries,",
+    "start": 164.4,
+    "end": 164.78,
+    "confidence": 0.9957
+   },
+   {
+    "text": "$4,",
+    "start": 165.48,
+    "end": 165.74,
+    "confidence": 0.8113
+   },
+   {
+    "text": "$6,",
+    "start": 166.14,
+    "end": 166.52,
+    "confidence": 0.9865
+   },
+   {
+    "text": "$12",
+    "start": 166.94,
+    "end": 167.34,
+    "confidence": 0.9494
+   },
+   {
+    "text": "are",
+    "start": 167.34,
+    "end": 167.9,
+    "confidence": 0.7968
+   },
+   {
+    "text": "normal",
+    "start": 167.9,
+    "end": 168.32,
+    "confidence": 0.8654
+   },
+   {
+    "text": "prices",
+    "start": 168.32,
+    "end": 168.84,
+    "confidence": 0.986
+   },
+   {
+    "text": "here.",
+    "start": 168.84,
+    "end": 169.22,
+    "confidence": 0.9707
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0046",
+  "speaker_id": "SPK1",
+  "start": 169.22,
+  "end": 174.14,
+  "text": "This is why Iceland is one of the most expensive countries in the world for tourists.",
+  "language": "en",
+  "confidence": 0.9743,
+  "words": [
+   {
+    "text": "This",
+    "start": 169.22,
+    "end": 169.94,
+    "confidence": 0.7807
+   },
+   {
+    "text": "is",
+    "start": 169.94,
+    "end": 170.3,
+    "confidence": 0.9836
+   },
+   {
+    "text": "why",
+    "start": 170.3,
+    "end": 170.5,
+    "confidence": 0.9902
+   },
+   {
+    "text": "Iceland",
+    "start": 170.5,
+    "end": 170.82,
+    "confidence": 0.9665
+   },
+   {
+    "text": "is",
+    "start": 170.82,
+    "end": 171.12,
+    "confidence": 0.9955
+   },
+   {
+    "text": "one",
+    "start": 171.12,
+    "end": 171.34,
+    "confidence": 0.9985
+   },
+   {
+    "text": "of",
+    "start": 171.34,
+    "end": 171.42,
+    "confidence": 0.9968
+   },
+   {
+    "text": "the",
+    "start": 171.42,
+    "end": 171.56,
+    "confidence": 0.9976
+   },
+   {
+    "text": "most",
+    "start": 171.56,
+    "end": 171.78,
+    "confidence": 0.9982
+   },
+   {
+    "text": "expensive",
+    "start": 171.78,
+    "end": 172.22,
+    "confidence": 0.9973
+   },
+   {
+    "text": "countries",
+    "start": 172.22,
+    "end": 172.66,
+    "confidence": 0.9842
+   },
+   {
+    "text": "in",
+    "start": 172.66,
+    "end": 173.04,
+    "confidence": 0.9979
+   },
+   {
+    "text": "the",
+    "start": 173.04,
+    "end": 173.22,
+    "confidence": 0.9953
+   },
+   {
+    "text": "world",
+    "start": 173.22,
+    "end": 173.42,
+    "confidence": 0.998
+   },
+   {
+    "text": "for",
+    "start": 173.42,
+    "end": 173.7,
+    "confidence": 0.9687
+   },
+   {
+    "text": "tourists.",
+    "start": 173.7,
+    "end": 174.14,
+    "confidence": 0.9403
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0047",
+  "speaker_id": "SPK1",
+  "start": 174.4,
+  "end": 177.76,
+  "text": "Where at 20 hour layover can break your bank.",
+  "language": "en",
+  "confidence": 0.6593,
+  "words": [
+   {
+    "text": "Where",
+    "start": 174.4,
+    "end": 174.5,
+    "confidence": 0.3759
+   },
+   {
+    "text": "at",
+    "start": 174.5,
+    "end": 174.7,
+    "confidence": 0.9817
+   },
+   {
+    "text": "20",
+    "start": 174.7,
+    "end": 175.0,
+    "confidence": 0.7639
+   },
+   {
+    "text": "hour",
+    "start": 175.0,
+    "end": 175.42,
+    "confidence": 0.3392
+   },
+   {
+    "text": "layover",
+    "start": 175.42,
+    "end": 175.98,
+    "confidence": 0.4864
+   },
+   {
+    "text": "can",
+    "start": 175.98,
+    "end": 176.26,
+    "confidence": 0.7824
+   },
+   {
+    "text": "break",
+    "start": 176.26,
+    "end": 176.6,
+    "confidence": 0.4918
+   },
+   {
+    "text": "your",
+    "start": 176.6,
+    "end": 177.14,
+    "confidence": 0.9773
+   },
+   {
+    "text": "bank.",
+    "start": 177.14,
+    "end": 177.76,
+    "confidence": 0.7348
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0048",
+  "speaker_id": "SPK1",
+  "start": 178.3,
+  "end": 183.88,
+  "text": "At the end of her 20 hours layover, she was sent with a little bit of an Icelandic souvenir.",
+  "language": "en",
+  "confidence": 0.9309,
+  "words": [
+   {
+    "text": "At",
+    "start": 178.3,
+    "end": 178.48,
+    "confidence": 0.8254
+   },
+   {
+    "text": "the",
+    "start": 178.48,
+    "end": 178.66,
+    "confidence": 0.9887
+   },
+   {
+    "text": "end",
+    "start": 178.66,
+    "end": 178.8,
+    "confidence": 0.9996
+   },
+   {
+    "text": "of",
+    "start": 178.8,
+    "end": 179.02,
+    "confidence": 0.9837
+   },
+   {
+    "text": "her",
+    "start": 179.02,
+    "end": 179.2,
+    "confidence": 0.8184
+   },
+   {
+    "text": "20",
+    "start": 179.2,
+    "end": 179.52,
+    "confidence": 0.9233
+   },
+   {
+    "text": "hours",
+    "start": 179.52,
+    "end": 179.92,
+    "confidence": 0.944
+   },
+   {
+    "text": "layover,",
+    "start": 179.92,
+    "end": 180.6,
+    "confidence": 0.9907
+   },
+   {
+    "text": "she",
+    "start": 181.0,
+    "end": 181.04,
+    "confidence": 0.9708
+   },
+   {
+    "text": "was",
+    "start": 181.04,
+    "end": 181.38,
+    "confidence": 0.9609
+   },
+   {
+    "text": "sent",
+    "start": 181.38,
+    "end": 181.56,
+    "confidence": 0.9775
+   },
+   {
+    "text": "with",
+    "start": 181.56,
+    "end": 181.82,
+    "confidence": 0.984
+   },
+   {
+    "text": "a",
+    "start": 181.82,
+    "end": 182.04,
+    "confidence": 0.9794
+   },
+   {
+    "text": "little",
+    "start": 182.04,
+    "end": 182.26,
+    "confidence": 0.753
+   },
+   {
+    "text": "bit",
+    "start": 182.26,
+    "end": 182.5,
+    "confidence": 0.9973
+   },
+   {
+    "text": "of",
+    "start": 182.5,
+    "end": 182.66,
+    "confidence": 0.9978
+   },
+   {
+    "text": "an",
+    "start": 182.66,
+    "end": 182.84,
+    "confidence": 0.7921
+   },
+   {
+    "text": "Icelandic",
+    "start": 182.84,
+    "end": 183.44,
+    "confidence": 0.9576
+   },
+   {
+    "text": "souvenir.",
+    "start": 183.44,
+    "end": 183.88,
+    "confidence": 0.8421
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0049",
+  "speaker_id": "SPK1",
+  "start": 184.34,
+  "end": 186.58,
+  "text": "Not that $10 mini snowman.",
+  "language": "en",
+  "confidence": 0.6455,
+  "words": [
+   {
+    "text": "Not",
+    "start": 184.34,
+    "end": 184.4,
+    "confidence": 0.9156
+   },
+   {
+    "text": "that",
+    "start": 184.4,
+    "end": 184.7,
+    "confidence": 0.4705
+   },
+   {
+    "text": "$10",
+    "start": 184.7,
+    "end": 185.2,
+    "confidence": 0.7887
+   },
+   {
+    "text": "mini",
+    "start": 185.2,
+    "end": 185.72,
+    "confidence": 0.3607
+   },
+   {
+    "text": "snowman.",
+    "start": 185.72,
+    "end": 186.58,
+    "confidence": 0.6922
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0050",
+  "speaker_id": "SPK1",
+  "start": 187.86,
+  "end": 190.36,
+  "text": "But the $5 Icelandic air.",
+  "language": "en",
+  "confidence": 0.8392,
+  "words": [
+   {
+    "text": "But",
+    "start": 187.86,
+    "end": 188.04,
+    "confidence": 0.8057
+   },
+   {
+    "text": "the",
+    "start": 188.04,
+    "end": 188.4,
+    "confidence": 0.9401
+   },
+   {
+    "text": "$5",
+    "start": 188.4,
+    "end": 188.86,
+    "confidence": 0.9003
+   },
+   {
+    "text": "Icelandic",
+    "start": 188.86,
+    "end": 189.98,
+    "confidence": 0.9802
+   },
+   {
+    "text": "air.",
+    "start": 189.98,
+    "end": 190.36,
+    "confidence": 0.5698
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0051",
+  "speaker_id": "SPK1",
+  "start": 190.64,
+  "end": 193.32,
+  "text": "$5 for air.",
+  "language": "en",
+  "confidence": 0.8283,
+  "words": [
+   {
+    "text": "$5",
+    "start": 190.64,
+    "end": 191.26,
+    "confidence": 0.8916
+   },
+   {
+    "text": "for",
+    "start": 191.26,
+    "end": 192.14,
+    "confidence": 0.6492
+   },
+   {
+    "text": "air.",
+    "start": 192.14,
+    "end": 193.32,
+    "confidence": 0.944
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0052",
+  "speaker_id": "SPK1",
+  "start": 193.66,
+  "end": 194.44,
+  "text": "That's one minute.",
+  "language": "en",
+  "confidence": 0.9241,
+  "words": [
+   {
+    "text": "That's",
+    "start": 193.66,
+    "end": 193.88,
+    "confidence": 0.9202
+   },
+   {
+    "text": "one",
+    "start": 193.88,
+    "end": 194.02,
+    "confidence": 0.8704
+   },
+   {
+    "text": "minute.",
+    "start": 194.02,
+    "end": 194.44,
+    "confidence": 0.9816
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0053",
+  "speaker_id": "SPK1",
+  "start": 195.04,
+  "end": 195.52,
+  "text": "See you tomorrow.",
+  "language": "en",
+  "confidence": 0.9572,
+  "words": [
+   {
+    "text": "See",
+    "start": 195.04,
+    "end": 195.08,
+    "confidence": 0.8875
+   },
+   {
+    "text": "you",
+    "start": 195.08,
+    "end": 195.28,
+    "confidence": 0.9851
+   },
+   {
+    "text": "tomorrow.",
+    "start": 195.28,
+    "end": 195.52,
+    "confidence": 0.9991
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0054",
+  "speaker_id": "SPK1",
+  "start": 196.5,
+  "end": 200.3,
+  "text": "I hope you fell in love with Iceland as much as I did.",
+  "language": "en",
+  "confidence": 0.945,
+  "words": [
+   {
+    "text": "I",
+    "start": 196.5,
+    "end": 197.1,
+    "confidence": 0.573
+   },
+   {
+    "text": "hope",
+    "start": 197.1,
+    "end": 197.46,
+    "confidence": 0.9835
+   },
+   {
+    "text": "you",
+    "start": 197.46,
+    "end": 197.66,
+    "confidence": 0.9717
+   },
+   {
+    "text": "fell",
+    "start": 197.66,
+    "end": 197.84,
+    "confidence": 0.8347
+   },
+   {
+    "text": "in",
+    "start": 197.84,
+    "end": 198.06,
+    "confidence": 0.9987
+   },
+   {
+    "text": "love",
+    "start": 198.06,
+    "end": 198.3,
+    "confidence": 0.9994
+   },
+   {
+    "text": "with",
+    "start": 198.3,
+    "end": 198.62,
+    "confidence": 0.9891
+   },
+   {
+    "text": "Iceland",
+    "start": 198.62,
+    "end": 198.98,
+    "confidence": 0.9834
+   },
+   {
+    "text": "as",
+    "start": 198.98,
+    "end": 199.38,
+    "confidence": 0.9727
+   },
+   {
+    "text": "much",
+    "start": 199.38,
+    "end": 199.6,
+    "confidence": 0.9966
+   },
+   {
+    "text": "as",
+    "start": 199.6,
+    "end": 199.82,
+    "confidence": 0.9993
+   },
+   {
+    "text": "I",
+    "start": 199.82,
+    "end": 200.0,
+    "confidence": 0.9877
+   },
+   {
+    "text": "did.",
+    "start": 200.0,
+    "end": 200.3,
+    "confidence": 0.9952
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0055",
+  "speaker_id": "SPK1",
+  "start": 200.5,
+  "end": 203.5,
+  "text": "It was a very hard country to visit and make those videos.",
+  "language": "en",
+  "confidence": 0.9362,
+  "words": [
+   {
+    "text": "It",
+    "start": 200.5,
+    "end": 200.56,
+    "confidence": 0.9743
+   },
+   {
+    "text": "was",
+    "start": 200.56,
+    "end": 200.8,
+    "confidence": 0.9962
+   },
+   {
+    "text": "a",
+    "start": 200.8,
+    "end": 201.1,
+    "confidence": 0.999
+   },
+   {
+    "text": "very",
+    "start": 201.1,
+    "end": 201.44,
+    "confidence": 0.9924
+   },
+   {
+    "text": "hard",
+    "start": 201.44,
+    "end": 201.72,
+    "confidence": 0.9736
+   },
+   {
+    "text": "country",
+    "start": 201.72,
+    "end": 202.06,
+    "confidence": 0.4592
+   },
+   {
+    "text": "to",
+    "start": 202.06,
+    "end": 202.2,
+    "confidence": 0.9961
+   },
+   {
+    "text": "visit",
+    "start": 202.2,
+    "end": 202.48,
+    "confidence": 0.9988
+   },
+   {
+    "text": "and",
+    "start": 202.48,
+    "end": 202.72,
+    "confidence": 0.9833
+   },
+   {
+    "text": "make",
+    "start": 202.72,
+    "end": 202.94,
+    "confidence": 0.872
+   },
+   {
+    "text": "those",
+    "start": 202.94,
+    "end": 203.2,
+    "confidence": 0.9929
+   },
+   {
+    "text": "videos.",
+    "start": 203.2,
+    "end": 203.5,
+    "confidence": 0.997
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0056",
+  "speaker_id": "SPK1",
+  "start": 203.72,
+  "end": 206.8,
+  "text": "You had to be productive all the damn time.",
+  "language": "en",
+  "confidence": 0.968,
+  "words": [
+   {
+    "text": "You",
+    "start": 203.72,
+    "end": 203.72,
+    "confidence": 0.9896
+   },
+   {
+    "text": "had",
+    "start": 203.72,
+    "end": 203.98,
+    "confidence": 0.9106
+   },
+   {
+    "text": "to",
+    "start": 203.98,
+    "end": 204.1,
+    "confidence": 0.9986
+   },
+   {
+    "text": "be",
+    "start": 204.1,
+    "end": 204.28,
+    "confidence": 0.9957
+   },
+   {
+    "text": "productive",
+    "start": 204.28,
+    "end": 204.6,
+    "confidence": 0.9831
+   },
+   {
+    "text": "all",
+    "start": 204.6,
+    "end": 205.32,
+    "confidence": 0.9666
+   },
+   {
+    "text": "the",
+    "start": 205.32,
+    "end": 205.82,
+    "confidence": 0.9804
+   },
+   {
+    "text": "damn",
+    "start": 205.82,
+    "end": 206.18,
+    "confidence": 0.8941
+   },
+   {
+    "text": "time.",
+    "start": 206.18,
+    "end": 206.8,
+    "confidence": 0.993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0057",
+  "speaker_id": "SPK1",
+  "start": 207.06,
+  "end": 211.16,
+  "text": "That's why I recommend you actually take a productivity class on Skillshare.",
+  "language": "en",
+  "confidence": 0.9803,
+  "words": [
+   {
+    "text": "That's",
+    "start": 207.06,
+    "end": 207.32,
+    "confidence": 0.9812
+   },
+   {
+    "text": "why",
+    "start": 207.32,
+    "end": 207.54,
+    "confidence": 0.9988
+   },
+   {
+    "text": "I",
+    "start": 207.54,
+    "end": 207.78,
+    "confidence": 0.9799
+   },
+   {
+    "text": "recommend",
+    "start": 207.78,
+    "end": 208.08,
+    "confidence": 0.9896
+   },
+   {
+    "text": "you",
+    "start": 208.08,
+    "end": 208.48,
+    "confidence": 0.9844
+   },
+   {
+    "text": "actually",
+    "start": 208.48,
+    "end": 208.72,
+    "confidence": 0.9607
+   },
+   {
+    "text": "take",
+    "start": 208.72,
+    "end": 209.0,
+    "confidence": 0.9925
+   },
+   {
+    "text": "a",
+    "start": 209.0,
+    "end": 209.24,
+    "confidence": 0.9262
+   },
+   {
+    "text": "productivity",
+    "start": 209.24,
+    "end": 209.7,
+    "confidence": 0.9888
+   },
+   {
+    "text": "class",
+    "start": 209.7,
+    "end": 210.26,
+    "confidence": 0.9875
+   },
+   {
+    "text": "on",
+    "start": 210.26,
+    "end": 210.64,
+    "confidence": 0.9961
+   },
+   {
+    "text": "Skillshare.",
+    "start": 210.64,
+    "end": 211.16,
+    "confidence": 0.978
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0058",
+  "speaker_id": "SPK1",
+  "start": 211.8,
+  "end": 212.46,
+  "text": "What is Skillshare?",
+  "language": "en",
+  "confidence": 0.9661,
+  "words": [
+   {
+    "text": "What",
+    "start": 211.8,
+    "end": 211.86,
+    "confidence": 0.9581
+   },
+   {
+    "text": "is",
+    "start": 211.86,
+    "end": 212.06,
+    "confidence": 0.9439
+   },
+   {
+    "text": "Skillshare?",
+    "start": 212.06,
+    "end": 212.46,
+    "confidence": 0.9964
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0059",
+  "speaker_id": "SPK1",
+  "start": 212.94,
+  "end": 214.9,
+  "text": "It's the sponsor of this video.",
+  "language": "en",
+  "confidence": 0.9194,
+  "words": [
+   {
+    "text": "It's",
+    "start": 212.94,
+    "end": 213.24,
+    "confidence": 0.56
+   },
+   {
+    "text": "the",
+    "start": 213.24,
+    "end": 213.26,
+    "confidence": 0.9792
+   },
+   {
+    "text": "sponsor",
+    "start": 213.26,
+    "end": 213.68,
+    "confidence": 0.9901
+   },
+   {
+    "text": "of",
+    "start": 213.68,
+    "end": 214.08,
+    "confidence": 0.9961
+   },
+   {
+    "text": "this",
+    "start": 214.08,
+    "end": 214.3,
+    "confidence": 0.9971
+   },
+   {
+    "text": "video.",
+    "start": 214.3,
+    "end": 214.9,
+    "confidence": 0.9941
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0060",
+  "speaker_id": "SPK1",
+  "start": 215.26,
+  "end": 220.64,
+  "text": "Essentially it's a place with thousands and thousands of courses and projects that you can take",
+  "language": "en",
+  "confidence": 0.9644,
+  "words": [
+   {
+    "text": "Essentially",
+    "start": 215.26,
+    "end": 215.48,
+    "confidence": 0.9849
+   },
+   {
+    "text": "it's",
+    "start": 215.48,
+    "end": 215.84,
+    "confidence": 0.8314
+   },
+   {
+    "text": "a",
+    "start": 215.84,
+    "end": 215.9,
+    "confidence": 0.8886
+   },
+   {
+    "text": "place",
+    "start": 215.9,
+    "end": 216.2,
+    "confidence": 0.9992
+   },
+   {
+    "text": "with",
+    "start": 216.2,
+    "end": 216.52,
+    "confidence": 0.8614
+   },
+   {
+    "text": "thousands",
+    "start": 216.52,
+    "end": 216.86,
+    "confidence": 0.9714
+   },
+   {
+    "text": "and",
+    "start": 216.86,
+    "end": 217.24,
+    "confidence": 0.9653
+   },
+   {
+    "text": "thousands",
+    "start": 217.24,
+    "end": 217.66,
+    "confidence": 0.9967
+   },
+   {
+    "text": "of",
+    "start": 217.66,
+    "end": 218.08,
+    "confidence": 0.9988
+   },
+   {
+    "text": "courses",
+    "start": 218.08,
+    "end": 218.48,
+    "confidence": 0.9943
+   },
+   {
+    "text": "and",
+    "start": 218.48,
+    "end": 219.06,
+    "confidence": 0.9855
+   },
+   {
+    "text": "projects",
+    "start": 219.06,
+    "end": 219.44,
+    "confidence": 0.9975
+   },
+   {
+    "text": "that",
+    "start": 219.44,
+    "end": 219.82,
+    "confidence": 0.9681
+   },
+   {
+    "text": "you",
+    "start": 219.82,
+    "end": 219.98,
+    "confidence": 0.9982
+   },
+   {
+    "text": "can",
+    "start": 219.98,
+    "end": 220.22,
+    "confidence": 0.9984
+   },
+   {
+    "text": "take",
+    "start": 220.22,
+    "end": 220.64,
+    "confidence": 0.9905
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0061",
+  "speaker_id": "SPK1",
+  "start": 220.64,
+  "end": 222.88,
+  "text": "to learn any skill that you want.",
+  "language": "en",
+  "confidence": 0.9798,
+  "words": [
+   {
+    "text": "to",
+    "start": 220.64,
+    "end": 221.0,
+    "confidence": 0.9845
+   },
+   {
+    "text": "learn",
+    "start": 221.0,
+    "end": 221.3,
+    "confidence": 0.9959
+   },
+   {
+    "text": "any",
+    "start": 221.3,
+    "end": 221.78,
+    "confidence": 0.988
+   },
+   {
+    "text": "skill",
+    "start": 221.78,
+    "end": 222.14,
+    "confidence": 0.9067
+   },
+   {
+    "text": "that",
+    "start": 222.14,
+    "end": 222.38,
+    "confidence": 0.9862
+   },
+   {
+    "text": "you",
+    "start": 222.38,
+    "end": 222.54,
+    "confidence": 0.9998
+   },
+   {
+    "text": "want.",
+    "start": 222.54,
+    "end": 222.88,
+    "confidence": 0.9978
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0062",
+  "speaker_id": "SPK1",
+  "start": 222.88,
+  "end": 226.1,
+  "text": "And most classes are 60 minutes or less.",
+  "language": "en",
+  "confidence": 0.9275,
+  "words": [
+   {
+    "text": "And",
+    "start": 222.88,
+    "end": 223.48,
+    "confidence": 0.5962
+   },
+   {
+    "text": "most",
+    "start": 223.48,
+    "end": 223.78,
+    "confidence": 0.98
+   },
+   {
+    "text": "classes",
+    "start": 223.78,
+    "end": 224.26,
+    "confidence": 0.981
+   },
+   {
+    "text": "are",
+    "start": 224.26,
+    "end": 224.68,
+    "confidence": 0.9959
+   },
+   {
+    "text": "60",
+    "start": 224.68,
+    "end": 225.06,
+    "confidence": 0.9044
+   },
+   {
+    "text": "minutes",
+    "start": 225.06,
+    "end": 225.36,
+    "confidence": 0.9687
+   },
+   {
+    "text": "or",
+    "start": 225.36,
+    "end": 225.68,
+    "confidence": 0.9951
+   },
+   {
+    "text": "less.",
+    "start": 225.68,
+    "end": 226.1,
+    "confidence": 0.9985
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0063",
+  "speaker_id": "SPK1",
+  "start": 226.4,
+  "end": 228.38,
+  "text": "So you can learn at your own pace.",
+  "language": "en",
+  "confidence": 0.9815,
+  "words": [
+   {
+    "text": "So",
+    "start": 226.4,
+    "end": 226.52,
+    "confidence": 0.9759
+   },
+   {
+    "text": "you",
+    "start": 226.52,
+    "end": 226.58,
+    "confidence": 0.9378
+   },
+   {
+    "text": "can",
+    "start": 226.58,
+    "end": 226.78,
+    "confidence": 0.9884
+   },
+   {
+    "text": "learn",
+    "start": 226.78,
+    "end": 227.12,
+    "confidence": 0.9817
+   },
+   {
+    "text": "at",
+    "start": 227.12,
+    "end": 227.52,
+    "confidence": 0.9783
+   },
+   {
+    "text": "your",
+    "start": 227.52,
+    "end": 227.78,
+    "confidence": 0.9972
+   },
+   {
+    "text": "own",
+    "start": 227.78,
+    "end": 228.02,
+    "confidence": 0.9941
+   },
+   {
+    "text": "pace.",
+    "start": 228.02,
+    "end": 228.38,
+    "confidence": 0.9983
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0064",
+  "speaker_id": "SPK1",
+  "start": 228.66,
+  "end": 230.76,
+  "text": "You can get feedback from the Unity members.",
+  "language": "en",
+  "confidence": 0.8027,
+  "words": [
+   {
+    "text": "You",
+    "start": 228.66,
+    "end": 228.7,
+    "confidence": 0.9903
+   },
+   {
+    "text": "can",
+    "start": 228.7,
+    "end": 228.86,
+    "confidence": 0.9923
+   },
+   {
+    "text": "get",
+    "start": 228.86,
+    "end": 229.14,
+    "confidence": 0.996
+   },
+   {
+    "text": "feedback",
+    "start": 229.14,
+    "end": 229.62,
+    "confidence": 0.9963
+   },
+   {
+    "text": "from",
+    "start": 229.62,
+    "end": 230.1,
+    "confidence": 0.9326
+   },
+   {
+    "text": "the",
+    "start": 230.1,
+    "end": 230.16,
+    "confidence": 0.1995
+   },
+   {
+    "text": "Unity",
+    "start": 230.16,
+    "end": 230.38,
+    "confidence": 0.5699
+   },
+   {
+    "text": "members.",
+    "start": 230.38,
+    "end": 230.76,
+    "confidence": 0.745
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0065",
+  "speaker_id": "SPK1",
+  "start": 231.16,
+  "end": 234.44,
+  "text": "You can engage in projects and learn a new skill.",
+  "language": "en",
+  "confidence": 0.9749,
+  "words": [
+   {
+    "text": "You",
+    "start": 231.16,
+    "end": 231.16,
+    "confidence": 0.9883
+   },
+   {
+    "text": "can",
+    "start": 231.16,
+    "end": 231.36,
+    "confidence": 0.9991
+   },
+   {
+    "text": "engage",
+    "start": 231.36,
+    "end": 231.76,
+    "confidence": 0.9936
+   },
+   {
+    "text": "in",
+    "start": 231.76,
+    "end": 232.18,
+    "confidence": 0.9986
+   },
+   {
+    "text": "projects",
+    "start": 232.18,
+    "end": 232.5,
+    "confidence": 0.9927
+   },
+   {
+    "text": "and",
+    "start": 232.5,
+    "end": 233.36,
+    "confidence": 0.8484
+   },
+   {
+    "text": "learn",
+    "start": 233.36,
+    "end": 233.7,
+    "confidence": 0.9942
+   },
+   {
+    "text": "a",
+    "start": 233.7,
+    "end": 233.88,
+    "confidence": 0.9636
+   },
+   {
+    "text": "new",
+    "start": 233.88,
+    "end": 234.04,
+    "confidence": 0.9963
+   },
+   {
+    "text": "skill.",
+    "start": 234.04,
+    "end": 234.44,
+    "confidence": 0.9743
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0066",
+  "speaker_id": "SPK1",
+  "start": 234.8,
+  "end": 237.22,
+  "text": "For example, you can learn about productivity.",
+  "language": "en",
+  "confidence": 0.9925,
+  "words": [
+   {
+    "text": "For",
+    "start": 234.8,
+    "end": 235.06,
+    "confidence": 0.9951
+   },
+   {
+    "text": "example,",
+    "start": 235.06,
+    "end": 235.64,
+    "confidence": 0.9987
+   },
+   {
+    "text": "you",
+    "start": 236.0,
+    "end": 236.04,
+    "confidence": 0.9857
+   },
+   {
+    "text": "can",
+    "start": 236.04,
+    "end": 236.24,
+    "confidence": 0.9973
+   },
+   {
+    "text": "learn",
+    "start": 236.24,
+    "end": 236.42,
+    "confidence": 0.998
+   },
+   {
+    "text": "about",
+    "start": 236.42,
+    "end": 236.8,
+    "confidence": 0.9845
+   },
+   {
+    "text": "productivity.",
+    "start": 236.8,
+    "end": 237.22,
+    "confidence": 0.9881
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0067",
+  "speaker_id": "SPK1",
+  "start": 237.72,
+  "end": 238.8,
+  "text": "Take this class.",
+  "language": "en",
+  "confidence": 0.9916,
+  "words": [
+   {
+    "text": "Take",
+    "start": 237.72,
+    "end": 237.94,
+    "confidence": 0.9868
+   },
+   {
+    "text": "this",
+    "start": 237.94,
+    "end": 238.28,
+    "confidence": 0.9931
+   },
+   {
+    "text": "class.",
+    "start": 238.28,
+    "end": 238.8,
+    "confidence": 0.9949
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0068",
+  "speaker_id": "SPK1",
+  "start": 239.1,
+  "end": 239.9,
+  "text": "Real productivity.",
+  "language": "en",
+  "confidence": 0.9177,
+  "words": [
+   {
+    "text": "Real",
+    "start": 239.1,
+    "end": 239.28,
+    "confidence": 0.8528
+   },
+   {
+    "text": "productivity.",
+    "start": 239.28,
+    "end": 239.9,
+    "confidence": 0.9825
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0069",
+  "speaker_id": "SPK1",
+  "start": 240.42,
+  "end": 243.04,
+  "text": "How could build habits that last?",
+  "language": "en",
+  "confidence": 0.9002,
+  "words": [
+   {
+    "text": "How",
+    "start": 240.42,
+    "end": 240.74,
+    "confidence": 0.9915
+   },
+   {
+    "text": "could",
+    "start": 240.74,
+    "end": 240.96,
+    "confidence": 0.5263
+   },
+   {
+    "text": "build",
+    "start": 240.96,
+    "end": 241.32,
+    "confidence": 0.9797
+   },
+   {
+    "text": "habits",
+    "start": 241.32,
+    "end": 241.92,
+    "confidence": 0.9786
+   },
+   {
+    "text": "that",
+    "start": 241.92,
+    "end": 242.54,
+    "confidence": 0.9872
+   },
+   {
+    "text": "last?",
+    "start": 242.54,
+    "end": 243.04,
+    "confidence": 0.938
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0070",
+  "speaker_id": "SPK1",
+  "start": 243.32,
+  "end": 248.06,
+  "text": "Maybe after you take that video, you can actually make a thousand videos in a thousand days",
+  "language": "en",
+  "confidence": 0.9541,
+  "words": [
+   {
+    "text": "Maybe",
+    "start": 243.32,
+    "end": 243.64,
+    "confidence": 0.982
+   },
+   {
+    "text": "after",
+    "start": 243.64,
+    "end": 243.96,
+    "confidence": 0.9911
+   },
+   {
+    "text": "you",
+    "start": 243.96,
+    "end": 244.14,
+    "confidence": 0.9964
+   },
+   {
+    "text": "take",
+    "start": 244.14,
+    "end": 244.3,
+    "confidence": 0.9699
+   },
+   {
+    "text": "that",
+    "start": 244.3,
+    "end": 244.52,
+    "confidence": 0.953
+   },
+   {
+    "text": "video,",
+    "start": 244.52,
+    "end": 244.86,
+    "confidence": 0.9978
+   },
+   {
+    "text": "you",
+    "start": 245.1,
+    "end": 245.14,
+    "confidence": 0.9921
+   },
+   {
+    "text": "can",
+    "start": 245.14,
+    "end": 245.46,
+    "confidence": 0.9834
+   },
+   {
+    "text": "actually",
+    "start": 245.46,
+    "end": 245.76,
+    "confidence": 0.9892
+   },
+   {
+    "text": "make",
+    "start": 245.76,
+    "end": 246.0,
+    "confidence": 0.9979
+   },
+   {
+    "text": "a",
+    "start": 246.0,
+    "end": 246.22,
+    "confidence": 0.5569
+   },
+   {
+    "text": "thousand",
+    "start": 246.22,
+    "end": 246.54,
+    "confidence": 0.9143
+   },
+   {
+    "text": "videos",
+    "start": 246.54,
+    "end": 246.86,
+    "confidence": 0.9951
+   },
+   {
+    "text": "in",
+    "start": 246.86,
+    "end": 247.12,
+    "confidence": 0.9837
+   },
+   {
+    "text": "a",
+    "start": 247.12,
+    "end": 247.3,
+    "confidence": 0.9297
+   },
+   {
+    "text": "thousand",
+    "start": 247.3,
+    "end": 247.56,
+    "confidence": 0.989
+   },
+   {
+    "text": "days",
+    "start": 247.56,
+    "end": 248.06,
+    "confidence": 0.9979
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0071",
+  "speaker_id": "SPK1",
+  "start": 248.06,
+  "end": 252.5,
+  "text": "because really it's all about efficient time management and productivity.",
+  "language": "en",
+  "confidence": 0.9022,
+  "words": [
+   {
+    "text": "because",
+    "start": 248.06,
+    "end": 248.42,
+    "confidence": 0.5263
+   },
+   {
+    "text": "really",
+    "start": 248.42,
+    "end": 248.76,
+    "confidence": 0.9371
+   },
+   {
+    "text": "it's",
+    "start": 248.76,
+    "end": 249.22,
+    "confidence": 0.8746
+   },
+   {
+    "text": "all",
+    "start": 249.22,
+    "end": 249.46,
+    "confidence": 0.9989
+   },
+   {
+    "text": "about",
+    "start": 249.46,
+    "end": 249.9,
+    "confidence": 0.9992
+   },
+   {
+    "text": "efficient",
+    "start": 249.9,
+    "end": 250.34,
+    "confidence": 0.7392
+   },
+   {
+    "text": "time",
+    "start": 250.34,
+    "end": 250.76,
+    "confidence": 0.9727
+   },
+   {
+    "text": "management",
+    "start": 250.76,
+    "end": 251.18,
+    "confidence": 0.9929
+   },
+   {
+    "text": "and",
+    "start": 251.18,
+    "end": 252.04,
+    "confidence": 0.9816
+   },
+   {
+    "text": "productivity.",
+    "start": 252.04,
+    "end": 252.5,
+    "confidence": 0.9998
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0072",
+  "speaker_id": "SPK1",
+  "start": 252.5,
+  "end": 256.38,
+  "text": "Skillshare not only sponsored me but also sponsored you.",
+  "language": "en",
+  "confidence": 0.8373,
+  "words": [
+   {
+    "text": "Skillshare",
+    "start": 252.5,
+    "end": 253.28,
+    "confidence": 0.5483
+   },
+   {
+    "text": "not",
+    "start": 253.28,
+    "end": 253.78,
+    "confidence": 0.5506
+   },
+   {
+    "text": "only",
+    "start": 253.78,
+    "end": 254.14,
+    "confidence": 0.9908
+   },
+   {
+    "text": "sponsored",
+    "start": 254.14,
+    "end": 254.48,
+    "confidence": 0.9832
+   },
+   {
+    "text": "me",
+    "start": 254.48,
+    "end": 254.96,
+    "confidence": 0.9904
+   },
+   {
+    "text": "but",
+    "start": 254.96,
+    "end": 255.24,
+    "confidence": 0.5071
+   },
+   {
+    "text": "also",
+    "start": 255.24,
+    "end": 255.5,
+    "confidence": 0.9958
+   },
+   {
+    "text": "sponsored",
+    "start": 255.5,
+    "end": 255.88,
+    "confidence": 0.9855
+   },
+   {
+    "text": "you.",
+    "start": 255.88,
+    "end": 256.38,
+    "confidence": 0.9838
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0073",
+  "speaker_id": "SPK1",
+  "start": 256.64,
+  "end": 261.56,
+  "text": "So if you click on this link below, you will get two months free of free membership.",
+  "language": "en",
+  "confidence": 0.8952,
+  "words": [
+   {
+    "text": "So",
+    "start": 256.64,
+    "end": 256.72,
+    "confidence": 0.927
+   },
+   {
+    "text": "if",
+    "start": 256.72,
+    "end": 256.86,
+    "confidence": 0.9519
+   },
+   {
+    "text": "you",
+    "start": 256.86,
+    "end": 256.98,
+    "confidence": 0.9967
+   },
+   {
+    "text": "click",
+    "start": 256.98,
+    "end": 257.22,
+    "confidence": 0.9714
+   },
+   {
+    "text": "on",
+    "start": 257.22,
+    "end": 257.54,
+    "confidence": 0.9959
+   },
+   {
+    "text": "this",
+    "start": 257.54,
+    "end": 258.0,
+    "confidence": 0.9024
+   },
+   {
+    "text": "link",
+    "start": 258.0,
+    "end": 258.28,
+    "confidence": 0.9877
+   },
+   {
+    "text": "below,",
+    "start": 258.28,
+    "end": 258.84,
+    "confidence": 0.9984
+   },
+   {
+    "text": "you",
+    "start": 259.3,
+    "end": 259.32,
+    "confidence": 0.9733
+   },
+   {
+    "text": "will",
+    "start": 259.32,
+    "end": 259.5,
+    "confidence": 0.9932
+   },
+   {
+    "text": "get",
+    "start": 259.5,
+    "end": 259.76,
+    "confidence": 0.9984
+   },
+   {
+    "text": "two",
+    "start": 259.76,
+    "end": 260.1,
+    "confidence": 0.589
+   },
+   {
+    "text": "months",
+    "start": 260.1,
+    "end": 260.36,
+    "confidence": 0.9793
+   },
+   {
+    "text": "free",
+    "start": 260.36,
+    "end": 260.72,
+    "confidence": 0.9533
+   },
+   {
+    "text": "of",
+    "start": 260.72,
+    "end": 261.0,
+    "confidence": 0.9761
+   },
+   {
+    "text": "free",
+    "start": 261.0,
+    "end": 261.1,
+    "confidence": 0.14
+   },
+   {
+    "text": "membership.",
+    "start": 261.1,
+    "end": 261.56,
+    "confidence": 0.8838
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0074",
+  "speaker_id": "SPK1",
+  "start": 261.98,
+  "end": 265.28,
+  "text": "I highly recommend that you have nothing to lose at the end of the day.",
+  "language": "en",
+  "confidence": 0.9562,
+  "words": [
+   {
+    "text": "I",
+    "start": 261.98,
+    "end": 262.08,
+    "confidence": 0.9945
+   },
+   {
+    "text": "highly",
+    "start": 262.08,
+    "end": 262.32,
+    "confidence": 0.9971
+   },
+   {
+    "text": "recommend",
+    "start": 262.32,
+    "end": 262.66,
+    "confidence": 0.9861
+   },
+   {
+    "text": "that",
+    "start": 262.66,
+    "end": 262.92,
+    "confidence": 0.7723
+   },
+   {
+    "text": "you",
+    "start": 262.92,
+    "end": 262.96,
+    "confidence": 0.9975
+   },
+   {
+    "text": "have",
+    "start": 262.96,
+    "end": 263.26,
+    "confidence": 0.9955
+   },
+   {
+    "text": "nothing",
+    "start": 263.26,
+    "end": 263.56,
+    "confidence": 0.9941
+   },
+   {
+    "text": "to",
+    "start": 263.56,
+    "end": 263.76,
+    "confidence": 0.9976
+   },
+   {
+    "text": "lose",
+    "start": 263.76,
+    "end": 264.12,
+    "confidence": 0.9974
+   },
+   {
+    "text": "at",
+    "start": 264.12,
+    "end": 264.52,
+    "confidence": 0.6228
+   },
+   {
+    "text": "the",
+    "start": 264.52,
+    "end": 264.66,
+    "confidence": 0.9958
+   },
+   {
+    "text": "end",
+    "start": 264.66,
+    "end": 264.76,
+    "confidence": 0.9991
+   },
+   {
+    "text": "of",
+    "start": 264.76,
+    "end": 264.88,
+    "confidence": 0.9975
+   },
+   {
+    "text": "the",
+    "start": 264.88,
+    "end": 264.98,
+    "confidence": 0.9957
+   },
+   {
+    "text": "day.",
+    "start": 264.98,
+    "end": 265.28,
+    "confidence": 0.9993
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0075",
+  "speaker_id": "SPK1",
+  "start": 265.58,
+  "end": 268.62,
+  "text": "Skillshare is a net positive in your life.",
+  "language": "en",
+  "confidence": 0.9595,
+  "words": [
+   {
+    "text": "Skillshare",
+    "start": 265.58,
+    "end": 265.88,
+    "confidence": 0.9939
+   },
+   {
+    "text": "is",
+    "start": 265.88,
+    "end": 266.36,
+    "confidence": 0.9935
+   },
+   {
+    "text": "a",
+    "start": 266.36,
+    "end": 266.62,
+    "confidence": 0.9638
+   },
+   {
+    "text": "net",
+    "start": 266.62,
+    "end": 266.88,
+    "confidence": 0.7588
+   },
+   {
+    "text": "positive",
+    "start": 266.88,
+    "end": 267.58,
+    "confidence": 0.9753
+   },
+   {
+    "text": "in",
+    "start": 267.58,
+    "end": 268.06,
+    "confidence": 0.998
+   },
+   {
+    "text": "your",
+    "start": 268.06,
+    "end": 268.3,
+    "confidence": 0.9956
+   },
+   {
+    "text": "life.",
+    "start": 268.3,
+    "end": 268.62,
+    "confidence": 0.9973
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0076",
+  "speaker_id": "SPK1",
+  "start": 268.84,
+  "end": 269.84,
+  "text": "That's more than a minute.",
+  "language": "en",
+  "confidence": 0.9862,
+  "words": [
+   {
+    "text": "That's",
+    "start": 268.84,
+    "end": 269.1,
+    "confidence": 0.9763
+   },
+   {
+    "text": "more",
+    "start": 269.1,
+    "end": 269.26,
+    "confidence": 0.9957
+   },
+   {
+    "text": "than",
+    "start": 269.26,
+    "end": 269.42,
+    "confidence": 0.9906
+   },
+   {
+    "text": "a",
+    "start": 269.42,
+    "end": 269.5,
+    "confidence": 0.9954
+   },
+   {
+    "text": "minute.",
+    "start": 269.5,
+    "end": 269.84,
+    "confidence": 0.9731
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0077",
+  "speaker_id": "SPK1",
+  "start": 270.3,
+  "end": 270.84,
+  "text": "See you tomorrow.",
+  "language": "en",
+  "confidence": 0.9932,
+  "words": [
+   {
+    "text": "See",
+    "start": 270.3,
+    "end": 270.44,
+    "confidence": 0.986
+   },
+   {
+    "text": "you",
+    "start": 270.44,
+    "end": 270.56,
+    "confidence": 0.9937
+   },
+   {
+    "text": "tomorrow.",
+    "start": 270.56,
+    "end": 270.84,
+    "confidence": 0.9998
+   }
+  ]
+ }
+]

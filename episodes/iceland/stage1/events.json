@@ -1,0 +1,10 @@
+[
+ {
+  "event_id": "E0001",
+  "type": "silence",
+  "start": 0.0,
+  "end": 0.55,
+  "speaker_id": null,
+  "confidence": null
+ }
+]

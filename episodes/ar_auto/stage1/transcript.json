@@ -1,0 +1,4862 @@
+[
+ {
+  "sentence_id": "S0001",
+  "speaker_id": "SPK1",
+  "start": 0.0,
+  "end": 4.4,
+  "text": "الممكن يبقى موجود في عائلات كتيرة تحديات مش عارفين يتكلموا عنه",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "الممكن",
+    "start": 0.0,
+    "end": 1.08,
+    "confidence": null
+   },
+   {
+    "text": "يبقى",
+    "start": 1.08,
+    "end": 1.28,
+    "confidence": null
+   },
+   {
+    "text": "موجود",
+    "start": 1.28,
+    "end": 1.64,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 1.64,
+    "end": 1.92,
+    "confidence": null
+   },
+   {
+    "text": "عائلات",
+    "start": 1.92,
+    "end": 2.22,
+    "confidence": null
+   },
+   {
+    "text": "كتيرة",
+    "start": 2.22,
+    "end": 2.6,
+    "confidence": null
+   },
+   {
+    "text": "تحديات",
+    "start": 2.6,
+    "end": 3.16,
+    "confidence": null
+   },
+   {
+    "text": "مش",
+    "start": 3.16,
+    "end": 3.3,
+    "confidence": null
+   },
+   {
+    "text": "عارفين",
+    "start": 3.3,
+    "end": 3.62,
+    "confidence": null
+   },
+   {
+    "text": "يتكلموا",
+    "start": 3.62,
+    "end": 4.14,
+    "confidence": null
+   },
+   {
+    "text": "عنه",
+    "start": 4.14,
+    "end": 4.4,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0002",
+  "speaker_id": "SPK1",
+  "start": 4.16,
+  "end": 6.62,
+  "text": "أو مشاكل لي علاقة إيه اللي وديها هناك",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "أو",
+    "start": 4.16,
+    "end": 4.98,
+    "confidence": null
+   },
+   {
+    "text": "مشاكل",
+    "start": 4.98,
+    "end": 5.28,
+    "confidence": null
+   },
+   {
+    "text": "لي",
+    "start": 5.28,
+    "end": 5.4,
+    "confidence": null
+   },
+   {
+    "text": "علاقة",
+    "start": 5.4,
+    "end": 5.64,
+    "confidence": null
+   },
+   {
+    "text": "إيه",
+    "start": 5.64,
+    "end": 5.82,
+    "confidence": null
+   },
+   {
+    "text": "اللي",
+    "start": 5.82,
+    "end": 5.92,
+    "confidence": null
+   },
+   {
+    "text": "وديها",
+    "start": 5.92,
+    "end": 6.26,
+    "confidence": null
+   },
+   {
+    "text": "هناك",
+    "start": 6.26,
+    "end": 6.62,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0003",
+  "speaker_id": "SPK1",
+  "start": 6.4,
+  "end": 8.32,
+  "text": "أو تحديات لي علاقة فولين",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "أو",
+    "start": 6.4,
+    "end": 7.08,
+    "confidence": null
+   },
+   {
+    "text": "تحديات",
+    "start": 7.08,
+    "end": 7.56,
+    "confidence": null
+   },
+   {
+    "text": "لي",
+    "start": 7.56,
+    "end": 7.66,
+    "confidence": null
+   },
+   {
+    "text": "علاقة",
+    "start": 7.66,
+    "end": 7.88,
+    "confidence": null
+   },
+   {
+    "text": "فولين",
+    "start": 7.88,
+    "end": 8.32,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0004",
+  "speaker_id": "SPK1",
+  "start": 8.28,
+  "end": 9.86,
+  "text": "مش ممكن يعمل كده",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "مش",
+    "start": 8.28,
+    "end": 8.86,
+    "confidence": null
+   },
+   {
+    "text": "ممكن",
+    "start": 8.86,
+    "end": 9.24,
+    "confidence": null
+   },
+   {
+    "text": "يعمل",
+    "start": 9.24,
+    "end": 9.6,
+    "confidence": null
+   },
+   {
+    "text": "كده",
+    "start": 9.6,
+    "end": 9.86,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0005",
+  "speaker_id": "SPK1",
+  "start": 9.8,
+  "end": 12.24,
+  "text": "وتحديات حقيقية",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "وتحديات",
+    "start": 9.8,
+    "end": 11.72,
+    "confidence": null
+   },
+   {
+    "text": "حقيقية",
+    "start": 11.72,
+    "end": 12.24,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0006",
+  "speaker_id": "SPK1",
+  "start": 12.54,
+  "end": 15.22,
+  "text": "لو ما كناش اتكلمنا عنها في سيف",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "لو",
+    "start": 12.54,
+    "end": 12.86,
+    "confidence": null
+   },
+   {
+    "text": "ما",
+    "start": 12.86,
+    "end": 13.0,
+    "confidence": null
+   },
+   {
+    "text": "كناش",
+    "start": 13.0,
+    "end": 13.52,
+    "confidence": null
+   },
+   {
+    "text": "اتكلمنا",
+    "start": 13.52,
+    "end": 14.54,
+    "confidence": null
+   },
+   {
+    "text": "عنها",
+    "start": 14.54,
+    "end": 14.86,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 14.86,
+    "end": 15.02,
+    "confidence": null
+   },
+   {
+    "text": "سيف",
+    "start": 15.02,
+    "end": 15.22,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0007",
+  "speaker_id": "SPK1",
+  "start": 15.3,
+  "end": 17.86,
+  "text": "لو ما كناش ويتاكل دي طوبيكس دي",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "لو",
+    "start": 15.3,
+    "end": 15.72,
+    "confidence": null
+   },
+   {
+    "text": "ما",
+    "start": 15.72,
+    "end": 15.84,
+    "confidence": null
+   },
+   {
+    "text": "كناش",
+    "start": 15.84,
+    "end": 16.32,
+    "confidence": null
+   },
+   {
+    "text": "ويتاكل",
+    "start": 16.32,
+    "end": 17.06,
+    "confidence": null
+   },
+   {
+    "text": "دي",
+    "start": 17.06,
+    "end": 17.26,
+    "confidence": null
+   },
+   {
+    "text": "طوبيكس",
+    "start": 17.26,
+    "end": 17.76,
+    "confidence": null
+   },
+   {
+    "text": "دي",
+    "start": 17.76,
+    "end": 17.86,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0008",
+  "speaker_id": "SPK1",
+  "start": 18.12,
+  "end": 19.28,
+  "text": "كنها هنبقى بنجازف",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "كنها",
+    "start": 18.12,
+    "end": 18.46,
+    "confidence": null
+   },
+   {
+    "text": "هنبقى",
+    "start": 18.46,
+    "end": 18.7,
+    "confidence": null
+   },
+   {
+    "text": "بنجازف",
+    "start": 18.7,
+    "end": 19.28,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0009",
+  "speaker_id": "SPK1",
+  "start": 19.62,
+  "end": 21.48,
+  "text": "باربعين مليون طفل",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "باربعين",
+    "start": 19.62,
+    "end": 20.34,
+    "confidence": null
+   },
+   {
+    "text": "مليون",
+    "start": 20.34,
+    "end": 20.88,
+    "confidence": null
+   },
+   {
+    "text": "طفل",
+    "start": 20.88,
+    "end": 21.48,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0010",
+  "speaker_id": "SPK1",
+  "start": 21.74,
+  "end": 23.5,
+  "text": "وخمسين مليون ست",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "وخمسين",
+    "start": 21.74,
+    "end": 22.54,
+    "confidence": null
+   },
+   {
+    "text": "مليون",
+    "start": 22.54,
+    "end": 23.1,
+    "confidence": null
+   },
+   {
+    "text": "ست",
+    "start": 23.1,
+    "end": 23.5,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0011",
+  "speaker_id": "SPK1",
+  "start": 23.54,
+  "end": 25.46,
+  "text": "وسبعة وعشرين مليون عيلة",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "وسبعة",
+    "start": 23.54,
+    "end": 24.34,
+    "confidence": null
+   },
+   {
+    "text": "وعشرين",
+    "start": 24.34,
+    "end": 24.76,
+    "confidence": null
+   },
+   {
+    "text": "مليون",
+    "start": 24.76,
+    "end": 25.12,
+    "confidence": null
+   },
+   {
+    "text": "عيلة",
+    "start": 25.12,
+    "end": 25.46,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0012",
+  "speaker_id": "SPK1",
+  "start": 25.4,
+  "end": 29.12,
+  "text": "والكراك دي لما بتحصل حقيقي بتأثر على المجتمع",
+  "language": "ar",
+  "confidence": 0.8758,
+  "words": [
+   {
+    "text": "والكراك",
+    "start": 25.4,
+    "end": 26.24,
+    "confidence": null
+   },
+   {
+    "text": "دي",
+    "start": 26.24,
+    "end": 26.38,
+    "confidence": null
+   },
+   {
+    "text": "لما",
+    "start": 26.38,
+    "end": 26.56,
+    "confidence": null
+   },
+   {
+    "text": "بتحصل",
+    "start": 26.56,
+    "end": 27.0,
+    "confidence": null
+   },
+   {
+    "text": "حقيقي",
+    "start": 27.0,
+    "end": 27.82,
+    "confidence": null
+   },
+   {
+    "text": "بتأثر",
+    "start": 27.82,
+    "end": 28.52,
+    "confidence": null
+   },
+   {
+    "text": "على",
+    "start": 28.52,
+    "end": 28.7,
+    "confidence": null
+   },
+   {
+    "text": "المجتمع",
+    "start": 28.7,
+    "end": 29.12,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0013",
+  "speaker_id": "SPK1",
+  "start": 29.14,
+  "end": 31.34,
+  "text": "بس الحل ظهر في 2012",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "بس",
+    "start": 29.14,
+    "end": 29.62,
+    "confidence": null
+   },
+   {
+    "text": "الحل",
+    "start": 29.62,
+    "end": 30.0,
+    "confidence": null
+   },
+   {
+    "text": "ظهر",
+    "start": 30.0,
+    "end": 30.36,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 30.36,
+    "end": 30.68,
+    "confidence": null
+   },
+   {
+    "text": "2012",
+    "start": 30.68,
+    "end": 31.34,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0014",
+  "speaker_id": "SPK1",
+  "start": 31.62,
+  "end": 37.7,
+  "text": "2012 كانت أول ساشن بنعملها لأصغر مجموعة 25 عيلة",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "2012",
+    "start": 31.62,
+    "end": 32.2,
+    "confidence": null
+   },
+   {
+    "text": "كانت",
+    "start": 32.2,
+    "end": 33.18,
+    "confidence": null
+   },
+   {
+    "text": "أول",
+    "start": 33.18,
+    "end": 33.68,
+    "confidence": null
+   },
+   {
+    "text": "ساشن",
+    "start": 33.68,
+    "end": 34.28,
+    "confidence": null
+   },
+   {
+    "text": "بنعملها",
+    "start": 34.28,
+    "end": 35.18,
+    "confidence": null
+   },
+   {
+    "text": "لأصغر",
+    "start": 35.18,
+    "end": 36.06,
+    "confidence": null
+   },
+   {
+    "text": "مجموعة",
+    "start": 36.06,
+    "end": 36.52,
+    "confidence": null
+   },
+   {
+    "text": "25",
+    "start": 36.52,
+    "end": 37.22,
+    "confidence": null
+   },
+   {
+    "text": "عيلة",
+    "start": 37.22,
+    "end": 37.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0015",
+  "speaker_id": "SPK1",
+  "start": 37.64,
+  "end": 40.08,
+  "text": "بنتكلم فيها عن السيفتي انتوتكشن",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "بنتكلم",
+    "start": 37.64,
+    "end": 38.5,
+    "confidence": null
+   },
+   {
+    "text": "فيها",
+    "start": 38.5,
+    "end": 38.74,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 38.74,
+    "end": 38.94,
+    "confidence": null
+   },
+   {
+    "text": "السيفتي",
+    "start": 38.94,
+    "end": 39.42,
+    "confidence": null
+   },
+   {
+    "text": "انتوتكشن",
+    "start": 39.42,
+    "end": 40.08,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0016",
+  "speaker_id": "SPK1",
+  "start": 39.96,
+  "end": 43.66,
+  "text": "جم وحضروا والبارنس الأول مرة بتسمع إزاي",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "جم",
+    "start": 39.96,
+    "end": 40.66,
+    "confidence": null
+   },
+   {
+    "text": "وحضروا",
+    "start": 40.66,
+    "end": 41.38,
+    "confidence": null
+   },
+   {
+    "text": "والبارنس",
+    "start": 41.38,
+    "end": 42.12,
+    "confidence": null
+   },
+   {
+    "text": "الأول",
+    "start": 42.12,
+    "end": 42.46,
+    "confidence": null
+   },
+   {
+    "text": "مرة",
+    "start": 42.46,
+    "end": 42.74,
+    "confidence": null
+   },
+   {
+    "text": "بتسمع",
+    "start": 42.74,
+    "end": 43.2,
+    "confidence": null
+   },
+   {
+    "text": "إزاي",
+    "start": 42.74,
+    "end": 43.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0017",
+  "speaker_id": "SPK1",
+  "start": 43.66,
+  "end": 46.74,
+  "text": "نتكلم عن طابق حساس بطريقة بسيطة",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "نتكلم",
+    "start": 43.66,
+    "end": 44.2,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 44.2,
+    "end": 44.7,
+    "confidence": null
+   },
+   {
+    "text": "طابق",
+    "start": 44.7,
+    "end": 45.06,
+    "confidence": null
+   },
+   {
+    "text": "حساس",
+    "start": 45.06,
+    "end": 45.56,
+    "confidence": null
+   },
+   {
+    "text": "بطريقة",
+    "start": 45.56,
+    "end": 46.24,
+    "confidence": null
+   },
+   {
+    "text": "بسيطة",
+    "start": 46.24,
+    "end": 46.74,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0018",
+  "speaker_id": "SPK1",
+  "start": 46.68,
+  "end": 48.32,
+  "text": "مناسبة للثقافة بتاعتنا",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "مناسبة",
+    "start": 46.68,
+    "end": 47.42,
+    "confidence": null
+   },
+   {
+    "text": "للثقافة",
+    "start": 47.42,
+    "end": 47.9,
+    "confidence": null
+   },
+   {
+    "text": "بتاعتنا",
+    "start": 47.9,
+    "end": 48.32,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0019",
+  "speaker_id": "SPK1",
+  "start": 47.96,
+  "end": 50.06,
+  "text": "بس في الحل موجود",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "بس",
+    "start": 47.96,
+    "end": 48.76,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 48.76,
+    "end": 48.96,
+    "confidence": null
+   },
+   {
+    "text": "الحل",
+    "start": 48.96,
+    "end": 49.32,
+    "confidence": null
+   },
+   {
+    "text": "موجود",
+    "start": 49.32,
+    "end": 50.06,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0020",
+  "speaker_id": "SPK1",
+  "start": 49.58,
+  "end": 53.7,
+  "text": "والإمكانية بتاعت إن أنا أتكلم ووعي فعلا كات موجودة",
+  "language": "ar",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "والإمكانية",
+    "start": 49.58,
+    "end": 50.92,
+    "confidence": null
+   },
+   {
+    "text": "بتاعت",
+    "start": 50.92,
+    "end": 51.16,
+    "confidence": null
+   },
+   {
+    "text": "إن",
+    "start": 51.16,
+    "end": 51.32,
+    "confidence": null
+   },
+   {
+    "text": "أنا",
+    "start": 51.32,
+    "end": 51.4,
+    "confidence": null
+   },
+   {
+    "text": "أتكلم",
+    "start": 51.4,
+    "end": 51.78,
+    "confidence": null
+   },
+   {
+    "text": "ووعي",
+    "start": 51.78,
+    "end": 52.14,
+    "confidence": null
+   },
+   {
+    "text": "فعلا",
+    "start": 52.14,
+    "end": 52.72,
+    "confidence": null
+   },
+   {
+    "text": "كات",
+    "start": 52.72,
+    "end": 52.96,
+    "confidence": null
+   },
+   {
+    "text": "موجودة",
+    "start": 52.96,
+    "end": 53.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0021",
+  "speaker_id": "SPK1",
+  "start": 53.36,
+  "end": 57.22,
+  "text": "B2C موديل العيلة بتيجي وبتتعلم كبيرنا",
+  "language": "mixed",
+  "confidence": 0.8624,
+  "words": [
+   {
+    "text": "B2C",
+    "start": 53.36,
+    "end": 54.32,
+    "confidence": null
+   },
+   {
+    "text": "موديل",
+    "start": 54.32,
+    "end": 55.02,
+    "confidence": null
+   },
+   {
+    "text": "العيلة",
+    "start": 55.02,
+    "end": 55.52,
+    "confidence": null
+   },
+   {
+    "text": "بتيجي",
+    "start": 55.52,
+    "end": 55.82,
+    "confidence": null
+   },
+   {
+    "text": "وبتتعلم",
+    "start": 55.82,
+    "end": 56.4,
+    "confidence": null
+   },
+   {
+    "text": "كبيرنا",
+    "start": 56.4,
+    "end": 57.22,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0022",
+  "speaker_id": "SPK1",
+  "start": 57.24,
+  "end": 60.28,
+  "text": "وفكرنا أنه إحنا لازم نقصر في كوميونيتي أكبر",
+  "language": "ar",
+  "confidence": 0.8301,
+  "words": [
+   {
+    "text": "وفكرنا",
+    "start": 57.24,
+    "end": 58.04,
+    "confidence": null
+   },
+   {
+    "text": "أنه",
+    "start": 58.04,
+    "end": 58.16,
+    "confidence": null
+   },
+   {
+    "text": "إحنا",
+    "start": 58.16,
+    "end": 58.34,
+    "confidence": null
+   },
+   {
+    "text": "لازم",
+    "start": 58.34,
+    "end": 58.54,
+    "confidence": null
+   },
+   {
+    "text": "نقصر",
+    "start": 58.54,
+    "end": 59.1,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 59.1,
+    "end": 59.46,
+    "confidence": null
+   },
+   {
+    "text": "كوميونيتي",
+    "start": 59.46,
+    "end": 59.98,
+    "confidence": null
+   },
+   {
+    "text": "أكبر",
+    "start": 59.98,
+    "end": 60.28,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0023",
+  "speaker_id": "SPK1",
+  "start": 60.26,
+  "end": 61.92,
+  "text": "فاتحرقنا للبي تو بي",
+  "language": "ar",
+  "confidence": 0.8301,
+  "words": [
+   {
+    "text": "فاتحرقنا",
+    "start": 60.26,
+    "end": 61.32,
+    "confidence": null
+   },
+   {
+    "text": "للبي",
+    "start": 61.32,
+    "end": 61.62,
+    "confidence": null
+   },
+   {
+    "text": "تو",
+    "start": 61.62,
+    "end": 61.74,
+    "confidence": null
+   },
+   {
+    "text": "بي",
+    "start": 61.74,
+    "end": 61.92,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0024",
+  "speaker_id": "SPK1",
+  "start": 61.8,
+  "end": 65.78,
+  "text": "وقلنا أن الكوربيتز محتاجة منتل هالف بروجرام للإمبويز بتاعتها",
+  "language": "ar",
+  "confidence": 0.8301,
+  "words": [
+   {
+    "text": "وقلنا",
+    "start": 61.8,
+    "end": 62.6,
+    "confidence": null
+   },
+   {
+    "text": "أن",
+    "start": 62.6,
+    "end": 62.76,
+    "confidence": null
+   },
+   {
+    "text": "الكوربيتز",
+    "start": 62.76,
+    "end": 63.38,
+    "confidence": null
+   },
+   {
+    "text": "محتاجة",
+    "start": 63.38,
+    "end": 63.82,
+    "confidence": null
+   },
+   {
+    "text": "منتل",
+    "start": 63.82,
+    "end": 64.18,
+    "confidence": null
+   },
+   {
+    "text": "هالف",
+    "start": 64.18,
+    "end": 64.32,
+    "confidence": null
+   },
+   {
+    "text": "بروجرام",
+    "start": 64.32,
+    "end": 64.7,
+    "confidence": null
+   },
+   {
+    "text": "للإمبويز",
+    "start": 64.7,
+    "end": 65.28,
+    "confidence": null
+   },
+   {
+    "text": "بتاعتها",
+    "start": 65.28,
+    "end": 65.78,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0025",
+  "speaker_id": "SPK1",
+  "start": 65.28,
+  "end": 77.82,
+  "text": "فاشتغلنا مع أكتر من 15 مليون شخص كيدز كير جيفرز تيتشرز هنانيس في مدارس كوتشز في النوادي كوربيتز corporate CEOs and management.",
+  "language": "mixed",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "فاشتغلنا",
+    "start": 65.28,
+    "end": 66.74,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 66.74,
+    "end": 66.92,
+    "confidence": null
+   },
+   {
+    "text": "أكتر",
+    "start": 66.92,
+    "end": 67.34,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 67.34,
+    "end": 67.74,
+    "confidence": null
+   },
+   {
+    "text": "15",
+    "start": 67.74,
+    "end": 68.42,
+    "confidence": null
+   },
+   {
+    "text": "مليون",
+    "start": 68.42,
+    "end": 69.38,
+    "confidence": null
+   },
+   {
+    "text": "شخص",
+    "start": 69.38,
+    "end": 70.04,
+    "confidence": null
+   },
+   {
+    "text": "كيدز",
+    "start": 70.44,
+    "end": 70.9,
+    "confidence": null
+   },
+   {
+    "text": "كير",
+    "start": 71.44,
+    "end": 71.68,
+    "confidence": null
+   },
+   {
+    "text": "جيفرز",
+    "start": 71.68,
+    "end": 72.12,
+    "confidence": null
+   },
+   {
+    "text": "تيتشرز",
+    "start": 72.5,
+    "end": 73.18,
+    "confidence": null
+   },
+   {
+    "text": "هنانيس",
+    "start": 72.88,
+    "end": 73.94,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 73.94,
+    "end": 74.06,
+    "confidence": null
+   },
+   {
+    "text": "مدارس",
+    "start": 74.06,
+    "end": 74.44,
+    "confidence": null
+   },
+   {
+    "text": "كوتشز",
+    "start": 74.44,
+    "end": 75.12,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 75.12,
+    "end": 75.24,
+    "confidence": null
+   },
+   {
+    "text": "النوادي",
+    "start": 75.24,
+    "end": 75.66,
+    "confidence": null
+   },
+   {
+    "text": "كوربيتز",
+    "start": 75.94,
+    "end": 76.6,
+    "confidence": null
+   },
+   {
+    "text": "corporate",
+    "start": 76.14,
+    "end": 76.52,
+    "confidence": null
+   },
+   {
+    "text": "CEOs",
+    "start": 76.52,
+    "end": 76.94,
+    "confidence": null
+   },
+   {
+    "text": "and",
+    "start": 76.94,
+    "end": 77.26,
+    "confidence": null
+   },
+   {
+    "text": "management.",
+    "start": 77.26,
+    "end": 77.82,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0026",
+  "speaker_id": "SPK1",
+  "start": 77.8,
+  "end": 83.72,
+  "text": "بنشتغل معهم عن البوليسي لجوه الشركة اللي بعلم فيها إزاي الemployee يبقى حاسس بأمان",
+  "language": "mixed",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "بنشتغل",
+    "start": 77.8,
+    "end": 78.4,
+    "confidence": null
+   },
+   {
+    "text": "معهم",
+    "start": 78.4,
+    "end": 78.72,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 78.72,
+    "end": 79.32,
+    "confidence": null
+   },
+   {
+    "text": "البوليسي",
+    "start": 79.32,
+    "end": 79.86,
+    "confidence": null
+   },
+   {
+    "text": "لجوه",
+    "start": 79.86,
+    "end": 80.14,
+    "confidence": null
+   },
+   {
+    "text": "الشركة",
+    "start": 80.14,
+    "end": 80.58,
+    "confidence": null
+   },
+   {
+    "text": "اللي",
+    "start": 80.54,
+    "end": 81.04,
+    "confidence": null
+   },
+   {
+    "text": "بعلم",
+    "start": 81.04,
+    "end": 81.4,
+    "confidence": null
+   },
+   {
+    "text": "فيها",
+    "start": 81.4,
+    "end": 81.74,
+    "confidence": null
+   },
+   {
+    "text": "إزاي",
+    "start": 81.74,
+    "end": 81.94,
+    "confidence": null
+   },
+   {
+    "text": "الemployee",
+    "start": 81.94,
+    "end": 82.52,
+    "confidence": null
+   },
+   {
+    "text": "يبقى",
+    "start": 82.52,
+    "end": 83.02,
+    "confidence": null
+   },
+   {
+    "text": "حاسس",
+    "start": 83.02,
+    "end": 83.34,
+    "confidence": null
+   },
+   {
+    "text": "بأمان",
+    "start": 83.34,
+    "end": 83.72,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0027",
+  "speaker_id": "SPK1",
+  "start": 83.74,
+  "end": 88.28,
+  "text": "وعنده child protection policy وعنده employee policy موجودا.",
+  "language": "mixed",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "وعنده",
+    "start": 83.74,
+    "end": 84.5,
+    "confidence": null
+   },
+   {
+    "text": "child",
+    "start": 84.5,
+    "end": 84.74,
+    "confidence": null
+   },
+   {
+    "text": "protection",
+    "start": 84.74,
+    "end": 85.22,
+    "confidence": null
+   },
+   {
+    "text": "policy",
+    "start": 85.22,
+    "end": 85.6,
+    "confidence": null
+   },
+   {
+    "text": "وعنده",
+    "start": 85.6,
+    "end": 86.18,
+    "confidence": null
+   },
+   {
+    "text": "employee",
+    "start": 86.18,
+    "end": 86.56,
+    "confidence": null
+   },
+   {
+    "text": "policy",
+    "start": 86.56,
+    "end": 87.0,
+    "confidence": null
+   },
+   {
+    "text": "موجودا.",
+    "start": 87.0,
+    "end": 88.28,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0028",
+  "speaker_id": "SPK1",
+  "start": 88.62,
+  "end": 90.96,
+  "text": "اشتغلنا مع institutions كتيرة.",
+  "language": "mixed",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "اشتغلنا",
+    "start": 88.62,
+    "end": 89.02,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 89.02,
+    "end": 89.2,
+    "confidence": null
+   },
+   {
+    "text": "institutions",
+    "start": 89.2,
+    "end": 90.0,
+    "confidence": null
+   },
+   {
+    "text": "كتيرة.",
+    "start": 90.0,
+    "end": 90.96,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0029",
+  "speaker_id": "SPK1",
+  "start": 90.74,
+  "end": 92.62,
+  "text": "أكتر من 150 شركة اشتغلنا معي",
+  "language": "ar",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "أكتر",
+    "start": 90.74,
+    "end": 90.98,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 90.98,
+    "end": 91.14,
+    "confidence": null
+   },
+   {
+    "text": "150",
+    "start": 91.14,
+    "end": 91.68,
+    "confidence": null
+   },
+   {
+    "text": "شركة",
+    "start": 91.68,
+    "end": 92.06,
+    "confidence": null
+   },
+   {
+    "text": "اشتغلنا",
+    "start": 92.06,
+    "end": 92.46,
+    "confidence": null
+   },
+   {
+    "text": "معي",
+    "start": 92.46,
+    "end": 92.62,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0030",
+  "speaker_id": "SPK1",
+  "start": 92.14,
+  "end": 95.92,
+  "text": "وكنا سبب في نغير البوليسي الموجودة اللي",
+  "language": "ar",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "وكنا",
+    "start": 92.14,
+    "end": 93.26,
+    "confidence": null
+   },
+   {
+    "text": "سبب",
+    "start": 93.26,
+    "end": 93.58,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 93.58,
+    "end": 93.76,
+    "confidence": null
+   },
+   {
+    "text": "نغير",
+    "start": 93.76,
+    "end": 94.1,
+    "confidence": null
+   },
+   {
+    "text": "البوليسي",
+    "start": 94.1,
+    "end": 95.3,
+    "confidence": null
+   },
+   {
+    "text": "الموجودة",
+    "start": 95.3,
+    "end": 95.82,
+    "confidence": null
+   },
+   {
+    "text": "اللي",
+    "start": 95.3,
+    "end": 95.92,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0031",
+  "speaker_id": "SPK1",
+  "start": 95.92,
+  "end": 98.34,
+  "text": "تخلي الست والراجل بيتعاملوا بأمان جوه",
+  "language": "ar",
+  "confidence": 0.8334,
+  "words": [
+   {
+    "text": "تخلي",
+    "start": 95.92,
+    "end": 96.14,
+    "confidence": null
+   },
+   {
+    "text": "الست",
+    "start": 96.14,
+    "end": 96.48,
+    "confidence": null
+   },
+   {
+    "text": "والراجل",
+    "start": 96.48,
+    "end": 97.0,
+    "confidence": null
+   },
+   {
+    "text": "بيتعاملوا",
+    "start": 97.0,
+    "end": 97.5,
+    "confidence": null
+   },
+   {
+    "text": "بأمان",
+    "start": 97.5,
+    "end": 97.8,
+    "confidence": null
+   },
+   {
+    "text": "جوه",
+    "start": 97.8,
+    "end": 98.34,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0032",
+  "speaker_id": "SPK1",
+  "start": 98.34,
+  "end": 99.28,
+  "text": "الشركة.",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "الشركة.",
+    "start": 98.34,
+    "end": 99.28,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0033",
+  "speaker_id": "SPK1",
+  "start": 99.1,
+  "end": 103.34,
+  "text": "B2C, B2B, B2G ومن أحلى الحاجات الحصد",
+  "language": "mixed",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "B2C,",
+    "start": 99.1,
+    "end": 100.24,
+    "confidence": null
+   },
+   {
+    "text": "B2B,",
+    "start": 100.24,
+    "end": 100.96,
+    "confidence": null
+   },
+   {
+    "text": "B2G",
+    "start": 100.96,
+    "end": 101.5,
+    "confidence": null
+   },
+   {
+    "text": "ومن",
+    "start": 101.04,
+    "end": 102.14,
+    "confidence": null
+   },
+   {
+    "text": "أحلى",
+    "start": 102.14,
+    "end": 102.54,
+    "confidence": null
+   },
+   {
+    "text": "الحاجات",
+    "start": 102.54,
+    "end": 102.92,
+    "confidence": null
+   },
+   {
+    "text": "الحصد",
+    "start": 102.92,
+    "end": 103.34,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0034",
+  "speaker_id": "SPK1",
+  "start": 103.32,
+  "end": 106.48,
+  "text": "لما اشتغلنا مع الحكومة على أفكار مختلفة",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "لما",
+    "start": 103.32,
+    "end": 103.86,
+    "confidence": null
+   },
+   {
+    "text": "اشتغلنا",
+    "start": 103.86,
+    "end": 104.28,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 104.28,
+    "end": 104.42,
+    "confidence": null
+   },
+   {
+    "text": "الحكومة",
+    "start": 104.42,
+    "end": 104.9,
+    "confidence": null
+   },
+   {
+    "text": "على",
+    "start": 104.9,
+    "end": 105.4,
+    "confidence": null
+   },
+   {
+    "text": "أفكار",
+    "start": 105.4,
+    "end": 105.86,
+    "confidence": null
+   },
+   {
+    "text": "مختلفة",
+    "start": 105.86,
+    "end": 106.48,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0035",
+  "speaker_id": "SPK1",
+  "start": 106.4,
+  "end": 108.46,
+  "text": "و Applications Practical",
+  "language": "mixed",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "و",
+    "start": 106.4,
+    "end": 106.84,
+    "confidence": null
+   },
+   {
+    "text": "Applications",
+    "start": 106.84,
+    "end": 107.78,
+    "confidence": null
+   },
+   {
+    "text": "Practical",
+    "start": 107.78,
+    "end": 108.46,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0036",
+  "speaker_id": "SPK1",
+  "start": 108.42,
+  "end": 112.12,
+  "text": "بتنزل المجتمع من السعيد للتجمع",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "بتنزل",
+    "start": 108.42,
+    "end": 109.32,
+    "confidence": null
+   },
+   {
+    "text": "المجتمع",
+    "start": 109.32,
+    "end": 109.92,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 109.92,
+    "end": 110.38,
+    "confidence": null
+   },
+   {
+    "text": "السعيد",
+    "start": 110.38,
+    "end": 110.88,
+    "confidence": null
+   },
+   {
+    "text": "للتجمع",
+    "start": 110.88,
+    "end": 112.12,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0037",
+  "speaker_id": "SPK1",
+  "start": 112.08,
+  "end": 113.9,
+  "text": "لكل الخلفية المختلفة",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "لكل",
+    "start": 112.08,
+    "end": 112.8,
+    "confidence": null
+   },
+   {
+    "text": "الخلفية",
+    "start": 112.8,
+    "end": 113.26,
+    "confidence": null
+   },
+   {
+    "text": "المختلفة",
+    "start": 113.26,
+    "end": 113.9,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0038",
+  "speaker_id": "SPK1",
+  "start": 113.82,
+  "end": 116.84,
+  "text": "اللي محتاجة طوائية تكون جزء من حياتها",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "اللي",
+    "start": 113.82,
+    "end": 114.2,
+    "confidence": null
+   },
+   {
+    "text": "محتاجة",
+    "start": 114.2,
+    "end": 114.7,
+    "confidence": null
+   },
+   {
+    "text": "طوائية",
+    "start": 114.7,
+    "end": 115.16,
+    "confidence": null
+   },
+   {
+    "text": "تكون",
+    "start": 115.16,
+    "end": 115.66,
+    "confidence": null
+   },
+   {
+    "text": "جزء",
+    "start": 115.66,
+    "end": 116.04,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 116.04,
+    "end": 116.42,
+    "confidence": null
+   },
+   {
+    "text": "حياتها",
+    "start": 116.42,
+    "end": 116.84,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0039",
+  "speaker_id": "SPK1",
+  "start": 116.82,
+  "end": 118.94,
+  "text": "واشتغلنا مع الفئات المختلفة",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "واشتغلنا",
+    "start": 116.82,
+    "end": 117.6,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 117.6,
+    "end": 117.74,
+    "confidence": null
+   },
+   {
+    "text": "الفئات",
+    "start": 117.74,
+    "end": 118.02,
+    "confidence": null
+   },
+   {
+    "text": "المختلفة",
+    "start": 118.02,
+    "end": 118.94,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0040",
+  "speaker_id": "SPK1",
+  "start": 118.84,
+  "end": 121.32,
+  "text": "بس اكبرنا واتطورنا في التوبيكس",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "بس",
+    "start": 118.84,
+    "end": 119.34,
+    "confidence": null
+   },
+   {
+    "text": "اكبرنا",
+    "start": 119.34,
+    "end": 119.84,
+    "confidence": null
+   },
+   {
+    "text": "واتطورنا",
+    "start": 119.84,
+    "end": 120.8,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 120.8,
+    "end": 120.96,
+    "confidence": null
+   },
+   {
+    "text": "التوبيكس",
+    "start": 120.96,
+    "end": 121.32,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0041",
+  "speaker_id": "SPK1",
+  "start": 121.28,
+  "end": 123.36,
+  "text": "بقى عندنا تسعة توبيكس مختلفة",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "بقى",
+    "start": 121.28,
+    "end": 121.5,
+    "confidence": null
+   },
+   {
+    "text": "عندنا",
+    "start": 121.5,
+    "end": 121.78,
+    "confidence": null
+   },
+   {
+    "text": "تسعة",
+    "start": 121.78,
+    "end": 122.26,
+    "confidence": null
+   },
+   {
+    "text": "توبيكس",
+    "start": 122.26,
+    "end": 122.78,
+    "confidence": null
+   },
+   {
+    "text": "مختلفة",
+    "start": 122.78,
+    "end": 123.36,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0042",
+  "speaker_id": "SPK1",
+  "start": 123.2,
+  "end": 125.66,
+  "text": "ونتكلم فيهم مع كل فئات المجتمع",
+  "language": "ar",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "ونتكلم",
+    "start": 123.2,
+    "end": 124.04,
+    "confidence": null
+   },
+   {
+    "text": "فيهم",
+    "start": 124.04,
+    "end": 124.26,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 124.26,
+    "end": 124.48,
+    "confidence": null
+   },
+   {
+    "text": "كل",
+    "start": 124.48,
+    "end": 124.78,
+    "confidence": null
+   },
+   {
+    "text": "فئات",
+    "start": 124.78,
+    "end": 125.1,
+    "confidence": null
+   },
+   {
+    "text": "المجتمع",
+    "start": 125.1,
+    "end": 125.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0043",
+  "speaker_id": "SPK1",
+  "start": 126.66,
+  "end": 128.56,
+  "text": "A Moment بتملينا فيول",
+  "language": "mixed",
+  "confidence": 0.949,
+  "words": [
+   {
+    "text": "A",
+    "start": 126.66,
+    "end": 126.9,
+    "confidence": null
+   },
+   {
+    "text": "Moment",
+    "start": 126.9,
+    "end": 127.16,
+    "confidence": null
+   },
+   {
+    "text": "بتملينا",
+    "start": 127.16,
+    "end": 128.18,
+    "confidence": null
+   },
+   {
+    "text": "فيول",
+    "start": 128.18,
+    "end": 128.56,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0044",
+  "speaker_id": "SPK1",
+  "start": 128.62,
+  "end": 130.2,
+  "text": "تشحننا أن نكمل",
+  "language": "ar",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "تشحننا",
+    "start": 128.62,
+    "end": 129.5,
+    "confidence": null
+   },
+   {
+    "text": "أن",
+    "start": 129.5,
+    "end": 129.6,
+    "confidence": null
+   },
+   {
+    "text": "نكمل",
+    "start": 129.6,
+    "end": 130.2,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0045",
+  "speaker_id": "SPK1",
+  "start": 130.14,
+  "end": 133.7,
+  "text": "لما parents at least من التستمونيز بتتبعت لنا",
+  "language": "mixed",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "لما",
+    "start": 130.14,
+    "end": 130.74,
+    "confidence": null
+   },
+   {
+    "text": "parents",
+    "start": 130.74,
+    "end": 131.22,
+    "confidence": null
+   },
+   {
+    "text": "at",
+    "start": 131.22,
+    "end": 131.62,
+    "confidence": null
+   },
+   {
+    "text": "least",
+    "start": 131.62,
+    "end": 131.78,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 131.78,
+    "end": 132.02,
+    "confidence": null
+   },
+   {
+    "text": "التستمونيز",
+    "start": 132.02,
+    "end": 132.74,
+    "confidence": null
+   },
+   {
+    "text": "بتتبعت",
+    "start": 132.74,
+    "end": 133.44,
+    "confidence": null
+   },
+   {
+    "text": "لنا",
+    "start": 133.44,
+    "end": 133.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0046",
+  "speaker_id": "SPK1",
+  "start": 133.64,
+  "end": 135.64,
+  "text": "أن الأولى التريننج اللي خدوه",
+  "language": "ar",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "أن",
+    "start": 133.64,
+    "end": 134.18,
+    "confidence": null
+   },
+   {
+    "text": "الأولى",
+    "start": 134.18,
+    "end": 134.52,
+    "confidence": null
+   },
+   {
+    "text": "التريننج",
+    "start": 134.52,
+    "end": 135.04,
+    "confidence": null
+   },
+   {
+    "text": "اللي",
+    "start": 135.04,
+    "end": 135.22,
+    "confidence": null
+   },
+   {
+    "text": "خدوه",
+    "start": 135.22,
+    "end": 135.64,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0047",
+  "speaker_id": "SPK1",
+  "start": 135.84,
+  "end": 137.06,
+  "text": "عرفة بنتها تقول لا",
+  "language": "ar",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "عرفة",
+    "start": 135.84,
+    "end": 136.34,
+    "confidence": null
+   },
+   {
+    "text": "بنتها",
+    "start": 136.34,
+    "end": 136.68,
+    "confidence": null
+   },
+   {
+    "text": "تقول",
+    "start": 136.68,
+    "end": 136.84,
+    "confidence": null
+   },
+   {
+    "text": "لا",
+    "start": 136.84,
+    "end": 137.06,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0048",
+  "speaker_id": "SPK1",
+  "start": 136.78,
+  "end": 140.08,
+  "text": "عرفة الشركة تتصرف لما حصلت عرفة incident",
+  "language": "mixed",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "عرفة",
+    "start": 136.78,
+    "end": 137.86,
+    "confidence": null
+   },
+   {
+    "text": "الشركة",
+    "start": 137.86,
+    "end": 138.24,
+    "confidence": null
+   },
+   {
+    "text": "تتصرف",
+    "start": 138.24,
+    "end": 138.66,
+    "confidence": null
+   },
+   {
+    "text": "لما",
+    "start": 138.66,
+    "end": 138.82,
+    "confidence": null
+   },
+   {
+    "text": "حصلت",
+    "start": 138.82,
+    "end": 139.26,
+    "confidence": null
+   },
+   {
+    "text": "عرفة",
+    "start": 139.14,
+    "end": 140.08,
+    "confidence": null
+   },
+   {
+    "text": "incident",
+    "start": 139.26,
+    "end": 139.54,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0049",
+  "speaker_id": "SPK1",
+  "start": 140.08,
+  "end": 143.92,
+  "text": "المدرسة تاخد action لما تعرض طفل أو مراهق للخطر",
+  "language": "mixed",
+  "confidence": 0.8712,
+  "words": [
+   {
+    "text": "المدرسة",
+    "start": 140.08,
+    "end": 140.52,
+    "confidence": null
+   },
+   {
+    "text": "تاخد",
+    "start": 140.52,
+    "end": 140.78,
+    "confidence": null
+   },
+   {
+    "text": "action",
+    "start": 140.78,
+    "end": 141.1,
+    "confidence": null
+   },
+   {
+    "text": "لما",
+    "start": 141.1,
+    "end": 141.62,
+    "confidence": null
+   },
+   {
+    "text": "تعرض",
+    "start": 141.62,
+    "end": 142.04,
+    "confidence": null
+   },
+   {
+    "text": "طفل",
+    "start": 142.04,
+    "end": 142.58,
+    "confidence": null
+   },
+   {
+    "text": "أو",
+    "start": 142.58,
+    "end": 142.94,
+    "confidence": null
+   },
+   {
+    "text": "مراهق",
+    "start": 142.94,
+    "end": 143.4,
+    "confidence": null
+   },
+   {
+    "text": "للخطر",
+    "start": 143.4,
+    "end": 143.92,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0050",
+  "speaker_id": "SPK1",
+  "start": 143.88,
+  "end": 150.44,
+  "text": "وبيت لما سمع الأوينس اللي بنقدمه فهم أنه كذب من الحل ممكن يبقى موجود.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "وبيت",
+    "start": 143.88,
+    "end": 144.5,
+    "confidence": null
+   },
+   {
+    "text": "لما",
+    "start": 144.5,
+    "end": 144.98,
+    "confidence": null
+   },
+   {
+    "text": "سمع",
+    "start": 144.98,
+    "end": 145.28,
+    "confidence": null
+   },
+   {
+    "text": "الأوينس",
+    "start": 145.28,
+    "end": 145.78,
+    "confidence": null
+   },
+   {
+    "text": "اللي",
+    "start": 145.78,
+    "end": 145.9,
+    "confidence": null
+   },
+   {
+    "text": "بنقدمه",
+    "start": 145.9,
+    "end": 146.44,
+    "confidence": null
+   },
+   {
+    "text": "فهم",
+    "start": 146.34,
+    "end": 147.34,
+    "confidence": null
+   },
+   {
+    "text": "أنه",
+    "start": 147.34,
+    "end": 147.86,
+    "confidence": null
+   },
+   {
+    "text": "كذب",
+    "start": 147.86,
+    "end": 148.24,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 148.24,
+    "end": 148.46,
+    "confidence": null
+   },
+   {
+    "text": "الحل",
+    "start": 148.46,
+    "end": 148.82,
+    "confidence": null
+   },
+   {
+    "text": "ممكن",
+    "start": 148.82,
+    "end": 149.38,
+    "confidence": null
+   },
+   {
+    "text": "يبقى",
+    "start": 149.38,
+    "end": 149.6,
+    "confidence": null
+   },
+   {
+    "text": "موجود.",
+    "start": 149.6,
+    "end": 150.44,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0051",
+  "speaker_id": "SPK1",
+  "start": 150.02,
+  "end": 157.12,
+  "text": "الحقيقة في الموضل بتاعنا اتطور بشكل جدا فكان طبيعي نعمل كتب ولعب.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "الحقيقة",
+    "start": 150.02,
+    "end": 151.18,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 150.44,
+    "end": 150.48,
+    "confidence": null
+   },
+   {
+    "text": "الموضل",
+    "start": 151.18,
+    "end": 151.88,
+    "confidence": null
+   },
+   {
+    "text": "بتاعنا",
+    "start": 151.88,
+    "end": 152.46,
+    "confidence": null
+   },
+   {
+    "text": "اتطور",
+    "start": 152.46,
+    "end": 153.06,
+    "confidence": null
+   },
+   {
+    "text": "بشكل",
+    "start": 153.06,
+    "end": 153.58,
+    "confidence": null
+   },
+   {
+    "text": "جدا",
+    "start": 153.58,
+    "end": 154.92,
+    "confidence": null
+   },
+   {
+    "text": "فكان",
+    "start": 154.92,
+    "end": 155.38,
+    "confidence": null
+   },
+   {
+    "text": "طبيعي",
+    "start": 155.38,
+    "end": 155.84,
+    "confidence": null
+   },
+   {
+    "text": "نعمل",
+    "start": 155.84,
+    "end": 156.2,
+    "confidence": null
+   },
+   {
+    "text": "كتب",
+    "start": 156.2,
+    "end": 156.46,
+    "confidence": null
+   },
+   {
+    "text": "ولعب.",
+    "start": 156.44,
+    "end": 157.12,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0052",
+  "speaker_id": "SPK1",
+  "start": 157.12,
+  "end": 159.02,
+  "text": "تتحرك لكتب قبل النوم.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "تتحرك",
+    "start": 157.12,
+    "end": 157.62,
+    "confidence": null
+   },
+   {
+    "text": "لكتب",
+    "start": 157.62,
+    "end": 158.08,
+    "confidence": null
+   },
+   {
+    "text": "قبل",
+    "start": 158.08,
+    "end": 158.48,
+    "confidence": null
+   },
+   {
+    "text": "النوم.",
+    "start": 158.48,
+    "end": 159.02,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0053",
+  "speaker_id": "SPK1",
+  "start": 159.02,
+  "end": 164.4,
+  "text": "قصص قبل النوم يحصل فيها حقيقي ما بين الأباء وولادهم وما بين الأمهات وولادهم.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "قصص",
+    "start": 159.02,
+    "end": 159.36,
+    "confidence": null
+   },
+   {
+    "text": "قبل",
+    "start": 159.36,
+    "end": 159.58,
+    "confidence": null
+   },
+   {
+    "text": "النوم",
+    "start": 159.58,
+    "end": 159.78,
+    "confidence": null
+   },
+   {
+    "text": "يحصل",
+    "start": 159.78,
+    "end": 160.06,
+    "confidence": null
+   },
+   {
+    "text": "فيها",
+    "start": 160.06,
+    "end": 160.24,
+    "confidence": null
+   },
+   {
+    "text": "حقيقي",
+    "start": 160.24,
+    "end": 161.14,
+    "confidence": null
+   },
+   {
+    "text": "ما",
+    "start": 161.02,
+    "end": 161.46,
+    "confidence": null
+   },
+   {
+    "text": "بين",
+    "start": 161.46,
+    "end": 161.68,
+    "confidence": null
+   },
+   {
+    "text": "الأباء",
+    "start": 161.68,
+    "end": 162.2,
+    "confidence": null
+   },
+   {
+    "text": "وولادهم",
+    "start": 162.2,
+    "end": 162.84,
+    "confidence": null
+   },
+   {
+    "text": "وما",
+    "start": 162.84,
+    "end": 163.04,
+    "confidence": null
+   },
+   {
+    "text": "بين",
+    "start": 163.04,
+    "end": 163.18,
+    "confidence": null
+   },
+   {
+    "text": "الأمهات",
+    "start": 163.18,
+    "end": 163.7,
+    "confidence": null
+   },
+   {
+    "text": "وولادهم.",
+    "start": 163.7,
+    "end": 164.4,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0054",
+  "speaker_id": "SPK1",
+  "start": 164.4,
+  "end": 166.66,
+  "text": "يتكلموا عن بجد مهمة.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "يتكلموا",
+    "start": 164.4,
+    "end": 164.92,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 164.92,
+    "end": 165.0,
+    "confidence": null
+   },
+   {
+    "text": "بجد",
+    "start": 164.86,
+    "end": 165.86,
+    "confidence": null
+   },
+   {
+    "text": "مهمة.",
+    "start": 165.86,
+    "end": 166.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0055",
+  "speaker_id": "SPK1",
+  "start": 166.66,
+  "end": 169.14,
+  "text": "تنمر.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "تنمر.",
+    "start": 166.66,
+    "end": 169.14,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0056",
+  "speaker_id": "SPK1",
+  "start": 169.14,
+  "end": 170.76,
+  "text": "منتج وحي.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "منتج",
+    "start": 169.14,
+    "end": 170.2,
+    "confidence": null
+   },
+   {
+    "text": "وحي.",
+    "start": 170.2,
+    "end": 170.76,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0057",
+  "speaker_id": "SPK1",
+  "start": 170.76,
+  "end": 172.2,
+  "text": "وحصول على أفضل صديق.",
+  "language": "ar",
+  "confidence": 0.7476,
+  "words": [
+   {
+    "text": "وحصول",
+    "start": 170.76,
+    "end": 171.36,
+    "confidence": null
+   },
+   {
+    "text": "على",
+    "start": 171.36,
+    "end": 171.38,
+    "confidence": null
+   },
+   {
+    "text": "أفضل",
+    "start": 171.38,
+    "end": 171.4,
+    "confidence": null
+   },
+   {
+    "text": "صديق.",
+    "start": 171.4,
+    "end": 172.2,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0058",
+  "speaker_id": "SPK1",
+  "start": 172.2,
+  "end": 176.66,
+  "text": "كل تتكلم عن ده لأعمار من 3 سنين",
+  "language": "ar",
+  "confidence": 0.8254,
+  "words": [
+   {
+    "text": "كل",
+    "start": 172.2,
+    "end": 173.6,
+    "confidence": null
+   },
+   {
+    "text": "تتكلم",
+    "start": 173.68,
+    "end": 175.02,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 175.02,
+    "end": 175.24,
+    "confidence": null
+   },
+   {
+    "text": "ده",
+    "start": 175.24,
+    "end": 175.42,
+    "confidence": null
+   },
+   {
+    "text": "لأعمار",
+    "start": 175.42,
+    "end": 175.86,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 175.86,
+    "end": 176.0,
+    "confidence": null
+   },
+   {
+    "text": "3",
+    "start": 176.0,
+    "end": 176.26,
+    "confidence": null
+   },
+   {
+    "text": "سنين",
+    "start": 176.26,
+    "end": 176.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0059",
+  "speaker_id": "SPK1",
+  "start": 176.96,
+  "end": 177.76,
+  "text": "لتيتا وجده",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "لتيتا",
+    "start": 176.96,
+    "end": 177.46,
+    "confidence": null
+   },
+   {
+    "text": "وجده",
+    "start": 177.46,
+    "end": 177.76,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0060",
+  "speaker_id": "SPK1",
+  "start": 177.72,
+  "end": 180.2,
+  "text": "وتطور الموضل ان احنا عندنا",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "وتطور",
+    "start": 177.72,
+    "end": 179.14,
+    "confidence": null
+   },
+   {
+    "text": "الموضل",
+    "start": 179.14,
+    "end": 179.5,
+    "confidence": null
+   },
+   {
+    "text": "ان",
+    "start": 179.5,
+    "end": 179.7,
+    "confidence": null
+   },
+   {
+    "text": "احنا",
+    "start": 179.7,
+    "end": 179.84,
+    "confidence": null
+   },
+   {
+    "text": "عندنا",
+    "start": 179.84,
+    "end": 180.2,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0061",
+  "speaker_id": "SPK1",
+  "start": 179.72,
+  "end": 182.52,
+  "text": "سوبر سيف ان سوبر سالمة",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "سوبر",
+    "start": 179.72,
+    "end": 181.32,
+    "confidence": null
+   },
+   {
+    "text": "سيف",
+    "start": 181.32,
+    "end": 181.58,
+    "confidence": null
+   },
+   {
+    "text": "ان",
+    "start": 181.58,
+    "end": 181.82,
+    "confidence": null
+   },
+   {
+    "text": "سوبر",
+    "start": 181.82,
+    "end": 182.08,
+    "confidence": null
+   },
+   {
+    "text": "سالمة",
+    "start": 182.08,
+    "end": 182.52,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0062",
+  "speaker_id": "SPK1",
+  "start": 182.4,
+  "end": 184.62,
+  "text": "اللي فيه منه يتحرك لأفلام",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "اللي",
+    "start": 182.4,
+    "end": 183.0,
+    "confidence": null
+   },
+   {
+    "text": "فيه",
+    "start": 183.0,
+    "end": 183.22,
+    "confidence": null
+   },
+   {
+    "text": "منه",
+    "start": 183.22,
+    "end": 183.48,
+    "confidence": null
+   },
+   {
+    "text": "يتحرك",
+    "start": 183.48,
+    "end": 184.16,
+    "confidence": null
+   },
+   {
+    "text": "لأفلام",
+    "start": 184.16,
+    "end": 184.62,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0063",
+  "speaker_id": "SPK1",
+  "start": 184.16,
+  "end": 186.94,
+  "text": "ويتحرك لبودكاست بيتكلم للغة",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "ويتحرك",
+    "start": 184.16,
+    "end": 185.24,
+    "confidence": null
+   },
+   {
+    "text": "لبودكاست",
+    "start": 185.24,
+    "end": 185.8,
+    "confidence": null
+   },
+   {
+    "text": "بيتكلم",
+    "start": 185.8,
+    "end": 186.46,
+    "confidence": null
+   },
+   {
+    "text": "للغة",
+    "start": 186.02,
+    "end": 186.94,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0064",
+  "speaker_id": "SPK1",
+  "start": 186.94,
+  "end": 188.56,
+  "text": "الطفل بنشغله في العربية",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "الطفل",
+    "start": 186.94,
+    "end": 187.34,
+    "confidence": null
+   },
+   {
+    "text": "بنشغله",
+    "start": 187.34,
+    "end": 188.02,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 188.02,
+    "end": 188.16,
+    "confidence": null
+   },
+   {
+    "text": "العربية",
+    "start": 188.16,
+    "end": 188.56,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0065",
+  "speaker_id": "SPK1",
+  "start": 188.08,
+  "end": 190.3,
+  "text": "وبنتكلم فيه من الاخر",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "وبنتكلم",
+    "start": 188.08,
+    "end": 189.18,
+    "confidence": null
+   },
+   {
+    "text": "فيه",
+    "start": 189.18,
+    "end": 189.48,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 189.48,
+    "end": 189.9,
+    "confidence": null
+   },
+   {
+    "text": "الاخر",
+    "start": 189.9,
+    "end": 190.3,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0066",
+  "speaker_id": "SPK1",
+  "start": 189.84,
+  "end": 192.3,
+  "text": "الموضل ده بيقول افتح",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "الموضل",
+    "start": 189.84,
+    "end": 190.86,
+    "confidence": null
+   },
+   {
+    "text": "ده",
+    "start": 190.86,
+    "end": 191.0,
+    "confidence": null
+   },
+   {
+    "text": "بيقول",
+    "start": 191.0,
+    "end": 191.34,
+    "confidence": null
+   },
+   {
+    "text": "افتح",
+    "start": 191.34,
+    "end": 192.3,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0067",
+  "speaker_id": "SPK1",
+  "start": 191.82,
+  "end": 194.04,
+  "text": "الكونفرزيشن مع ولادك وبناتك",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "الكونفرزيشن",
+    "start": 191.82,
+    "end": 193.2,
+    "confidence": null
+   },
+   {
+    "text": "مع",
+    "start": 193.2,
+    "end": 193.3,
+    "confidence": null
+   },
+   {
+    "text": "ولادك",
+    "start": 193.3,
+    "end": 193.68,
+    "confidence": null
+   },
+   {
+    "text": "وبناتك",
+    "start": 193.68,
+    "end": 194.04,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0068",
+  "speaker_id": "SPK1",
+  "start": 193.94,
+  "end": 196.26,
+  "text": "اتكلم في شركتك عن طابق مهمة",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "اتكلم",
+    "start": 193.94,
+    "end": 194.74,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 194.74,
+    "end": 194.88,
+    "confidence": null
+   },
+   {
+    "text": "شركتك",
+    "start": 194.88,
+    "end": 195.36,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 195.36,
+    "end": 195.5,
+    "confidence": null
+   },
+   {
+    "text": "طابق",
+    "start": 195.5,
+    "end": 195.72,
+    "confidence": null
+   },
+   {
+    "text": "مهمة",
+    "start": 195.72,
+    "end": 196.26,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0069",
+  "speaker_id": "SPK1",
+  "start": 196.0,
+  "end": 198.74,
+  "text": "ويحكي الموضل بشكل لذيذ وبسيط",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "ويحكي",
+    "start": 196.0,
+    "end": 197.1,
+    "confidence": null
+   },
+   {
+    "text": "الموضل",
+    "start": 197.1,
+    "end": 197.46,
+    "confidence": null
+   },
+   {
+    "text": "بشكل",
+    "start": 197.46,
+    "end": 197.84,
+    "confidence": null
+   },
+   {
+    "text": "لذيذ",
+    "start": 197.84,
+    "end": 198.3,
+    "confidence": null
+   },
+   {
+    "text": "وبسيط",
+    "start": 198.3,
+    "end": 198.74,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0070",
+  "speaker_id": "SPK1",
+  "start": 198.36,
+  "end": 200.22,
+  "text": "يوصل ويغير",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "يوصل",
+    "start": 198.36,
+    "end": 199.5,
+    "confidence": null
+   },
+   {
+    "text": "ويغير",
+    "start": 199.5,
+    "end": 200.22,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0071",
+  "speaker_id": "SPK1",
+  "start": 199.76,
+  "end": 202.5,
+  "text": "ويمكن بعد ما حصل دوت",
+  "language": "ar",
+  "confidence": 0.8365,
+  "words": [
+   {
+    "text": "ويمكن",
+    "start": 199.76,
+    "end": 201.08,
+    "confidence": null
+   },
+   {
+    "text": "بعد",
+    "start": 201.08,
+    "end": 201.78,
+    "confidence": null
+   },
+   {
+    "text": "ما",
+    "start": 201.78,
+    "end": 201.92,
+    "confidence": null
+   },
+   {
+    "text": "حصل",
+    "start": 201.92,
+    "end": 202.18,
+    "confidence": null
+   },
+   {
+    "text": "دوت",
+    "start": 202.18,
+    "end": 202.5,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0072",
+  "speaker_id": "SPK1",
+  "start": 202.56,
+  "end": 204.66,
+  "text": "ابتدأنا نشوف الأواتس",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "ابتدأنا",
+    "start": 202.56,
+    "end": 203.76,
+    "confidence": null
+   },
+   {
+    "text": "نشوف",
+    "start": 203.76,
+    "end": 204.04,
+    "confidence": null
+   },
+   {
+    "text": "الأواتس",
+    "start": 204.04,
+    "end": 204.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0073",
+  "speaker_id": "SPK1",
+  "start": 204.94,
+  "end": 207.44,
+  "text": "وقانون جدا وجريتول إن جدا",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "وقانون",
+    "start": 204.94,
+    "end": 205.88,
+    "confidence": null
+   },
+   {
+    "text": "جدا",
+    "start": 205.88,
+    "end": 206.36,
+    "confidence": null
+   },
+   {
+    "text": "وجريتول",
+    "start": 206.36,
+    "end": 206.98,
+    "confidence": null
+   },
+   {
+    "text": "إن",
+    "start": 206.96,
+    "end": 207.44,
+    "confidence": null
+   },
+   {
+    "text": "جدا",
+    "start": 206.98,
+    "end": 207.2,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0074",
+  "speaker_id": "SPK1",
+  "start": 207.44,
+  "end": 208.16,
+  "text": "إحنا هنا نغاند",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "إحنا",
+    "start": 207.44,
+    "end": 207.58,
+    "confidence": null
+   },
+   {
+    "text": "هنا",
+    "start": 207.58,
+    "end": 207.82,
+    "confidence": null
+   },
+   {
+    "text": "نغاند",
+    "start": 207.82,
+    "end": 208.16,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0075",
+  "speaker_id": "SPK1",
+  "start": 208.16,
+  "end": 210.66,
+  "text": "بس كمان بنشس إن الريكوجنيشن ده",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "بس",
+    "start": 208.16,
+    "end": 208.62,
+    "confidence": null
+   },
+   {
+    "text": "كمان",
+    "start": 208.62,
+    "end": 208.92,
+    "confidence": null
+   },
+   {
+    "text": "بنشس",
+    "start": 208.92,
+    "end": 209.34,
+    "confidence": null
+   },
+   {
+    "text": "إن",
+    "start": 209.34,
+    "end": 209.48,
+    "confidence": null
+   },
+   {
+    "text": "الريكوجنيشن",
+    "start": 209.48,
+    "end": 210.46,
+    "confidence": null
+   },
+   {
+    "text": "ده",
+    "start": 210.46,
+    "end": 210.66,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0076",
+  "speaker_id": "SPK1",
+  "start": 210.52,
+  "end": 212.88,
+  "text": "بيقول إن التعب والمجهود على",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "بيقول",
+    "start": 210.52,
+    "end": 211.28,
+    "confidence": null
+   },
+   {
+    "text": "إن",
+    "start": 211.28,
+    "end": 211.44,
+    "confidence": null
+   },
+   {
+    "text": "التعب",
+    "start": 211.44,
+    "end": 211.96,
+    "confidence": null
+   },
+   {
+    "text": "والمجهود",
+    "start": 211.96,
+    "end": 212.68,
+    "confidence": null
+   },
+   {
+    "text": "على",
+    "start": 212.22,
+    "end": 212.88,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0077",
+  "speaker_id": "SPK1",
+  "start": 212.88,
+  "end": 214.58,
+  "text": "مدار 14 سنة",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "مدار",
+    "start": 212.88,
+    "end": 213.2,
+    "confidence": null
+   },
+   {
+    "text": "14",
+    "start": 213.2,
+    "end": 213.96,
+    "confidence": null
+   },
+   {
+    "text": "سنة",
+    "start": 213.96,
+    "end": 214.58,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0078",
+  "speaker_id": "SPK1",
+  "start": 215.0,
+  "end": 216.3,
+  "text": "بقى بيغير ناراتيف",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "بقى",
+    "start": 215.0,
+    "end": 215.28,
+    "confidence": null
+   },
+   {
+    "text": "بيغير",
+    "start": 215.28,
+    "end": 215.7,
+    "confidence": null
+   },
+   {
+    "text": "ناراتيف",
+    "start": 215.7,
+    "end": 216.3,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0079",
+  "speaker_id": "SPK1",
+  "start": 216.22,
+  "end": 218.14,
+  "text": "بقى بيحمل ديالوج مختلف",
+  "language": "ar",
+  "confidence": 0.7758,
+  "words": [
+   {
+    "text": "بقى",
+    "start": 216.22,
+    "end": 216.9,
+    "confidence": null
+   },
+   {
+    "text": "بيحمل",
+    "start": 216.9,
+    "end": 217.28,
+    "confidence": null
+   },
+   {
+    "text": "ديالوج",
+    "start": 217.28,
+    "end": 217.7,
+    "confidence": null
+   },
+   {
+    "text": "مختلف",
+    "start": 217.7,
+    "end": 218.14,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0080",
+  "speaker_id": "SPK1",
+  "start": 218.1,
+  "end": 232.56,
+  "text": "وبقى بيقول إن النهاردة إحنا والحيوانات المنطقية لكل فئات المجتمع ونحن نرى كيف عندما يأخذ الناس الحلول",
+  "language": "ar",
+  "confidence": 0.6624,
+  "words": [
+   {
+    "text": "وبقى",
+    "start": 218.1,
+    "end": 218.68,
+    "confidence": null
+   },
+   {
+    "text": "بيقول",
+    "start": 218.68,
+    "end": 219.1,
+    "confidence": null
+   },
+   {
+    "text": "إن",
+    "start": 219.1,
+    "end": 219.62,
+    "confidence": null
+   },
+   {
+    "text": "النهاردة",
+    "start": 219.62,
+    "end": 220.08,
+    "confidence": null
+   },
+   {
+    "text": "إحنا",
+    "start": 219.62,
+    "end": 220.6,
+    "confidence": null
+   },
+   {
+    "text": "والحيوانات",
+    "start": 225.7,
+    "end": 226.1,
+    "confidence": null
+   },
+   {
+    "text": "المنطقية",
+    "start": 226.1,
+    "end": 226.12,
+    "confidence": null
+   },
+   {
+    "text": "لكل",
+    "start": 226.4,
+    "end": 227.08,
+    "confidence": null
+   },
+   {
+    "text": "فئات",
+    "start": 227.08,
+    "end": 227.42,
+    "confidence": null
+   },
+   {
+    "text": "المجتمع",
+    "start": 227.42,
+    "end": 227.92,
+    "confidence": null
+   },
+   {
+    "text": "ونحن",
+    "start": 227.94,
+    "end": 228.76,
+    "confidence": null
+   },
+   {
+    "text": "نرى",
+    "start": 228.76,
+    "end": 230.08,
+    "confidence": null
+   },
+   {
+    "text": "كيف",
+    "start": 230.08,
+    "end": 230.44,
+    "confidence": null
+   },
+   {
+    "text": "عندما",
+    "start": 230.44,
+    "end": 231.2,
+    "confidence": null
+   },
+   {
+    "text": "يأخذ",
+    "start": 231.2,
+    "end": 232.06,
+    "confidence": null
+   },
+   {
+    "text": "الناس",
+    "start": 232.06,
+    "end": 232.08,
+    "confidence": null
+   },
+   {
+    "text": "الحلول",
+    "start": 232.08,
+    "end": 232.56,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0081",
+  "speaker_id": "SPK1",
+  "start": 232.8,
+  "end": 236.5,
+  "text": "تشعر أنها لديها في يديها طول البركتكال الذي تغير بها",
+  "language": "ar",
+  "confidence": 0.6624,
+  "words": [
+   {
+    "text": "تشعر",
+    "start": 232.8,
+    "end": 233.36,
+    "confidence": null
+   },
+   {
+    "text": "أنها",
+    "start": 233.36,
+    "end": 233.8,
+    "confidence": null
+   },
+   {
+    "text": "لديها",
+    "start": 233.8,
+    "end": 234.36,
+    "confidence": null
+   },
+   {
+    "text": "في",
+    "start": 234.36,
+    "end": 234.38,
+    "confidence": null
+   },
+   {
+    "text": "يديها",
+    "start": 234.38,
+    "end": 234.72,
+    "confidence": null
+   },
+   {
+    "text": "طول",
+    "start": 234.72,
+    "end": 234.92,
+    "confidence": null
+   },
+   {
+    "text": "البركتكال",
+    "start": 234.92,
+    "end": 235.46,
+    "confidence": null
+   },
+   {
+    "text": "الذي",
+    "start": 235.46,
+    "end": 235.96,
+    "confidence": null
+   },
+   {
+    "text": "تغير",
+    "start": 235.96,
+    "end": 236.18,
+    "confidence": null
+   },
+   {
+    "text": "بها",
+    "start": 236.18,
+    "end": 236.5,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0082",
+  "speaker_id": "SPK1",
+  "start": 237.08,
+  "end": 241.8,
+  "text": "موديلاتنا والمستقبلات المنطقية متقسمة للبي تو سي والبي تو بي والشاركات الأطفال",
+  "language": "ar",
+  "confidence": 0.6624,
+  "words": [
+   {
+    "text": "موديلاتنا",
+    "start": 237.08,
+    "end": 237.9,
+    "confidence": null
+   },
+   {
+    "text": "والمستقبلات",
+    "start": 237.9,
+    "end": 238.6,
+    "confidence": null
+   },
+   {
+    "text": "المنطقية",
+    "start": 238.6,
+    "end": 238.62,
+    "confidence": null
+   },
+   {
+    "text": "متقسمة",
+    "start": 238.62,
+    "end": 239.28,
+    "confidence": null
+   },
+   {
+    "text": "للبي",
+    "start": 239.28,
+    "end": 239.6,
+    "confidence": null
+   },
+   {
+    "text": "تو",
+    "start": 239.6,
+    "end": 239.72,
+    "confidence": null
+   },
+   {
+    "text": "سي",
+    "start": 239.72,
+    "end": 239.92,
+    "confidence": null
+   },
+   {
+    "text": "والبي",
+    "start": 239.92,
+    "end": 240.5,
+    "confidence": null
+   },
+   {
+    "text": "تو",
+    "start": 240.5,
+    "end": 240.62,
+    "confidence": null
+   },
+   {
+    "text": "بي",
+    "start": 240.62,
+    "end": 240.84,
+    "confidence": null
+   },
+   {
+    "text": "والشاركات",
+    "start": 240.84,
+    "end": 241.72,
+    "confidence": null
+   },
+   {
+    "text": "الأطفال",
+    "start": 241.72,
+    "end": 241.8,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0083",
+  "speaker_id": "SPK1",
+  "start": 242.06,
+  "end": 245.38,
+  "text": "التي تشعر أنها تطور طبيعي للبرنامج وشركة سيف",
+  "language": "ar",
+  "confidence": 0.6624,
+  "words": [
+   {
+    "text": "التي",
+    "start": 242.06,
+    "end": 242.52,
+    "confidence": null
+   },
+   {
+    "text": "تشعر",
+    "start": 242.52,
+    "end": 242.78,
+    "confidence": null
+   },
+   {
+    "text": "أنها",
+    "start": 242.78,
+    "end": 243.02,
+    "confidence": null
+   },
+   {
+    "text": "تطور",
+    "start": 243.02,
+    "end": 243.42,
+    "confidence": null
+   },
+   {
+    "text": "طبيعي",
+    "start": 243.42,
+    "end": 243.86,
+    "confidence": null
+   },
+   {
+    "text": "للبرنامج",
+    "start": 243.86,
+    "end": 244.38,
+    "confidence": null
+   },
+   {
+    "text": "وشركة",
+    "start": 244.38,
+    "end": 245.16,
+    "confidence": null
+   },
+   {
+    "text": "سيف",
+    "start": 245.16,
+    "end": 245.38,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0084",
+  "speaker_id": "SPK1",
+  "start": 245.42,
+  "end": 248.94,
+  "text": "لأن لدينا حضانة يذهب لها الطفل يتعلم يبقى سكيلفل",
+  "language": "ar",
+  "confidence": 0.6624,
+  "words": [
+   {
+    "text": "لأن",
+    "start": 245.42,
+    "end": 245.86,
+    "confidence": null
+   },
+   {
+    "text": "لدينا",
+    "start": 245.86,
+    "end": 246.08,
+    "confidence": null
+   },
+   {
+    "text": "حضانة",
+    "start": 246.08,
+    "end": 246.6,
+    "confidence": null
+   },
+   {
+    "text": "يذهب",
+    "start": 246.6,
+    "end": 247.06,
+    "confidence": null
+   },
+   {
+    "text": "لها",
+    "start": 247.06,
+    "end": 247.26,
+    "confidence": null
+   },
+   {
+    "text": "الطفل",
+    "start": 247.26,
+    "end": 247.64,
+    "confidence": null
+   },
+   {
+    "text": "يتعلم",
+    "start": 247.64,
+    "end": 248.16,
+    "confidence": null
+   },
+   {
+    "text": "يبقى",
+    "start": 248.16,
+    "end": 248.46,
+    "confidence": null
+   },
+   {
+    "text": "سكيلفل",
+    "start": 248.46,
+    "end": 248.94,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0085",
+  "speaker_id": "SPK1",
+  "start": 248.94,
+  "end": 253.92,
+  "text": "والباريس بتقوم يتعلموا عن التربية وعن البند وعن الاحتواء والبروتكشن",
+  "language": "ar",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "والباريس",
+    "start": 248.94,
+    "end": 249.76,
+    "confidence": null
+   },
+   {
+    "text": "بتقوم",
+    "start": 249.76,
+    "end": 250.04,
+    "confidence": null
+   },
+   {
+    "text": "يتعلموا",
+    "start": 250.04,
+    "end": 250.58,
+    "confidence": null
+   },
+   {
+    "text": "عن",
+    "start": 250.58,
+    "end": 250.78,
+    "confidence": null
+   },
+   {
+    "text": "التربية",
+    "start": 250.78,
+    "end": 251.34,
+    "confidence": null
+   },
+   {
+    "text": "وعن",
+    "start": 251.34,
+    "end": 251.84,
+    "confidence": null
+   },
+   {
+    "text": "البند",
+    "start": 251.84,
+    "end": 252.16,
+    "confidence": null
+   },
+   {
+    "text": "وعن",
+    "start": 252.16,
+    "end": 252.44,
+    "confidence": null
+   },
+   {
+    "text": "الاحتواء",
+    "start": 252.44,
+    "end": 252.94,
+    "confidence": null
+   },
+   {
+    "text": "والبروتكشن",
+    "start": 252.94,
+    "end": 253.92,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0086",
+  "speaker_id": "SPK1",
+  "start": 253.56,
+  "end": 255.08,
+  "text": "خوليستيك أبروج",
+  "language": "ar",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "خوليستيك",
+    "start": 253.56,
+    "end": 254.72,
+    "confidence": null
+   },
+   {
+    "text": "أبروج",
+    "start": 254.72,
+    "end": 255.08,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0087",
+  "speaker_id": "SPK1",
+  "start": 255.2,
+  "end": 256.8,
+  "text": "honestly it's a movement",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "honestly",
+    "start": 255.2,
+    "end": 255.76,
+    "confidence": null
+   },
+   {
+    "text": "it's",
+    "start": 255.76,
+    "end": 256.42,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 256.42,
+    "end": 256.58,
+    "confidence": null
+   },
+   {
+    "text": "movement",
+    "start": 256.58,
+    "end": 256.8,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0088",
+  "speaker_id": "SPK1",
+  "start": 256.78,
+  "end": 259.02,
+  "text": "it's a movement من 14 سنة",
+  "language": "mixed",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "it's",
+    "start": 256.78,
+    "end": 257.42,
+    "confidence": null
+   },
+   {
+    "text": "a",
+    "start": 257.42,
+    "end": 257.58,
+    "confidence": null
+   },
+   {
+    "text": "movement",
+    "start": 257.58,
+    "end": 257.9,
+    "confidence": null
+   },
+   {
+    "text": "من",
+    "start": 257.9,
+    "end": 258.14,
+    "confidence": null
+   },
+   {
+    "text": "14",
+    "start": 258.14,
+    "end": 258.54,
+    "confidence": null
+   },
+   {
+    "text": "سنة",
+    "start": 258.54,
+    "end": 259.02,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0089",
+  "speaker_id": "SPK1",
+  "start": 258.7,
+  "end": 263.7,
+  "text": "كنا بنغير الديالوج about talking about very sensitive topic",
+  "language": "mixed",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "كنا",
+    "start": 258.7,
+    "end": 259.66,
+    "confidence": null
+   },
+   {
+    "text": "بنغير",
+    "start": 259.66,
+    "end": 260.5,
+    "confidence": null
+   },
+   {
+    "text": "الديالوج",
+    "start": 260.5,
+    "end": 261.06,
+    "confidence": null
+   },
+   {
+    "text": "about",
+    "start": 261.06,
+    "end": 261.46,
+    "confidence": null
+   },
+   {
+    "text": "talking",
+    "start": 261.46,
+    "end": 262.26,
+    "confidence": null
+   },
+   {
+    "text": "about",
+    "start": 262.26,
+    "end": 262.58,
+    "confidence": null
+   },
+   {
+    "text": "very",
+    "start": 262.58,
+    "end": 262.94,
+    "confidence": null
+   },
+   {
+    "text": "sensitive",
+    "start": 262.94,
+    "end": 263.32,
+    "confidence": null
+   },
+   {
+    "text": "topic",
+    "start": 263.32,
+    "end": 263.7,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0090",
+  "speaker_id": "SPK1",
+  "start": 263.48,
+  "end": 268.2,
+  "text": "بس كمان بنقول we're bringing to you the solutions لغاية thank عندكم",
+  "language": "mixed",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "بس",
+    "start": 263.48,
+    "end": 264.16,
+    "confidence": null
+   },
+   {
+    "text": "كمان",
+    "start": 264.16,
+    "end": 264.46,
+    "confidence": null
+   },
+   {
+    "text": "بنقول",
+    "start": 264.46,
+    "end": 264.76,
+    "confidence": null
+   },
+   {
+    "text": "we're",
+    "start": 264.76,
+    "end": 265.28,
+    "confidence": null
+   },
+   {
+    "text": "bringing",
+    "start": 265.28,
+    "end": 265.6,
+    "confidence": null
+   },
+   {
+    "text": "to",
+    "start": 265.6,
+    "end": 265.9,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 265.9,
+    "end": 266.06,
+    "confidence": null
+   },
+   {
+    "text": "the",
+    "start": 266.06,
+    "end": 266.5,
+    "confidence": null
+   },
+   {
+    "text": "solutions",
+    "start": 266.5,
+    "end": 266.94,
+    "confidence": null
+   },
+   {
+    "text": "لغاية",
+    "start": 266.94,
+    "end": 267.38,
+    "confidence": null
+   },
+   {
+    "text": "thank",
+    "start": 267.28,
+    "end": 268.2,
+    "confidence": null
+   },
+   {
+    "text": "عندكم",
+    "start": 267.38,
+    "end": 267.74,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0091",
+  "speaker_id": "SPK1",
+  "start": 268.2,
+  "end": 269.16,
+  "text": "you thank so much",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "you",
+    "start": 268.2,
+    "end": 268.3,
+    "confidence": null
+   },
+   {
+    "text": "thank",
+    "start": 268.26,
+    "end": 269.16,
+    "confidence": null
+   },
+   {
+    "text": "so",
+    "start": 268.3,
+    "end": 268.5,
+    "confidence": null
+   },
+   {
+    "text": "much",
+    "start": 268.5,
+    "end": 268.68,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0092",
+  "speaker_id": "SPK1",
+  "start": 269.16,
+  "end": 270.16,
+  "text": "you thank",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "you",
+    "start": 269.16,
+    "end": 270.16,
+    "confidence": null
+   },
+   {
+    "text": "thank",
+    "start": 269.18,
+    "end": 269.96,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0093",
+  "speaker_id": "SPK1",
+  "start": 269.96,
+  "end": 270.76,
+  "text": "you",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "you",
+    "start": 269.96,
+    "end": 270.76,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0094",
+  "speaker_id": "SPK1",
+  "start": 270.8,
+  "end": 271.24,
+  "text": "برافو",
+  "language": "ar",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "برافو",
+    "start": 270.8,
+    "end": 271.24,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0095",
+  "speaker_id": "SPK1",
+  "start": 270.82,
+  "end": 272.24,
+  "text": "thank it's you",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "thank",
+    "start": 270.82,
+    "end": 271.98,
+    "confidence": null
+   },
+   {
+    "text": "it's",
+    "start": 271.64,
+    "end": 272.24,
+    "confidence": null
+   },
+   {
+    "text": "you",
+    "start": 271.98,
+    "end": 272.16,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0096",
+  "speaker_id": "SPK1",
+  "start": 272.24,
+  "end": 273.38,
+  "text": "very inspiring thank الحقيقة",
+  "language": "mixed",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "very",
+    "start": 272.24,
+    "end": 272.44,
+    "confidence": null
+   },
+   {
+    "text": "inspiring",
+    "start": 272.44,
+    "end": 272.86,
+    "confidence": null
+   },
+   {
+    "text": "thank",
+    "start": 272.76,
+    "end": 273.38,
+    "confidence": null
+   },
+   {
+    "text": "الحقيقة",
+    "start": 272.86,
+    "end": 273.16,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0097",
+  "speaker_id": "SPK1",
+  "start": 273.38,
+  "end": 273.96,
+  "text": "you so much",
+  "language": "en",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "you",
+    "start": 273.38,
+    "end": 273.52,
+    "confidence": null
+   },
+   {
+    "text": "so",
+    "start": 273.52,
+    "end": 273.72,
+    "confidence": null
+   },
+   {
+    "text": "much",
+    "start": 273.72,
+    "end": 273.96,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0098",
+  "speaker_id": "SPK1",
+  "start": 273.54,
+  "end": 274.56,
+  "text": "برافو",
+  "language": "ar",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "برافو",
+    "start": 273.54,
+    "end": 274.56,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0099",
+  "speaker_id": "SPK1",
+  "start": 274.34,
+  "end": 277.6,
+  "text": "طيب عايز أركز أفطر على البرودكت sure",
+  "language": "mixed",
+  "confidence": 0.8012,
+  "words": [
+   {
+    "text": "طيب",
+    "start": 274.34,
+    "end": 275.7,
+    "confidence": null
+   },
+   {
+    "text": "عايز",
+    "start": 275.7,
+    "end": 276.12,
+    "confidence": null
+   },
+   {
+    "text": "أركز",
+    "start": 276.12,
+    "end": 276.36,
+    "confidence": null
+   },
+   {
+    "text": "أفطر",
+    "start": 276.36,
+    "end": 276.6,
+    "confidence": null
+   },
+   {
+    "text": "على",
+    "start": 276.6,
+    "end": 276.68,
+    "confidence": null
+   },
+   {
+    "text": "البرودكت",
+    "start": 276.68,
+    "end": 277.14,
+    "confidence": null
+   },
+   {
+    "text": "sure",
+    "start": 276.68,
+    "end": 277.6,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0100",
+  "speaker_id": "SPK1",
+  "start": 277.7,
+  "end": 282.54,
+  "text": "يعني محاولة التدريب الثاني",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "يعني",
+    "start": 277.7,
+    "end": 278.02,
+    "confidence": null
+   },
+   {
+    "text": "محاولة",
+    "start": 278.02,
+    "end": 279.34,
+    "confidence": null
+   },
+   {
+    "text": "التدريب",
+    "start": 279.34,
+    "end": 280.12,
+    "confidence": null
+   },
+   {
+    "text": "الثاني",
+    "start": 280.12,
+    "end": 282.54,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0101",
+  "speaker_id": "SPK1",
+  "start": 282.84,
+  "end": 283.34,
+  "text": "مزبوط",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "مزبوط",
+    "start": 282.84,
+    "end": 283.34,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0102",
+  "speaker_id": "SPK1",
+  "start": 283.46,
+  "end": 285.98,
+  "text": "ومشكلة",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "ومشكلة",
+    "start": 283.46,
+    "end": 285.98,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0103",
+  "speaker_id": "SPK1",
+  "start": 285.62,
+  "end": 288.84,
+  "text": "عندنا التدريب موضوع بي تو سي بروح",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "عندنا",
+    "start": 285.62,
+    "end": 286.52,
+    "confidence": null
+   },
+   {
+    "text": "التدريب",
+    "start": 285.98,
+    "end": 286.0,
+    "confidence": null
+   },
+   {
+    "text": "موضوع",
+    "start": 286.52,
+    "end": 287.48,
+    "confidence": null
+   },
+   {
+    "text": "بي",
+    "start": 287.48,
+    "end": 287.68,
+    "confidence": null
+   },
+   {
+    "text": "تو",
+    "start": 287.68,
+    "end": 287.8,
+    "confidence": null
+   },
+   {
+    "text": "سي",
+    "start": 287.8,
+    "end": 288.1,
+    "confidence": null
+   },
+   {
+    "text": "بروح",
+    "start": 288.42,
+    "end": 288.84,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0104",
+  "speaker_id": "SPK1",
+  "start": 288.84,
+  "end": 290.84,
+  "text": "فيه للكستوم",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "فيه",
+    "start": 288.84,
+    "end": 289.36,
+    "confidence": null
+   },
+   {
+    "text": "للكستوم",
+    "start": 289.36,
+    "end": 290.84,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0105",
+  "speaker_id": "SPK1",
+  "start": 290.86,
+  "end": 293.04,
+  "text": "البي تو بي بتحرك بنفس الموضوع التوبيكس",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "البي",
+    "start": 290.86,
+    "end": 291.16,
+    "confidence": null
+   },
+   {
+    "text": "تو",
+    "start": 291.16,
+    "end": 291.28,
+    "confidence": null
+   },
+   {
+    "text": "بي",
+    "start": 291.28,
+    "end": 291.48,
+    "confidence": null
+   },
+   {
+    "text": "بتحرك",
+    "start": 291.48,
+    "end": 291.88,
+    "confidence": null
+   },
+   {
+    "text": "بنفس",
+    "start": 291.88,
+    "end": 292.24,
+    "confidence": null
+   },
+   {
+    "text": "الموضوع",
+    "start": 292.24,
+    "end": 292.52,
+    "confidence": null
+   },
+   {
+    "text": "التوبيكس",
+    "start": 292.34,
+    "end": 293.04,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0106",
+  "speaker_id": "SPK1",
+  "start": 293.04,
+  "end": 294.72,
+  "text": "عندنا 9 توبيكس مختلفة ممكن نروح به",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "عندنا",
+    "start": 293.04,
+    "end": 293.3,
+    "confidence": null
+   },
+   {
+    "text": "9",
+    "start": 293.3,
+    "end": 293.54,
+    "confidence": null
+   },
+   {
+    "text": "توبيكس",
+    "start": 293.54,
+    "end": 293.9,
+    "confidence": null
+   },
+   {
+    "text": "مختلفة",
+    "start": 293.9,
+    "end": 294.22,
+    "confidence": null
+   },
+   {
+    "text": "ممكن",
+    "start": 294.2,
+    "end": 294.44,
+    "confidence": null
+   },
+   {
+    "text": "نروح",
+    "start": 294.44,
+    "end": 294.62,
+    "confidence": null
+   },
+   {
+    "text": "به",
+    "start": 294.62,
+    "end": 294.72,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0107",
+  "speaker_id": "SPK1",
+  "start": 294.72,
+  "end": 298.06,
+  "text": "الشركة او النادي او الحضانة او الملجأ",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "الشركة",
+    "start": 294.72,
+    "end": 295.24,
+    "confidence": null
+   },
+   {
+    "text": "او",
+    "start": 295.24,
+    "end": 295.78,
+    "confidence": null
+   },
+   {
+    "text": "النادي",
+    "start": 295.78,
+    "end": 296.26,
+    "confidence": null
+   },
+   {
+    "text": "او",
+    "start": 296.26,
+    "end": 296.68,
+    "confidence": null
+   },
+   {
+    "text": "الحضانة",
+    "start": 296.68,
+    "end": 297.32,
+    "confidence": null
+   },
+   {
+    "text": "او",
+    "start": 297.32,
+    "end": 297.6,
+    "confidence": null
+   },
+   {
+    "text": "الملجأ",
+    "start": 297.6,
+    "end": 298.06,
+    "confidence": null
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0108",
+  "speaker_id": "SPK1",
+  "start": 298.48,
+  "end": 299.0,
+  "text": "مختلفة",
+  "language": "ar",
+  "confidence": 0.6192,
+  "words": [
+   {
+    "text": "مختلفة",
+    "start": 298.48,
+    "end": 299.0,
+    "confidence": null
+   }
+  ]
+ }
+]
