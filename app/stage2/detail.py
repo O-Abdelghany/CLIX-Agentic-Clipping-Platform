@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 
 from app.config import PASS2_CONTEXT_SENTENCES, PASS2_WORKERS
-from app.llm import LLMError, call_model
+from app.llm import LLMError, LLMRateLimitError, call_model
 from app.schemas.stage2 import (Entity, Moment, Parts, Pass2Output, Question, SegmentDetail,
                                 Skeleton, StageError, StoredMoment, StoredReaction)
 from app.stage2 import prompts
@@ -62,6 +62,7 @@ class DetailContext:
             outside(q.answer_start_id, "answer")
             outside(q.answer_end_id, "answer")
         for m in out.moments:
+            outside(m.start_id, "moment start", inside)  # must start in this segment
             for sid in (m.start_id, m.end_id):
                 outside(sid, "moment")
             for part in (m.parts.setup, m.parts.point, m.parts.landing):
@@ -123,6 +124,8 @@ class DetailContext:
         for _ in range(2):
             try:
                 out = self.ask(prompt, Pass2Output, system=prompts.COMMON)
+            except LLMRateLimitError:
+                raise  # out of quota: stop the job instead of failing every segment
             except LLMError as exc:
                 return None, [StageError(step=step, message=f"model call failed: {exc}")]
             found = self.problems(out, visible, inside)

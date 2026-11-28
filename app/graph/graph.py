@@ -29,7 +29,7 @@ class PipelineState(TypedDict, total=False):
 def build_graph(ask=call_model):
     def stage2(state: PipelineState) -> PipelineState:
         _, errors = run_stage2(state["episode_dir"], ask=ask)
-        stopped = any(e.step == "stage1 checks" for e in errors)
+        stopped = any(e.step in ("stage1 checks", "quota") for e in errors)
         return {"stage2_errors": [f"{e.step}: {e.message}" for e in errors], "stopped": stopped}
 
     def stage3(state: PipelineState) -> PipelineState:
@@ -61,7 +61,7 @@ def main(argv: list[str]) -> int:
     for line in state.get("stage2_errors", []):
         print(f"  {line}")
     if state.get("stopped"):
-        print("Stopped: fix the Stage 1 files first.")
+        print("Stopped: fix the Stage 1 files, or wait for the free quota to reset.")
         return 1
     print(f"Stage 3: {state.get('clip_count', 0)} clip(s) scored; "
           f"{len(state.get('stage3_errors', []))} candidate(s) rejected or failed.")

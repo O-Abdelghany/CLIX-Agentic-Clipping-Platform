@@ -7,7 +7,7 @@ Graduation project: team of 6 students, no budget. Use only free or open-source 
 
 - Stage 1 (video analysis) is delivered by the Stage 1 team. Its output format is fixed by `MDs/CLIX What Stage 1 must deliver.md`.
 - We are building Stage 2, then 3, then 4, then the rest, one small step at a time.
-- Current step: Stage 2, steps 4–5 (answer key, then Pass 1), after the model discussion. Steps 1–3 are done: load and check Stage 1 files, text lines with a rough token estimate, pass output formats with ID checks. Update this line when a step is done.
+- Current step: Stages 2 and 3 are built (all passes, clip building, LangGraph pipeline) and tested with a fake model and once with the real model on the synthetic episode. Next: a real Stage 1 delivery, the answer key, then Stage 4. Decisions to review: `docs/decisions.md`. Update this line when a step is done.
 
 ## How decisions change
 
@@ -95,7 +95,10 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Check a Stage 1 delivery (checks 1–11): `python -m app.stage2.prep data/episodes/<episode_id>` (exit code 1 on errors). Try it on the synthetic fixture: `python -m app.stage2.prep tests/fixtures/synthetic_001`
 - Estimated Pass 1 size of an episode (rough until a model is chosen): `python -m app.stage2.lines data/episodes/<episode_id>`
 - Model setup (once per person): make a free key in Google AI Studio, copy `.env.example` to `.env` and put the key in `.env` (git-ignored; never put a key in `.env.example`). Check it works: `python -m app.llm check`
-- Run Stage 2 on the sample episode: add the command here once it exists.
+- Run Stage 2 only: `python -m app.stage2.run data/episodes/<episode_id>`
+- Run Stage 3 only (needs stage2/): `python -m app.stage3.run data/episodes/<episode_id>`
+- Run the whole pipeline (Stage 2 then Stage 3): `python -m app.graph.graph data/episodes/<episode_id>`
+- Install: `pip install -r requirements.txt`
 
 ## How to work
 

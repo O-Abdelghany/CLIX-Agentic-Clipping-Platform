@@ -15,7 +15,7 @@ from pathlib import Path
 from pydantic import TypeAdapter
 
 from app.config import STAGE3_MAX_CANDIDATES
-from app.llm import call_model
+from app.llm import LLMRateLimitError, call_model
 from app.schemas.stage2 import StageError
 from app.schemas.stage3 import Clip
 from app.stage2.prep import load_stage1
@@ -60,7 +60,13 @@ def run_stage3(episode_dir, ask=call_model, max_candidates: int = STAGE3_MAX_CAN
     data, emap, details, ctx, segments = _load(episode_dir)
     built, errors = [], []
     for moment in select_candidates(details, max_candidates):
-        clip, reason = build_clip(moment, ctx, segments[moment.segment_id], emap.skeleton.episode_id, ask)
+        try:
+            clip, reason = build_clip(moment, ctx, segments[moment.segment_id],
+                                      emap.skeleton.episode_id, ask)
+        except LLMRateLimitError as exc:
+            errors.append(StageError(step="quota", message=f"stopped scoring: {exc}. "
+                                     "Clips built so far are saved; run again when the quota resets."))
+            break
         if clip is None:
             errors.append(StageError(step=f"stage3 {moment.id}", message=reason))
         else:
@@ -91,9 +97,20 @@ def revise_clips(episode_dir, feedback: dict[str, str], ask=call_model):
             clips.append(clip.model_copy(update={"status": "fail", "flags": clip.flags + [
                 f"dropped after {MAX_ROUNDS} review rounds"]}))
             continue
-        new, reason = build_clip(moments[clip.moment_id], ctx, segments[clip.segment_id],
-                                 clip.episode_id, ask, feedback=text, round_no=clip.round + 1,
-                                 clip_id=clip.clip_id)
+        if clip.moment_id not in moments or clip.segment_id not in segments:
+            errors.append(StageError(step=f"stage3 revise {clip.clip_id}",
+                                     message=f"moment {clip.moment_id} is no longer in Stage 2 "
+                                     "(was Stage 2 run again?); clip kept as it was"))
+            clips.append(clip)
+            continue
+        try:
+            new, reason = build_clip(moments[clip.moment_id], ctx, segments[clip.segment_id],
+                                     clip.episode_id, ask, feedback=text, round_no=clip.round + 1,
+                                     clip_id=clip.clip_id)
+        except LLMRateLimitError as exc:
+            errors.append(StageError(step="quota", message=f"stopped revising: {exc}"))
+            clips.append(clip)
+            continue
         if new is None:
             errors.append(StageError(step=f"stage3 revise {clip.clip_id}", message=reason))
             clips.append(clip)

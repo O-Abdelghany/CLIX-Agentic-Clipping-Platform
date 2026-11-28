@@ -41,6 +41,9 @@ def repair_edges(ctx, segments, drafts) -> list[StageError]:
             a.moments.remove(left)
         if right:
             b.moments.remove(right)
+        lo, hi = pos[new.start_id], pos[new.end_id]
+        for d in (a, b):  # drop leftovers that the joined moment now covers
+            d.moments = [m for m in d.moments if pos[m.end_id] < lo or pos[m.start_id] > hi]
         a.moments.append(new)
         a.repaired.add(id(new))
     return errors

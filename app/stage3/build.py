@@ -13,7 +13,7 @@ Process (MDs/CLIX clip discovery plan and checkpoint.md, section 6):
 """
 
 from app.config import CORE_PASS_MARK, REACTIONS_WEIGHT
-from app.llm import LLMError
+from app.llm import LLMError, LLMRateLimitError
 from app.schemas.stage2 import StoredMoment
 from app.schemas.stage3 import BOOSTERS, CORE, Clip, Piece, ScoringOutput
 from app.stage2.lines import CONTEXT_PREFIX, pass2_lines
@@ -80,9 +80,9 @@ def build_clip(moment: StoredMoment, ctx: Stage3Context, segment, episode_id: st
     try:
         out = ask(_prompt(moment, ctx, segment, window, eligible, feedback, round_no),
                   ScoringOutput, system=prompts.SYSTEM)
-        if feedback and (out.new_start_id or out.new_end_id):
-            new_start = out.new_start_id if out.new_start_id in ctx.pos else window.start_id
-            new_end = out.new_end_id if out.new_end_id in ctx.pos else window.end_id
+        new_start = out.new_start_id if out.new_start_id in ctx.pos else window.start_id
+        new_end = out.new_end_id if out.new_end_id in ctx.pos else window.end_id
+        if feedback and (new_start, new_end) != (window.start_id, window.end_id):
             if ctx.pos[new_start] > ctx.pos[new_end]:
                 return None, f"reviewer-driven cut points {new_start}..{new_end} are reversed"
             moved = moment.model_copy(update={"start_id": new_start, "end_id": new_end})
@@ -92,6 +92,8 @@ def build_clip(moment: StoredMoment, ctx: Stage3Context, segment, episode_id: st
             eligible = _eligible_hooks(moment, ctx, window)
             out = ask(_prompt(moment, ctx, segment, window, eligible, None, round_no),
                       ScoringOutput, system=prompts.SYSTEM)
+    except LLMRateLimitError:
+        raise  # out of quota: the caller stops scoring
     except LLMError as exc:
         return None, f"model call failed: {exc}"
 

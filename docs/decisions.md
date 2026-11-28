@@ -38,6 +38,14 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 23. **Scoring is one model call per candidate** that returns the six scores with evidence, the title, and the cold-open choice. Claude's call: fewer calls on the free tier; code checks every ID and the cold-open rules.
 24. **Stage 3 keeps every clip it scored**, marked pass or fail, sorted by total. Stage 4 does the final ranking. Revision with Stage 4 feedback is supported (`feedback` argument) but Stage 4 itself is not built yet.
 
+27. **Pass 1 boundary mistakes are fixed in code, not with another model call,** when every ID exists (gaps closed, overlaps trimmed, each segment keeps its start). Only unknown IDs trigger a retry. Claude's call: saves free-tier requests; code handles numbers, the model handles meaning.
+28. **Titles are written in the language most of the clip is spoken in** (usually Egyptian Arabic). Summaries and Stage 2 titles are in English so the whole team can read and debug them. Claude's call.
+
+29. **When the free quota runs out, the job stops** (a "quota" stage error) instead of sending more requests that will fail. Stage 3 keeps the clips it already built. Run again when the quota resets.
+30. **A clip that starts mid-answer is moved back to its question only if the question is at most 60 s earlier;** otherwise it keeps its start and gets a flag for scoring. Claude's call: rule C1 says check that it still makes sense, not always rewind.
+31. **The merge step never joins an ad segment with a content segment.**
+32. **Retries can stack:** the model gateway retries once when the answer is not valid JSON, and each pass retries once when IDs are wrong, so one window or segment can take up to 4 requests in the worst case.
+
 ## Code
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.

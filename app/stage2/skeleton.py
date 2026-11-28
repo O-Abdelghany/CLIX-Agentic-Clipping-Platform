@@ -12,7 +12,7 @@ Never raises on bad model output: problems become StageError records.
 from typing import Callable
 
 from app.config import LONG_TOPIC_FRACTION, PASS1_WINDOW_TOKENS
-from app.llm import LLMError, call_model
+from app.llm import LLMError, LLMRateLimitError, call_model
 from app.schemas.stage2 import (Entity, MergeOutput, Pass1Output, Segment, Skeleton,
                                 SkeletonSegment, StageError)
 from app.stage2 import prompts
@@ -77,6 +77,8 @@ def _ask_window(ask: Ask, data: Stage1Data, lines: list[str], ids: list[str], fi
     for attempt in range(2):
         try:
             out = ask(prompt, Pass1Output, system=prompts.COMMON)
+        except LLMRateLimitError:
+            raise  # out of quota: stop the job instead of failing every window
         except LLMError as exc:
             errors.append(StageError(step=step, message=f"model call failed: {exc}"))
             return None
@@ -109,7 +111,15 @@ def _apply_merge(segs: list[SkeletonSegment], entities: list[Entity], merge: Mer
     if bad:
         errors.append(StageError(step="pass1 merge", message=f"ignored bad segment numbers {bad}"))
     joined: list[SkeletonSegment] = []
-    joins = {n for n in merge.merge_with_next if 1 <= n < len(segs)}
+    joins = set()
+    for n in merge.merge_with_next:
+        if 1 <= n < len(segs):
+            a, b = segs[n - 1].kind, segs[n].kind
+            if a != b and "ad" in (a, b):
+                errors.append(StageError(step="pass1 merge",
+                                         message=f"did not join segment {n} ({a}) with {n + 1} ({b})"))
+            else:
+                joins.add(n)
     for number, s in enumerate(segs, start=1):
         if joined and (number - 1) in joins:
             prev = joined[-1]
@@ -135,7 +145,7 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
     entities: list[Entity] = []
     errors: list[StageError] = []
     summary = None
-    start, window_no = 0, 0
+    start, window_no, succeeded = 0, 0, 0
     while start < len(ids):
         window_no += 1
         last = window_end(lines, start, window_tokens, count)
@@ -146,6 +156,7 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
             segs.append(_fallback(ids, start, last))
             start = last + 1
             continue
+        succeeded += 1
         summary = out.episode_summary or summary
         seen = {e.name.casefold() for e in entities}
         for e in out.entities:
@@ -167,7 +178,7 @@ def run_pass1(data: Stage1Data, ask: Ask = call_model, window_tokens: int = PASS
             segs.extend(window_segs[:-1])
             start = pos[tail.start_id]
 
-    if window_no > 1:
+    if window_no > 1 and succeeded:
         listing = "\n".join(f"{n}. [{s.kind}] {s.thread or '-'} | {s.title}: {s.summary}"
                             for n, s in enumerate(segs, start=1))
         known = "\n".join(f"- {e.name}: {e.intro}" for e in entities) or "- none"

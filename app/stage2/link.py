@@ -7,7 +7,7 @@ links that are still wrong, and fills `points_to` in the matching needs_context 
 Reference IDs are made unique per episode first (R1 in SEG11 becomes SEG11-R1).
 """
 
-from app.llm import LLMError, call_model
+from app.llm import LLMError, LLMRateLimitError, call_model
 from app.schemas.stage2 import Link, Pass3Output, StageError
 from app.stage2 import prompts
 from app.stage2.validate import validate_pass3
@@ -56,6 +56,8 @@ def run_pass3(data, skeleton, entities, details, ask=call_model):
     for _ in range(2):
         try:
             out = ask(prompt, Pass3Output, system=prompts.COMMON)
+        except LLMRateLimitError:
+            raise
         except LLMError as exc:
             return [], details, [StageError(step="pass3", message=f"model call failed: {exc}")]
         problems = validate_pass3(out, ids, seg_ids)

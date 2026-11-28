@@ -7,8 +7,11 @@ From a Stage 2 moment, shape the clip window:
   at most MAX_ANSWER_EXTENSION_SECONDS; otherwise reject the candidate).
 - Follow needs_context flags back at most MAX_CONTEXT_EXTENSION_SECONDS; farther context
   is not included and becomes a flag for scoring and the title.
-- No ads: an extension that would include an ad is undone; a moment that itself
-  overlaps an ad is rejected.
+- No ads: an extension that would include an ad is undone; a moment that overlaps an
+  ad is shrunk to its longest part without the ad if that keeps at least half of its
+  sentences, otherwise rejected.
+- A clip that starts mid-answer is moved back to its question only when the question is
+  at most MAX_ANSWER_EXTENSION_SECONDS earlier; otherwise it keeps its start and is flagged.
 - Edit rule: silence and music-only stretches longer than TRIM_MIN_SECONDS are cut down
   to TRIM_KEEP_SECONDS (short pauses stay for joke timing).
 Returns a Window, or a string with the reason when the candidate is rejected.
@@ -63,9 +66,25 @@ def _has_ad(ctx, a, b) -> bool:
 def shape_window(moment, ctx: Stage3Context):
     pos = ctx.pos
     m_start, m_end = pos[moment.start_id], pos[moment.end_id]
+    flags = []
     if _has_ad(ctx, m_start, m_end):
-        return f"moment {moment.id} overlaps an ad or sponsor read"
-    start, end, flags = m_start, m_end, []
+        runs, run = [], []
+        for i in range(m_start, m_end + 1):
+            if i in ctx.ad:
+                if run:
+                    runs.append(run)
+                run = []
+            else:
+                run.append(i)
+        if run:
+            runs.append(run)
+        best = max(runs, key=len) if runs else []
+        if 2 * len(best) < m_end - m_start + 1:
+            return f"moment {moment.id} is mostly an ad or sponsor read"
+        m_start, m_end = best[0], best[-1]
+        flags.append(f"shrunk to {ctx.sentences[m_start].sentence_id}..{ctx.sentences[m_end].sentence_id} "
+                     "to leave out an ad or sponsor read")
+    start, end = m_start, m_end
 
     def try_start(new_start, why):
         nonlocal start
@@ -82,7 +101,11 @@ def shape_window(moment, ctx: Stage3Context):
         for q in ctx.questions:
             qi, a_start, a_end = pos[q.question_id], pos[q.answer_start_id], pos[q.answer_end_id]
             if a_start <= start <= a_end and qi < start:
-                try_start(qi, f"question {q.question_id}")
+                if ctx.time(start, "start") - ctx.time(qi, "start") <= MAX_ANSWER_EXTENSION_SECONDS:
+                    try_start(qi, f"question {q.question_id}")
+                else:
+                    flags.append(f"starts mid-answer: question {q.question_id} is too far back "
+                                 "to include; check it makes sense without it")
             if start <= qi <= end and a_end > end:
                 if ctx.time(a_end, "end") - ctx.time(end, "end") > MAX_ANSWER_EXTENSION_SECONDS:
                     return (f"question {q.question_id} is answered until {q.answer_end_id}, "
@@ -108,14 +131,17 @@ def shape_window(moment, ctx: Stage3Context):
                          f"{gap:.0f} s earlier: too far to include")
 
     t0, t1 = ctx.time(start, "start"), ctx.time(end, "end")
-    edits = []
-    for e in ctx.data.events:
-        if e.type not in ("silence", "music") or e.end - e.start <= TRIM_MIN_SECONDS:
-            continue
-        if e.start >= t0 and e.end <= t1:
-            half = TRIM_KEEP_SECONDS / 2
-            edits.append(Edit(type=f"trim_{e.type}", start=round(e.start + half, 3),
-                              end=round(e.end - half, 3), event_id=e.event_id))
-    edits.sort(key=lambda e: e.start)
+    # Silence and music stretches inside the clip; overlapping ones are joined so the
+    # same seconds are never cut twice.
+    spans = []
+    for e in sorted(ctx.data.events, key=lambda e: e.start):
+        if e.type in ("silence", "music") and e.start >= t0 and e.end <= t1:
+            if spans and e.start <= spans[-1][1]:
+                spans[-1][1] = max(spans[-1][1], e.end)
+            else:
+                spans.append([e.start, e.end, e.type, e.event_id])
+    half = TRIM_KEEP_SECONDS / 2
+    edits = [Edit(type=f"trim_{kind}", start=round(a + half, 3), end=round(b - half, 3), event_id=eid)
+             for a, b, kind, eid in spans if b - a > TRIM_MIN_SECONDS]
     return Window(start_id=ctx.sentences[start].sentence_id, end_id=ctx.sentences[end].sentence_id,
-                  start=t0, end=t1, edits=edits, flags=flags)
+                  start=t0, end=t1, edits=edits, flags=list(dict.fromkeys(flags)))

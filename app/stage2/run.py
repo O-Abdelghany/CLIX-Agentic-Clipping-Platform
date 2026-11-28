@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-from app.llm import call_model
+from app.llm import LLMRateLimitError, call_model
 from app.schemas.stage2 import StageError
 from app.stage2.detail import run_pass2
 from app.stage2.link import run_pass3
@@ -31,9 +31,17 @@ def run_stage2(episode_dir, ask=call_model) -> tuple[Path, list[StageError]]:
         (out / "errors.json").write_text(
             json.dumps([e.model_dump() for e in errors], ensure_ascii=False, indent=1), encoding="utf-8")
         return out, errors
-    skeleton, entities, errors = run_pass1(data, ask=ask)
-    details, errors2 = run_pass2(data, skeleton, entities, ask=ask)
-    links, details, errors3 = run_pass3(data, skeleton, entities, details, ask=ask)
+    try:
+        skeleton, entities, errors = run_pass1(data, ask=ask)
+        details, errors2 = run_pass2(data, skeleton, entities, ask=ask)
+        links, details, errors3 = run_pass3(data, skeleton, entities, details, ask=ask)
+    except LLMRateLimitError as exc:
+        # Out of free quota: stop instead of sending more requests that will fail.
+        errors = [StageError(step="quota", message=f"stopped: {exc}. Run again when the quota resets.")]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "errors.json").write_text(
+            json.dumps([e.model_dump() for e in errors], ensure_ascii=False, indent=1), encoding="utf-8")
+        return out, errors
     errors = errors + errors2 + errors3
     write_stage2(episode_dir, skeleton, entities, links, details, errors)
     return out, errors

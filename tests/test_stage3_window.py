@@ -81,9 +81,9 @@ class WindowTests(unittest.TestCase):
         self.assertEqual(w.start_id, "S0010")
         self.assertTrue(any("ad" in f for f in w.flags))
 
-    def test_moment_overlapping_ad_rejected(self):
-        result = shape_window(moment(7, 12), context(self.data, ad_range=(8, 9)))
-        self.assertIsInstance(result, str)
+    def test_moment_with_ad_inside_keeps_longest_side(self):
+        w = shape_window(moment(7, 12), context(self.data, ad_range=(8, 9)))
+        self.assertEqual((w.start_id, w.end_id), ("S0010", "S0012"))  # decision 19
 
     def test_long_silence_and_music_trimmed(self):
         events = [dict(event_id="E0001", type="silence", start=24.0, end=27.0, speaker_id=None, confidence=None),
