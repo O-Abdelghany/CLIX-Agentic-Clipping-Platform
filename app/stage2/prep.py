@@ -14,6 +14,7 @@ from pathlib import Path
 from pydantic import BaseModel, ValidationError
 
 from app.schemas.stage1 import Episode, Event, Sentence, Turn, VoiceFile
+from app.stage2.checks import run_checks
 from app.stage2.report import CheckReport
 
 FILES = ("episode.json", "transcript.json", "speakers.json", "voice.json", "events.json")
@@ -103,6 +104,7 @@ def load_stage1(folder: str | Path) -> tuple[Stage1Data | None, CheckReport]:
         return None, report
 
     data = Stage1Data(**parsed)
+    run_checks(data, report)
     return data, report
 
 
