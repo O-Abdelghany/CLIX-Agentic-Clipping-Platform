@@ -73,6 +73,27 @@ def ids(problems):
     return {p.item_id for p in problems}
 
 
+class NullAsEmptyTests(unittest.TestCase):
+    """Models often write null for an empty list; treat it as empty, not as an error."""
+
+    def test_null_lists_become_empty(self):
+        self.assertEqual(Pass3Output.model_validate({"links": None}).links, [])
+        self.assertEqual(Pass2Output.model_validate({"ad": False, "questions": None}).questions, [])
+        self.assertEqual(Pass1Output.model_validate({"segments": [], "entities": None}).entities, [])
+        raw = copy.deepcopy(PASS2)
+        raw["moments"][0]["parts"] = None
+        raw["moments"][0]["reactions"][0]["trigger_ids"] = None
+        out = Pass2Output.model_validate(raw)
+        self.assertIsNone(out.moments[0].parts.setup)
+        self.assertEqual(out.moments[0].reactions[0].trigger_ids, [])
+
+    def test_confidence_out_of_range_rejected(self):
+        raw = copy.deepcopy(PASS3)
+        raw["links"][0]["confidence"] = 7
+        with self.assertRaises(ValidationError):
+            Pass3Output.model_validate(raw)
+
+
 class Pass1Tests(unittest.TestCase):
     def check(self, change=None):
         raw = copy.deepcopy(PASS1)
@@ -146,6 +167,10 @@ class Pass2Tests(unittest.TestCase):
             r["moments"][0]["hook_candidates"][0]["sentence_id"] = "S8888"
             r["moments"][0]["reactions"][0]["trigger_ids"] = ["S7777"]
         self.assertTrue({"S8888", "S7777"} <= ids(self.check(bad)))
+
+    def test_reaction_needs_sentence_or_event(self):
+        problems = self.check(lambda r: r["moments"][0]["reactions"][0].update(sentence_id=None))
+        self.assertTrue(problems)
 
     def test_empty_answers_ok(self):
         out = Pass2Output.model_validate({"ad": True})

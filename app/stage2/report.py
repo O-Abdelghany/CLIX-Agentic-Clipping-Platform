@@ -8,7 +8,7 @@ Level = Literal["error", "warning"]
 
 @dataclass
 class Problem:
-    check: int  # row number in the Stage 1 comparison checklist (1-11)
+    check: int  # Stage 1 loader: checklist row (1-11). Pass validators: the pass number (1-3).
     level: Level  # "error" stops Stage 2; "warning" is reported only
     item_id: str | None  # sentence/turn/event ID or file name, when known
     message: str

@@ -90,6 +90,8 @@ def validate_pass2(out: Pass2Output, sentence_ids: list[str], event_ids: list[st
             if n.points_to is not None:
                 c.known(n.points_to, f"{where} needs_context points_to")
         for r in m.reactions:
+            if r.sentence_id is None and r.event_id is None:
+                c.add(m.start_id, f"{where}: a {r.type} reaction needs a sentence or an event")
             if r.sentence_id is not None:
                 c.known(r.sentence_id, f"{where} reaction")
             if r.event_id is not None and r.event_id not in events:

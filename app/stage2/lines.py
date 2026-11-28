@@ -63,6 +63,8 @@ def pass2_lines(data: Stage1Data, start_id: str, end_id: str, context: int = 3) 
         if sid not in index:
             raise ValueError(f"unknown sentence ID {sid}")
     first, last = index[start_id], index[end_id]
+    if first > last:
+        raise ValueError(f"range starts at {start_id}, after its end {end_id}")
     markers = _markers_by_sentence(data)
     lines = []
     for i in range(max(0, first - context), min(len(data.sentences), last + context + 1)):

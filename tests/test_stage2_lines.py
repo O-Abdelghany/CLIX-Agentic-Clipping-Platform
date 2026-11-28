@@ -64,6 +64,10 @@ class LinesTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "S9999"):
             pass2_lines(self.data, "S0001", "S9999")
 
+    def test_range_start_after_end(self):
+        with self.assertRaisesRegex(ValueError, "S0005"):
+            pass2_lines(self.data, "S0005", "S0004")
+
     def test_estimate_tokens(self):
         self.assertEqual(estimate_tokens(""), 0)
         self.assertEqual(estimate_tokens("abcd"), 2)

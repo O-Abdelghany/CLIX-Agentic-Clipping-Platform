@@ -7,17 +7,35 @@ These models check types and allowed values only. Code in app/stage2/validate.py
 checks that every ID exists and that things are in order.
 """
 
-from typing import Literal
+from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 SEGMENT_KINDS = ("main", "tangent", "ad", "intro", "outro", "other")
 MOMENT_TYPES = ("story", "joke", "advice", "opinion", "debate", "fact")
 LINK_TYPES = ("refers_to", "answers", "continues", "sets_up")
 
 
+# Confidence is 0 to 1, or None when not given.
+Confidence = Annotated[float | None, Field(ge=0, le=1)]
+
+
 class _Out(BaseModel):
     model_config = ConfigDict(extra="ignore")
+
+    @model_validator(mode="before")
+    @classmethod
+    def _null_means_default(cls, data):
+        """Models often write null for "nothing" (e.g. "links": null). For fields that have
+        a non-null default (an empty list, empty parts), treat null as that default."""
+        if isinstance(data, dict):
+            data = {
+                k: v for k, v in data.items()
+                if not (v is None and k in cls.model_fields
+                        and not cls.model_fields[k].is_required()
+                        and cls.model_fields[k].get_default(call_default_factory=True) is not None)
+            }
+        return data
 
 
 # ---------- Pass 1: skeleton ----------
@@ -88,7 +106,7 @@ class Moment(_Out):
     type: Literal["story", "joke", "advice", "opinion", "debate", "fact"]
     start_id: str
     end_id: str
-    confidence: float | None = None
+    confidence: Confidence = None
     parts: Parts = Parts()
     complete: bool
     cut_at_start: bool = False
@@ -122,7 +140,7 @@ class Link(_Out):
     source_segment: str | None = None
     target_segment: str | None = None
     ref_id: str | None = None
-    confidence: float | None = None
+    confidence: Confidence = None
 
 
 class Pass3Output(_Out):
