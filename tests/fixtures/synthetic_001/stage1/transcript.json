@@ -1,0 +1,296 @@
+[
+ {
+  "sentence_id": "S0001",
+  "speaker_id": "SPK1",
+  "start": 0.5,
+  "end": 4.0,
+  "text": "So what were you doing before this company?",
+  "language": "en",
+  "confidence": 0.95,
+  "words": [
+   {
+    "text": "So",
+    "start": 0.5,
+    "end": 0.89,
+    "confidence": 0.9
+   },
+   {
+    "text": "what",
+    "start": 0.94,
+    "end": 1.32,
+    "confidence": 0.9
+   },
+   {
+    "text": "were",
+    "start": 1.38,
+    "end": 1.76,
+    "confidence": 0.9
+   },
+   {
+    "text": "you",
+    "start": 1.81,
+    "end": 2.2,
+    "confidence": 0.9
+   },
+   {
+    "text": "doing",
+    "start": 2.25,
+    "end": 2.64,
+    "confidence": 0.9
+   },
+   {
+    "text": "before",
+    "start": 2.69,
+    "end": 3.08,
+    "confidence": 0.9
+   },
+   {
+    "text": "this",
+    "start": 3.12,
+    "end": 3.51,
+    "confidence": 0.9
+   },
+   {
+    "text": "company?",
+    "start": 3.56,
+    "end": 3.95,
+    "confidence": 0.9
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0002",
+  "speaker_id": "SPK2",
+  "start": 10.0,
+  "end": 15.0,
+  "text": "في ٢٠١٩ بدأت تطبيق توصيل مع صاحبي كريم",
+  "language": "ar",
+  "confidence": 0.86,
+  "words": [
+   {
+    "text": "في",
+    "start": 10.0,
+    "end": 10.57,
+    "confidence": 0.9
+   },
+   {
+    "text": "٢٠١٩",
+    "start": 10.62,
+    "end": 11.2,
+    "confidence": 0.9
+   },
+   {
+    "text": "بدأت",
+    "start": 11.25,
+    "end": 11.82,
+    "confidence": 0.9
+   },
+   {
+    "text": "تطبيق",
+    "start": 11.88,
+    "end": 12.45,
+    "confidence": 0.9
+   },
+   {
+    "text": "توصيل",
+    "start": 12.5,
+    "end": 13.07,
+    "confidence": 0.9
+   },
+   {
+    "text": "مع",
+    "start": 13.12,
+    "end": 13.7,
+    "confidence": 0.9
+   },
+   {
+    "text": "صاحبي",
+    "start": 13.75,
+    "end": 14.32,
+    "confidence": 0.9
+   },
+   {
+    "text": "كريم",
+    "start": 14.38,
+    "end": 14.95,
+    "confidence": 0.9
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0003",
+  "speaker_id": "SPK2",
+  "start": 15.5,
+  "end": 20.0,
+  "text": "وبعدين الـ startup دي قفلت",
+  "language": "mixed",
+  "confidence": 0.88,
+  "words": [
+   {
+    "text": "وبعدين",
+    "start": 15.5,
+    "end": 16.35,
+    "confidence": 0.9
+   },
+   {
+    "text": "الـ",
+    "start": 16.4,
+    "end": 17.25,
+    "confidence": 0.9
+   },
+   {
+    "text": "startup",
+    "start": null,
+    "end": null,
+    "confidence": null
+   },
+   {
+    "text": "دي",
+    "start": 18.2,
+    "end": 19.05,
+    "confidence": 0.9
+   },
+   {
+    "text": "قفلت",
+    "start": 19.1,
+    "end": 19.95,
+    "confidence": 0.9
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0004",
+  "speaker_id": "SPK1",
+  "start": 31.0,
+  "end": 35.0,
+  "text": "One motorbike for all of Cairo?",
+  "language": "en",
+  "confidence": null,
+  "words": [
+   {
+    "text": "One",
+    "start": 31.0,
+    "end": 31.62,
+    "confidence": 0.9
+   },
+   {
+    "text": "motorbike",
+    "start": 31.67,
+    "end": 32.28,
+    "confidence": 0.9
+   },
+   {
+    "text": "for",
+    "start": 32.33,
+    "end": 32.95,
+    "confidence": 0.9
+   },
+   {
+    "text": "all",
+    "start": 33.0,
+    "end": 33.62,
+    "confidence": 0.9
+   },
+   {
+    "text": "of",
+    "start": 33.67,
+    "end": 34.28,
+    "confidence": 0.9
+   },
+   {
+    "text": "Cairo?",
+    "start": 34.33,
+    "end": 34.95,
+    "confidence": 0.9
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0005",
+  "speaker_id": "SPK2",
+  "start": 41.0,
+  "end": 45.0,
+  "text": "Honestly? الفلوس خلصت في أربع شهور",
+  "language": "mixed",
+  "confidence": 0.81,
+  "words": [
+   {
+    "text": "Honestly?",
+    "start": 41.0,
+    "end": 41.62,
+    "confidence": 0.9
+   },
+   {
+    "text": "الفلوس",
+    "start": 41.67,
+    "end": 42.28,
+    "confidence": 0.9
+   },
+   {
+    "text": "خلصت",
+    "start": 42.33,
+    "end": 42.95,
+    "confidence": 0.9
+   },
+   {
+    "text": "في",
+    "start": 43.0,
+    "end": 43.62,
+    "confidence": 0.9
+   },
+   {
+    "text": "أربع",
+    "start": 43.67,
+    "end": 44.28,
+    "confidence": 0.9
+   },
+   {
+    "text": "شهور",
+    "start": 44.33,
+    "end": 44.95,
+    "confidence": 0.9
+   }
+  ]
+ },
+ {
+  "sentence_id": "S0006",
+  "speaker_id": "SPK2",
+  "start": 46.0,
+  "end": 50.0,
+  "text": "كل طلب كان بيخسرنا فلوس",
+  "language": "ar",
+  "confidence": 0.9,
+  "words": [
+   {
+    "text": "كل",
+    "start": 46.0,
+    "end": 46.75,
+    "confidence": 0.9
+   },
+   {
+    "text": "طلب",
+    "start": 46.8,
+    "end": 47.55,
+    "confidence": 0.9
+   },
+   {
+    "text": "كان",
+    "start": 47.6,
+    "end": 48.35,
+    "confidence": 0.9
+   },
+   {
+    "text": "بيخسرنا",
+    "start": 48.4,
+    "end": 49.15,
+    "confidence": 0.9
+   },
+   {
+    "text": "فلوس",
+    "start": 49.2,
+    "end": 49.95,
+    "confidence": 0.9
+   }
+  ]
+ }
+]

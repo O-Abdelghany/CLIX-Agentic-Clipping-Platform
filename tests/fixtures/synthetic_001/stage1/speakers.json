@@ -1,0 +1,30 @@
+[
+ {
+  "turn_id": "T0001",
+  "speaker_id": "SPK1",
+  "start": 0.5,
+  "end": 10.0,
+  "confidence": 0.95
+ },
+ {
+  "turn_id": "T0002",
+  "speaker_id": "SPK2",
+  "start": 9.5,
+  "end": 29.0,
+  "confidence": null
+ },
+ {
+  "turn_id": "T0003",
+  "speaker_id": "SPK1",
+  "start": 30.5,
+  "end": 40.0,
+  "confidence": 0.9
+ },
+ {
+  "turn_id": "T0004",
+  "speaker_id": "SPK2",
+  "start": 40.5,
+  "end": 58.0,
+  "confidence": 0.92
+ }
+]

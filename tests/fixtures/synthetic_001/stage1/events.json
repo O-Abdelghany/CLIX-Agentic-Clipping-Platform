@@ -1,0 +1,26 @@
+[
+ {
+  "event_id": "E0001",
+  "type": "laughter",
+  "start": 16.0,
+  "end": 18.0,
+  "speaker_id": "SPK1",
+  "confidence": 0.8
+ },
+ {
+  "event_id": "E0002",
+  "type": "silence",
+  "start": 28.0,
+  "end": 30.0,
+  "speaker_id": null,
+  "confidence": null
+ },
+ {
+  "event_id": "E0003",
+  "type": "music",
+  "start": 58.5,
+  "end": 60.0,
+  "speaker_id": null,
+  "confidence": null
+ }
+]
