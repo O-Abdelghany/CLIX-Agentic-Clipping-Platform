@@ -54,6 +54,8 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 
 37. **Gemma 4 thinking set to "minimal".** Measured on a real episode segment: by default Gemma 4 wrote 6,515 hidden "thinking" tokens and took 147 s for one Pass 2 answer; with `thinkingLevel: minimal` it took 12 s with the same answer format. Stage 2 on a 5-minute episode had taken 23 minutes. Gemini requests now time out after 180 s (then the backup takes over for that request); Ollama keeps 900 s. Change: `CLIX_GEMINI_THINKING`, `CLIX_GEMINI_TIMEOUT`. The answer-key test should check that minimal thinking does not lower quality.
 
+38. **A one-sentence clip cannot pass "Complete moment"** (code caps it at 2). Found on a real episode: "It's very inspiring الحقيقة." (1.7 s) was tagged as an opinion moment and passed. The Pass 2 prompt now says a moment is usually several sentences and a single strong line is a hook candidate, not a moment. This is not a fixed-length rule (the rubric has none); it follows rubric B4, which needs a setup and a landing.
+
 ## Code
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.

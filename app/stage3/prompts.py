@@ -27,7 +27,7 @@ CORE
 - hook: does the FIRST sentence grab a viewer scrolling past, and do the first ~30 seconds stay engaging?
 - self_contained: does it make sense with no earlier context and stay on one topic? Red flags: "as I said earlier", unexplained "he"/"that".
 - value: does the viewer get an insight, advice, a surprising fact, or a strong opinion?
-- complete: setup and a landing that fits the type (story: the ending; joke: the punchline; advice: the takeaway; opinion: claim plus reason; debate: a point and a response). Not left hanging.
+- complete: a setup AND a separate landing that fits the type (a single remark has neither) (story: the ending; joke: the punchline; advice: the takeaway; opinion: claim plus reason; debate: a point and a response). Not left hanging.
 BOOSTERS (absence is not a failure; a flat voice with great content is fine)
 - energy: how lively the delivery is.
 - reactions: laughter, "wow", gasps, challenges, or a quiet serious response.

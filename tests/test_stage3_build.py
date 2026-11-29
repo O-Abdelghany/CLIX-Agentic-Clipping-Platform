@@ -142,3 +142,19 @@ class RunStage3Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SingleSentenceTests(unittest.TestCase):
+    """Real run: Pass 2 tagged "It's very inspiring الحقيقة." (1.7 s) as an opinion moment and
+    it passed. One sentence cannot have both a setup and a landing (rubric B4)."""
+
+    def test_single_sentence_clip_cannot_pass_complete(self):
+        data = make_data(20)
+        s = data.sentences
+        segment = Segment(id="SEG01", start_id=sid(1), end_id=sid(20), start=s[0].start, end=s[19].end,
+                          title="t", summary="s", kind="main")
+        ctx = Stage3Context(data, [segment], [SegmentDetail(segment_id="SEG01", ad=False)])
+        fake = FakeModel({"ScoringOutput": [scores(complete=4)]})
+        clip, _ = build_clip(stored("SEG01-M01", 5, 5), ctx, segment, "fake", fake)
+        self.assertEqual(clip.scores["complete"].score, 2)
+        self.assertEqual(clip.status, "fail")
