@@ -69,7 +69,13 @@ def check_times(data, report: CheckReport) -> None:
             if (w.start is None) != (w.end is None):
                 report.add(3, "error", f"word {w.text!r} has only one of start/end",
                            s.sentence_id)
+    zero_length = []
     for item_id, start, end in _timed_items(data):
+        if 0 <= start == end <= duration:
+            # No length (start == end): common for single words from Whisper. The Stage 1
+            # team's own check allows it, so this is a warning, collected into one line.
+            zero_length.append(item_id)
+            continue
         if not (0 <= start < end <= duration):
             # Report word problems under their sentence ID, so they are easy to find.
             report.add(
@@ -77,6 +83,9 @@ def check_times(data, report: CheckReport) -> None:
                 f"bad time range {start}-{end} (episode is 0-{duration})",
                 item_id.split(" word ")[0],
             )
+    if zero_length:
+        report.add(3, "warning", f"{len(zero_length)} item(s) have no length (start == end), "
+                   f"e.g. {', '.join(zero_length[:5])}")
 
 
 def check_ids_and_order(data, report: CheckReport) -> None:

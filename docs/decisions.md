@@ -50,6 +50,8 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 34. **Takeover rule:** when Gemini says the daily free quota is used up, the rest of the run goes to Ollama (one console line says so). For a temporary "busy" that does not clear after the waits, only that request goes to Ollama. If Ollama is not reachable either, the job stops with a "quota" error.
 35. **Every saved output is labelled with the model that made it** (`model` on segments, segment files, moments and clips; `models_used` in stage2/index.json; `model` per clip in stage3/index.json). Stage 4 can use this to make sure it judges with a different model.
 
+36. **Matched to the real Stage 1 output (team repo, 2026-11-29):** voice measurements may be `null` (pitch cannot be measured on seconds with no voiced sound; about 30–45% of points), and an item with no length (start == end, single Whisper words) is a warning, not an error, the same as the Stage 1 team's own check. All six episodes in the team repo now pass our checks.
+
 ## Code
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.

@@ -43,6 +43,10 @@ class SignalIndex:
         self.points = {}  # speaker -> list of (start, end, score)
         self.scores = {}  # speaker -> all scores
         for spk, pts in by_speaker.items():
+            # A point needs both loudness and speed; missing measurements (null) are skipped.
+            pts = [p for p in pts if p.loudness is not None and p.speaking_speed is not None]
+            if not pts:
+                continue
             loud, speed = _z([p.loudness for p in pts]), _z([p.speaking_speed for p in pts])
             scored = [(p.start, p.end, (a + b) / 2) for p, a, b in zip(pts, loud, speed)]
             self.points[spk] = scored

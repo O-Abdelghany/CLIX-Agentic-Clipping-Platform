@@ -56,15 +56,16 @@ class VoicePoint(_Record):
     speaker_id: str
     start: float
     end: float
-    loudness: float
-    speaking_speed: float
-    pitch_variation: float
+    # None when the tool could not measure it for that second (e.g. no voiced sound for pitch)
+    loudness: float | None
+    speaking_speed: float | None
+    pitch_variation: float | None
     confidence: float | None
 
 
 class VoiceFile(_Record):
     units: dict[str, str]
-    speaker_averages: dict[str, dict[str, float]] = {}
+    speaker_averages: dict[str, dict[str, float | None]] = {}
     points: list[VoicePoint]
 
 
