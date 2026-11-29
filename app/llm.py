@@ -63,6 +63,10 @@ class LLMRateLimitError(LLMError):
     """The provider kept saying "too many requests" and no fallback worked."""
 
 
+class LLMConnectionError(LLMError):
+    """The model server could not be reached or did not answer in time."""
+
+
 class HTTPStatusError(LLMError):
     def __init__(self, status: int, body: str, headers: dict):
         super().__init__(f"HTTP {status}: {body[:300]}")
@@ -103,6 +107,10 @@ class LLMConfig:
     gemini_api_key: str | None = field(default=None, repr=False)  # never printed
     gemini_model: str = "gemma-4-26b-a4b-it"
     gemini_json_mode: bool = False  # Gemma on the Gemini API may not support JSON mode
+    # Gemma 4 "thinks" for thousands of tokens by default (~150 s per Pass 2 call);
+    # "minimal" measured ~12 s with the same answer format. "" = the model's default.
+    gemini_thinking: str = "minimal"
+    gemini_timeout: float = 180.0  # seconds per Gemini request; then retry / fall back
     ollama_url: str = "http://localhost:11434"
     ollama_model: str | None = None  # the tag depends on what each person pulled
     ollama_num_ctx: int = 16384
@@ -131,6 +139,8 @@ class LLMConfig:
             gemini_api_key=env("GEMINI_API_KEY") or None,
             gemini_model=env("CLIX_GEMINI_MODEL", cls.gemini_model),
             gemini_json_mode=_flag(env("CLIX_GEMINI_JSON_MODE")),
+            gemini_thinking=env("CLIX_GEMINI_THINKING", cls.gemini_thinking).strip(),
+            gemini_timeout=number("CLIX_GEMINI_TIMEOUT", float, cls.gemini_timeout),
             ollama_url=env("CLIX_OLLAMA_URL", cls.ollama_url).rstrip("/"),
             ollama_model=env("CLIX_OLLAMA_MODEL") or None,
             ollama_num_ctx=number("CLIX_OLLAMA_NUM_CTX", int, cls.ollama_num_ctx),
@@ -165,7 +175,7 @@ def _post_json(url: str, payload: dict, headers: dict, timeout: float) -> dict:
         raise LLMError(f"provider sent a reply that is not JSON: {exc}") from None
     except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError,
             ValueError) as exc:
-        raise LLMError(f"could not reach the model server ({url}): {exc}") from None
+        raise LLMConnectionError(f"could not reach the model server ({url}): {exc}") from None
 
 
 def _sleep(seconds: float) -> None:
@@ -184,8 +194,10 @@ def _gemini_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
                      "generationConfig": {"temperature": 0}}
     if cfg.gemini_json_mode:
         payload["generationConfig"]["responseMimeType"] = "application/json"
+    if cfg.gemini_thinking:
+        payload["generationConfig"]["thinkingConfig"] = {"thinkingLevel": cfg.gemini_thinking}
     reply = _post_json(f"{GEMINI_URL}/{cfg.gemini_model}:generateContent", payload,
-                       {"x-goog-api-key": cfg.gemini_api_key}, cfg.timeout)
+                       {"x-goog-api-key": cfg.gemini_api_key}, cfg.gemini_timeout)
     try:
         candidates = reply.get("candidates") or []
         first = candidates[0] if candidates else {}
@@ -304,6 +316,12 @@ def _send(prompt: str, system: str | None, cfg: LLMConfig) -> tuple[str, LLMConf
     while True:
         try:
             return _SENDERS[cfg.provider](prompt, system, cfg), cfg
+        except LLMConnectionError as err:
+            # No answer in time (or no connection): one request to the backup, if there is one.
+            if cfg.fallback == "ollama" and cfg.provider != "ollama":
+                _announce(f"{label(cfg)}: {err}. Using {label(_as_ollama(cfg))} for this request.")
+                return _fall_back(prompt, system, cfg, "no answer in time")
+            raise
         except HTTPStatusError as err:
             if err.status not in RETRY_STATUSES:
                 raise LLMError(f"{cfg.provider} request failed: HTTP {err.status}: "
@@ -377,7 +395,7 @@ def count_tokens(text: str, config: LLMConfig | None = None) -> int:
         raise LLMError("GEMINI_API_KEY is not set")
     reply = _post_json(f"{GEMINI_URL}/{cfg.gemini_model}:countTokens",
                        {"contents": [{"role": "user", "parts": [{"text": text}]}]},
-                       {"x-goog-api-key": cfg.gemini_api_key}, cfg.timeout)
+                       {"x-goog-api-key": cfg.gemini_api_key}, cfg.gemini_timeout)
     try:
         # proto3 JSON leaves out zero values, so an empty text gives {}.
         return int(reply.get("totalTokens", 0))

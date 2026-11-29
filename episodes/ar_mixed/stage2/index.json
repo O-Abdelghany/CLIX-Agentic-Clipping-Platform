@@ -1,0 +1,118 @@
+{
+ "episode_id": "ar_mixed",
+ "segments": [
+  {
+   "id": "SEG01",
+   "start": 0.0,
+   "end": 29.44,
+   "title": "The need for safety conversations",
+   "thread": "SAFE mission",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG01-M01"
+   ],
+   "file": "segments/SEG01.json"
+  },
+  {
+   "id": "SEG02",
+   "start": 29.42,
+   "end": 126.4,
+   "title": "The evolution of SAFE",
+   "thread": "SAFE mission",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG02-M01",
+    "SEG02-M02",
+    "SEG02-M03"
+   ],
+   "file": "segments/SEG02.json"
+  },
+  {
+   "id": "SEG03",
+   "start": 126.0,
+   "end": 150.34,
+   "title": "Real-world impact",
+   "thread": "SAFE impact",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG03-M01"
+   ],
+   "file": "segments/SEG03.json"
+  },
+  {
+   "id": "SEG04",
+   "start": 150.34,
+   "end": 194.1,
+   "title": "Educational products",
+   "thread": "SAFE products",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG04-M01",
+    "SEG04-M02"
+   ],
+   "file": "segments/SEG04.json"
+  },
+  {
+   "id": "SEG05",
+   "start": 193.98,
+   "end": 237.08,
+   "title": "Changing the narrative",
+   "thread": "SAFE impact",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG05-M01",
+    "SEG05-M02"
+   ],
+   "file": "segments/SEG05.json"
+  },
+  {
+   "id": "SEG06",
+   "start": 236.96,
+   "end": 267.9,
+   "title": "A holistic movement",
+   "thread": "SAFE mission",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG06-M01"
+   ],
+   "file": "segments/SEG06.json"
+  },
+  {
+   "id": "SEG07",
+   "start": 267.7,
+   "end": 274.48,
+   "title": "Closing remarks",
+   "thread": null,
+   "kind": "outro",
+   "ad": false,
+   "moments": [
+    "SEG07-M01"
+   ],
+   "file": "segments/SEG07.json"
+  },
+  {
+   "id": "SEG08",
+   "start": 274.0,
+   "end": 300.0,
+   "title": "Product delivery models",
+   "thread": "SAFE products",
+   "kind": "main",
+   "ad": false,
+   "moments": [
+    "SEG08-M01"
+   ],
+   "file": "segments/SEG08.json"
+  }
+ ],
+ "models_used": [
+  "gemini/gemma-4-26b-a4b-it"
+ ],
+ "pass3_model": "gemini/gemma-4-26b-a4b-it",
+ "error_count": 0
+}

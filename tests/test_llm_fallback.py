@@ -86,3 +86,39 @@ class FallbackTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ThinkingAndTimeoutTests(unittest.TestCase):
+    """Gemma 4 on the Gemini API "thinks" for thousands of tokens by default (about 150 s per
+    Pass 2 call on a real episode); thinkingLevel "minimal" cut it to about 12 s."""
+
+    def setUp(self):
+        llm._exhausted.clear()
+        self.post = mock.patch.object(llm, "_post_json", return_value={
+            "candidates": [{"content": {"parts": [{"text": '{"ok": true}'}]}}]}).start()
+        self.addCleanup(mock.patch.stopall)
+
+    def test_minimal_thinking_and_short_gemini_timeout_by_default(self):
+        with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k"}, clear=True):
+            cfg = LLMConfig.from_env()
+        call_model("p", Answer, config=cfg)
+        _, payload, _, timeout = self.post.call_args.args
+        self.assertEqual(payload["generationConfig"]["thinkingConfig"], {"thinkingLevel": "minimal"})
+        self.assertEqual(timeout, cfg.gemini_timeout)
+        self.assertLess(cfg.gemini_timeout, cfg.timeout)
+
+    def test_thinking_setting_can_be_turned_off(self):
+        with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k", "CLIX_GEMINI_THINKING": ""}, clear=True):
+            cfg = LLMConfig.from_env()
+        call_model("p", Answer, config=cfg)
+        self.assertNotIn("thinkingConfig", self.post.call_args.args[1]["generationConfig"])
+
+    def test_gemini_timeout_falls_back_to_ollama(self):
+        def post(url, payload, headers, timeout):
+            if "generativelanguage" in url:
+                raise llm.LLMConnectionError("could not reach the model server: timed out")
+            return {"message": {"content": '{"ok": true}'}}
+        self.post.side_effect = post
+        with mock.patch.object(llm, "_sleep"), redirect_stderr(io.StringIO()):
+            call_model("p", Answer, config=CFG)
+        self.assertEqual(last_model(), "ollama/gemma4:e4b")

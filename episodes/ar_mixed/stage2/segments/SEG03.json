@@ -1,0 +1,67 @@
+{
+ "segment_id": "SEG03",
+ "ad": false,
+ "model": "gemini/gemma-4-26b-a4b-it",
+ "questions": [],
+ "moments": [
+  {
+   "type": "story",
+   "start_id": "S0018",
+   "end_id": "S0020",
+   "confidence": 0.9,
+   "parts": {
+    "setup": {
+     "start_id": "S0018",
+     "end_id": "S0018"
+    },
+    "point": {
+     "start_id": "S0019",
+     "end_id": "S0019"
+    },
+    "landing": {
+     "start_id": "S0020",
+     "end_id": "S0020"
+    }
+   },
+   "complete": true,
+   "cut_at_start": false,
+   "cut_at_end": false,
+   "hook_candidates": [
+    {
+     "sentence_id": "S0019",
+     "why": "It immediately presents powerful real-world impact stories regarding child protection.",
+     "makes_sense_alone": true,
+     "gives_away_answer": false
+    }
+   ],
+   "value": "Real-life testimonies showing how SAFE's training empowers parents, companies, and schools to protect children.",
+   "needs_context": [
+    {
+     "phrase": "الولى التريننج",
+     "sentence_id": "S0019",
+     "points_to": "S0003"
+    }
+   ],
+   "reactions": [],
+   "id": "SEG03-M01",
+   "segment_id": "SEG03",
+   "start": 126.0,
+   "end": 150.34,
+   "energy": {
+    "speaker_id": "SPK1",
+    "average_percentile": 40.7,
+    "peak_percentile": 90.0,
+    "peak_time": 134.0
+   },
+   "repaired": false,
+   "model": "gemini/gemma-4-26b-a4b-it"
+  }
+ ],
+ "unresolved_references": [
+  {
+   "ref_id": "SEG03-R1",
+   "phrase": "الولى التريننج",
+   "sentence_id": "S0019"
+  }
+ ]
+}

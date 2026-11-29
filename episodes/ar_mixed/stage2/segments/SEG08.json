@@ -1,0 +1,72 @@
+{
+ "segment_id": "SEG08",
+ "ad": false,
+ "model": "gemini/gemma-4-26b-a4b-it",
+ "questions": [
+  {
+   "question_id": "S0051",
+   "answer_start_id": "S0052",
+   "answer_end_id": "S0056"
+  }
+ ],
+ "moments": [
+  {
+   "type": "fact",
+   "start_id": "S0049",
+   "end_id": "S0056",
+   "confidence": 0.9,
+   "parts": {
+    "setup": {
+     "start_id": "S0049",
+     "end_id": "S0051"
+    },
+    "point": {
+     "start_id": "S0052",
+     "end_id": "S0054"
+    },
+    "landing": {
+     "start_id": "S0055",
+     "end_id": "S0056"
+    }
+   },
+   "complete": true,
+   "cut_at_start": false,
+   "cut_at_end": false,
+   "hook_candidates": [
+    {
+     "sentence_id": "S0052",
+     "why": "Directly states the B2C model used by the organization.",
+     "makes_sense_alone": true,
+     "gives_away_answer": false
+    }
+   ],
+   "value": "Explanation of SAFE's B2C and B2B product delivery models.",
+   "needs_context": [
+    {
+     "phrase": "the product",
+     "sentence_id": "S0049",
+     "points_to": "S0003"
+    },
+    {
+     "phrase": "الـ model",
+     "sentence_id": "S0053",
+     "points_to": "S0052"
+    }
+   ],
+   "reactions": [],
+   "id": "SEG08-M01",
+   "segment_id": "SEG08",
+   "start": 277.5,
+   "end": 300.0,
+   "energy": {
+    "speaker_id": "SPK1",
+    "average_percentile": 56.1,
+    "peak_percentile": 99.8,
+    "peak_time": 293.0
+   },
+   "repaired": false,
+   "model": "gemini/gemma-4-26b-a4b-it"
+  }
+ ],
+ "unresolved_references": []
+}

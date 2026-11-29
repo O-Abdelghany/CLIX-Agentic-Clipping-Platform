@@ -1,0 +1,168 @@
+{
+ "segment_id": "SEG02",
+ "ad": false,
+ "model": "gemini/gemma-4-26b-a4b-it",
+ "questions": [],
+ "moments": [
+  {
+   "type": "story",
+   "start_id": "S0006",
+   "end_id": "S0013",
+   "confidence": 0.9,
+   "parts": {
+    "setup": {
+     "start_id": "S0006",
+     "end_id": "S0007"
+    },
+    "point": {
+     "start_id": "S0010",
+     "end_id": "S0012"
+    },
+    "landing": {
+     "start_id": "S0013",
+     "end_id": "S0013"
+    }
+   },
+   "complete": true,
+   "cut_at_start": false,
+   "cut_at_end": false,
+   "hook_candidates": [
+    {
+     "sentence_id": "S0006",
+     "why": "It introduces a significant turning point in the organization's history.",
+     "makes_sense_alone": true,
+     "gives_away_answer": false
+    }
+   ],
+   "value": "The journey of SAFE from a small group of 25 families to impacting 15 million people.",
+   "needs_context": [
+    {
+     "phrase": "B2C model",
+     "sentence_id": "S0010",
+     "points_to": "S0010"
+    }
+   ],
+   "reactions": [],
+   "id": "SEG02-M01",
+   "segment_id": "SEG02",
+   "start": 29.42,
+   "end": 70.2,
+   "energy": {
+    "speaker_id": "SPK1",
+    "average_percentile": 36.1,
+    "peak_percentile": 95.6,
+    "peak_time": 51.0
+   },
+   "repaired": false,
+   "model": "gemini/gemma-4-26b-a4b-it"
+  },
+  {
+   "type": "fact",
+   "start_id": "S0012",
+   "end_id": "S0016",
+   "confidence": 0.9,
+   "parts": {
+    "setup": {
+     "start_id": "S0012",
+     "end_id": "S0012"
+    },
+    "point": {
+     "start_id": "S0015",
+     "end_id": "S0015"
+    },
+    "landing": {
+     "start_id": "S0016",
+     "end_id": "S0016"
+    }
+   },
+   "complete": true,
+   "cut_at_start": false,
+   "cut_at_end": false,
+   "hook_candidates": [
+    {
+     "sentence_id": "S0012",
+     "why": "It highlights the strategic shift into corporate mental health programs.",
+     "makes_sense_alone": true,
+     "gives_away_answer": false
+    }
+   ],
+   "value": "How SAFE works with corporations to implement safety and mental health policies.",
+   "needs_context": [
+    {
+     "phrase": "B2B",
+     "sentence_id": "S0012",
+     "points_to": "S0012"
+    }
+   ],
+   "reactions": [],
+   "id": "SEG02-M02",
+   "segment_id": "SEG02",
+   "start": 60.46,
+   "end": 99.22,
+   "energy": {
+    "speaker_id": "SPK1",
+    "average_percentile": 40.4,
+    "peak_percentile": 99.5,
+    "peak_time": 96.0
+   },
+   "repaired": false,
+   "model": "gemini/gemma-4-26b-a4b-it"
+  },
+  {
+   "type": "fact",
+   "start_id": "S0017",
+   "end_id": "S0017",
+   "confidence": 0.8,
+   "parts": {
+    "setup": {
+     "start_id": "S0017",
+     "end_id": "S0017"
+    },
+    "point": null,
+    "landing": {
+     "start_id": "S0017",
+     "end_id": "S0017"
+    }
+   },
+   "complete": true,
+   "cut_at_start": false,
+   "cut_at_end": false,
+   "hook_candidates": [
+    {
+     "sentence_id": "S0017",
+     "why": "It summarizes the broad scope of SAFE's current operations.",
+     "makes_sense_alone": true,
+     "gives_away_answer": false
+    }
+   ],
+   "value": "The expansion of SAFE's reach to include government partnerships and diverse social groups.",
+   "needs_context": [
+    {
+     "phrase": "B2C, B2B و B2G",
+     "sentence_id": "S0017",
+     "points_to": "S0017"
+    }
+   ],
+   "reactions": [],
+   "id": "SEG02-M03",
+   "segment_id": "SEG02",
+   "start": 99.0,
+   "end": 126.4,
+   "energy": {
+    "speaker_id": "SPK1",
+    "average_percentile": 29.8,
+    "peak_percentile": 80.5,
+    "peak_time": 124.0
+   },
+   "repaired": false,
+   "model": "gemini/gemma-4-26b-a4b-it"
+  }
+ ],
+ "unresolved_references": [
+  {
+   "ref_id": "SEG02-R1",
+   "phrase": "الحل",
+   "sentence_id": "S0006"
+  }
+ ]
+}
