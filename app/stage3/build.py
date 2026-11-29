@@ -15,7 +15,7 @@ Process (MDs/CLIX clip discovery plan and checkpoint.md, section 6):
 from app.config import CORE_PASS_MARK, REACTIONS_WEIGHT
 from app.llm import LLMError, LLMRateLimitError, last_model
 from app.schemas.stage2 import StoredMoment
-from app.schemas.stage3 import BOOSTERS, CORE, Clip, Piece, ScoringOutput
+from app.schemas.stage3 import BOOSTERS, CORE, Clip, Piece, Score, ScoringOutput
 from app.stage2.lines import CONTEXT_PREFIX, pass2_lines
 from app.stage3 import prompts
 from app.stage3.window import Stage3Context, Window, shape_window
@@ -115,6 +115,10 @@ def build_clip(moment: StoredMoment, ctx: Stage3Context, segment, episode_id: st
                 scores["hook"] = out.cold_open_hook
     pieces.append(Piece(role="main", start_id=window.start_id, end_id=window.end_id,
                         start=window.start, end=window.end))
+    if window.start_id == window.end_id and scores["complete"].score >= CORE_PASS_MARK:
+        # Rubric B4 needs a setup AND a landing; one sentence cannot hold both.
+        scores["complete"] = Score(score=CORE_PASS_MARK - 1, evidence=(
+            "code rule: the clip is a single sentence, so it cannot have both a setup and a landing"))
     core_pass = all(scores[name].score >= CORE_PASS_MARK for name in CORE)
     total = (sum(scores[name].score for name in CORE) + scores["energy"].score
              + REACTIONS_WEIGHT * scores["reactions"].score)

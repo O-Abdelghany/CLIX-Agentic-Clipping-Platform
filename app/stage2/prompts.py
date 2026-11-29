@@ -100,7 +100,9 @@ Meanings:
 - "ad": true if this segment is an ad or sponsor read.
 - questions: every real question and where its answer starts and ends; answer IDs null if
   the answer is not in these lines.
-- moment: the smallest complete unit worth a short clip. "landing" depends on type:
+- moment: the smallest complete unit worth a short clip on its own: usually several
+  sentences (often 20 seconds to 3 minutes), never a single remark. A strong single line
+  is a hook candidate inside a moment, not a moment. "landing" depends on type:
   story = the ending, joke = the punchline, advice = the takeaway, opinion = claim plus
   reason, debate = a point and a response. Any part may be null if it is missing.
   "complete": false if it has no proper ending (e.g. interrupted). "cut_at_start" /
