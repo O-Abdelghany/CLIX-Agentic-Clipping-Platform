@@ -52,6 +52,8 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 
 36. **Matched to the real Stage 1 output (team repo, 2026-11-29):** voice measurements may be `null` (pitch cannot be measured on seconds with no voiced sound; about 30–45% of points), and an item with no length (start == end, single Whisper words) is a warning, not an error, the same as the Stage 1 team's own check. All six episodes in the team repo now pass our checks.
 
+37. **Gemma 4 thinking set to "minimal".** Measured on a real episode segment: by default Gemma 4 wrote 6,515 hidden "thinking" tokens and took 147 s for one Pass 2 answer; with `thinkingLevel: minimal` it took 12 s with the same answer format. Stage 2 on a 5-minute episode had taken 23 minutes. Gemini requests now time out after 180 s (then the backup takes over for that request); Ollama keeps 900 s. Change: `CLIX_GEMINI_THINKING`, `CLIX_GEMINI_TIMEOUT`. The answer-key test should check that minimal thinking does not lower quality.
+
 ## Code
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.
