@@ -90,17 +90,30 @@ def detect(audio_path, *, cache=None, threshold=0.5):
     except ImportError as err:
         raise RuntimeError('pip install panns-inference torch to detect laughter and music') from err
     audio, _ = librosa.load(str(audio_path), sr=SR, mono=True)
-    sed = SoundEventDetection(checkpoint_path=None, device='cpu')
+    from app.stage1 import gpu
     index = {kind: labels.index(name) for kind, name in TARGETS.items()}
-    found = []
-    for start in range(0, len(audio), WINDOW * SR):
-        piece = audio[start:start + WINDOW * SR]
-        if len(piece) < SR:
+    devices = ['cuda', 'cpu'] if gpu.cuda_ok() else ['cpu']
+    for device in devices:
+        sed = None
+        try:
+            sed = SoundEventDetection(checkpoint_path=None, device=device)
+            found = []
+            for start in range(0, len(audio), WINDOW * SR):
+                piece = audio[start:start + WINDOW * SR]
+                if len(piece) < SR:
+                    break
+                frames = sed.inference(piece[None, :])[0]        # (frames, 527)
+                fps = frames.shape[0] / (len(piece) / SR)
+                for kind, idx in index.items():
+                    found += events_from_probs(frames[:, idx], fps, kind, threshold=threshold, offset=start / SR)
             break
-        frames = sed.inference(piece[None, :])[0]        # (frames, 527)
-        fps = frames.shape[0] / (len(piece) / SR)
-        for kind, idx in index.items():
-            found += events_from_probs(frames[:, idx], fps, kind, threshold=threshold, offset=start / SR)
+        except Exception as err:
+            if device == 'cpu':
+                raise
+            print(f'PANNs could not use the GPU ({err}); using the CPU.')
+        finally:
+            del sed
+            gpu.free_gpu()   # free the GPU before the next model loads
     events = join_across_windows(found)
     if cache:
         Path(cache).parent.mkdir(parents=True, exist_ok=True)

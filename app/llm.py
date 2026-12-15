@@ -233,6 +233,20 @@ def _ollama_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
 _SENDERS = {"gemini": _gemini_text, "ollama": _ollama_text}
 
 
+def unload_ollama(config: LLMConfig | None = None) -> bool:
+    """Ask Ollama to take its model out of GPU memory now (keep_alive 0), so Stage 1 of
+    the next video has the whole GPU. Does nothing when Ollama is not in use, and never
+    raises: a model left loaded only costs memory. True when Ollama confirmed."""
+    try:
+        cfg = config or LLMConfig.from_env()
+        if not cfg.ollama_model or "ollama" not in (cfg.provider, cfg.fallback):
+            return False
+        _post_json(f"{cfg.ollama_url}/api/generate", {"model": cfg.ollama_model, "keep_alive": 0}, {}, 30)
+        return True
+    except LLMError:
+        return False
+
+
 def _details(err: HTTPStatusError) -> list:
     try:
         details = json.loads(err.body).get("error", {}).get("details", [])

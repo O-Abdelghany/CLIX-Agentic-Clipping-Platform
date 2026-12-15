@@ -11,7 +11,7 @@ import json
 import sys
 from pathlib import Path
 
-from app.llm import LLMRateLimitError, call_model
+from app.llm import LLMRateLimitError, call_model, unload_ollama
 from app.schemas.stage2 import StageError
 from app.stage2.detail import run_pass2
 from app.stage2.link import run_pass3
@@ -42,6 +42,10 @@ def run_stage2(episode_dir, ask=call_model) -> tuple[Path, list[StageError]]:
         (out / "errors.json").write_text(
             json.dumps([e.model_dump() for e in errors], ensure_ascii=False, indent=1), encoding="utf-8")
         return out, errors
+    finally:
+        # Free the GPU for Stage 1 of the next video. Only the real model loads anything into Ollama.
+        if ask is call_model:
+            unload_ollama()
     errors = errors + errors2 + errors3
     write_stage2(episode_dir, skeleton, entities, links, details, errors, pass3_model)
     return out, errors
