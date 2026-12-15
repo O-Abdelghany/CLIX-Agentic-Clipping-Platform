@@ -28,21 +28,12 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 
 ## Stage 3
 
-16. **Pre-ranking in code, then the model scores at most 20 candidates per episode.** Claude's call. Scoring every moment (often 100+) would use the whole free daily quota. The code pre-score uses only Stage 2 hints: complete, landing present, a usable hook candidate, value present, reactions count, energy peak. Change: `STAGE3_MAX_CANDIDATES`.
-17. **Silence and music trim: anything longer than 1.0 s is cut down to 0.3 s.** Claude's call (open decision "silence threshold"). Keeps short pauses for joke timing; cuts dead air. Change: `TRIM_MIN_SECONDS`, `TRIM_KEEP_SECONDS`.
-18. **Context extension: follow `needs_context` links back at most 20 s.** Claude's call. Farther back would make a different clip; the Self-contained score and the title must handle it instead (matches the worked example). Change: `MAX_CONTEXT_EXTENSION_SECONDS`.
-19. **Ads: a candidate that overlaps an ad segment is shrunk to the side without the ad if the moment still fits; otherwise rejected.** Claude's call; window rule A3 says "no ad reads".
-20. **Pass mark: every core criterion ≥ 3 out of 5.** Claude's call (open decision). A clip with one weak core area fails, matching "the clip fails if these score low".
-21. **Reactions count double.** From the rubric ("a starting guess"). Total = 4 core + energy + 2 × reactions (max 35). Change: `REACTIONS_WEIGHT`.
-22. **Cold open only when the natural opening is weak** (the model's opening hook score < 3) **and** a hook candidate exists that makes sense alone and does not give away the answer. Claude's call, following the rubric's suggestion.
-23. **Scoring is one model call per candidate** that returns the six scores with evidence, the title, and the cold-open choice. Claude's call: fewer calls on the free tier; code checks every ID and the cold-open rules.
-24. **Stage 3 keeps every clip it scored**, marked pass or fail, sorted by total. Stage 4 does the final ranking. Revision with Stage 4 feedback is supported (`feedback` argument) but Stage 4 itself is not built yet.
+Stage 3 code was removed on 2026-12-15 because its design is changing. Decisions 16–24, 30 and 38 (candidate pre-ranking, trims, context extension, ads, pass mark, reactions weight, cold open, scoring call, keep-all clips, mid-answer start, one-sentence clips) applied to that code; read them in git history (commit `a716f0d` and follow-ups) when the new Stage 3 is designed.
 
 27. **Pass 1 boundary mistakes are fixed in code, not with another model call,** when every ID exists (gaps closed, overlaps trimmed, each segment keeps its start). Only unknown IDs trigger a retry. Claude's call: saves free-tier requests; code handles numbers, the model handles meaning.
 28. **Titles are written in the language most of the clip is spoken in** (usually Egyptian Arabic). Summaries and Stage 2 titles are in English so the whole team can read and debug them. Claude's call.
 
-29. **When the free quota runs out, the job stops** (a "quota" stage error) instead of sending more requests that will fail. Stage 3 keeps the clips it already built. Run again when the quota resets.
-30. **A clip that starts mid-answer is moved back to its question only if the question is at most 60 s earlier;** otherwise it keeps its start and gets a flag for scoring. Claude's call: rule C1 says check that it still makes sense, not always rewind.
+29. **When the free quota runs out, the job stops** (a "quota" stage error) instead of sending more requests that will fail. Run again when the quota resets.
 31. **The merge step never joins an ad segment with a content segment.**
 32. **Retries can stack:** the model gateway retries once when the answer is not valid JSON, and each pass retries once when IDs are wrong, so one window or segment can take up to 4 requests in the worst case.
 
@@ -54,9 +45,7 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 
 37. **Gemma 4 thinking set to "minimal".** Measured on a real episode segment: by default Gemma 4 wrote 6,515 hidden "thinking" tokens and took 147 s for one Pass 2 answer; with `thinkingLevel: minimal` it took 12 s with the same answer format. Stage 2 on a 5-minute episode had taken 23 minutes. Gemini requests now time out after 180 s (then the backup takes over for that request); Ollama keeps 900 s. Change: `CLIX_GEMINI_THINKING`, `CLIX_GEMINI_TIMEOUT`. The answer-key test should check that minimal thinking does not lower quality.
 
-38. **A one-sentence clip cannot pass "Complete moment"** (code caps it at 2). Found on a real episode: "It's very inspiring الحقيقة." (1.7 s) was tagged as an opinion moment and passed. The Pass 2 prompt now says a moment is usually several sentences and a single strong line is a hook candidate, not a moment. This is not a fixed-length rule (the rubric has none); it follows rubric B4, which needs a setup and a landing.
-
 ## Code
 
-25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.
+25. **LangGraph only connects the stages** (currently Stage 2 only); all work is in normal functions that can run without it.
 26. **Every pass takes an `ask` function** (default: `app.llm.call_model`), so tests use a fake model and never touch the network.

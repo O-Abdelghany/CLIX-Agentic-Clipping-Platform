@@ -4,10 +4,8 @@ import json
 import unittest
 
 from app.stage2.run import run_stage2
-from app.stage3.run import load_clips, run_stage3
 from tests.helpers import FakeModel, FixtureCopy
 from tests.test_stage2_run import PASS1, pass2
-from tests.test_stage3_build import scores
 
 LABEL = "fake/test-model"
 
@@ -33,12 +31,6 @@ class ModelLabelTests(unittest.TestCase):
         seg2 = self.read("segments/SEG02.json")
         self.assertEqual(seg2["model"], LABEL)
         self.assertEqual(seg2["moments"][0]["model"], LABEL)
-
-    def test_clips_are_labelled(self):
-        folder, _, _ = run_stage3(self.fx.episode, ask=FakeModel({"ScoringOutput": [scores()]}))
-        self.assertEqual(load_clips(self.fx.episode)[0].model, LABEL)
-        index = json.loads((folder / "index.json").read_text(encoding="utf-8"))
-        self.assertEqual(index[0]["model"], LABEL)
 
 
 if __name__ == "__main__":
