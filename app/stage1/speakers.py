@@ -40,7 +40,21 @@ def diarize(audio_path, *, hf_token, cache=None, num_speakers=None):
     import torch
     audio, sr = librosa.load(str(audio_path), sr=16000, mono=True)
     kwargs = {'num_speakers': num_speakers} if num_speakers else {}
-    output = pipeline({'waveform': torch.from_numpy(audio)[None, :], 'sample_rate': sr}, **kwargs)
+    data = {'waveform': torch.from_numpy(audio)[None, :], 'sample_rate': sr}
+    from app.stage1 import gpu
+    output = None
+    if gpu.cuda_ok():
+        try:
+            pipeline.to(torch.device('cuda'))
+            output = pipeline(data, **kwargs)
+        except Exception as err:
+            print(f'pyannote could not use the GPU ({err}); using the CPU.')
+            pipeline.to(torch.device('cpu'))
+            gpu.free_gpu()
+    if output is None:
+        output = pipeline(data, **kwargs)
+    del pipeline
+    gpu.free_gpu()   # free the GPU before the next Stage 1 model loads
     pairs = [(turn.start, turn.end, speaker) for turn, speaker in output.speaker_diarization]
     turns = turns_from_pairs(pairs)
     if cache:

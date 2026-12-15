@@ -158,16 +158,38 @@ def clamp(result, duration):
 
 
 def transcribe_local(audio_path, *, language=None, prompt=None, model_size='large-v3'):
-    """Fallback on your own computer with faster-whisper (free, slow on CPU)."""
+    """Fallback on your own computer with faster-whisper (free). Runs on the GPU
+    (float16) when there is one; if the GPU fails, runs again on the CPU (int8)."""
     try:
         from faster_whisper import WhisperModel
     except ImportError as err:
         raise RuntimeError('pip install faster-whisper to use the local fallback') from err
-    model = WhisperModel(model_size, device='cpu', compute_type='int8')
-    segs, info = model.transcribe(str(audio_path), language=language, initial_prompt=prompt,
-                                  word_timestamps=True, vad_filter=True)
-    segments = [{'start': s.start, 'end': s.end, 'text': s.text.strip(),
-                 'confidence': round(math.exp(s.avg_logprob), 4),
-                 'words': [{'word': w.word, 'start': w.start, 'end': w.end, 'probability': w.probability} for w in s.words]}
-                for s in segs]
+    from app.stage1.gpu import add_cuda_dlls, free_gpu
+    add_cuda_dlls()
+    try:
+        import ctranslate2
+        gpu = ctranslate2.get_cuda_device_count() > 0
+    except Exception:
+        gpu = False
+    runs = [('cuda', 'float16'), ('cpu', 'int8')] if gpu else [('cpu', 'int8')]
+    for device, compute_type in runs:
+        model = segs = None
+        try:
+            model = WhisperModel(model_size, device=device, compute_type=compute_type)
+            segs, info = model.transcribe(str(audio_path), language=language, initial_prompt=prompt,
+                                          word_timestamps=True, vad_filter=True)
+            # The real work happens while reading `segs`, so GPU errors show up here.
+            segments = [{'start': s.start, 'end': s.end, 'text': s.text.strip(),
+                         'confidence': round(math.exp(s.avg_logprob), 4),
+                         'words': [{'word': w.word, 'start': w.start, 'end': w.end, 'probability': w.probability}
+                                   for w in s.words]}
+                        for s in segs]
+            break
+        except Exception as err:
+            if device == 'cpu':
+                raise
+            print(f'faster-whisper could not use the GPU ({err}); using the CPU.')
+        finally:
+            del model, segs
+            free_gpu()
     return {'language': info.language, 'segments': [s for s in segments if s['words']]}, []
