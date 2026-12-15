@@ -2,9 +2,9 @@
 
     python -m app.graph.pipeline episodes/<episode_id>
 
-Graph: START -> stage2 -> (stop if the Stage 1 files failed their checks) -> stage3 -> END.
-Stage 4 (independent clip check, feedback loop to Stage 3 via app.stage3.run.revise_clips)
-will be added as a node after stage3.
+Graph: START -> stage2 -> END.
+Stage 3 was removed on 2026-12-15 because its design is changing. The new Stage 3 will be
+added as a node after stage2 (skipped when the Stage 1 files failed their checks).
 """
 
 import sys
@@ -15,15 +15,12 @@ from langgraph.graph import END, START, StateGraph
 
 from app.llm import call_model
 from app.stage2.run import run_stage2
-from app.stage3.run import run_stage3
 
 
 class PipelineState(TypedDict, total=False):
     episode_dir: str
     stage2_errors: list[str]
-    stage3_errors: list[str]
     stopped: bool
-    clip_count: int
 
 
 def build_graph(ask=call_model):
@@ -32,22 +29,15 @@ def build_graph(ask=call_model):
         stopped = any(e.step in ("stage1 checks", "quota") for e in errors)
         return {"stage2_errors": [f"{e.step}: {e.message}" for e in errors], "stopped": stopped}
 
-    def stage3(state: PipelineState) -> PipelineState:
-        _, clips, errors = run_stage3(state["episode_dir"], ask=ask)
-        return {"stage3_errors": [f"{e.step}: {e.message}" for e in errors], "clip_count": len(clips)}
-
     graph = StateGraph(PipelineState)
     graph.add_node("stage2", stage2)
-    graph.add_node("stage3", stage3)
     graph.add_edge(START, "stage2")
-    graph.add_conditional_edges("stage2", lambda s: END if s.get("stopped") else "stage3")
-    graph.add_edge("stage3", END)
+    graph.add_edge("stage2", END)
     return graph.compile()
 
 
 def run_pipeline(episode_dir, ask=call_model) -> PipelineState:
-    return build_graph(ask).invoke({"episode_dir": str(Path(episode_dir)), "stopped": False,
-                                    "clip_count": 0})
+    return build_graph(ask).invoke({"episode_dir": str(Path(episode_dir)), "stopped": False})
 
 
 def main(argv: list[str]) -> int:
@@ -63,9 +53,7 @@ def main(argv: list[str]) -> int:
     if state.get("stopped"):
         print("Stopped: fix the Stage 1 files, or wait for the free quota to reset.")
         return 1
-    print(f"Stage 3: {state.get('clip_count', 0)} clip(s) scored; "
-          f"{len(state.get('stage3_errors', []))} candidate(s) rejected or failed.")
-    print(f"Results: {Path(argv[0]) / 'stage3' / 'index.json'}")
+    print(f"Results: {Path(argv[0]) / 'stage2' / 'index.json'}")
     return 0
 
 

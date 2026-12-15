@@ -1,10 +1,8 @@
-# CLIX implementation overview (Stages 2 and 3)
+# CLIX implementation overview (Stage 2)
 
 A guide for the team: what was built, where it lives, and how the pieces fit.
 Design reasons are in the design docs (`MDs/`); every choice made while building is in
-[`docs/decisions.md`](decisions.md). Status: Stages 2 and 3 work end to end. They have been
-tested with a fake model, and with the real model on a 1-minute made-up episode. A real
-episode, the answer key and Stage 4 are next.
+[`docs/decisions.md`](decisions.md). Status: Stage 2 works end to end. It has been tested with a fake model and with the real model. Stage 3 code was removed on 2026-12-15 because its design is changing; the old version is in git history (commit `a716f0d`).
 
 ## 1. The big picture
 
@@ -24,17 +22,7 @@ episode, the answer key and Stage 4 are next.
   └──────────────────────────── writes stage2/ (the episode map) ──────────────────┘
             │
             ▼
-  ┌─────────────────────── STAGE 3: build and score clips ─────────────────────────┐
-  │ candidates [code]  rank moments by Stage 2 hints, keep the top 20               │
-  │ window     [code]  rubric rules: full sentences, Q&A complete, no ads,          │
-  │                    context up to 20 s back, trim silence/music > 1 s            │
-  │ score      [model] 6 scores with evidence, title, optional cold open            │
-  │ rules      [code]  pass mark, cold-open checks, total score, clip record        │
-  └──────────────────────────── writes stage3/ (ranked clips) ─────────────────────┘
-            │
-            ▼
-        Stage 4 (not built yet): an independent "fresh viewer" sends feedback;
-        Stage 3 revises (app/stage3/run.py: revise_clips), max 3 rounds.
+        Stage 3 (being redesigned): build and score clips from the episode map.
 ```
 
 **[code]** steps are plain Python with exact rules. **[model]** steps call the language model
@@ -61,14 +49,13 @@ CLIX Code/
 │   ├── decisions.md          every choice made while building, with alternatives
 │   └── superpowers/          design notes and step-by-step plans for each build step
 ├── app/
-│   ├── config.py             all tunable numbers (window size, trims, pass mark...)
+│   ├── config.py             all tunable numbers (window size, workers...)
 │   ├── llm.py                THE ONLY PLACE THAT CALLS A MODEL: Gemini API, Ollama backup,
 │   │                         waits on rate limits, retries invalid answers, labels models
 │   ├── text.py               text normalising for comparisons (Arabic diacritics, punctuation)
 │   ├── schemas/              Pydantic formats ("what each file / answer must look like")
 │   │   ├── stage1.py         the 5 Stage 1 files
-│   │   ├── stage2.py         Pass 1/2/3 answers + what Stage 2 saves
-│   │   └── stage3.py         scoring answer + the Clip record
+│   │   └── stage2.py         Pass 1/2/3 answers + what Stage 2 saves
 │   ├── stage2/
 │   │   ├── prep.py           load stage1/ and run checks 1-2   (python -m app.stage2.prep)
 │   │   ├── checks.py         checks 3-11 from the Stage 1 checklist
@@ -83,12 +70,7 @@ CLIX Code/
 │   │   ├── link.py           Pass 3: links, fills needs_context.points_to
 │   │   ├── store.py          write/read stage2/ files
 │   │   └── run.py            all of Stage 2 for one episode   (python -m app.stage2.run)
-│   ├── stage3/
-│   │   ├── window.py         rubric window rules (code only)
-│   │   ├── prompts.py        the scoring instructions
-│   │   ├── build.py          candidates, scoring call, cold open, totals
-│   │   └── run.py            all of Stage 3 + revision loop    (python -m app.stage3.run)
-│   └── graph/pipeline.py     LangGraph: Stage 2 → Stage 3      (python -m app.graph.pipeline)
+│   └── graph/pipeline.py     LangGraph: Stage 2 (Stage 3 later) (python -m app.graph.pipeline)
 └── tests/                    175 unittest tests; every model call is faked
     ├── helpers.py            FakeModel, a synthetic episode builder, a fixture copier
     ├── fixtures/synthetic_001/stage1/   a tiny made-up Stage 1 delivery (Arabic + English)
@@ -108,11 +90,7 @@ episodes/<id>/
 │   ├── links.json          refers_to / answers / continues / sets_up
 │   ├── errors.json         problems (empty when all went well)
 │   └── segments/SEG01.json questions, moments (with energy, reactions), references
-└── stage3/
-    ├── index.json          clips ranked: passing first, then by total score
-    ├── clips/CLIP01.json   pieces in play order, title, edits, 6 scores with evidence,
-    │                       flags, notes for Stage 4, model
-    └── errors.json         candidates rejected (e.g. "overlaps an ad") or failed
+└── stage3/  (comes back with the new Stage 3)
 ```
 
 ## 4. Each step in a few lines
@@ -149,12 +127,6 @@ speaker's earlier reactions. It is `null` when there is too little data, never i
 "that company with the motorbike" pointing back to S0041. Code proposes "continues" pairs from
 shared thread names, checks the direction of every link, and fills `points_to`.
 
-**Stage 3** (`window.py`, `build.py`). Code picks the 20 most promising moments and shapes each
-window with the rubric rules. One model call per clip gives 6 scores (1–5) with evidence and a
-title, and may suggest a cold open. A cold open is used only when the natural opening is weak,
-and only with a hook that makes sense alone and does not give away the answer. A clip passes
-when all 4 core scores are 3 or higher. Total = core + energy + 2 × reactions (max 35).
-
 **Model gateway** (`llm.py`). The default is Google's Gemini API free tier with
 `gemma-4-26b-a4b-it`. It waits and retries on "too many requests" or "busy". It asks once more
 when an answer is not valid. When the daily free quota ends, local Ollama (`gemma4:e4b`) takes
@@ -167,18 +139,17 @@ pip install -r requirements.txt
 python -m unittest discover tests                    # all tests, offline
 python -m app.llm check                              # does my key / backup work?
 python -m app.stage2.prep episodes/<id>         # check a Stage 1 delivery
-python -m app.graph.pipeline episodes/<id>         # Stage 2 then Stage 3
+python -m app.graph.pipeline episodes/<id>         # Stage 2 (through LangGraph)
 ```
 
-One 2-hour episode needs about 60 model requests (Pass 1 ≈ 5 windows + merge, Pass 2 ≈ 30
-segments, Pass 3 ≈ 1, Stage 3 ≤ 20).
+One 2-hour episode needs about 40 model requests for Stage 2 (Pass 1 ≈ 5 windows + merge, Pass 2 ≈ 30 segments, Pass 3 ≈ 1).
 
 ## 6. How the code is tested
 
 - Every model call is faked (`tests/helpers.py: FakeModel`), so tests run offline in a few
   seconds and give the same result every time.
 - Tests build small episodes with known answers, then break one thing per test: an unknown
-  ID, a gap between segments, an ad inside a clip, the quota running out. Each test checks
+  ID, a gap between segments, an ad inside a moment, the quota running out. Each test checks
   that the code reacts correctly.
 - After each part, a fresh reviewer read the whole change, and every real problem it found was
   fixed with a test that failed first.
