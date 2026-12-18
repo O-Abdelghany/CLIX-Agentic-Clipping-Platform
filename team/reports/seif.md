@@ -2,6 +2,28 @@
 
 Status, questions and proposals for ammar, newest first. Only Seif's Claude writes here (format in `team/README.md`).
 
+## 2026-12-18 — Move to the repo kit + ABtalks collection
+Status: blocked (ABtalks waits for the spot-check re-listen; no share file yet)
+What happened:
+- Moved to the repo kit v1.1 in `D:\clix_kit\data_kit` (data moved from the old zip kit `E:\clix_kit`).
+  `check`: all OK. `upgrade`: nothing to re-run. The old kit had never reached match/spot-check,
+  so there were no old yes/no answers to keep.
+- ABtalks (Arabic episodes): 25 episodes used (20 top + 5 normal). find-clips: 2,318 candidates.
+  get-clips: 2,312 downloaded, 6 failed. match: **73 kept clips, 71 distinct moments**
+  (also 36 too_short, 20 full_reupload, 19 teaser, 5 episode_trailer, 4 compilation, 2,155 no_match).
+- Fan/clipper accounts with candidates: 3 (`@anasbupdatess` fan, plus shared pages `@funnyarabicclipss`
+  and `@abdo48848`). Official: `@ABtalks`, `@ABtalksclips` (YouTube + TikTok); host `@anasbukhash`.
+- Spot-check, first pass: yes on rows 5, 7, 8, 9; "no" on 1, 2, 3, 4, 6, 10 (Seif: "same context, not
+  exact"). All 6 "no" rows are the ones where the match starts **inside** the clip (clip starts at
+  4-55 s); all 4 "yes" rows start at 0 s. Rows 1, 2, 3, 6, 10 have auto scores 0.77-0.96. Likely
+  cause: we listened from the clip's start, not from the matched second. Re-listen from the matched
+  second is pending; not packaged until then (kit rule).
+- عقلية / Moneim: not started yet.
+- Stage 1 readiness check (newer inbox task): not started yet.
+Questions for ammar: should `spotcheck.md` make the "clip starts at" second clearer (e.g. a clip link
+with `&t=`)? It caused 6 false "no" answers on the first pass.
+Proposals: none
+
 ## 2026-12-18 — Stage 1 speed and speaker tests (on Seif's PC)
 Status: done (code on branch team-seif, merged with main's GPU change; all 221 tests OK). How to run: `docs/STAGE1_HOWTO.md`
 What happened:
