@@ -40,7 +40,7 @@ Proposals:
   `sound_events.py` and `speakers.py`; our parallel steps run on top of it.
 - What: optional pyannoteAI cloud speakers with a speaker-count option, local pyannote fallback.
   Why: fewer invented speakers when the count is given; trial is free, paid after (see proposal).
-  Files: `app/stage1/speakers.py`, `scripts/compare_pyannoteai.py`, `tests/test_speakers_cloud.py`
+  Files: `app/stage1/speakers.py`, `tests/test_speakers_cloud.py`
   Where: branch team-seif
 - What: rejected TF32 and half precision for speakers; kept Groq whisper-large-v3 as the transcriber.
   Why: TF32 slower; half precision merged speakers; Groq beat Scribe v3 by ear and on speed.
