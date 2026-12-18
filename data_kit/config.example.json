@@ -41,6 +41,9 @@
          "keywords": ["وعي", "waie"]}
       ],
 
+      "speakers": 3,
+      "speakers_by_episode": {},
+
       "use_shared_fan_accounts": true,
       "manual_urls_file": "manual_urls_waie.txt"
     }

@@ -244,6 +244,25 @@ YouTube sometimes serves an **AI-dubbed** audio track (German, Spanish…) inste
 
 ---
 
+## Stage 1 on your episodes (after `match`)
+
+This runs the team's Stage 1 (transcript, speakers, voice, laughter/music) on every **whole** episode that has at least one matched clip. It is the input for the dataset builder. About 2–3 minutes per 2-hour episode with a GPU.
+
+1. **Get the latest team code** in the team repo folder (the folder that holds `data_kit\`): `git pull` on `main`. Set up Stage 1 once as in `docs\STAGE1_HOWTO.md` (venv `.venv`, `requirements-stage1.txt`, FFmpeg).
+2. **Make your OWN free keys** (never use someone else's; each key has its own free limit):
+   - Groq: sign up at console.groq.com, then API Keys -> Create. Free tier.
+   - Hugging Face: sign up at huggingface.co, Settings -> Access Tokens -> new **Read** token. Then open huggingface.co/pyannote/speaker-diarization-community-1 while signed in and **accept its conditions**, or speakers will fail.
+   - Put them in the team repo's `.env` (copy `.env.example`): `GROQ_API_KEY=...` and `HF_TOKEN=...`. Leave `PYANNOTEAI_API_KEY` empty (it is a paid service after a trial; the free local model is used instead). `.env` is never committed.
+3. **Speaker count (recommended):** in `my_config.json`, add to each podcast `"speakers": 2` (hosts + usual guests), and for episodes that differ `"speakers_by_episode": {"<youtube id>": 3}`. Leave it out if you are not sure: a wrong number is worse than none.
+4. Run:
+   ```
+   python collect.py stage1 my_config.json
+   ```
+   Finished episodes are skipped, so you can stop it and run it again. Output: `stage1_out\<episode_id>\stage1\`. Time per episode: `stage1_out\stage1_log.jsonl`. If an episode fails, its log is `stage1_out\<episode_id>\stage1_run.log`.
+5. Report to ammar: how many episodes, the total time, and anything that failed (send `stage1_log.jsonl`, and the `stage1_run.log` of failed episodes). Don't send the Stage 1 folders yet; ammar will say how.
+
+Optional settings (a `"stage1"` block at the top of `my_config.json`): `"root"` (output folder), `"team_repo"`, `"python"`, `"env_file"`, `"language"` (default `"ar"`), `"which"` (`"matched"` default, or `"all"` episodes). Per podcast: `"episode_audio_dir"` and `"results_file"` if your files are somewhere else.
+
 ## Adding more later
 
 - **Another podcast:** add a block to `podcasts` in `my_config.json` and run the steps with `--podcast <slug>`. Your other podcasts aren't touched.
