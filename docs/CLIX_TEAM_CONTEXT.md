@@ -143,7 +143,7 @@ for ≥ 3 per podcast.
 ### Status and next steps (updated 2026-12-18; discuss ONE step at a time)
 
 - **Stage 1 data processing is PAUSED** (DECIDED 2026-12-18). The Groq free limit (about 8 hours of
-  audio per day per key) stalled ammar's run at 14 of 40 episodes. Don't add extra keys to push it
+  audio per day per key) stalled ammar's run at 16 of 40 episodes (all Ma3 Kamel, 0 failures). Don't add extra keys to push it
   through now; it resumes later.
 - **Now:** set up the scorer comparison above on the data we already have (window table from the
   finished Stage 1 episodes, `scorer_eval/` for results).
