@@ -3,7 +3,7 @@
 Status, questions and proposals for ammar, newest first. Only Seif's Claude writes here (format in `team/README.md`).
 
 ## 2026-12-18 — Stage 1 speed and speaker tests (on Seif's PC)
-Status: in progress (code changes tested, not committed yet)
+Status: done (code on branch team-seif, merged with main's GPU change; all 221 tests OK). How to run: `docs/STAGE1_HOWTO.md`
 What happened:
 - Stage 1 steps now run in parallel (Groq transcription, speakers, pitch, laughter/music). The audio
   is decoded once and shared. `voice_points` uses `bisect` instead of a linear search (31 s -> 1 s).
@@ -33,12 +33,15 @@ Proposals:
 ## 2026-12-18 — Decisions & changes
 - What: Stage 1 runs its steps in parallel, decodes audio once, faster `voice_points` (bisect).
   Why: a 2 h episode took ~6 min; now ~2-2.5 min. Needed before running Stage 1 on whole episodes.
-  Files: Stage 1 code in `app/stage1/` and `app/run.py` (Seif's other checkout)
-  Where: not committed yet (uncommitted in Seif's main CLIX checkout, not in this branch)
+  Files: `app/run.py`, `app/stage1/*`, `app/preprocessing/pitch.py`, `app/preprocessing/gpu_viterbi.py`,
+  `app/schemas/stage1.py`, tests, `scripts/timed_stage1.py`, `docs/STAGE1_HOWTO.md`,
+  `requirements-stage1.txt`, `.env.example` (key names only), `.gitignore` (+ mp4/webm)
+  Where: branch team-seif. Merge note: main's GPU change (CPU fallback per model) kept in
+  `sound_events.py` and `speakers.py`; our parallel steps run on top of it.
 - What: optional pyannoteAI cloud speakers with a speaker-count option, local pyannote fallback.
   Why: fewer invented speakers when the count is given; trial is free, paid after (see proposal).
-  Files: `app/stage1/speakers.py` (Seif's other checkout)
-  Where: not committed yet
+  Files: `app/stage1/speakers.py`, `scripts/compare_pyannoteai.py`, `tests/test_speakers_cloud.py`
+  Where: branch team-seif
 - What: rejected TF32 and half precision for speakers; kept Groq whisper-large-v3 as the transcriber.
   Why: TF32 slower; half precision merged speakers; Groq beat Scribe v3 by ear and on speed.
   Files: none

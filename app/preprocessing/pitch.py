@@ -5,20 +5,101 @@ single-speaker recordings separately when comparing individual delivery.
 """
 import argparse
 from collections import Counter
+from concurrent.futures import ProcessPoolExecutor
 import json
+import os
 from pathlib import Path
 import subprocess
 
 import librosa
 import numpy as np
 
+PARALLEL_FROM_SECONDS = 120   # shorter audio runs in one piece, exactly as before
+CHUNK_SECONDS = 60
+MARGIN_SECONDS = 2            # extra audio each side so chunk edges match the one-piece result
+
+
+def _pyin_piece(args):
+    audio, sample_rate, frame_length, hop = args
+    return librosa.pyin(audio, sr=sample_rate, fmin=65, fmax=500, frame_length=frame_length, hop_length=hop)
+
+
+def _pyin_gpu(jobs, batch=16):
+    """Same pieces, librosa.pyin on a stack of them, Viterbi on the GPU (gpu_viterbi)."""
+    from unittest import mock
+    from app.preprocessing import gpu_viterbi
+    results = []
+    for i in range(0, len(jobs), batch):
+        group = jobs[i:i + batch]
+        _, sample_rate, frame_length, hop = group[0]
+        size = max(len(g[0]) for g in group)
+        stack = np.zeros((len(group), size), dtype=np.float32)
+        for row, g in enumerate(group):
+            stack[row, :len(g[0])] = g[0]
+        with mock.patch.object(librosa.sequence, 'viterbi', gpu_viterbi.viterbi):
+            pf, pv, pp = librosa.pyin(stack, sr=sample_rate, fmin=65, fmax=500,
+                                      frame_length=frame_length, hop_length=hop)
+        for row, g in enumerate(group):
+            n = 1 + len(g[0]) // hop
+            results.append((pf[row, :n], pv[row, :n], pp[row, :n]))
+    return results
+
+
+def _pyin(audio, sample_rate, frame_length, hop):
+    """librosa.pyin, split into 1-minute pieces on all CPU cores for long audio.
+
+    pYIN is slow (about 7 min for a 2 h podcast on one core). Each piece gets 2 s of extra
+    audio on both sides, and only its own frames are kept, so the stitched result lines up
+    frame for frame with a one-piece run.
+    """
+    if len(audio) < PARALLEL_FROM_SECONDS * sample_rate:
+        return _pyin_piece((audio, sample_rate, frame_length, hop))
+    total = 1 + len(audio) // hop                     # frames librosa makes (center=True)
+    per = (CHUNK_SECONDS * sample_rate) // hop        # frames per piece
+    margin = (MARGIN_SECONDS * sample_rate) // hop
+    jobs, keep = [], []
+    for first in range(0, total, per):
+        last = min(total, first + per)
+        lo = max(0, first - margin)
+        hi = min(total, last + margin)
+        jobs.append((audio[lo * hop:(hi - 1) * hop + 1], sample_rate, frame_length, hop))
+        keep.append((first - lo, last - lo))
+    f0 = np.full(total, np.nan)
+    voiced = np.zeros(total, dtype=bool)
+    probability = np.zeros(total)
+    from app.preprocessing import gpu_viterbi
+    if gpu_viterbi.available():
+        results = _pyin_gpu(jobs)
+    else:
+        workers = max(1, min(len(jobs), (os.cpu_count() or 2) - 1))
+        with ProcessPoolExecutor(max_workers=workers) as pool:
+            results = list(pool.map(_pyin_piece, jobs))
+    for (first, _), (a, b), (pf, pv, pp) in zip(((f, None) for f in range(0, total, per)), keep, results):
+        n = b - a
+        f0[first:first + n] = pf[a:b]
+        voiced[first:first + n] = pv[a:b]
+        probability[first:first + n] = pp[a:b]
+    return f0, voiced, probability
+
+
+def _sizes(sample_rate, frame_seconds):
+    return max(1, round(sample_rate * 0.02)), 2 ** int(np.ceil(np.log2(sample_rate * frame_seconds)))
+
+
+def pitch_track(audio, sample_rate=16000, frame_seconds=0.064):
+    """The slow part (pYIN) on its own. It does not need the transcript, so Stage 1 can run it
+    while Groq is still transcribing, then hand the result to analyze_pitch(track=...)."""
+    hop, frame_length = _sizes(sample_rate, frame_seconds)
+    return _pyin(np.asarray(audio, dtype=np.float32), sample_rate, frame_length, hop)
+
 
 def analyze_pitch(audio, sample_rate=16000, *, speech_intervals=None,
-                  minimum_voiced_probability=0.5, frame_seconds=0.064):
+                  minimum_voiced_probability=0.5, frame_seconds=0.064, track=None):
     """Return JSON-safe measurements; silence/unvoiced frames have null pitch.
 
     Relative change = 100 * (pitch / mean voiced pitch - 1).
     This measures delivery, not engagement or emotion.
+    track: optional result of pitch_track() for the same audio and settings (skips pYIN).
     """
     audio = np.asarray(audio, dtype=np.float32)
     if audio.ndim != 1 or not np.all(np.isfinite(audio)):
@@ -34,15 +115,11 @@ def analyze_pitch(audio, sample_rate=16000, *, speech_intervals=None,
         for start, end in speech_intervals:
             if not (np.isfinite(start) and np.isfinite(end) and 0 <= start <= end):
                 raise ValueError('Speech intervals must have finite, ordered, nonnegative boundaries.')
-    hop = max(1, round(sample_rate * 0.02))
-    frame_length = 2 ** int(np.ceil(np.log2(sample_rate * frame_seconds)))
+    hop, frame_length = _sizes(sample_rate, frame_seconds)
     if len(audio) == 0:
         f0, valid, probability = np.array([]), np.array([], dtype=bool), np.array([])
     else:
-        f0, voiced, probability = librosa.pyin(
-            audio, sr=sample_rate, fmin=65, fmax=500,
-            frame_length=frame_length, hop_length=hop,
-        )
+        f0, voiced, probability = track if track is not None else _pyin(audio, sample_rate, frame_length, hop)
         rms = librosa.feature.rms(y=audio, frame_length=frame_length, hop_length=hop)[0]
         valid = voiced & np.isfinite(f0) & (probability >= minimum_voiced_probability) & (rms >= 0.001)
     times = np.arange(len(f0)) * hop / sample_rate

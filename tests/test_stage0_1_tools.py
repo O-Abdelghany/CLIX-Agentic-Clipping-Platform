@@ -80,8 +80,9 @@ class GroqTests(unittest.TestCase):
         def post(*a, **k):
             calls.append(1)
             return FakeResp(429, headers={'retry-after': '7'}) if len(calls) == 1 else FakeResp(200, self.RESP)
-        with tempfile.NamedTemporaryFile(suffix='.mp3') as f:
-            out = transcribe.call_groq(f.name, api_key='k', post=post, sleep=waits.append)
+        with tempfile.TemporaryDirectory() as tmp:      # Windows cannot reopen a NamedTemporaryFile
+            path = Path(tmp) / 'a.mp3'; path.write_bytes(b'x')
+            out = transcribe.call_groq(path, api_key='k', post=post, sleep=waits.append)
         self.assertEqual((len(calls), waits), (2, [7.0]))
         self.assertEqual(out['language'], 'arabic')
 
@@ -123,6 +124,32 @@ class SpeakerAndEventTests(unittest.TestCase):
         b = dict(a, start=60.0, end=63.0, confidence=0.6)
         self.assertEqual(len(join_across_windows([a, b])), 1)
 
+    def test_short_event_across_window_edge_is_kept(self):
+        a = events_from_probs(np.r_[np.zeros(80), np.ones(20)], 100, 'laughter', min_seconds=0)
+        b = events_from_probs(np.r_[np.ones(30), np.zeros(70)], 100, 'laughter', min_seconds=0, offset=1.0)
+        ev = join_across_windows(a + b, min_seconds=0.4)       # 0.2 s + 0.3 s = one 0.5 s laugh
+        self.assertEqual([(e['start'], e['end']) for e in ev], [(0.8, 1.3)])
+
+    def test_music_keeps_only_parts_without_speech(self):
+        music = [{'event_id': None, 'type': 'music', 'start': 0.0, 'end': 20.0, 'speaker_id': None, 'confidence': 0.6}]
+        laugh = [{'event_id': None, 'type': 'laughter', 'start': 6.0, 'end': 7.0, 'speaker_id': None, 'confidence': 0.6}]
+        ev = build.music_only(music + laugh, [(5.0, 12.0), (11.0, 15.0), (19.5, 19.6)])
+        self.assertEqual([(e['type'], e['start'], e['end']) for e in ev],
+                         [('music', 0.0, 5.0), ('laughter', 6.0, 7.0), ('music', 15.0, 20.0)])
+
+    def test_overlapping_speakers_each_get_their_own_voice_points(self):
+        sents = [{'speaker_id': who, 'start': a, 'end': b, 'words': [{'start': a + i * .5, 'end': a + i * .5 + .4} for i in range(n)]}
+                 for who, a, b, n in [('SPK1', 0.0, 4.0, 8), ('SPK2', 2.0, 4.0, 2)]]
+        turns = [{'speaker_id': 'SPK1', 'start': 0.0, 'end': 4.0}, {'speaker_id': 'SPK2', 'start': 2.0, 'end': 4.0}]
+        frames = [{'time_seconds': i * .02, 'pitch_hz': 150 + i % 7} for i in range(200)]
+        pts = build.voice_points(np.ones(4 * build.SAMPLE_RATE, np.float32) * .1, sents, frames, turns=turns)['points']
+        self.assertEqual([p['start'] for p in pts if p['speaker_id'] == 'SPK1'], [0, 1, 2, 3])
+        self.assertEqual([p['start'] for p in pts if p['speaker_id'] == 'SPK2'], [2, 3])
+        two = [p for p in pts if p['start'] == 3.0]
+        self.assertGreater(two[0]['speaking_speed'], two[1]['speaking_speed'])   # words counted per speaker
+        self.assertTrue(all(p['pitch_variation'] is None for p in two))          # two voices: pitch is nobody's
+        self.assertIsNotNone(pts[0]['pitch_variation'])
+
     def test_build_with_real_speakers_and_events(self):
         result = {'language': 'ar', 'segments': [
             {'confidence': 0.8, 'words': [{'word': 'Question?', 'start': 0.2, 'end': 1.0, 'probability': None}]},
@@ -163,6 +190,63 @@ class RealRunRegressionTests(unittest.TestCase):
         sents = build.build_sentences(r)
         for s in sents:
             self.assertTrue(all(s['start'] <= w['start'] and w['end'] <= s['end'] for w in s['words']))
+
+    def test_overlapping_word_times_do_not_swap_words(self):
+        # Real case: "How" is stamped 0.24 s before "home." ends. Groq's list order is the spoken order.
+        resp = {'segments': [{'start': 118.0, 'end': 125.0, 'text': "they're at home.", 'avg_logprob': -0.2},
+                             {'start': 125.0, 'end': 127.0, 'text': 'How do you', 'avg_logprob': -0.2}],
+                'words': [{'word': "they're", 'start': 124.06, 'end': 124.26}, {'word': 'at', 'start': 124.26, 'end': 124.52},
+                          {'word': 'home.', 'start': 124.52, 'end': 124.74}, {'word': 'How', 'start': 124.5, 'end': 124.98},
+                          {'word': 'do', 'start': 124.98, 'end': 125.1}, {'word': 'you?', 'start': 125.1, 'end': 125.2}]}
+        sents = build.build_sentences(transcribe.normalize_groq(resp))
+        self.assertEqual([s['text'] for s in sents], ["they're at home.", 'How do you?'])
+        starts = [w['start'] for s in sents for w in s['words']]
+        self.assertEqual(starts, sorted(starts))
+        self.assertTrue(all(w['start'] <= w['end'] for s in sents for w in s['words']))
+
+    def test_audio_transcribed_twice_by_groq_is_kept_once(self):
+        # Real case: Groq went back 1 s (its own window edge) and wrote the same words again.
+        w = lambda text, a, b: {'word': text, 'start': a, 'end': b}
+        resp = {'segments': [{'start': 434.0, 'end': 442.0, 'text': '', 'avg_logprob': -0.1}],
+                'words': [w('Go.', 435.0, 436.0), w('and', 437.035, 438.695), w('well', 438.695, 438.975), w('safe.', 438.995, 439.015),
+                          w('and', 437.995, 438.695), w('well', 438.695, 438.975), w('safe.', 439.215, 439.575)]}
+        r = transcribe.normalize_groq(resp)
+        self.assertEqual([s['text'] for s in build.build_sentences(r)], ['Go.', 'and well safe.'])
+        self.assertEqual(r['repeats'], [437.995])           # reported as a chunk edge to check by ear
+
+    def test_word_stays_in_order_when_its_middle_is_in_an_earlier_segment(self):
+        resp = {'segments': [{'start': 0.0, 'end': 1.0, 'text': 'a', 'avg_logprob': -0.1},
+                             {'start': 1.0, 'end': 2.0, 'text': 'b c', 'avg_logprob': -0.1}],
+                'words': [{'word': 'a', 'start': 0.2, 'end': 0.6}, {'word': 'b', 'start': 1.0, 'end': 1.2},
+                          {'word': 'c', 'start': 0.7, 'end': 1.1}]}
+        r = transcribe.normalize_groq(resp)
+        self.assertEqual([w['word'] for s in r['segments'] for w in s['words']], ['a', 'b', 'c'])
+        self.assertEqual([len(s['words']) for s in r['segments']], [1, 2])
+
+    def test_word_with_no_length_keeps_its_text_but_gets_null_times(self):
+        r = {'segments': [{'confidence': .8, 'words': [{'word': 'Hi', 'start': 0.0, 'end': 0.5, 'probability': None},
+                                                       {'word': 'there.', 'start': 0.5, 'end': 0.5, 'probability': None}]}]}
+        s = build.build_sentences(r)[0]
+        self.assertEqual((s['text'], s['words'][1]['start'], s['words'][1]['end']), ('Hi there.', None, None))
+
+    def test_cut_without_silence_goes_to_the_quietest_moment(self):
+        audio = np.ones(100 * build.SAMPLE_RATE, np.float32) * .3
+        audio[int(47.0 * build.SAMPLE_RATE):int(47.3 * build.SAMPLE_RATE)] = .05
+        chunks = transcribe.plan_chunks(100, chunk_seconds=50, loudness=build.frame_db(audio))
+        self.assertAlmostEqual(chunks[0][1], 47.15, delta=0.1)
+
+    def test_new_audio_does_not_reuse_old_answers(self):
+        from app.run import fresh_cache
+        with tempfile.TemporaryDirectory() as tmp:
+            audio, raw = Path(tmp) / 'a.mp3', Path(tmp) / 'raw'
+            raw.mkdir(); audio.write_bytes(b'one')
+            fresh_cache(audio, raw)
+            (raw / 'chunk_000.json').write_text('{}'); (raw / 'speakers.json').write_text('[]')
+            fresh_cache(audio, raw)
+            self.assertTrue((raw / 'chunk_000.json').exists())      # same audio: keep (saves quota)
+            audio.write_bytes(b'two')
+            fresh_cache(audio, raw)
+            self.assertEqual(sorted(p.name for p in raw.iterdir()), ['audio.sha256'])
 
     def test_times_past_the_end_are_clamped(self):
         r = {'segments': [{'start': 299.5, 'end': 300.4, 'words': [{'word': 'x', 'start': 299.9, 'end': 300.4, 'probability': None}]}]}

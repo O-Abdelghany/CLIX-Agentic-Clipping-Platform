@@ -1,4 +1,4 @@
-"""Stage 1 checker: the "Code" rows (1-11) of the Stage 1 comparison checklist.
+"""Stage 1 checker: the "Code" rows (1-11 and 18) of the Stage 1 comparison checklist.
 
 Writes stage1/checks.json. Each check is pass, warn, fail or skipped, with
 details. The "Ear" rows (12-17) need a person listening and are listed as
@@ -6,6 +6,7 @@ details. The "Ear" rows (12-17) need a person listening and are listed as
 """
 import argparse
 import json
+import re
 from pathlib import Path
 
 FILES = ['episode.json', 'transcript.json', 'speakers.json', 'voice.json', 'events.json']
@@ -24,7 +25,11 @@ MANUAL = [
     (16, 'Silence and music events are real'),
     (17, 'Overlapping speech shows the right speakers and times'),
 ]
+SENTENCE_END = re.compile(r'[.!?؟…]["\')\]]*$')
 TOLERANCE = 0.05  # seconds
+# Check 18: first guesses, tuned on one real clip. Change them when there is more labelled audio.
+TRANSLATION_MIN_SECONDS = 10
+TRANSLATION_MAX_CONFIDENCE = 0.7
 
 
 def _result(number, name, status, details=None):
@@ -44,6 +49,27 @@ def _timed_items(data):
         yield f"voice point at {p.get('start')}", p
     for e in data['events.json']:
         yield f"event {e.get('event_id')}", e
+
+
+def translation_suspects(sentences):
+    """Long runs of unsure, all-English sentences in a mostly Arabic/mixed episode.
+
+    Whisper sometimes translates Arabic speech into English. This cannot prove it; it says where to listen.
+    """
+    tagged = [s for s in sentences if s.get('language')]
+    if sum(s['language'] != 'en' for s in tagged) * 2 < len(tagged):
+        return []
+    runs, run = [], []
+    for s in [*sentences, {}]:
+        c = s.get('confidence')
+        if s.get('language') == 'en' and s.get('start') is not None and c is not None and c < TRANSLATION_MAX_CONFIDENCE:
+            run.append(s)
+        else:
+            if run and run[-1]['end'] - run[0]['start'] >= TRANSLATION_MIN_SECONDS:
+                runs.append(run)
+            run = []
+    return [f"{r[0]['sentence_id']}-{r[-1]['sentence_id']} ({r[0]['start']:.1f}-{r[-1]['end']:.1f} s): "
+            'all English with low confidence. Listen: was this Arabic?' for r in runs]
 
 
 def validate(stage1_dir):
@@ -75,6 +101,8 @@ def validate(stage1_dir):
                 missing.append(f'{label} has no "{f}"')
     for s in data['transcript.json']:
         need(f"sentence {s.get('sentence_id')}", s, REQUIRED['transcript'])
+        if s.get('language') not in ('ar', 'en', 'mixed', None):
+            missing.append(f"sentence {s.get('sentence_id')}: unknown language {s.get('language')}")
         for j, w in enumerate(s.get('words', [])):
             need(f"word {j} of {s.get('sentence_id')}", w, REQUIRED['word'])
     for t in data['speakers.json']:
@@ -93,8 +121,8 @@ def validate(stage1_dir):
             continue
         if start < -TOLERANCE or (duration is not None and end > duration + TOLERANCE):
             bad.append(f'{label}: {start}-{end} is outside 0-{duration}')
-        elif end < start:
-            bad.append(f'{label}: ends ({end}) before it starts ({start})')
+        elif end <= start:
+            bad.append(f'{label}: ends ({end}) at or before its start ({start})')
     results.append(_result(3, 'Times are inside the episode, and each end is after its start',
                            'fail' if bad else 'pass', bad[:20]))
 
@@ -155,40 +183,59 @@ def validate(stage1_dir):
             details.append(f'no unit for {key}')
             status = 'fail'
     points = voice.get('points', [])
-    gaps = [round(b['start'] - a['start'], 2) for a, b in zip(points, points[1:]) if b['start'] - a['start'] > 1.5]
-    speech_seconds = sum((s['end'] - s['start']) for s in data['transcript.json'] if s.get('start') is not None)
-    details.append(f'{len(points)} points for about {speech_seconds:.0f} s of speech')
-    if gaps and status == 'pass':
-        status = 'warn'
-        details.append(f'{len(gaps)} gaps longer than 1.5 s between points (fine if nobody was speaking)')
+    have = {(p.get('speaker_id'), int(round(p['start']))) for p in points}
+    want = set()
+    for t in data['speakers.json']:
+        for k in range(int(t['start']), int(t['end']) + 1):
+            if min(t['end'], k + 1) - max(t['start'], k) >= 0.5:
+                want.add((t['speaker_id'], k))
+    lost = len(want - have)
+    details.append(f'{len(points)} points; {len(want) - lost} of {len(want)} speaker-seconds of speech are covered')
+    if lost and status == 'pass':
+        status = 'fail' if lost > 0.05 * len(want) else 'warn'
     nulls = sum(1 for p in points if p.get('pitch_variation') is None)
     if points and nulls:
         details.append(f'pitch_variation is null in {nulls} of {len(points)} points')
     results.append(_result(9, 'Voice points come about every second during speech, with units stated', status, details))
 
-    # 10 and 11. Chunk edges
+    # 10. Chunk edges (the ear check still applies)
     edges = data['episode.json'].get('chunk_edges') or []
     if not edges:
         results.append(_result(10, 'No sentence is repeated or broken at a chunk edge', 'skipped',
                                ['No chunk edges reported (the tool chunked internally or not at all). The ear check still applies.']))
-        results.append(_result(11, 'No event is split at a chunk edge', 'skipped', ['No chunk edges reported.']))
     else:
-        bad = []
-        sents = data['transcript.json']
+        bad, unsure = [], []
+        sents = [s for s in data['transcript.json'] if s.get('start') is not None]
         for edge in edges:
-            near = [s for s in sents if s.get('start') is not None and abs(s['start'] - edge) < 5 or
-                    s.get('end') is not None and abs(s['end'] - edge) < 5]
-            texts = [s['text'].strip() for s in near]
-            if len(texts) != len(set(texts)):
+            before = [s for s in sents if s['end'] <= edge + 0.5 and edge - s['end'] < 5]
+            after = [s for s in sents if s['end'] > edge + 0.5 and s['start'] - edge < 5]
+            same = {s['text'].strip() for s in before} & {s['text'].strip() for s in after}
+            if any(len(text.split()) >= 3 for text in same):       # "Okay." twice is normal speech
                 bad.append(f'repeated sentence near {edge} s')
-        results.append(_result(10, 'No sentence is repeated or broken at a chunk edge', 'fail' if bad else 'pass', bad))
-        bad = []
-        for edge in edges:
-            for a in data['events.json']:
-                for b in data['events.json']:
-                    if a is not b and a['type'] == b['type'] and abs(a['end'] - edge) < 0.1 and abs(b['start'] - edge) < 0.1:
-                        bad.append(f"{a['event_id']} and {b['event_id']} meet at {edge} s")
-        results.append(_result(11, 'No event is split at a chunk edge', 'fail' if bad else 'pass', bad))
+            if any(e['type'] == 'silence' and e['start'] <= edge <= e['end'] for e in data['events.json']):
+                continue                                            # cut inside a real silence
+            if before and not SENTENCE_END.search(before[-1]['text'].strip()):
+                unsure.append(f"{before[-1]['sentence_id']} has no full stop at the {edge} s edge. Listen: is it broken?")
+            else:
+                unsure.append(f'no silence at the {edge} s edge. Listen: is a sentence broken there?')
+        results.append(_result(10, 'No sentence is repeated or broken at a chunk edge',
+                               'fail' if bad else 'warn' if unsure else 'pass', bad + unsure))
+
+    # 11. Split events. Two events of one type that touch are one event cut in half, at any edge
+    # (the sound detector also works in its own 60 s windows).
+    bad = []
+    by_type = {}
+    for e in sorted(data['events.json'], key=lambda e: e['start']):
+        last = by_type.get(e['type'])
+        if last and e['start'] - last['end'] < 0.1:
+            bad.append(f"{last['event_id']} and {e['event_id']} meet at {e['start']} s")
+        by_type[e['type']] = e
+    results.append(_result(11, 'No event is split at a chunk edge', 'fail' if bad else 'pass', bad))
+
+    # 18. Possible translation (a warning, never a fail: only listening can tell)
+    suspects = translation_suspects(data['transcript.json'])
+    results.append(_result(18, 'No long stretch looks translated into English',
+                           'warn' if suspects else 'pass', suspects))
 
     return _finish(stage1, results)
 

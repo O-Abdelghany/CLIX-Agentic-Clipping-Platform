@@ -9,8 +9,12 @@ up, measures the voice, writes the 5 Stage 1 files and runs the checks.
 Open episodes/<id> in the CLIX Test Bench to see the result.
 
 Keys go in .env (never in code):  GROQ_API_KEY=...   HF_TOKEN=... (optional, for speakers)
+   PYANNOTEAI_API_KEY=... (optional: cloud speakers, faster, paid after the free trial)
+If you know how many people talk, pass --speakers N: it stops tiny extra "speakers" (laughs, overlaps).
 """
 import argparse
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -33,62 +37,107 @@ def load_env(path='.env'):
                     os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
 
+def fresh_cache(audio_path, raw):
+    """Saved tool answers belong to one audio file. If the audio changed, forget them."""
+    raw = Path(raw)
+    raw.mkdir(parents=True, exist_ok=True)
+    mark = raw / 'audio.sha256'
+    now = hashlib.sha256(Path(audio_path).read_bytes()).hexdigest()
+    if mark.exists() and mark.read_text() != now:
+        for old in [*raw.glob('chunk_*.json'), *raw.glob('speakers*.json'), raw / 'sound_events.json']:
+            old.unlink(missing_ok=True)
+    mark.write_text(now)
+
+
 def stage1(episode_id, *, out='episodes', language=None, prompt=None, local=False,
            speakers=True, events=True, num_speakers=None):
     ep = Path(out) / episode_id
     source = json.loads((ep / 'stage0' / 'source.json').read_text(encoding='utf-8'))
     audio_path = ep / 'stage0' / 'audio.mp3'
     raw = ep / 'stage1' / 'raw'
-    audio = build.decode_audio(audio_path)
+    fresh_cache(audio_path, raw)
+    audio = build.decode_audio(audio_path)      # decoded once; every tool below shares this copy
     silences = build.silence_events(audio)
     duration = len(audio) / build.SAMPLE_RATE
-
-    # 1. transcript
-    if local:
-        result, edges = transcribe.transcribe_local(audio_path, language=language, prompt=prompt)
-        model = 'faster-whisper large-v3 (local)'
-    else:
-        key = os.environ.get('GROQ_API_KEY')
-        if not key:
-            raise SystemExit('GROQ_API_KEY is missing. Put it in .env, or use --local-whisper.')
-        result, edges = transcribe.transcribe_groq(audio_path, duration=duration, api_key=key, cache_dir=raw,
-                                                   silences=silences, language=language, prompt=prompt)
-        model = 'Groq whisper-large-v3'
-    settings = f"language={language or 'auto'}, prompt={'mixed' if prompt else 'none'}"
-
-    # 2. speakers and sound events: optional, each failure is reported, never faked
-    turns = sound = None
     notes = []
-    if speakers:
+    if not local and not os.environ.get('GROQ_API_KEY'):
+        raise SystemExit('GROQ_API_KEY is missing. Put it in .env, or use --local-whisper.')
+
+    # The four tools do not need each other's results, and each uses a different part of the
+    # computer (Groq: the internet, speakers: GPU, pitch: CPU, laughter/music: a little GPU).
+    # So they run at the same time; Stage 1 takes about as long as the slowest one.
+    def run_transcript():
+        if local:
+            return transcribe.transcribe_local(audio_path, language=language, prompt=prompt)
+        return transcribe.transcribe_groq(audio_path, duration=duration, api_key=os.environ['GROQ_API_KEY'], cache_dir=raw,
+                                          silences=silences, language=language, prompt=prompt,
+                                          loudness=build.frame_db(audio))
+
+    speaker_tool = {}
+
+    def run_speakers():
+        """pyannoteAI cloud when PYANNOTEAI_API_KEY is set (faster; paid after the trial),
+        otherwise, or if the cloud fails, the free local pyannote model."""
+        n = f'_{num_speakers}' if num_speakers else ''
+        cloud_key = os.environ.get('PYANNOTEAI_API_KEY')
+        if cloud_key:
+            from app.stage1.speakers import diarize_cloud
+            try:
+                turns = diarize_cloud(audio_path, api_key=cloud_key, num_speakers=num_speakers,
+                                      cache=raw / f'speakers_cloud{n}.json')
+                speaker_tool['speakers'] = 'pyannoteAI precision-2 (cloud)'
+                return turns
+            except Exception as err:
+                notes.append(f'cloud speakers failed, used the local model instead: {err}')
         token = os.environ.get('HF_TOKEN')
         if not token:
-            notes.append('speakers skipped: HF_TOKEN is not set')
-        else:
-            try:
-                from app.stage1.speakers import diarize
-                turns = diarize(audio_path, hf_token=token, cache=raw / 'speakers.json', num_speakers=num_speakers)
-            except Exception as err:
-                notes.append(f'speakers skipped: {err}')
-    if events:
-        try:
-            from app.stage1.sound_events import detect
-            sound = detect(audio_path, cache=raw / 'sound_events.json')
-        except Exception as err:
-            notes.append(f'laughter/music skipped: {err}')
+            raise RuntimeError('HF_TOKEN is not set')
+        from app.stage1.speakers import diarize
+        turns = diarize(audio_path, hf_token=token, audio=audio, num_speakers=num_speakers,
+                        cache=raw / f'speakers{n}.json')
+        speaker_tool['speakers'] = 'pyannote community-1 (local)'
+        return turns
 
-    # 3. voice pitch on the spoken words
+    def run_events():
+        from app.stage1.sound_events import detect
+        return detect(audio_path, cache=raw / 'sound_events.json')
+
+    def run_pitch():                 # the slow pYIN part; the transcript is applied after it
+        from app.preprocessing.pitch import pitch_track
+        return pitch_track(audio)
+
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        jobs = {'transcript': pool.submit(run_transcript), 'pitch': pool.submit(run_pitch)}
+        if speakers:
+            jobs['speakers'] = pool.submit(run_speakers)
+        if events:
+            jobs['laughter/music'] = pool.submit(run_events)
+        result, edges = jobs['transcript'].result()     # no transcript = no Stage 1: errors stop here
+
+        def outcome(name):           # optional tools: each failure is reported, never faked
+            try:
+                return jobs[name].result() if name in jobs else None
+            except Exception as err:
+                notes.append(f'{name} skipped: {err}')
+                return None
+        turns, sound, track = outcome('speakers'), outcome('laughter/music'), outcome('pitch')
+    model = 'faster-whisper large-v3 (local)' if local else 'Groq whisper-large-v3'
+    settings = f"language={language or 'auto'}, prompt={'mixed' if prompt else 'none'}"
+
+    # voice pitch, kept only on the spoken words
     pitch_frames = None
-    try:
-        from app.preprocessing.pitch import analyze_file
-        words = [(w['start'], w['end']) for s in result['segments'] for w in s['words']]
-        pitch_frames = analyze_file(str(audio_path), speech_intervals=words).get('frames')
-    except Exception as err:
-        notes.append(f'pitch skipped: {err}')
+    if track is not None:
+        try:
+            from app.preprocessing.pitch import analyze_pitch
+            words = [(w['start'], w['end']) for s in result['segments'] for w in s['words']]
+            pitch_frames = analyze_pitch(audio, speech_intervals=words, track=track).get('frames')
+        except Exception as err:
+            notes.append(f'pitch skipped: {err}')
 
     folder = build.build_episode(episode_id, result, audio, out, source=source.get('title'),
                                  pitch_frames=pitch_frames, whisper_model=model, chunk_edges=edges,
                                  speaker_turns=turns, sound_events=sound,
-                                 tools={'transcription': f'{model} ({settings})'})
+                                 tools={'transcription': f'{model} ({settings})', **speaker_tool})
     report = validate.validate(folder)
     for n in notes:
         print('Note:', n)
@@ -114,6 +163,9 @@ def main():
     a = p.parse_args()
     load_env()
     if a.url or a.file:
+        old = Path(a.out) / a.id
+        if (old / 'stage0' / 'audio.mp3').exists() and (old / 'stage1' / 'raw').exists():
+            fresh_cache(old / 'stage0' / 'audio.mp3', old / 'stage1' / 'raw')   # note which audio the saved answers are for
         print('Stage 0:', ingest(a.id, url=a.url, file=a.file, out=a.out, start=a.start, length=a.length))
     folder, report = stage1(a.id, out=a.out, language=LANG_CHOICES[a.language],
                             prompt=transcribe.MIXED_PROMPT if a.prompt == 'mixed' else None,
