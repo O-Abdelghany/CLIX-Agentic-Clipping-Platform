@@ -2,6 +2,22 @@
 
 Tasks from ammar, newest first. Do them in order. Report in `team/reports/omar.md` (see `team/README.md`).
 
+## 2026-12-18 — ALWAYS: push results + feedback when you finish (standing task)
+
+This applies to every task above and below, and to every session. When Omar finishes a task, or
+stops for the day, push what we need and open a pull request:
+
+1. **Results** in `team/results/`:
+   - share files: `omar__<podcast>.json` for each finished podcast (Fahem and Fnjan);
+   - readiness table (if not already in the report);
+   - Stage 1: `omar__stage1_log.jsonl`.
+2. **Feedback report** at the top of `team/reports/omar.md`: what was done (numbers), Stage 1
+   summary (episodes done / left, average seconds per episode, GPU or CPU, failures with the last log
+   lines), what worked, problems, questions for ammar, and a "Decisions & changes" entry for anything
+   changed or decided.
+3. Commit on `team-omar`, **ask Omar before pushing**, push, and **open a pull request to `main`**
+   (or update the open one). Don't finish a session with unpushed results or an unwritten report.
+
 ## 2026-12-18 — Run Stage 1 on your episodes (new kit step `stage1`)
 
 Stage 1 is now fast (about 2–3 min per 2-hour episode, Seif's change on `main`), so we run it on every
