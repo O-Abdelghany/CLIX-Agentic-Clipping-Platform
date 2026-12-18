@@ -28,9 +28,10 @@ MIXED_PROMPT = ('وبعدين الـ startup دي قفلت بعد 3 شهور، �
 
 
 # ---------- Chunking ----------
-def plan_chunks(duration, silences=(), chunk_seconds=600, search=None):
+def plan_chunks(duration, silences=(), chunk_seconds=600, search=None, loudness=None):
     """Return [(start, end), ...] covering 0..duration. Each cut is moved to the middle
-    of the longest silence within `search` seconds of the target, when there is one."""
+    of the longest silence within `search` seconds of the target, when there is one, else to the
+    quietest 0.3 s there (`loudness` = frame_db(audio)) so that a cut does not land inside a word."""
     if search is None:
         search = min(30.0, chunk_seconds / 4)
     cuts, t = [], chunk_seconds
@@ -39,6 +40,13 @@ def plan_chunks(duration, silences=(), chunk_seconds=600, search=None):
         if near:
             best = max(near, key=lambda s: s['end'] - s['start'])
             cut = (max(best['start'], t - search) + min(best['end'], t + search)) / 2
+        elif loudness is not None:
+            db, step = loudness
+            n = max(1, round(0.3 / step))
+            first = int((t - search) / step)
+            near_db = db[first:int((t + search) / step)]
+            level = [float(near_db[i:i + n].mean()) for i in range(len(near_db) - n + 1)]
+            cut = (first + level.index(min(level)) + n / 2) * step
         else:
             cut = t
         cuts.append(round(cut, 3))
@@ -81,33 +89,53 @@ def call_groq(path, *, api_key, model='whisper-large-v3', language=None, prompt=
     raise RuntimeError('Groq kept refusing after several retries. Try again later or use --local-whisper.')
 
 
+REPEAT_JUMP = 0.6   # normal overlaps step back up to 0.42 s in our test files; real repeats went back 1.0 s or more
+
+
+def drop_repeats(words):
+    """Groq works in its own windows and sometimes transcribes the audio where two meet twice: the
+    word times jump back. Keep the later version of that audio (the earlier one is a window's cut-off
+    end). Returns (words, times where it jumped back)."""
+    out, repeats = [], []
+    for w in words:
+        start = float(w['start'])
+        if out and float(out[-1]['start']) - start >= REPEAT_JUMP:
+            while out and float(out[-1]['end']) > start + 0.3:
+                out.pop()
+            repeats.append(start)
+        out.append(w)
+    return out, repeats
+
+
 def normalize_groq(resp):
-    """Groq returns words and segments as two lists; nest each word in the segment holding its midpoint."""
+    """Groq returns words and segments as two lists; nest each word in the segment holding its midpoint.
+
+    The words list is already in spoken order. Word times can overlap a little (the next word may
+    start before the last one ends), so sorting by time would swap words. Keep Groq's order."""
+    words, repeats = drop_repeats(resp.get('words') or [])
     segments = []
     for s in resp.get('segments') or []:
         lp = s.get('avg_logprob')
         segments.append({'start': float(s['start']), 'end': float(s['end']), 'text': s.get('text', '').strip(),
                          'confidence': round(math.exp(lp), 4) if lp is not None else None, 'words': []})
     segments.sort(key=lambda s: s['start'])
-    words = sorted((w for w in resp.get('words') or []), key=lambda w: float(w['start']))
+    at, last_start = 0, 0.0      # current segment and last word start: both only move forward
     for w in words:
-        word = {'word': w['word'], 'start': float(w['start']), 'end': float(w['end']), 'probability': None}
+        start = max(float(w['start']), last_start)
+        word = {'word': w['word'], 'start': start, 'end': max(float(w['end']), start), 'probability': None}
+        last_start = start
         if not segments:
             segments.append({'start': word['start'], 'end': word['end'], 'text': '', 'confidence': None, 'words': []})
         mid = (word['start'] + word['end']) / 2
-        # The last segment that started before the word's middle. Moving forward only keeps
-        # words in time order even when Groq's segments overlap a little.
-        home = segments[0]
-        for seg in segments:
-            if seg['start'] <= mid:
-                home = seg
-            else:
-                break
-        home['words'].append(word)
-    return {'language': resp.get('language'), 'segments': [s for s in segments if s['words']]}
+        # The last segment that started before the word's middle, never one we already left.
+        while at + 1 < len(segments) and segments[at + 1]['start'] <= mid:
+            at += 1
+        segments[at]['words'].append(word)
+    return {'language': resp.get('language'), 'segments': [s for s in segments if s['words']], 'repeats': repeats}
 
 
 def shift(result, offset):
+    result['repeats'] = [t + offset for t in result.get('repeats', [])]
     for s in result['segments']:
         s['start'] += offset; s['end'] += offset
         for w in s['words']:
@@ -123,10 +151,10 @@ def merge(results):
 
 
 def transcribe_groq(audio_path, *, duration, api_key, cache_dir, silences=(), language=None,
-                    prompt=None, model='whisper-large-v3', chunk_seconds=600, call=call_groq):
+                    prompt=None, model='whisper-large-v3', chunk_seconds=600, call=call_groq, loudness=None):
     """Transcribe the whole episode. Returns (result, chunk_edges)."""
     cache_dir = Path(cache_dir); cache_dir.mkdir(parents=True, exist_ok=True)
-    chunks = plan_chunks(duration, silences, chunk_seconds)
+    chunks = plan_chunks(duration, silences, chunk_seconds, loudness=loudness)
     settings = {'model': model, 'language': language, 'prompt': prompt}
     parts = []
     for i, (start, end) in enumerate(chunks):
@@ -143,7 +171,8 @@ def transcribe_groq(audio_path, *, duration, api_key, cache_dir, silences=(), la
                                      ensure_ascii=False), encoding='utf-8')
         piece.unlink(missing_ok=True)
         parts.append(shift(normalize_groq(resp), start))
-    return clamp(merge(parts), duration), [c[0] for c in chunks[1:]]
+    edges = sorted([c[0] for c in chunks[1:]] + [t for p in parts for t in p['repeats']])
+    return clamp(merge(parts), duration), edges
 
 
 def clamp(result, duration):

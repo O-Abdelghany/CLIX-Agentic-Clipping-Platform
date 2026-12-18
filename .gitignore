@@ -7,3 +7,5 @@ test videos input/
 episodes/**/*.mp3
 episodes/**/*.wav
 *.part
+episodes/**/*.mp4
+episodes/**/*.webm

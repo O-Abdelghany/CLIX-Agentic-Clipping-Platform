@@ -39,7 +39,7 @@ class Sentence(_Record):
     start: float
     end: float
     text: str
-    language: str
+    language: str | None  # None: no letters at all (e.g. "30%؟"); Stage 1 allows it
     confidence: float | None
     words: list[Word]
 

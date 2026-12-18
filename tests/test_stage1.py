@@ -42,6 +42,12 @@ class SentenceTests(unittest.TestCase):
         self.assertEqual(detect_language('أهلا'), 'ar')
         self.assertIsNone(detect_language('123'))
 
+    def test_arabic_punctuation_and_digits_are_not_arabic_letters(self):
+        self.assertEqual(detect_language('What do you see؟'), 'en')
+        self.assertEqual(detect_language('Covid، then ٣'), 'en')
+        self.assertIsNone(detect_language('30%؟'))
+        self.assertEqual(detect_language('والـ 70%؟'), 'ar')
+
 
 class SilenceTests(unittest.TestCase):
     def test_finds_known_gap(self):
@@ -79,6 +85,74 @@ class EpisodeTests(unittest.TestCase):
             status = {c['number']: c['status'] for c in validate(stage1)['checks']}
             for number in (3, 5, 6, 7):
                 self.assertEqual(status[number], 'fail', number)
+
+    def _checks(self, edit, edges=()):
+        result = whisper([[('Hello', 0.1, 0.5), ('there.', 0.5, 1.0)], [('Bye', 4.0, 4.5), ('now.', 4.5, 5.0)]])
+        with tempfile.TemporaryDirectory() as tmp:
+            stage1 = Path(build_episode('ep', result, tone_with_gap(), tmp, chunk_edges=edges))
+            for name in ('transcript', 'speakers', 'voice', 'events'):
+                path = stage1 / f'{name}.json'
+                data = json.loads(path.read_text(encoding='utf-8'))
+                edit(name, data)
+                path.write_text(json.dumps(data), encoding='utf-8')
+            return {c['number']: c for c in validate(stage1)['checks']}
+
+    def test_checks_2_3_9_10_11_notice_bad_data(self):
+        def zero(name, d):
+            if name == 'transcript':
+                d[0]['words'][0]['end'] = d[0]['words'][0]['start']
+        self.assertEqual(self._checks(zero)[3]['status'], 'fail')
+
+        def wrong_language(name, d):
+            if name == 'transcript':
+                d[0]['language'] = 'fr'
+        self.assertEqual(self._checks(wrong_language)[2]['status'], 'fail')
+
+        def lost_points(name, d):
+            if name == 'voice':
+                d['points'] = []
+        self.assertEqual(self._checks(lost_points)[9]['status'], 'fail')
+
+        def split_event(name, d):
+            if name == 'events':
+                d[:] = [{'event_id': f'E{i}', 'type': 'laughter', 'start': a, 'end': b, 'speaker_id': None, 'confidence': .5}
+                        for i, (a, b) in enumerate([(1.0, 2.0), (2.05, 3.0)])]
+        self.assertEqual(self._checks(split_event)[11]['status'], 'fail')
+
+        def unfinished(name, d):
+            if name == 'transcript':
+                d[0]['text'] = 'Hello there'
+        self.assertEqual(self._checks(unfinished, edges=[1.1])[10]['status'], 'warn')
+        self.assertEqual(self._checks(lambda n, d: None, edges=[2.5])[10]['status'], 'pass')   # cut in a silence
+
+    def test_tools_list_names_versions(self):
+        result = whisper([[('Hello', 0.1, 0.5), ('there.', 0.5, 1.0)]])
+        with tempfile.TemporaryDirectory() as tmp:
+            ep = json.loads((build_episode('ep', result, tone_with_gap(), tmp) / 'episode.json').read_text(encoding='utf-8'))
+        self.assertIn('numpy ' + np.__version__, ep['tools']['voice'])
+
+    def _check18(self, sentences):
+        result = whisper([[('Hello', 0.1, 0.5), ('there.', 0.5, 1.0)]])
+        with tempfile.TemporaryDirectory() as tmp:
+            stage1 = Path(build_episode('ep', result, tone_with_gap(), tmp))
+            (stage1 / 'transcript.json').write_text(json.dumps([
+                {'sentence_id': f'S{i:04d}', 'speaker_id': 'SPK1', 'start': a, 'end': b, 'text': 'x',
+                 'language': lang, 'confidence': c, 'words': []}
+                for i, (lang, a, b, c) in enumerate(sentences, 1)]), encoding='utf-8')
+            return next(c for c in validate(stage1)['checks'] if c['number'] == 18)
+
+    def test_long_low_confidence_english_in_arabic_episode_is_flagged(self):
+        check = self._check18([('ar', 0, 5, .8), ('mixed', 5, 10, .8), ('mixed', 10, 15, .8),
+                               ('en', 15, 20, .63), ('en', 20, 27, .63)])
+        self.assertEqual(check['status'], 'warn')
+        self.assertIn('S0004-S0005', check['details'][0])
+
+    def test_normal_english_is_not_flagged_as_translation(self):
+        arabic = [('ar', 0, 5, .8), ('mixed', 5, 10, .8), ('ar', 10, 15, .8)]
+        for extra in ([('en', 15, 27, .85)],       # long but confident
+                      [('en', 15, 18, .63)]):      # unsure but short
+            self.assertEqual(self._check18(arabic + extra)['status'], 'pass')
+        self.assertEqual(self._check18([('en', 0, 20, .6)])['status'], 'pass')   # English episode
 
     def test_missing_file_stops_early(self):
         with tempfile.TemporaryDirectory() as tmp:
