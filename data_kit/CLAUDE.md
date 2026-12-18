@@ -15,7 +15,7 @@ Quality must be the **same for every teammate**. So you follow the method below 
 3. **Always download the ORIGINAL audio track** from YouTube. The kit already does this. YouTube sometimes serves AI-dubbed German or Spanish audio, and a dubbed episode can't be matched. Never change the `-f` format strings.
 4. **Go slow on downloads.** Don't raise `polite.workers` above 2 or lower `sleep_s` below 3. Don't run two steps or two podcasts at the same time. If you see many `429`, "Sign in to confirm you're not a bot", "rate-limit" or "login required" errors, **stop and tell the teammate to wait a few hours**. Don't retry in a loop.
 5. **Never read, print, copy or send the cookies file**, and never put cookies or passwords in chat. Don't log in to any account for the teammate.
-6. **Don't send, upload or push anything, and never edit files outside `data_kit\`, except the way `team/README.md` (repo root) describes:** only `team/reports/<person>.md` and `team/results/<person>__*.json`, committed on the branch `team-<person>`, and pushed only after the teammate says yes. The kit is updated only by ammar.
+6. **Don't send, upload or push anything, and never edit files outside `data_kit\`, except the way `team/README.md` (repo root) describes:** only `team/reports/<person>.md` (including its "Decisions & changes" entries) and `team/results/<person>__*.json`, committed on the branch `team-<person>`, and pushed only after the teammate says yes. The kit is updated only by ammar.
 7. Don't delete `cache\` (the episode audio is reused in a later step).
 
 ## At the start of EVERY session: update, then upgrade

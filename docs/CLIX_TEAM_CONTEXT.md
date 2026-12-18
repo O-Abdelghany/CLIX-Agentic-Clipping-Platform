@@ -148,9 +148,17 @@ for ≥ 3 per podcast.
 
 - **PARKED:** scorer model architecture (which model, propose-then-classify vs other designs).
   Raise it only when the work reaches the model code.
-- **UNDER DISCUSSION:** learn more than "is this window good" from clipper clips: where clippers
-  **start** and **end** a clip, which lines make a good **hook** or **cold-open** line. The LLM would
-  then only assemble the clip, and code would check the rules. Not decided.
+- **UNDER DISCUSSION (Stage 3 builder):** a small **trained start/end model** that picks the first
+  and last sentence of a clip, learned from where real clippers cut (matched clip times + Stage 1
+  sentences). The LLM would only do yes/no understanding checks ("does this make sense alone?"), and
+  code checks the hard rules. A hook / cold-open line model may come later (optional). *Why:* the
+  boundaries clippers choose are real labels we already collect, and a trained model is easier to
+  measure than an LLM's guess. Not decided.
+- **PARKED (for the end): Stage 4 "virality judge".** A model trained on general Arabic clips (any
+  type, not only podcasts), labelled by views compared with the account's usual views. Whole accounts
+  are collected so flops are included, not only hits. It would also rank Stage 3's candidates, and
+  could serve as optional pre-training. *Why parked:* the main goal is powerful clips; virality is a
+  bonus, so it comes after the core works.
 - **OPEN:** splitting train/val/test by episode is unbalanced (one Kamel episode has 63 of 206
   moments); whether to balance the split by moment count.
 - **OPEN:** which LLM for the builder and which different model for the checker.
@@ -208,6 +216,18 @@ The repo is the link between ammar's planning and each teammate's Claude Code. a
 `team/inbox/<person>.md`; the teammate's Claude reads its inbox at the start of each session, does
 the tasks with the teammate, and reports in `team/reports/<person>.md`, with finished data in
 `team/results/`, pushed on the branch `team-<person>`. Full protocol: `team/README.md`.
+
+**One plan for everyone (DECIDED 2026-12-18):** this file is the team's single plan. Every
+teammate's Claude follows it and the rules here; nobody works from a different plan. A teammate who
+wants a change to shared things (this plan, another person's part, the data format, the kit's
+matching code) writes it as a proposal in their report, and ammar decides. Small changes and local
+decisions inside a teammate's **own part** are allowed, but each one is logged as a dated
+"Decisions & changes" entry in their report (what, why, files, branch/commit) and pushed with the work. *Why:* the data from all
+collectors must be comparable, and the final experiment only holds if everyone built it the same way.
+
+Folders and machines can differ per person (example paths like `D:\clix_data` are only examples).
+Omar works from his own project folder on his PC ("Fierce") and pushes with local git under his own
+GitHub account.
 
 ---
 
