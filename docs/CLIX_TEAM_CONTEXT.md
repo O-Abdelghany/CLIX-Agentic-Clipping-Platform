@@ -219,7 +219,10 @@ the tasks with the teammate, and reports in `team/reports/<person>.md`, with fin
 
 **One plan for everyone (DECIDED 2026-12-18):** this file is the team's single plan. Every
 teammate's Claude follows it and the rules here; nobody works from a different plan. A teammate who
-wants a change writes it as a proposal in their report, and ammar decides. *Why:* the data from all
+wants a change to shared things (this plan, another person's part, the data format, the kit's
+matching code) writes it as a proposal in their report, and ammar decides. Small changes and local
+decisions inside a teammate's **own part** are allowed, but each one is logged as a dated
+"Decisions & changes" entry in their report (what, why, files, branch/commit) and pushed with the work. *Why:* the data from all
 collectors must be comparable, and the final experiment only holds if everyone built it the same way.
 
 Folders and machines can differ per person (example paths like `D:\clix_data` are only examples).

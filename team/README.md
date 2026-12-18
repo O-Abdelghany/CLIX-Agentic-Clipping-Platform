@@ -24,27 +24,47 @@ team/
 4. Work through the tasks **in order**, with the teammate. The plan and rules in
    `docs/CLIX_TEAM_CONTEXT.md` and `data_kit/CLAUDE.md` still apply.
 
-## Reporting back (end of a task, or when blocked)
+## Reporting back (end of a task, when blocked, and after every change)
 
-1. Add an entry at the **top** of `team/reports/<person>.md`:
-   ```
-   ## 2026-12-18 — <short title>
-   Status: done / blocked / in progress
-   What happened: <numbers: episodes, kept clips, moments, fan accounts, spot-check result>
-   Questions for ammar: <or "none">
-   Proposals: <or "none"> (what, why, cost; ammar decides)
-   ```
-2. If the task produced share files, copy them from `data_kit/output/share/` into `team/results/`
+`team/reports/<person>.md` has two kinds of entries, newest at the **top**:
+
+**A. Task report** (end of a task, or when blocked):
+```
+## 2026-12-18 — <short title>
+Status: done / blocked / in progress
+What happened: <numbers: episodes, kept clips, moments, fan accounts, spot-check result>
+Questions for ammar: <or "none">
+Proposals: <or "none"> (what, why, cost; ammar decides)
+```
+
+**B. Decisions & changes** (REQUIRED after every session that changed code, config, settings or
+made a decision, even a small one):
+```
+## 2026-12-18 — Decisions & changes
+- What: <the change or decision, one line>
+  Why: <one line>
+  Files: <paths touched, or "none">
+  Where: <branch and commit hash, or "not committed yet">
+```
+
+Sending it:
+1. If a task produced share files, copy them from `data_kit/output/share/` into `team/results/`
    (same file names). Never copy anything else from `output/`, `cache/` or `cookies/`.
-3. Commit only `team/reports/<person>.md` and `team/results/<person>__*.json`, on the branch
-   `team-<person>` (create it from `origin/main` if it doesn't exist).
-4. **Ask the teammate before pushing.** Then `git push -u origin team-<person>` and open a pull
-   request to `main` (or tell the teammate to open it on GitHub). ammar merges it.
+2. Commit the report together with the work it describes. Collection results and reports go on the
+   branch `team-<person>` (create it from `origin/main` if it doesn't exist); other work can go on
+   its own branch, but its report entry goes with it.
+3. **Ask the teammate before pushing.** Then push and open a pull request to `main` (or tell the
+   teammate to open it on GitHub). ammar merges it.
 
 ## Rules
 
-- Never edit another person's inbox or reports, `docs/CLIX_TEAM_CONTEXT.md`, or any code you
-  weren't asked to change. Disagreements and ideas go in your report as a proposal.
+- **Your own part, you decide:** small changes and local decisions inside your own part (your own
+  code, your config, your podcasts' accounts and guest lists, settings that only affect your run)
+  are fine. Log every one as a "Decisions & changes" entry, so ammar stays up to date.
+- **Shared things are proposals:** anything that touches the shared plan
+  (`docs/CLIX_TEAM_CONTEXT.md`), another person's part, the data format or the kit's matching code
+  and thresholds goes in your report as a proposal. ammar decides; don't change it yourself.
+- Never edit another person's inbox or reports.
 - Never commit cookies, `my_config.json`, audio, `.venv`, API keys or passwords.
 - Keep reports short and factual: what actually happened, not what should have happened.
 
