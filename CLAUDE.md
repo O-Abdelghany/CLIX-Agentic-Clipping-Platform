@@ -2,6 +2,11 @@
 
 Read this first in every session. Full plan: `docs/plan.md`.
 
+Current team plan and decisions (newer than this file for Stages 2-4 and the data work):
+@docs/CLIX_TEAM_CONTEXT.md
+Tasks from ammar and how to report back:
+@team/README.md
+
 ## What CLIX is
 Graduation project (Misr International University, team of 6, no budget).
 CLIX turns long videos (podcasts first, Egyptian Arabic–English code-switching)
