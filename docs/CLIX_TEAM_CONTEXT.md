@@ -1,0 +1,232 @@
+# CLIX team context: the current plan and decisions
+
+**For Claude:** this file is the team's shared memory. It says what CLIX is, what the team has
+already decided (and why), where the work stands, and how to work with us. ammar keeps it up to date.
+- Treat it as the **current plan**. Where `CLAUDE.md`, `docs/plan.md` or `docs/HANDOFF.md` disagree
+  with this file about Stages 2–4, the data work or the evaluation, **this file wins** (it is newer).
+  For Stage 0/1 details, those files are still the reference.
+- Don't re-open a decision marked **DECIDED** unless the teammate asks. Ideas that would change one go
+  to ammar as a short proposal (see "How decisions change").
+
+Last updated: 2026-12-18.
+
+---
+
+## 1. What CLIX is
+
+CLIX turns long podcast episodes (Egyptian Arabic–English code-switching, plus English) into short
+clips for Reels, TikTok and Shorts. Graduation project, team of 6 students, **no budget**: free or
+open-source tools only. Warn before suggesting anything paid.
+
+**Main goal (DECIDED):** *powerful* clips, the kind human clippers choose, not "viral" clips.
+*Why:* virality depends on luck, timing and the account's followers; what clippers pick is a cleaner
+signal of "this moment is good". Views and likes are kept as an extra signal only.
+
+**Run-time fact:** on a new episode CLIX gets **only the raw video**. No "most replayed" graph and no
+existing clips. Those exist only for *past* episodes, so they are used for training and testing only.
+
+---
+
+## 2. The pipeline (current plan)
+
+```
+Stage 1  Video analysis   transcript, speakers, voice curve, sound events   (built: app/stage1)
+Stage 2  Episode memory   topic map + moments + links (3 model passes)      (built, now OPTIONAL)
+Stage 3  Clip finding     candidate finder -> builder -> checker            (being redesigned)
+Stage 5  Editing planning
+Stage 6  Rendering        FFmpeg cut, 9:16, captions
+Stage 7  Human review     approve, adjust, download
+```
+The old Stage 4 ("evaluation and ranking") is folded into the checker inside Stage 3.
+
+### Stage 3 design (DECIDED 2026-12-16)
+
+1. **Candidate finder.** Slides **60 s windows, every 15 s**, over the Stage 1 output and scores each
+   window; neighbouring high windows merge into one candidate. Three versions are compared, plus a
+   random baseline:
+   - **A:** plain LLM picks moments (no rubric, no training).
+   - **B:** LLM + the clip rubric in the prompt + examples.
+   - **C:** B + a **trained window scorer** that learned from real clippers' choices.
+
+   A, B and C differ *only* in how candidates are picked. *Why:* so the comparison shows exactly
+   what the rubric and the training add, which is the project's main result.
+2. **Builder.** The strongest available LLM with the build rubric (full sentences, complete Q&A,
+   no ads, needed context, trims, optional cold open). Reads ±2–3 min around a candidate. Not trained.
+3. **Checker.** Independent pass/fail checks: code for measurable rules, a *different* model for
+   meaning ("does this make sense to a stranger who sees only the clip?"). Max 2 repair rounds, then
+   remove duplicates. *Why a different model:* a model tends to approve its own work, and research
+   shows LLMs can't reliably fix themselves without outside feedback.
+
+**Stage 2's role (DECIDED):** optional "episode memory" for the builder. The **first experiment runs
+without Stage 2**; later we compare with vs without. *Why:* Stage 2 is slow and the scorer does not
+need it, so we first prove the core idea, then measure whether Stage 2 helps.
+
+The old Stage 3 (an LLM scoring clips with the rubric) was **removed from GitHub** (PR #4) because of
+this redesign. Ignore older docs that describe it as the plan.
+
+### Evaluation (DECIDED)
+
+- Final results must be **computable metrics**: not human ratings, not an AI judge alone.
+  *Why:* examiners can repeat them, and they can't be argued with.
+- **Main:** YouTube "Most replayed" heatmaps of held-out past episodes: replay hit@1, precision@k,
+  rank correlation (Spearman, Kendall), always against a random baseline.
+- **Second:** clipper metrics: did our top picks match moments real clippers chose (hit@1,
+  precision@k, recall@k)?
+- **Craft:** pass rate of the code checks.
+- The evaluation code is written (`scorer_eval/`, in ammar's folder, not in the repo yet). Its
+  thresholds are first guesses, not yet discussed.
+
+---
+
+## 3. Current goal: the data for the trained scorer (version C)
+
+### Data idea (DECIDED)
+
+Real clippers already chose the good moments, so:
+1. Collect published clips of each podcast (**TikTok first**, then YouTube Shorts, Instagram) from
+   **any** account: official, network, fan clippers.
+2. Find each clip's **source episode and exact second** by **audio fingerprint**. No transcript, no AI.
+   *Why:* fast on a normal CPU and exact. Proof test on Podcast 360: 33 clips / 20 moments, 0 wrong,
+   ~2 s per clip.
+3. Run Stage 1 on the **whole episode** (DECIDED 2026-12-18; see below).
+4. Cut each episode into 60 s windows every 15 s and label them: mostly covers a clip → **1**;
+   touches no clip → **0**; partial overlap → dropped. ~1:3 positive:negative balance at training
+   time (all 0s are kept on disk).
+5. A moment clipped by several accounts gets a **higher weight**; one clipper is enough for a 1.
+
+**Stage 1 on whole episodes (DECIDED 2026-12-18).** *Why:* the 15-minute sections around clips
+already covered ~87% of the episode time on Ma3 Kamel, so cutting saves little; whole episodes are
+simpler and give the model real "ordinary" parts as negatives. The "mixed" mode (sections + random
+parts) stays only as a fallback if Stage 1 is too slow. Ma3 Kamel + Waie = 40 episodes, about 60 hours.
+
+### Clip filter rules (DECIDED)
+
+- Each continuous matched piece of **30 s – 3 min** counts as a clip; compilations split into pieces.
+- **Dropped:** teasers/promos (short stitched lines), copies of the episode's opening trailer,
+  full re-uploads, reaction videos. *Why:* they aren't a clipper choosing one moment.
+- Same moment on several platforms/accounts = one moment; the number of uploaders is kept.
+
+### Podcasts and who collects (DECIDED)
+
+Egyptian and Arab-world podcasts first; English only if we need more data. Picked by **clip
+quality**, sit-down format, full episodes free on YouTube (or public RSS audio).
+
+| Collector | Podcasts |
+|---|---|
+| ammar | Ma3 Kamel E7tiaty (Mohammed Abdelaty), Waie |
+| Seif | ABtalks (Arabic episodes only), عقلية / Moneim |
+| Omar | Fahem, Fnjan |
+| Backups | Petroly, Goal Cast, Men Only |
+
+Dropped: Podcast 360 (weak clips), Big Time (episodes only on Shahid), Excellent Saturday (reaction
+show), Kabbarny / TPP (clips ~1K views). Per podcast: the 20 most-viewed episodes + 5 ordinary ones
+that have some clips (so the model also sees normal episodes). **Fan/clipper pages are core**: aim
+for ≥ 3 per podcast.
+
+### The data kit (`data_kit/` in this repo)
+
+- **Everything until the dataset is ready runs on each collector's own PC through their own Claude
+  Code** (DECIDED 2026-12-18). *Why:* YouTube blocks cloud machines, and the work is split by podcast.
+- `data_kit/CLAUDE.md` has the exact steps and hard rules. Start Claude **inside `data_kit/`** for
+  collection work. **Don't edit `kit/match.py`, `run_test.py`, `spotcheck.py`, thresholds or the
+  output format**: everyone must collect the same way. Bugs go to ammar.
+- Current version: see `data_kit/VERSION`. After `git pull`, run
+  `python collect.py upgrade my_config.json`: it re-runs **only** the steps an older version made
+  (listed in `data_kit/CHANGELOG.md`) and keeps your spot-check answers.
+- Output: one file per podcast, `output/share/<person>__<podcast>.json`, sent to ammar, who merges
+  them with `merge.py`.
+- Coming next into the same kit: running Stage 1 on the episodes and building the window table.
+
+### Next steps (in order; discuss ONE at a time)
+
+1. Finish clip collection on all podcasts and merge.
+2. Run Stage 1 on the episodes; build the window table (`dataset_builder/`, in ammar's folder for now).
+3. The scorer model itself.
+4. Build A and B, then C; evaluate with `scorer_eval/`.
+
+### Parked or still open
+
+- **PARKED:** scorer model architecture (which model, propose-then-classify vs other designs).
+  Raise it only when the work reaches the model code.
+- **UNDER DISCUSSION:** learn more than "is this window good" from clipper clips: where clippers
+  **start** and **end** a clip, which lines make a good **hook** or **cold-open** line. The LLM would
+  then only assemble the clip, and code would check the rules. Not decided.
+- **OPEN:** splitting train/val/test by episode is unbalanced (one Kamel episode has 63 of 206
+  moments); whether to balance the split by moment count.
+- **OPEN:** which LLM for the builder and which different model for the checker.
+- **OPEN:** the numbers in the dataset builder and evaluation code (overlap 0.8, weights,
+  replay-peak threshold, top-20% peaks) are first guesses.
+
+---
+
+## 4. Stage 2 (built earlier, for reference)
+
+Three model passes: Pass 1 topic skeleton read in **windows** (a whole episode never fits one
+context), Pass 2 detail per segment (moments, questions, hooks, reactions), Pass 3 links between
+parts. Code converts sentence IDs to times. Works end to end on test data. Known issue: too slow,
+mostly hidden "thinking" in the model; target 10–12 min per episode (turning thinking off for Ollama
+is a known fix).
+
+Models: default is a **free API** (works for every teammate); local **Ollama `gemma4:e4b`** is the
+backup. "Best available model, changeable later."
+
+---
+
+## 5. Architecture rules (all CLIX code)
+
+- **One clock:** times are float seconds from the episode start.
+- Every item has start, end, confidence; `null` when a tool gives no confidence. Never invent one.
+- **The model answers with sentence IDs** (`S0412`), never times; code checks every ID exists.
+  *Why:* models are unreliable with numbers; IDs can be checked exactly.
+- **Code handles numbers, the model handles meaning.**
+- Allow empty answers (nullable fields / empty lists) so the model never has to invent.
+- Validate all model output with Pydantic; retry once, then log a stage error. Never crash the job.
+- **Only `app/llm.py` calls a model.** Provider and model come from config / env.
+- Storage: one folder per episode; each stage writes only its own subfolder. No giant JSON files.
+- **Arabic:** UTF-8, `json.dump(..., ensure_ascii=False)`, never transliterate or "fix" Arabic;
+  normalize only for comparisons and keep the original.
+- **Every YouTube download must request the ORIGINAL audio track.** YouTube sometimes serves
+  AI-dubbed audio, which breaks matching and Stage 1.
+- Stack: Python, Pydantic, LangGraph, FFmpeg, Ollama or a free API. No new library when the standard
+  library or an installed package does the job.
+
+---
+
+## 6. Team repo and ownership
+
+- Stage 0/1, `app/agents`, `app/graph/graph.py`, the website and the root `CLAUDE.md` belong to
+  their teammates. Stage 2 code and `data_kit/` were written by ammar.
+- **Never change another teammate's code unless it is essential, and discuss it with its owner
+  and ammar first.**
+- Ask before committing, merging, pushing, or posting on GitHub.
+
+---
+
+## 7. Team channel (ammar ↔ each teammate's Claude)
+
+The repo is the link between ammar's planning and each teammate's Claude Code. ammar writes tasks in
+`team/inbox/<person>.md`; the teammate's Claude reads its inbox at the start of each session, does
+the tasks with the teammate, and reports in `team/reports/<person>.md`, with finished data in
+`team/results/`, pushed on the branch `team-<person>`. Full protocol: `team/README.md`.
+
+---
+
+## 8. How to work with us (for Claude)
+
+- Teammates may write in **Egyptian Arabic**. **Always reply in English**, simple and short.
+- **One step at a time.** Keep the full plan in mind but don't detail later steps. If the teammate
+  suggests something for a later step, say so and park it.
+- Discuss before building: understand the problem → look at evidence / papers → agree a plan →
+  then code. Don't jump to long written proposals.
+- Explain simply: one idea at a time, define new terms, one running example. Students must be able
+  to explain the work to an examiner.
+- Plan first for changes touching several files; write the least code; test with `unittest` (fake
+  every model call); report what actually happened, not what should happen.
+- Use web search for anything that may have changed (tools, APIs, model names).
+
+### How decisions change
+
+Everything here is the current plan, not frozen. When you see a clearly better approach, keep
+building on the current plan and raise a short **proposal to ammar**: what changes, why it is
+better, the cost (rework, risk, still free?), and what it affects. After ammar approves, he updates
+this file and everyone's Claude gets it on the next `git pull`.
