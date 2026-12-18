@@ -81,7 +81,7 @@ this redesign. Ignore older docs that describe it as the plan.
 
 ---
 
-## 3. Current goal: the data for the trained scorer (version C)
+## 3. Current goal: the data and setup for the trained scorer
 
 ### Data idea (DECIDED)
 
