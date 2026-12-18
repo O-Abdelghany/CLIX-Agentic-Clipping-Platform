@@ -2,6 +2,52 @@
 
 Tasks from ammar, newest first. Do them in order. Report in `team/reports/omar.md` (see `team/README.md`).
 
+## 2026-12-18 — ALWAYS: push results + feedback when you finish (standing task)
+
+This applies to every task above and below, and to every session. When Omar finishes a task, or
+stops for the day, push what we need and open a pull request:
+
+1. **Results** in `team/results/`:
+   - share files: `omar__<podcast>.json` for each finished podcast (Fahem and Fnjan);
+   - readiness table (if not already in the report);
+   - Stage 1: `omar__stage1_log.jsonl`.
+2. **Feedback report** at the top of `team/reports/omar.md`: what was done (numbers), Stage 1
+   summary (episodes done / left, average seconds per episode, GPU or CPU, failures with the last log
+   lines), what worked, problems, questions for ammar, and a "Decisions & changes" entry for anything
+   changed or decided.
+3. Commit on `team-omar`, **ask Omar before pushing**, push, and **open a pull request to `main`**
+   (or update the open one). Don't finish a session with unpushed results or an unwritten report.
+
+## 2026-12-18 — Run Stage 1 on your episodes (new kit step `stage1`)
+
+Stage 1 is now fast (about 2–3 min per 2-hour episode, Seif's change on `main`), so we run it on every
+**whole** episode that has matched clips. We will re-run it later when Stage 1 gets fixes (laughter,
+garbled intros), so don't wait for those.
+
+1. **Finish the readiness check below first** (both parts A and B) and push its report, plus any
+   finished share files in `team/results/`, as `team/README.md` says.
+2. **Downloads back to the kit's limits:** in `data_kit/my_config.json`, `polite` must be
+   `"workers": 2, "sleep_s": 3` (or removed, which means the same). Faster settings got us bot-blocked.
+3. **Your OWN free keys** (Omar makes these himself; never use ammar's or anyone else's keys,
+   each key has its own free limit):
+   - Groq: console.groq.com -> API Keys -> Create (free).
+   - Hugging Face: huggingface.co -> Settings -> Access Tokens -> new **Read** token, then open
+     huggingface.co/pyannote/speaker-diarization-community-1 signed in and **accept its conditions**.
+   - Omar pastes them into the repo root `.env` as `GROQ_API_KEY=` and `HF_TOKEN=`. Leave
+     `PYANNOTEAI_API_KEY` empty (paid after a trial; the free local model is used). Report only set / not set.
+4. **Pull `main`** (kit v1.2), then set up Stage 1 once as in `docs/STAGE1_HOWTO.md`.
+5. **Speaker counts:** add `"speakers": N` (hosts + usual guests) to each podcast in `my_config.json`,
+   and `"speakers_by_episode": {"<id>": N}` where an episode differs (guest count from the title or
+   description). Leave it out when unsure; a wrong number is worse than none.
+6. **Run:** `python collect.py stage1 my_config.json` (README, "Stage 1 on your episodes"). It forces
+   Arabic, skips finished episodes, and logs seconds per episode in `data_kit/stage1_out/stage1_log.jsonl`.
+   You can stop it and run it again.
+7. **Report** in `team/reports/omar.md`: number of episodes, total and average seconds per episode,
+   GPU or CPU, failures (with the last lines of `stage1_out/<id>/stage1_run.log`), and anything odd you
+   notice (English text where people spoke Arabic, no laughter, garbled start). Commit
+   `stage1_log.jsonl` as `team/results/omar__stage1_log.jsonl`. **Don't commit the Stage 1 folders**
+   (too big); ammar will say how to send them.
+
 ## 2026-12-18 — Stage 1 readiness check (do this AFTER the task below)
 
 Next we run Stage 1 on **whole episodes**. Before that, check that Omar's PC and episode files are

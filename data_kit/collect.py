@@ -13,6 +13,7 @@ Run the steps in order (see README.md):
   python collect.py spotcheck        my_config.json   # 10 random matches to confirm by ear
   python collect.py package          my_config.json   # one file per podcast to send to ammar
   python collect.py upgrade          my_config.json   # after updating the kit: re-run only what changed
+  python collect.py stage1           my_config.json   # run the team's Stage 1 on whole matched episodes
 
 Every step can be re-run: finished work is skipped. Add --podcast <slug> to run one podcast only.
 The matching code in kit/ (match.py, run_test.py, spotcheck.py) is an exact copy of the code
@@ -34,7 +35,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "kit"))
 
-KIT_VERSION = "1.1"
+KIT_VERSION = "1.2"
 # What to re-run on data made by an older kit. Key = version that needs it; value = steps.
 # (Same information as CHANGELOG.md, which explains why.) `python collect.py upgrade` uses this.
 RERUN = {
@@ -835,9 +836,119 @@ def cmd_package(cfg, args):
 
 # ----------------------------------------------------------------------------- main
 
+# ----------------------------------------------------------------------------- stage1
+
+STAGE1_FILES = ("episode.json", "transcript.json", "speakers.json", "voice.json", "events.json")
+
+
+def stage1_settings(cfg):
+    """The "stage1" block of the config, with defaults. Paths are relative to the config file."""
+    s = {"root": "stage1_out", "team_repo": os.path.dirname(HERE), "python": "", "env_file": "",
+         "language": "ar", "which": "matched", **cfg.get("stage1", {})}
+    s = {k: v for k, v in s.items() if not k.startswith("_")}
+    for k in ("root", "team_repo", "python", "env_file"):
+        if s[k]:
+            s[k] = os.path.normpath(os.path.join(cfg["_base"], s[k]))
+    if not s["python"]:
+        venv = os.path.join(s["team_repo"], ".venv", "Scripts" if os.name == "nt" else "bin",
+                            "python.exe" if os.name == "nt" else "python")
+        s["python"] = venv if os.path.exists(venv) else sys.executable
+    if not s["env_file"]:
+        s["env_file"] = os.path.join(s["team_repo"], ".env")
+    return s
+
+
+def read_env_file(path):
+    env = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                if "=" in line and not line.lstrip().startswith("#"):
+                    k, v = line.split("=", 1)
+                    env[k.strip()] = v.strip().strip('"').strip("'")
+    return env
+
+
+def stage1_episodes(cfg, p, which):
+    """Episodes to run Stage 1 on: (id, audio file). "matched" = only episodes with at least one matched
+    clip moment (results.json); "all" = every episode whose audio we have."""
+    d = p.get("episode_audio_dir")
+    d = os.path.normpath(os.path.join(cfg["_base"], d)) if d else cache_dir(cfg, p, "episodes")
+    audio = {}
+    for f in sorted(glob.glob(os.path.join(d, "*"))):
+        stem, ext = os.path.splitext(os.path.basename(f))
+        if ext in AUDIO_EXT and not stem.endswith(".info"):
+            audio.setdefault(stem, f)
+    if which == "all":
+        return sorted(audio.items())
+    res_file = p.get("results_file")
+    res_file = os.path.join(cfg["_base"], res_file) if res_file else os.path.join(out_dir(cfg, p), "results.json")
+    res = load_json(res_file)
+    if res is None:
+        sys.exit(f"[{p['slug']}] no {res_file}: run 'match' first, or set \"which\": \"all\" in the stage1 config")
+    eps = sorted({m["ep"] for m in res.get("moments", [])})
+    missing = [e for e in eps if e not in audio]
+    if missing:
+        log(f"[{p['slug']}] ! no audio file for {len(missing)} matched episodes: {', '.join(missing)}")
+    return [(e, audio[e]) for e in eps if e in audio]
+
+
+def stage1_done(root, ep):
+    return all(os.path.exists(os.path.join(root, ep, "stage1", f)) for f in STAGE1_FILES)
+
+
+def stage1_command(s, p, ep, audio):
+    cmd = [s["python"], "-m", "app.run", "--file", audio, "--id", ep, "--out", s["root"],
+           "--language", s["language"]]
+    n = p.get("speakers_by_episode", {}).get(ep, p.get("speakers"))
+    if n:
+        cmd += ["--speakers", str(int(n))]
+    return cmd
+
+
+def cmd_stage1(cfg, args):
+    """Run the team's Stage 1 on whole episodes. Writes <root>/<episode_id>/stage1/. Resumable:
+    finished episodes are skipped (unless --redo); every run is logged with its time in <root>/stage1_log.jsonl."""
+    s = stage1_settings(cfg)
+    if not os.path.exists(os.path.join(s["team_repo"], "app", "run.py")):
+        sys.exit(f"stage1: team code not found in {s['team_repo']} (set stage1.team_repo in the config)")
+    env = {**os.environ, **read_env_file(s["env_file"]), "PYTHONIOENCODING": "utf-8"}
+    if not env.get("GROQ_API_KEY"):
+        sys.exit(f"stage1: GROQ_API_KEY is empty. Put YOUR OWN free Groq key in {s['env_file']} (see README).")
+    if not env.get("HF_TOKEN") and not env.get("PYANNOTEAI_API_KEY"):
+        log("stage1: ! no HF_TOKEN or PYANNOTEAI_API_KEY: speaker labels will fail (see README).")
+    os.makedirs(s["root"], exist_ok=True)
+    log_path = os.path.join(s["root"], "stage1_log.jsonl")
+    todo = []
+    for p in podcasts(cfg, args.podcast):
+        for ep, audio in stage1_episodes(cfg, p, s["which"]):
+            if stage1_done(s["root"], ep) and not args.redo:
+                continue
+            todo.append((p, ep, audio))
+    log(f"stage1: {len(todo)} episodes to run -> {s['root']}")
+    failed = 0
+    for i, (p, ep, audio) in enumerate(todo, 1):
+        cmd = stage1_command(s, p, ep, audio)
+        log(f"[{p['slug']}] {i}/{len(todo)} Stage 1 on {ep} ...")
+        os.makedirs(os.path.join(s["root"], ep), exist_ok=True)
+        t0 = time.time()
+        with open(os.path.join(s["root"], ep, "stage1_run.log"), "w", encoding="utf-8") as lf:
+            r = subprocess.run(cmd, cwd=s["team_repo"], env=env, stdout=lf, stderr=subprocess.STDOUT)
+        secs = round(time.time() - t0, 1)
+        ok = r.returncode == 0 and stage1_done(s["root"], ep)
+        failed += not ok
+        row = {"podcast": p["slug"], "episode": ep, "seconds": secs, "ok": ok, "returncode": r.returncode,
+               "language": s["language"], "speakers": cmd[cmd.index("--speakers") + 1] if "--speakers" in cmd else None,
+               "person": cfg["person"], "finished": datetime.datetime.now().isoformat(timespec="seconds")}
+        with open(log_path, "a", encoding="utf-8") as f:
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+        log(f"   {'done' if ok else 'FAILED'} in {secs:.0f} s" + ("" if ok else f" (see {ep}/stage1_run.log)"))
+    log(f"stage1: finished. {len(todo) - failed} ok, {failed} failed. Times: {log_path}")
+
+
 STEPS = {"check": cmd_check, "episodes": cmd_episodes, "get-episodes": cmd_get_episodes,
          "search-links": cmd_search_links, "find-clips": cmd_find_clips, "get-clips": cmd_get_clips, "match": cmd_match,
-         "spotcheck": cmd_spotcheck, "package": cmd_package, "upgrade": cmd_upgrade}
+         "spotcheck": cmd_spotcheck, "package": cmd_package, "upgrade": cmd_upgrade, "stage1": cmd_stage1}
 
 
 def main(argv=None):

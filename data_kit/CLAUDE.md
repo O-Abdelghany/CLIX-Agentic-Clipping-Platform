@@ -59,7 +59,7 @@ If the teammate already ran the kit from a zip (e.g. `D:\clix_kit`), move their 
 4. Run `python collect.py check my_config.json` and fix every `FIX` line.
 5. Run `python -m unittest tests.test_offline`. It must end with `OK` before any real run.
 
-## The 8 steps, and what to check after each one
+## The 9 steps, and what to check after each one
 
 Run steps one podcast at a time (`--podcast <slug>`). Every step can be re-run safely: finished work is skipped. Steps 3, 5 and 6 can take a long time. Run them so the output is visible, and give the teammate a short progress note when each one finishes.
 
@@ -74,6 +74,7 @@ Run steps one podcast at a time (`--podcast <slug>`). Every step can be re-run s
 | 6 | `python collect.py match my_config.json --podcast X` | Status counts and the moment count. Aim for ≥ ~30 kept clips and ≥ ~20 distinct moments. See CHECKLIST.md part 2. | Results are much weaker. Suggest more accounts or manual links, or tell them ammar may want another podcast. Mostly `episode_trailer` results also need a report to ammar. |
 | 7 | `python collect.py spotcheck my_config.json --podcast X` | Writes `output\X\spotcheck.md` with 10 random matches. | **Always.** The teammate must listen to all 10 (clip link vs episode link at the matched second) and answer yes/no. You can't do this for them. All 10 must be "yes". Any "no" means stop: they send `spotcheck.md` + `results.json` to ammar and don't package. |
 | 8 | `python collect.py package my_config.json --podcast X` | Writes `output\share\<person>__X.json`. | Tell them this is the only file to send to ammar. Never send `cache\`, `cookies\` or `my_config.json`. |
+| 9 | `python collect.py stage1 my_config.json` (README, "Stage 1 on your episodes") | Each matched episode has `stage1_out\<id>\stage1\` with 5 files; times in `stage1_out\stage1_log.jsonl`. | Before the first run: the teammate makes **their own** free Groq key and Hugging Face token (and accepts the pyannote community-1 conditions) and pastes them into the team repo's `.env` themselves. Never use or ask for anyone else's keys, and leave `PYANNOTEAI_API_KEY` empty (paid after a trial). An episode fails: show its `stage1_run.log` tail and report it to ammar; don't edit team code. |
 
 ### Fan pages and TikTok/Instagram search (step 3b, REQUIRED, with the teammate)
 

@@ -23,6 +23,11 @@ team/
    the last session (compare with the last entry in `team/reports/<person>.md`) and what the next task is.
 4. Work through the tasks **in order**, with the teammate. The plan and rules in
    `docs/CLIX_TEAM_CONTEXT.md` and `data_kit/CLAUDE.md` still apply.
+5. **End every session by sending results + feedback** (standing rule): finished result files in
+   `team/results/`, a feedback report at the top of `team/reports/<person>.md` (done, numbers,
+   problems, questions, "Decisions & changes"), commit on `team-<person>`, push after the teammate
+   says yes, and open or update the pull request to `main`. Never end a session with unpushed
+   results or an unwritten report.
 
 ## Reporting back (end of a task, when blocked, and after every change)
 
