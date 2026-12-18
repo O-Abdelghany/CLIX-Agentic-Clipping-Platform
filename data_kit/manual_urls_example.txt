@@ -1,0 +1,11 @@
+# Paste one clip link per line:   link | source | account
+# source = official, host, fan or multi (an account that clips many podcasts)
+# Use this for Instagram reels and for any clip you find by hand (TikTok search, Facebook...).
+# Lines starting with # are ignored.
+# A line "## fan account_name" marks all links below it as clips from that fan account
+# (handy after copying all reels from an Instagram profile).
+https://www.instagram.com/reel/XXXXXXXXXXX/ | fan | some_clipper_account
+
+## fan another_instagram_clipper
+https://www.instagram.com/reel/YYYYYYYYYYY/
+https://www.instagram.com/reel/ZZZZZZZZZZZ/

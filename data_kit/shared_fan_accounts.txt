@@ -1,0 +1,15 @@
+# Shared list of GENERAL fan / clipper pages: accounts that post good moments from MANY podcasts.
+# find-clips reads every account here for every podcast, keeping only posts that name the show,
+# the host or one of your guests (clips from other shows are dropped by matching anyway).
+# These count as fan accounts for each podcast they give clips to.
+#
+# Found a new general page? Add it here (one per line:  link | podcasts you saw on it)
+# and tell ammar, so he adds it to the next kit for everyone.
+# Instagram pages can't be read automatically: open their Reels tab in your browser instead.
+#
+# Found in ammar's Ma3 Kamel E7tiaty run (Dec 2026):
+https://www.tiktok.com/@abdo48848 | Ma3 Kamel E7tiaty, others
+https://www.tiktok.com/@taher.abouzaid42 | Ma3 Kamel E7tiaty, others
+https://www.tiktok.com/@mohamedhamdyy25 | Ma3 Kamel E7tiaty, others
+https://www.tiktok.com/@reposted_.0 | Ma3 Kamel E7tiaty, The Excellent Saturday
+https://www.tiktok.com/@funnyarabicclipss | Ma3 Kamel E7tiaty, others

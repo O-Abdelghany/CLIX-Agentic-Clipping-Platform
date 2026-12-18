@@ -1,0 +1,48 @@
+{
+  "_help": "Copy this file to my_config.json and fill it. Lines starting with _ are notes and are ignored.",
+
+  "person": "omar",
+
+  "cookies": {
+    "_help": "Only for DOWNLOADING Instagram links (and TikTok if TikTok downloads get blocked: add \"tiktok\" to use_for). Never send your cookies file to anyone.",
+    "file": "cookies/instagram_cookies.txt",
+    "use_for": ["instagram"]
+  },
+
+  "polite": {
+    "_help": "Go slow so the sites don't block you. Don't lower these.",
+    "workers": 2,
+    "sleep_s": 3
+  },
+
+  "podcasts": [
+    {
+      "slug": "waie",
+      "name": "Waie podcast",
+      "channel_url": "https://www.youtube.com/@PUT_THE_CHANNEL_HANDLE_HERE",
+      "show_names": ["بودكاست وعي", "Waie podcast"],
+      "hosts": ["PUT HOST NAME IN ARABIC", "Host name in English"],
+
+      "top_episodes": 20,
+      "normal_episodes": 5,
+      "min_episode_minutes": 30,
+      "episode_ids": [],
+
+      "query_templates": ["{guest} {show}", "{guest} {host}"],
+      "max_queries_per_episode": 6,
+      "search_results": 25,
+
+      "accounts": [
+        {"url": "https://www.youtube.com/@PUT_THE_CHANNEL_HANDLE_HERE/shorts", "platform": "youtube", "source": "official", "max_videos": 400},
+        {"url": "https://www.tiktok.com/@official_account", "source": "official", "max_videos": 400},
+        {"url": "https://www.tiktok.com/@host_account", "source": "host", "max_videos": 300},
+        {"url": "https://www.tiktok.com/@fan_clipper", "source": "fan", "max_videos": 300},
+        {"url": "https://www.tiktok.com/@multi_podcast_clipper", "source": "multi", "max_videos": 300,
+         "keywords": ["وعي", "waie"]}
+      ],
+
+      "use_shared_fan_accounts": true,
+      "manual_urls_file": "manual_urls_waie.txt"
+    }
+  ]
+}

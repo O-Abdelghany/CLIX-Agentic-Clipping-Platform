@@ -1,0 +1,11 @@
+# personal data: never committed
+cache/
+cookies/
+output/
+.venv/
+my_config.json
+manual_urls_*.txt
+!manual_urls_example.txt
+START_PROMPT_*.md
+*.zip
+__pycache__/
