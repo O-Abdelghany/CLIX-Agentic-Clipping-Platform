@@ -41,15 +41,18 @@ The old Stage 4 ("evaluation and ranking") is folded into the checker inside Sta
 
 ### Stage 3 design (DECIDED 2026-12-16)
 
-1. **Candidate finder.** Slides **60 s windows, every 15 s**, over the Stage 1 output and scores each
-   window; neighbouring high windows merge into one candidate. Three versions are compared, plus a
-   random baseline:
-   - **A:** plain LLM picks moments (no rubric, no training).
-   - **B:** LLM + the clip rubric in the prompt + examples.
-   - **C:** B + a **trained window scorer** that learned from real clippers' choices.
+1. **Candidate finder (scorer).** Slides **60 s windows, every 15 s**, over the Stage 1 output and
+   scores each window; neighbouring high windows merge into one candidate ("propose, then classify",
+   like R-CNN). **Three options are compared (DECIDED 2026-12-18)**, all fed **only Stage 1 output**,
+   with **random picks as the floor**, on the same test episodes with the existing `scorer_eval/` code:
+   - **Trained:** a small trained / fine-tuned model that learned from real clippers' choices.
+   - **Few-shot LLM:** a prompted LLM with examples, taken **only from training episodes**.
+   - **Zero-shot LLM:** the same prompted LLM with no examples.
 
-   A, B and C differ *only* in how candidates are picked. *Why:* so the comparison shows exactly
-   what the rubric and the training add, which is the project's main result.
+   *Why only three, and so different:* ammar wants options that differ clearly, not many similar
+   variants; the comparison shows what training and examples add, which is the project's main result.
+   *Why Stage 1 only:* it is the one input every option and every new episode has.
+   A per-second scorer (U-Net-like) is a possible later experiment, not the first build.
 2. **Builder.** The strongest available LLM with the build rubric (full sentences, complete Q&A,
    no ads, needed context, trims, optional cold open). Reads ±2–3 min around a candidate. Not trained.
 3. **Checker.** Independent pass/fail checks: code for measurable rules, a *different* model for
@@ -78,7 +81,7 @@ this redesign. Ignore older docs that describe it as the plan.
 
 ---
 
-## 3. Current goal: the data for the trained scorer (version C)
+## 3. Current goal: the data and setup for the trained scorer
 
 ### Data idea (DECIDED)
 
@@ -137,17 +140,31 @@ for ≥ 3 per podcast.
   them with `merge.py`.
 - Coming next into the same kit: running Stage 1 on the episodes and building the window table.
 
-### Next steps (in order; discuss ONE at a time)
+### Status and next steps (updated 2026-12-18; discuss ONE step at a time)
 
-1. Finish clip collection on all podcasts and merge.
-2. Run Stage 1 on the episodes; build the window table (`dataset_builder/`, in ammar's folder for now).
-3. The scorer model itself.
-4. Build A and B, then C; evaluate with `scorer_eval/`.
+- **Stage 1 data processing is PAUSED** (DECIDED 2026-12-18). The Groq free limit (about 8 hours of
+  audio per day per key) stalled ammar's run at 14 of 40 episodes. Don't add extra keys to push it
+  through now; it resumes later.
+- **Now:** set up the scorer comparison above on the data we already have (window table from the
+  finished Stage 1 episodes, `scorer_eval/` for results).
+- **The trained setup must take more data later and retrain with one command.** More clips and
+  Stage 1 output will keep arriving from Seif's and Omar's PCs (with their own keys).
+- **After the scorer setup step:** collection and training keep running on the side with the team's
+  own resources, and the main work moves on to the rest of the pipeline (what comes after the scorer).
+- **Seif and Omar: ask only where really needed.** This way of working is not comfortable for them,
+  so inbox tasks go to them only when their PC or their part is truly required.
+
+The root `CLAUDE.md` "Build order" (Stage 2 Pass 1 next, then the rubric Stages 3+4) and any older
+"current step: Stage 2 Pass 1/2/3" text are **superseded** by this section.
 
 ### Parked or still open
 
-- **PARKED:** scorer model architecture (which model, propose-then-classify vs other designs).
-  Raise it only when the work reaches the model code.
+- **DECIDED (2026-12-18):** scorer architecture starts as propose-then-classify on 60 s windows
+  every 15 s (see Stage 3 design). Which exact small model to train is chosen in the scorer setup step.
+- **PROPOSAL to Seif (his file, `app/stage1/sound_events.py`):** count the whole laugh family
+  (Laughter, Giggle, Snicker, Belly laugh, Chuckle) with threshold **0.15**. ammar checked it by ear
+  and approved it. *Why:* real Stage 1 output was missing laughs, and most clipped moments have
+  laughter. Seif decides how to apply it.
 - **UNDER DISCUSSION (Stage 3 builder):** a small **trained start/end model** that picks the first
   and last sentence of a clip, learned from where real clippers cut (matched clip times + Stage 1
   sentences). The LLM would only do yes/no understanding checks ("does this make sense alone?"), and
