@@ -1,0 +1,24 @@
+{
+ "_note": "Paths are relative to the CLIX Code folder. Copy to my_config.json and change only what you need.",
+ "results": [
+  {"file": "data_collection/results_kamel.json", "podcast": "kamel",
+   "engagement": "data_collection/results_kamel_engagement.json"}
+ ],
+ "episodes": "data_collection/full/episodes.json",
+ "merged": null,
+ "merged_clips": null,
+ "builder_config": "dataset/builder_config.json",
+ "stage1_root": "dataset/stage1",
+ "replay": "replay/heatmaps",
+ "out": "runs/scorer",
+ "k_folds": 4,
+ "n_val": 2,
+ "seed": 7,
+ "backbone": "BAAI/bge-m3",
+ "pca_dim": 64,
+ "C_grid": [0.003, 0.01, 0.03, 0.1, 0.3, 1.0],
+ "llm_block_s": 300,
+ "llm_context_s": 60,
+ "fewshot_pos": 3,
+ "fewshot_neg": 3
+}

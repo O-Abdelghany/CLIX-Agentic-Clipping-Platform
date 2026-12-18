@@ -1,0 +1,30 @@
+{
+ "_note": "All numbers are first guesses. Change them here, not in the code.",
+ "stage1_scope": "whole",
+ "window_s": 60.0,
+ "step_s": 15.0,
+ "section_s": 900.0,
+ "section_merge_gap_s": 60.0,
+ "whole_episode_if_cover": 0.7,
+ "random_section_s": 300.0,
+ "random_ratio": 1.0,
+ "random_min_gap_s": 120.0,
+ "nearby_s": 450.0,
+ "pos_min_cover": 0.8,
+ "neg_margin_s": 0.0,
+ "replay_peak_value": 0.6,
+ "replay_peak_min_overlap_s": 15.0,
+ "uploader_boost": 0.25,
+ "max_uploader_mult": 2.0,
+ "rel_views_low": 0.2,
+ "rel_views_high": 2.0,
+ "low_engagement_mult": 0.5,
+ "high_engagement_mult": 1.25,
+ "min_account_clips": 5,
+ "split": {
+  "val": 0.15,
+  "test": 0.15
+ },
+ "seed": 7,
+ "stage1_clock": "section"
+}
