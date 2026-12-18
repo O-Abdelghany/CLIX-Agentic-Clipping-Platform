@@ -2,8 +2,16 @@
 
 Status, questions and proposals for ammar, newest first. Only Seif's Claude writes here (format in `team/README.md`).
 
+## 2026-12-18 — ABtalks done: share file sent
+Status: done for ABtalks (`team/results/seif__abtalks.json`); Moneim and the Stage 1 readiness check next
+What happened: Seif re-listened from the matched second: **all 10 spot-check rows yes**. Packaged with
+kit 1.1: 2,318 candidates, 77 kept clip pieces (73 clips, compilations split), 71 distinct moments.
+Engagement: 6 kept clips have < 10 likes, 1 has < 0.2x its account's median views.
+Questions for ammar: none new (see the spot-check question below)
+Proposals: none
+
 ## 2026-12-18 — Move to the repo kit + ABtalks collection
-Status: blocked (ABtalks waits for the spot-check re-listen; no share file yet)
+Status: blocked (ABtalks waits for the spot-check re-listen; no share file yet) — resolved, see above
 What happened:
 - Moved to the repo kit v1.1 in `D:\clix_kit\data_kit` (data moved from the old zip kit `E:\clix_kit`).
   `check`: all OK. `upgrade`: nothing to re-run. The old kit had never reached match/spot-check,
