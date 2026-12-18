@@ -41,7 +41,7 @@ def events_from_probs(probs, fps, kind, *, threshold=0.5, min_seconds=0.4, merge
     return events
 
 
-def join_across_windows(events, gap=0.3):
+def join_across_windows(events, gap=0.3, min_seconds=0.0):
     """An event cut by a window edge comes back as one event (Stage 1 rule)."""
     out = []
     for e in sorted(events, key=lambda e: (e['type'], e['start'])):
@@ -51,6 +51,7 @@ def join_across_windows(events, gap=0.3):
             last['confidence'] = round((last['confidence'] + e['confidence']) / 2, 4)
         else:
             out.append(dict(e))
+    out = [e for e in out if e['end'] - e['start'] >= min_seconds - 1e-6]
     return sorted(out, key=lambda e: e['start'])
 
 
@@ -105,7 +106,7 @@ def detect(audio_path, *, cache=None, threshold=0.5):
                 frames = sed.inference(piece[None, :])[0]        # (frames, 527)
                 fps = frames.shape[0] / (len(piece) / SR)
                 for kind, idx in index.items():
-                    found += events_from_probs(frames[:, idx], fps, kind, threshold=threshold, offset=start / SR)
+                    found += events_from_probs(frames[:, idx], fps, kind, threshold=threshold, min_seconds=0, offset=start / SR)
             break
         except Exception as err:
             if device == 'cpu':
@@ -114,7 +115,7 @@ def detect(audio_path, *, cache=None, threshold=0.5):
         finally:
             del sed
             gpu.free_gpu()   # free the GPU before the next model loads
-    events = join_across_windows(found)
+    events = join_across_windows(found, min_seconds=0.4)   # drop short blips only after joining
     if cache:
         Path(cache).parent.mkdir(parents=True, exist_ok=True)
         Path(cache).write_text(json.dumps(events, indent=1), encoding='utf-8')

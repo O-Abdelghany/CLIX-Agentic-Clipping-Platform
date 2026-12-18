@@ -1,0 +1,12 @@
+# Optional Stage 1 models, in addition to requirements.txt.
+# Versions that worked on Seif's PC (Windows, NVIDIA GPU, 2026-12-18).
+#
+# 1. GPU PyTorch first (skip on a PC without an NVIDIA GPU; plain `pip install torch` gives the CPU build):
+#      pip install torch==2.15.0 torchaudio==2.11.1 --index-url https://download.pytorch.org/whl/cu132
+# 2. Then the rest:
+#      pip install -r requirements-stage1.txt
+faster-whisper==1.2.1      # local transcription backup (--local-whisper)
+nvidia-cublas-cu12         # faster-whisper on the GPU needs cublas64_12.dll
+nvidia-cudnn-cu12
+pyannote.audio==4.1.1      # local speaker labels (needs HF_TOKEN)
+panns-inference==0.1.1     # laughter and music

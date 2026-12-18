@@ -13,11 +13,13 @@ as an empty list or null and listed under "not_implemented" in episode.json,
 so later stages never read an invented value.
 """
 import argparse
+import bisect
 import json
 import math
 import re
 import subprocess
 from datetime import datetime, timezone
+from importlib import metadata
 from pathlib import Path
 
 import numpy as np
@@ -25,7 +27,7 @@ import numpy as np
 SAMPLE_RATE = 16000
 PAUSE_ENDS_SENTENCE = 1.2   # seconds of silence that end a sentence when there is no full stop
 SENTENCE_END = re.compile(r'[.!?؟…]["\')\]]*$')
-ARABIC = re.compile(r'[؀-ۿ]')
+ARABIC = re.compile(r'[ؠ-ؿف-يٮ-ۓ]')   # letters only, not ؟ ، or digits
 LATIN = re.compile(r'[A-Za-z]')
 
 
@@ -102,6 +104,8 @@ def build_sentences(whisper_result):
             if not text:
                 continue
             start, end = word.get('start'), word.get('end')
+            if start is not None and end is not None and round(float(end), 3) <= round(float(start), 3):
+                start = end = None      # no length: the tool did not really time it, so do not pretend
             if use_punctuation and current and start is not None and last_end is not None and start - last_end > PAUSE_ENDS_SENTENCE:
                 close()
             current.append({
@@ -197,53 +201,89 @@ def silence_events(audio, threshold_db=-45.0, min_seconds=0.5):
     return events
 
 
-def voice_points(audio, sentences, pitch_frames=None, window=1.0, turns=None):
-    """About one point per second while someone is speaking.
+def overlap(intervals, start, end):
+    """The parts of `intervals` that fall between start and end."""
+    return [(max(a, start), min(b, end)) for a, b in intervals if min(b, end) > max(a, start)]
 
-    loudness: dBFS of the window.
-    speaking_speed: words per second, counted over a 3-second span centred on
-        the window (one second alone is too noisy).
-    pitch_variation: standard deviation of accepted pitch in semitones relative
-        to the episode mean; null when fewer than 5 accepted pitch frames.
+
+class Sorted:
+    """Fast lookups in intervals that are sorted and do not touch (the output of union).
+    Gives the same answers as overlap() and `any(a <= x < b ...)`, without scanning every interval."""
+
+    def __init__(self, intervals):
+        self.items = list(intervals)
+        self.starts = [a for a, _ in self.items]
+        self.ends = [b for _, b in self.items]
+
+    def overlap(self, start, end):
+        lo, hi = bisect.bisect_right(self.ends, start), bisect.bisect_left(self.starts, end)
+        return overlap(self.items[lo:hi], start, end)
+
+    def contains(self, x):
+        i = bisect.bisect_right(self.starts, x) - 1
+        return i >= 0 and x < self.ends[i]
+
+
+def union(intervals):
+    """Join intervals that touch or cross."""
+    out = []
+    for a, b in sorted(intervals):
+        if out and a <= out[-1][1]:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return [tuple(x) for x in out]
+
+
+def voice_points(audio, sentences, pitch_frames=None, window=1.0, turns=None):
+    """About one point per second for EACH speaker while that speaker is talking.
+
+    loudness: dBFS of the part of the window where this speaker talks (during an
+        overlap the other voice is in it too; one microphone cannot separate them).
+    speaking_speed: this speaker's words per second of their own talking time, over
+        a 3-second span centred on the window; null under 0.5 s of talking.
+    pitch_variation: standard deviation of accepted pitch in semitones relative to
+        the episode mean, only where this speaker talks alone; null when fewer than
+        5 accepted pitch frames.
     """
     duration = len(audio) / SAMPLE_RATE
-    words = [w for s in sentences for w in s['words'] if w['start'] is not None]
-    mids = np.array([(w['start'] + w['end']) / 2 for w in words]) if words else np.array([])
-    speech = [(s['start'], s['end']) for s in sentences if s['start'] is not None]
+    turns = turns or speech_turns(sentences)
+    speakers = sorted({t['speaker_id'] for t in turns})
+    # Lookups use bisect (binary search) on sorted lists: same numbers as scanning, ~50x faster on 2 h.
+    talk = {who: Sorted(union([(t['start'], t['end']) for t in turns if t['speaker_id'] == who])) for who in speakers}
+    mids = {who: sorted((w['start'] + w['end']) / 2 for s in sentences if s['speaker_id'] == who
+                        for w in s['words'] if w['start'] is not None) for who in speakers}
 
-    pitch_t = pitch_hz = None
-    mean_hz = None
-    if pitch_frames:
-        accepted = [(f['time_seconds'], f['pitch_hz']) for f in pitch_frames if f.get('pitch_hz')]
-        if accepted:
-            pitch_t = np.array([a[0] for a in accepted])
-            pitch_hz = np.array([a[1] for a in accepted])
-            mean_hz = float(np.mean(pitch_hz))
+    accepted = [(f['time_seconds'], f['pitch_hz']) for f in pitch_frames or [] if f.get('pitch_hz')]
+    mean_hz = float(np.mean([hz for _, hz in accepted])) if accepted else None
+    alone = {who: [] for who in speakers}
+    for when, hz in accepted:
+        active = [who for who in speakers if talk[who].contains(when)]
+        if len(active) == 1:
+            alone[active[0]].append((when, hz))
+    alone_times = {who: [when for when, _ in alone[who]] for who in speakers}
 
     points = []
     t = 0.0
     while t < duration:
         end = min(t + window, duration)
-        if any(s < end and e > t for s, e in speech):
-            chunk = audio[int(t * SAMPLE_RATE):int(end * SAMPLE_RATE)]
+        for who in speakers:
+            mine = talk[who].overlap(t, end)
+            if sum(b - a for a, b in mine) < 0.2:
+                continue
+            chunk = np.concatenate([audio[int(a * SAMPLE_RATE):int(b * SAMPLE_RATE)] for a, b in mine])
             rms = float(np.sqrt(np.mean(chunk.astype(np.float64) ** 2))) if len(chunk) else 0.0
             centre = (t + end) / 2
-            span_start, span_end = max(0.0, centre - 1.5), min(duration, centre + 1.5)
-            n_words = int(np.sum((mids >= span_start) & (mids < span_end))) if len(mids) else 0
-            variation = None
-            if pitch_t is not None:
-                mask = (pitch_t >= t) & (pitch_t < end)
-                if mask.sum() >= 5:
-                    semis = 12 * np.log2(pitch_hz[mask] / mean_hz)
-                    variation = round(float(np.std(semis)), 3)
-            who = speaker_at(turns, t, end) if turns else None
-            if who is None:
-                who = next((s['speaker_id'] for s in sentences if s['start'] is not None and s['start'] < end and s['end'] > t), 'SPK1')
+            span = talk[who].overlap(max(0.0, centre - 1.5), min(duration, centre + 1.5))
+            talking = sum(b - a for a, b in span)
+            n_words = sum(bisect.bisect_left(mids[who], b) - bisect.bisect_left(mids[who], a) for a, b in span)
+            times = alone_times[who]
+            pitches = [hz for _, hz in alone[who][bisect.bisect_left(times, t):bisect.bisect_left(times, end)]]
             points.append({
                 'speaker_id': who, 'start': round(t, 3), 'end': round(end, 3),
                 'loudness': round(20 * math.log10(max(rms, 1e-10)), 2),
-                'speaking_speed': round(n_words / max(span_end - span_start, 1e-6), 3),
-                'pitch_variation': variation,
+                'speaking_speed': round(n_words / talking, 3) if talking >= 0.5 else None,
+                'pitch_variation': round(float(np.std(12 * np.log2(np.array(pitches) / mean_hz))), 3) if len(pitches) >= 5 else None,
                 'confidence': None,
             })
         t += window
@@ -252,15 +292,37 @@ def voice_points(audio, sentences, pitch_frames=None, window=1.0, turns=None):
         vals = [p[key] for p in points if p[key] is not None and p['speaker_id'] == who]
         return round(float(np.mean(vals)), 3) if vals else None
 
-    speakers = sorted({p['speaker_id'] for p in points})
-
     return {
         'units': {'loudness': 'dBFS', 'speaking_speed': 'words/second',
                   'pitch_variation': 'semitones (std, relative to episode mean pitch)'},
         'speaker_averages': {who: {k: avg(k, who) for k in ('loudness', 'speaking_speed', 'pitch_variation')}
-                             for who in speakers},
+                             for who in sorted({p['speaker_id'] for p in points})},
         'points': points,
     }
+
+
+def music_only(events, speech, min_seconds=0.4):
+    """Stage 1 reports music-only stretches: take the talking out of each music event."""
+    speech = union([(a, b) for a, b in speech if b - a >= 0.3])
+    out = []
+    for e in events:
+        if e['type'] != 'music':
+            out.append(e)
+            continue
+        start = e['start']
+        for a, b in [*overlap(speech, e['start'], e['end']), (e['end'], e['end'])]:
+            if a - start >= min_seconds:
+                out.append(dict(e, start=round(start, 3), end=round(a, 3)))
+            start = b
+    return sorted(out, key=lambda e: e['start'])
+
+
+def version(package):
+    """'numpy 2.4.6', or just the name when it is not installed."""
+    try:
+        return f'{package} {metadata.version(package)}'
+    except metadata.PackageNotFoundError:
+        return package
 
 
 def build_episode(episode_id, whisper_result, audio, out_dir, *, source=None,
@@ -278,11 +340,11 @@ def build_episode(episode_id, whisper_result, audio, out_dir, *, source=None,
         assign_speakers(sentences, turns)
     else:
         turns = speech_turns(sentences)
-    events = silence_events(audio) + list(sound_events or [])
+    events = silence_events(audio) + music_only(sound_events or [], [(t['start'], t['end']) for t in turns])
     events.sort(key=lambda e: e['start'])
     for i, e in enumerate(events, 1):
         e['event_id'] = f'E{i:04d}'
-    voice = voice_points(audio, sentences, pitch_frames, turns=turns if speaker_turns else None)
+    voice = voice_points(audio, sentences, pitch_frames, turns=turns)
 
     not_implemented = []
     if not speaker_turns:
@@ -294,9 +356,9 @@ def build_episode(episode_id, whisper_result, audio, out_dir, *, source=None,
     used = {
         'transcription': f'openai-whisper ({whisper_model})',
         'sentences': 'clix stage1 punctuation/segment grouping',
-        'speakers': 'pyannote speaker-diarization-community-1' if speaker_turns else 'none: single-speaker placeholder',
-        'voice': 'numpy RMS + word timestamps + clix pitch.py (librosa pYIN)',
-        'events': 'numpy RMS silence detector (-45 dBFS, >= 0.5 s)' + (' + PANNs sound event detection' if sound_events is not None else ''),
+        'speakers': 'pyannote speaker-diarization-community-1 (' + version('pyannote.audio') + ')' if speaker_turns else 'none: single-speaker placeholder',
+        'voice': f"{version('numpy')} RMS + word timestamps + clix pitch.py ({version('librosa')} pYIN)",
+        'events': 'numpy RMS silence detector (-45 dBFS, >= 0.5 s)' + (f" + PANNs Cnn14_DecisionLevelMax ({version('panns-inference')})" if sound_events is not None else ''),
     }
     used.update(tools or {})
     episode = {
