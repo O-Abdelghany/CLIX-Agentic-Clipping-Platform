@@ -135,7 +135,9 @@ def fill_scores(windows, idx, names, answer):
 def score_episode(ep, s1, windows, cache_dir, block_s, context_s, examples=None, call=None, log=print):
     """Score every window of one episode; finished blocks are cached in cache_dir/<ep>/."""
     from app import llm
-    call = call or (lambda prompt: llm.call_model(prompt, BlockScores, system=SYSTEM))
+    # role "scorer": its own model (CLIX_SCORER_GEMINI_MODEL, approved default gemini-3.8-flash)
+    call = call or (lambda prompt: llm.call_model(prompt, BlockScores, system=SYSTEM,
+                                                  config=llm.LLMConfig.from_env(role="scorer")))
     os.makedirs(os.path.join(cache_dir, ep), exist_ok=True)
     scores, missing_total, failed = {}, 0, 0
     for idx in blocks(windows, block_s):

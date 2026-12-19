@@ -3,7 +3,11 @@
 Provider and model come from environment variables, or from a `.env` file in the
 project folder (git-ignored; copy .env.example). Real environment variables win.
 See LLMConfig.from_env.
-the Google Gemini API free tier by default, local Ollama as the backup.
+Providers: the Google Gemini API free tier (default), Groq's free tier (the checker's
+default, so it is a different model from the builder), and local Ollama as the backup.
+Approved model choices (Dec 2026): builder / architecture 2 / titles = gemini-4-hydrogen,
+scorer = gemini-3.8-flash, checker = qwen/qwen3.8-27b on Groq. Each part picks its own
+model with a role, e.g. LLMConfig.from_env(role="checker").
 
     from app.llm import call_model
     skeleton = call_model(prompt, Pass1Output, system=INSTRUCTIONS)
@@ -45,7 +49,8 @@ from pydantic import BaseModel, ValidationError
 T = TypeVar("T", bound=BaseModel)
 
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models"
-PROVIDERS = ("gemini", "ollama")
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
+PROVIDERS = ("gemini", "groq", "ollama")
 RETRY_STATUSES = (429, 500, 502, 503, 504)  # rate limit or temporary server trouble
 
 
@@ -105,12 +110,18 @@ def _flag(value: str | None) -> bool:
 class LLMConfig:
     provider: str = "gemini"
     gemini_api_key: str | None = field(default=None, repr=False)  # never printed
-    gemini_model: str = "gemma-4-26b-a4b-it"
+    gemini_model: str = "gemini-4-hydrogen"
     gemini_json_mode: bool = False  # Gemma on the Gemini API may not support JSON mode
-    # Gemma 4 "thinks" for thousands of tokens by default (~150 s per Pass 2 call);
-    # "minimal" measured ~12 s with the same answer format. "" = the model's default.
-    gemini_thinking: str = "minimal"
+    # Thinking level sent to Gemini. "" = the model's own default (Gemini 4 Hydrogen: "high").
+    # Gemini 4 Hydrogen rejects "minimal"; for Gemma 4 set "minimal" (its default thinking
+    # took ~150 s per Pass 2 call, "minimal" ~12 s).
+    gemini_thinking: str = ""
     gemini_timeout: float = 180.0  # seconds per Gemini request; then retry / fall back
+    groq_api_key: str | None = field(default=None, repr=False)  # never printed
+    groq_model: str = "qwen/qwen3.8-27b"
+    # Qwen on Groq thinks before answering; "hidden" returns only the answer. "" = send nothing
+    # (needed for Groq models that do not take this setting, e.g. gpt-oss).
+    groq_reasoning_format: str = "hidden"
     ollama_url: str = "http://localhost:11434"
     ollama_model: str | None = None  # the tag depends on what each person pulled
     ollama_num_ctx: int = 16384
@@ -122,9 +133,10 @@ class LLMConfig:
     def from_env(cls, env_file: Path | None = None, role: str | None = None) -> "LLMConfig":
         """Settings from the environment, then from the .env file (ENV_FILE by default).
 
-        `role` (e.g. "checker") lets one part of the pipeline use its own model:
-        CLIX_<ROLE>_GEMINI_MODEL and CLIX_<ROLE>_OLLAMA_MODEL replace the usual model names
-        when they are set. Everything else (key, provider, retries) is shared."""
+        `role` (e.g. "checker", "scorer") lets one part of the pipeline use its own model:
+        CLIX_<ROLE>_PROVIDER, CLIX_<ROLE>_GEMINI_MODEL, CLIX_<ROLE>_GEMINI_THINKING,
+        CLIX_<ROLE>_GROQ_MODEL and CLIX_<ROLE>_OLLAMA_MODEL replace the usual settings
+        when they are set. Everything else (keys, fallback, retries) is shared."""
         path = env_file if env_file is not None else ENV_FILE
         merged = {**(read_env_file(path) if path else {}), **os.environ}
         env = merged.get
@@ -146,6 +158,9 @@ class LLMConfig:
             gemini_json_mode=_flag(env("CLIX_GEMINI_JSON_MODE")),
             gemini_thinking=env("CLIX_GEMINI_THINKING", cls.gemini_thinking).strip(),
             gemini_timeout=number("CLIX_GEMINI_TIMEOUT", float, cls.gemini_timeout),
+            groq_api_key=env("GROQ_API_KEY") or None,
+            groq_model=env("CLIX_GROQ_MODEL", cls.groq_model),
+            groq_reasoning_format=env("CLIX_GROQ_REASONING_FORMAT", cls.groq_reasoning_format).strip(),
             ollama_url=env("CLIX_OLLAMA_URL", cls.ollama_url).rstrip("/"),
             ollama_model=env("CLIX_OLLAMA_MODEL") or None,
             ollama_num_ctx=number("CLIX_OLLAMA_NUM_CTX", int, cls.ollama_num_ctx),
@@ -154,7 +169,11 @@ class LLMConfig:
             timeout=number("CLIX_LLM_TIMEOUT", float, cls.timeout),
         )
         if prefix:
+            cfg.provider = (env(prefix + "PROVIDER") or cfg.provider).strip().lower()
             cfg.gemini_model = env(prefix + "GEMINI_MODEL") or cfg.gemini_model
+            thinking = env(prefix + "GEMINI_THINKING")
+            cfg.gemini_thinking = cfg.gemini_thinking if thinking is None else thinking.strip()
+            cfg.groq_model = env(prefix + "GROQ_MODEL") or cfg.groq_model
             cfg.ollama_model = env(prefix + "OLLAMA_MODEL") or cfg.ollama_model
         if cfg.provider not in PROVIDERS:
             raise LLMError(f"CLIX_LLM_PROVIDER must be one of {PROVIDERS}, got {cfg.provider!r}")
@@ -167,11 +186,16 @@ class LLMConfig:
 
 # ---------------- HTTP (the one function tests replace) ----------------
 
+# Some providers' firewalls (Groq behind Cloudflare: HTTP 403, error 1010) refuse Python's default
+# "Python-urllib" agent, so every request names a plain client instead.
+USER_AGENT = "clix-pipeline/1.0"
+
 def _post_json(url: str, payload: dict, headers: dict, timeout: float) -> dict:
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     try:
         request = urllib.request.Request(
-            url, data=data, headers={"Content-Type": "application/json", **headers}, method="POST")
+            url, data=data, method="POST",
+            headers={"Content-Type": "application/json", "User-Agent": USER_AGENT, **headers})
         with urllib.request.urlopen(request, timeout=timeout) as response:
             return json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
@@ -221,6 +245,28 @@ def _gemini_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
     return answer
 
 
+def _groq_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
+    """Groq's free tier (OpenAI-style chat API). Limits per model: see console.groq.com."""
+    if not cfg.groq_api_key:
+        raise LLMError("GROQ_API_KEY is not set. Make a free key at console.groq.com "
+                       "and put it in .env.")
+    messages = [{"role": "system", "content": system}] if system else []
+    messages.append({"role": "user", "content": prompt})
+    payload: dict = {"model": cfg.groq_model, "messages": messages, "temperature": 0}
+    if cfg.groq_reasoning_format:
+        payload["reasoning_format"] = cfg.groq_reasoning_format
+    reply = _post_json(GROQ_URL, payload, {"Authorization": f"Bearer {cfg.groq_api_key}"},
+                       cfg.gemini_timeout)
+    try:
+        choices = reply.get("choices") or []
+        answer = ((choices[0] if choices else {}).get("message") or {}).get("content") or ""
+    except (AttributeError, TypeError, IndexError) as exc:
+        raise LLMOutputError(f"Groq reply has an unexpected shape: {exc}") from None
+    if not isinstance(answer, str) or not answer.strip():
+        raise LLMOutputError("Groq returned no text")
+    return answer
+
+
 def _ollama_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
     if not cfg.ollama_model:
         raise LLMError("CLIX_OLLAMA_MODEL is not set (the name of a model you pulled with ollama).")
@@ -238,7 +284,7 @@ def _ollama_text(prompt: str, system: str | None, cfg: LLMConfig) -> str:
     return answer
 
 
-_SENDERS = {"gemini": _gemini_text, "ollama": _ollama_text}
+_SENDERS = {"gemini": _gemini_text, "groq": _groq_text, "ollama": _ollama_text}
 
 
 def _details(err: HTTPStatusError) -> list:
@@ -286,7 +332,8 @@ _exhausted: set[str] = set()  # providers whose daily quota ran out during this 
 
 
 def label(cfg: LLMConfig) -> str:
-    return f"{cfg.provider}/{cfg.gemini_model if cfg.provider == 'gemini' else cfg.ollama_model}"
+    model = {"gemini": cfg.gemini_model, "groq": cfg.groq_model}.get(cfg.provider, cfg.ollama_model)
+    return f"{cfg.provider}/{model}"
 
 
 def set_last_model(name: str | None) -> None:
@@ -418,7 +465,7 @@ class _Ping(BaseModel):
 
 
 def main(argv: list[str]) -> int:
-    """python -m app.llm check  -> sends one tiny request with your settings."""
+    """python -m app.llm check  -> sends one tiny request to each model in your settings."""
     if argv != ["check"]:
         print("usage: python -m app.llm check")
         return 2
@@ -430,6 +477,14 @@ def main(argv: list[str]) -> int:
         print(f"FAILED: {exc}")
         return 1
     checks = [("main", LLMConfig(**{**cfg.__dict__, "fallback": "none"}))]
+    for role in ("scorer", "checker"):  # parts that use their own model (see from_env)
+        try:
+            other = LLMConfig.from_env(role=role)
+        except LLMError as exc:
+            print(f"FAILED ({role}): {exc}")
+            return 1
+        if label(other) != label(cfg):
+            checks.append((role, LLMConfig(**{**other.__dict__, "fallback": "none"})))
     if cfg.fallback == "ollama" and cfg.provider != "ollama":
         checks.append(("backup", _as_ollama(cfg)))
     failed = False

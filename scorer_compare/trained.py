@@ -1,6 +1,6 @@
 """Option 1, the trained scorer: a frozen pretrained text encoder + a small trained head.
 
-    window text  --(frozen multilingual encoder, e.g. BAAI/bge-m3)-->  1024 numbers  --PCA-->  64
+    window text  --(frozen multilingual encoder, default Qwen/Qwen3-Embedding-0.6B)-->  1024 numbers  --PCA-->  64
     window numbers from Stage 1 (laughs, loudness, speed, turns ...)  --standardise-->  23
     [64 + 23]  --logistic regression (trained on clipper labels)-->  score 0..1
 
@@ -19,7 +19,10 @@ import pickle
 
 import numpy as np
 
-DEFAULT_BACKBONE = "BAAI/bge-m3"
+# Approved Dec 2026: Qwen3-Embedding-0.6B (MMTEB multilingual 64.3 vs bge-m3 59.6, same size, fits 8 GB).
+# Needs sentence-transformers >= 2.7 and transformers >= 4.51. "BAAI/bge-m3" stays one setting away
+# (config "backbone") for comparison; embeddings are cached per backbone, so both can be kept.
+DEFAULT_BACKBONE = "Qwen/Qwen3-Embedding-0.6B"
 
 
 def _cache_path(cache_dir, backbone, ep):

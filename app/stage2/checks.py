@@ -15,11 +15,13 @@ from app.text import normalize
 
 VOICE_UNITS = ("loudness", "speaking_speed", "pitch_variation")
 VOICE_STEP_RANGE = (0.5, 2.0)  # seconds; points should come "about every second"
+OVERSHOOT_TOLERANCE = 0.5  # seconds; an end this far past the audio's end is trimmed, not an error
 
 
 def run_checks(data, report: CheckReport) -> None:
     """Run checks 3-11 on loaded Stage 1 data (an app.stage2.prep.Stage1Data)."""
     check_allowed_values(data, report)
+    trim_small_overshoots(data, report)
     check_times(data, report)
     check_ids_and_order(data, report)
     check_confidence(data, report)
@@ -54,6 +56,29 @@ def _timed_items(data):
         yield f"{p.speaker_id}@{p.start}", p.start, p.end
     for e in data.events:
         yield e.event_id, e.start, e.end
+
+
+def trim_small_overshoots(data, report: CheckReport) -> None:
+    """Part of check 3: an end up to OVERSHOOT_TOLERANCE past the episode's end is cut back to
+    the end, with a warning. Tools round differently (pyannote ended a turn 0.09 s after the
+    audio), and one such slip must not block Stage 2. Only the copy in memory changes; the
+    Stage 1 files are never edited. Bigger overshoots stay errors in check_times."""
+    duration = data.episode.duration
+    if not (math.isfinite(duration) and duration > 0):
+        return
+    items = [(s.sentence_id, s) for s in data.sentences]
+    items += [(s.sentence_id, w) for s in data.sentences for w in s.words if w.end is not None]
+    items += [(t.turn_id, t) for t in data.turns]
+    items += [(f"{p.speaker_id}@{p.start}", p) for p in data.voice.points]
+    items += [(e.event_id, e) for e in data.events]
+    trimmed = []
+    for item_id, item in items:
+        if item.start < duration < item.end <= duration + OVERSHOOT_TOLERANCE:
+            trimmed.append(f"{item_id} {item.end}")
+            item.end = duration
+    if trimmed:
+        report.add(3, "warning", f"{len(trimmed)} end time(s) ran up to {OVERSHOOT_TOLERANCE} s past the "
+                   f"episode end ({duration}) and were cut back to it: {', '.join(trimmed[:5])}")
 
 
 def check_times(data, report: CheckReport) -> None:

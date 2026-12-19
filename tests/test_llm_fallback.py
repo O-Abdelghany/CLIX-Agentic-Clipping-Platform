@@ -98,14 +98,23 @@ class ThinkingAndTimeoutTests(unittest.TestCase):
             "candidates": [{"content": {"parts": [{"text": '{"ok": true}'}]}}]}).start()
         self.addCleanup(mock.patch.stopall)
 
-    def test_minimal_thinking_and_short_gemini_timeout_by_default(self):
+    def test_model_default_thinking_and_short_gemini_timeout_by_default(self):
+        # Gemini 4 Hydrogen rejects "minimal", so by default no thinking level is sent.
         with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k"}, clear=True):
             cfg = LLMConfig.from_env()
         call_model("p", Answer, config=cfg)
         _, payload, _, timeout = self.post.call_args.args
-        self.assertEqual(payload["generationConfig"]["thinkingConfig"], {"thinkingLevel": "minimal"})
+        self.assertNotIn("thinkingConfig", payload["generationConfig"])
         self.assertEqual(timeout, cfg.gemini_timeout)
         self.assertLess(cfg.gemini_timeout, cfg.timeout)
+
+    def test_minimal_thinking_for_gemma(self):
+        with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k", "CLIX_GEMINI_THINKING": "minimal"},
+                             clear=True):
+            cfg = LLMConfig.from_env()
+        call_model("p", Answer, config=cfg)
+        self.assertEqual(self.post.call_args.args[1]["generationConfig"]["thinkingConfig"],
+                         {"thinkingLevel": "minimal"})
 
     def test_thinking_setting_can_be_turned_off(self):
         with mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k", "CLIX_GEMINI_THINKING": ""}, clear=True):

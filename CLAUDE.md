@@ -101,11 +101,12 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Old pipeline (old Stage 2 -> old Stage 3, kept for reference): `python -m app.graph.graph data/episodes/<episode_id>`
 - Stage 3 builder (top scorer windows -> clips, team plan design of 2026-12-19): `python -m app.builder.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv [--top 10] [--no-cold-open]` -> `stage3/builder/clips.json`
 - Score a NEW episode with a saved scorer (architecture 1 input): `python -m scorer_compare score --episode data/episodes/<episode_id> [--option trained|finetuned|fewshot|zeroshot]` -> `stage3/scorer/<option>_scores.csv`
-- Stage 3 builder + checker (repairs, duplicates; saves every input/output under `stage3/`): `python -m app.checker.run data/episodes/<episode_id> [--scores <csv>]` (default `stage3/scorer/trained_scores.csv`). The checker can use its own model: `CLIX_CHECKER_GEMINI_MODEL` / `CLIX_CHECKER_OLLAMA_MODEL`
+- Stage 3 builder + checker (repairs, duplicates; saves every input/output under `stage3/`): `python -m app.checker.run data/episodes/<episode_id> [--scores <csv>]` (default `stage3/scorer/trained_scores.csv`). The checker uses its own model: `CLIX_CHECKER_PROVIDER` + `CLIX_CHECKER_GROQ_MODEL` (default Qwen3.8-27B on Groq) or `CLIX_CHECKER_GEMINI_MODEL` / `CLIX_CHECKER_OLLAMA_MODEL`
 - Stage 3 architecture 2 (an LLM reads 20-minute chunks and returns clips directly, then the same checker; no scorer): `python -m app.direct.run data/episodes/<episode_id>` -> `stage3/direct/` (same clip format as architecture 1, for comparing final clips)
 - Stage 5 edit plan (play order, captions from Stage 1 word times, optional title; reads the accepted Stage 3 clips of one architecture): `python -m app.edit.run data/episodes/<episode_id> [--from scorer|direct] [--no-title]` -> `stage5/<architecture>/CLIP01.json ...`
 - Stage 6 render (FFmpeg: cut pieces, 9:16, burned captions; a YouTube source downloads only the clip span, original audio): `python -m app.render.run data/episodes/<episode_id> [--from scorer|direct]` -> `stage6/<architecture>/CLIP01.mp4 ...`
 - Stage 7 review page (local, standard library only; approve / reject / move start-end and re-render / export): `python -m app.review.server data/episodes/<episode_id> [--from scorer|direct]`, then open http://127.0.0.1:8765 -> `stage7/<architecture>/decisions.json`, `final/`
+- Debug page (read only, standard library; every stage's input/output, scorer options and both Stage 3 architectures side by side, model prompts and answers): `python -m app.debug.server data/episodes/<episode_id> [--port 8766]`, then open http://127.0.0.1:8766
 - Install: `pip install -r requirements.txt`
 
 ## How to work
@@ -160,7 +161,7 @@ Use a skill when it materially helps the current task. Each task follows one wor
 ## Decided (2026-11-28; change through a proposal)
 
 - Provider for Stages 2–3: Google Gemini API free tier by default, so the whole team gets the same results without a GPU. Local Ollama is the backup (the only GPU is an RTX 4070 laptop, 8 GB, which fits only small models). Free-tier limits are per project and change often: code must wait and retry on HTTP 429, never crash.
-- Starting model: Gemma 4 (`gemma-4-26b-a4b-it`; the 31B model was overloaded on the free tier) through the Gemini API (in our candidate list, open, and a small Gemma 4 runs on Ollama as the backup). Easy to change: it is a setting. Stage 4 must still use a different model or prompt.
+- Models (approved by ammar 2026-12-19, replacing the Gemma 4 starting model; all settings in `.env`): builder, architecture 2 and titles = `gemini-4-hydrogen` (backup `gemini-3.8-flash`); scorer LLM = `gemini-3.8-flash` (`CLIX_SCORER_GEMINI_MODEL`; laptop backup `qwen3.5:4b`); checker = `qwen/qwen3.8-27b` on Groq (`CLIX_CHECKER_PROVIDER=groq`), a different company from the builder; scorer encoder = `Qwen/Qwen3-Embedding-0.6B` (was bge-m3); fine-tuned scorer = `Qwen/Qwen3.5-2B` (was Qwen3-1.7B). Local Ollama `gemma4:e4b` stays the general backup. Easy to change: they are settings.
 - Pass 1 runs in window mode: a full episode does not fit in one context.
 
 ## Open decisions (ask; do not decide silently)

@@ -158,7 +158,7 @@ class ConfigTests(unittest.TestCase):
             cfg = LLMConfig.from_env()
         self.assertEqual((cfg.provider, cfg.ollama_model, cfg.ollama_num_ctx), ("ollama", "m", 4096))
         self.assertTrue(cfg.gemini_json_mode)
-        self.assertEqual(cfg.gemini_model, "gemma-4-26b-a4b-it")
+        self.assertEqual(cfg.gemini_model, "gemini-4-hydrogen")
 
     def test_defaults(self):
         with mock.patch.dict("os.environ", {}, clear=True):

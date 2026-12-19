@@ -10,9 +10,13 @@ Same windows, same labels and same weights as the classifier (option 1); only th
 Fits an 8 GB GPU: the base model stays frozen (bf16) and LoRA adds small trainable matrices
 (rank 16 on the attention projections, a few million weights). Short prompts (<= 512 tokens), batch 4.
 
-Default base model: Qwen/Qwen3-1.7B (Apache 2.0, not gated, and its 119 languages include Egyptian
-Arabic). Llama-3.2-1B-Instruct is what Rhapsody used, but it does not list Arabic among its languages and
-needs a licence click on Hugging Face; it is one setting away (`ft_base_model`).
+Default base model (approved Dec 2026): Qwen/Qwen3.5-2B (Apache 2.0, 201 languages, ~5 GB for bf16 LoRA
+per Unsloth's guide). Qwen3.5 checkpoints are multimodal, so load_model falls back to the image-text class
+when the plain text class does not accept them, and puts LoRA on whichever attention projections exist.
+Unsloth advises against 4-bit training for Qwen3.5; Qwen3.5-4B (~10 GB) does not fit 8 GB.
+Previous default Qwen/Qwen3-1.7B (119 languages) and Gemma 4 E2B (backup pick, can also hear audio) are
+one setting away (`ft_base_model`). Llama-3.2-1B-Instruct is what Rhapsody used, but it does not list
+Arabic among its languages.
 
 The training loop is plain torch (no Trainer), written against two small things a test can fake:
 - tok.encode(text) -> list of token ids, tok.pad_id, tok.yes_id, tok.no_id
@@ -159,15 +163,41 @@ class HFTok:
         return self.hf.encode(text, add_special_tokens=False)
 
 
+ATTENTION_PROJ = ("q_proj", "k_proj", "v_proj", "o_proj")
+
+
+def _load_base(base, dtype):
+    """Text-only class first (Qwen3, Llama); multimodal checkpoints (Qwen3.5, Gemma 4) need another class.
+    Only text goes in either way (input_ids + attention_mask)."""
+    import transformers
+    tried = []
+    for name in ("AutoModelForCausalLM", "AutoModelForImageTextToText", "AutoModelForMultimodalLM"):
+        cls = getattr(transformers, name, None)
+        if cls is None:
+            continue
+        try:
+            return cls.from_pretrained(base, torch_dtype=dtype)
+        except ValueError as exc:              # "Unrecognized configuration class ..." for this Auto class
+            tried.append(f"{name}: {exc}")
+    raise ValueError(f"could not load {base} with the installed transformers "
+                     f"(update it: pip install -U transformers). Tried:\n" + "\n".join(tried))
+
+
+def _attention_modules(model):
+    """LoRA targets: the attention projections this model has (hybrid models have them in some layers only)."""
+    present = {n.rsplit(".", 1)[-1] for n, _ in model.named_modules()}
+    found = [m for m in ATTENTION_PROJ if m in present]
+    return found or "all-linear"
+
+
 def load_model(base, lora_r=16, lora_alpha=32, lora_dropout=0.05, adapter=None):
     """Frozen base in bf16 on the GPU + LoRA adapters (new ones, or saved ones from `adapter`)."""
     import torch
     from peft import LoraConfig, PeftModel, get_peft_model
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+    from transformers import AutoTokenizer
     device = "cuda" if torch.cuda.is_available() else "cpu"
     hf_tok = AutoTokenizer.from_pretrained(base)
-    model = AutoModelForCausalLM.from_pretrained(
-        base, torch_dtype=torch.bfloat16 if device == "cuda" else torch.float32).to(device)
+    model = _load_base(base, torch.bfloat16 if device == "cuda" else torch.float32).to(device)
     model.config.use_cache = False
     if adapter:
         model = PeftModel.from_pretrained(model, adapter)
@@ -175,7 +205,7 @@ def load_model(base, lora_r=16, lora_alpha=32, lora_dropout=0.05, adapter=None):
         model.gradient_checkpointing_enable()
         model.enable_input_require_grads()
         model = get_peft_model(model, LoraConfig(r=lora_r, lora_alpha=lora_alpha, lora_dropout=lora_dropout,
-                                                 target_modules=["q_proj", "k_proj", "v_proj", "o_proj"],
+                                                 target_modules=_attention_modules(model),
                                                  task_type="CAUSAL_LM"))
     return model, HFTok(hf_tok), device
 

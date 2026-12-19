@@ -3,3 +3,14 @@ __pycache__/
 .venv/
 .env
 .superpowers/
+
+# Big local data (not in git; ask ammar for a zip)
+data/
+dataset/
+data_collection/cache/
+data_collection/full/
+data_collection/backup_*/
+data_collection/*.partial.jsonl
+runs/
+.venv-scorer/
+.laughfix/

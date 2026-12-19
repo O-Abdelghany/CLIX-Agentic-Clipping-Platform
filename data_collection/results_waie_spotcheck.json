@@ -1,0 +1,562 @@
+[
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7634234806959754504",
+  "ep": "C4HnRnobgq0",
+  "ep_start": 2733.6,
+  "ep_end": 2867.36,
+  "corr": 0.8898651214289989,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.1757648526599735,
+  "link": "https://www.youtube.com/watch?v=C4HnRnobgq0&t=2733s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7317738073503157509",
+  "ep": "C4HnRnobgq0",
+  "ep_start": 5035.52,
+  "ep_end": 5070.88,
+  "corr": 0.9468749566292616,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.1258480758565809,
+  "link": "https://www.youtube.com/watch?v=C4HnRnobgq0&t=5035s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7314782239819074822",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 1909.95,
+  "ep_end": 1956.51,
+  "corr": 0.9088215089936285,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.03244803755503118,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=1909s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7313704041538735366",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 2078.18,
+  "ep_end": 2144.16,
+  "corr": 0.9682994844853764,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.19282281650224922,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=2078s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7313147269795073285",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 1058.91,
+  "ep_end": 1096.54,
+  "corr": 0.9454436649979994,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.12287171896378977,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=1058s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7313147269795073285",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 1116.35,
+  "ep_end": 1155.9,
+  "corr": 0.9328937438297461,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.03556984271555817,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=1116s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7312448244993248517",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 1957.66,
+  "ep_end": 2045.63,
+  "corr": 0.9816708651250151,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.16044169570019118,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=1957s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7310183191355100422",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 2144.51,
+  "ep_end": 2209.86,
+  "corr": 0.9555133543048034,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.16267121512094107,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=2144s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7309579096701406470",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 1244.61,
+  "ep_end": 1298.02,
+  "corr": 0.9900536523984486,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.050597900759013804,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=1244s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7304004547939290373",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 875.58,
+  "ep_end": 945.12,
+  "corr": 0.9720354451637668,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.1694210388097594,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=875s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7300027037513747718",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3068.99,
+  "ep_end": 3100.77,
+  "corr": 0.8777193707691467,
+  "lag_s": 0.056,
+  "corr_wrong_place": 0.14619819225106206,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3068s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7300027037513747718",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3114.43,
+  "ep_end": 3156.61,
+  "corr": 0.9519694632106773,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.08060528628102474,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3114s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7299459522823818502",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 4312.74,
+  "ep_end": 4360.96,
+  "corr": 0.6151332364138878,
+  "lag_s": 0.984,
+  "corr_wrong_place": 0.1875533965477424,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=4312s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7298929681565306117",
+  "ep": "M7cr9U-jtzY",
+  "ep_start": 1949.18,
+  "ep_end": 2013.25,
+  "corr": 0.2737722286734004,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.11988080060479325,
+  "link": "https://www.youtube.com/watch?v=M7cr9U-jtzY&t=1949s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7298812452672654598",
+  "ep": "Vey10b1wWv4",
+  "ep_start": 3700.29,
+  "ep_end": 3788.48,
+  "corr": 0.8867560428406214,
+  "lag_s": 0.888,
+  "corr_wrong_place": 0.03157374642051809,
+  "link": "https://www.youtube.com/watch?v=Vey10b1wWv4&t=3700s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7298558240764284166",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3996.96,
+  "ep_end": 4089.34,
+  "corr": 0.14702960872785728,
+  "lag_s": -0.424,
+  "corr_wrong_place": 0.18428552446296978,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3996s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7298483796402310406",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 2133.63,
+  "ep_end": 2208.1,
+  "corr": 0.09875767268557316,
+  "lag_s": -0.328,
+  "corr_wrong_place": 0.1534112460829969,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=2133s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7297791031246916869",
+  "ep": "28O79xNWoq0",
+  "ep_start": 3254.14,
+  "ep_end": 3290.02,
+  "corr": 0.44619061298638424,
+  "lag_s": 0.984,
+  "corr_wrong_place": 0.12122700177148163,
+  "link": "https://www.youtube.com/watch?v=28O79xNWoq0&t=3254s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7297553099428875526",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 875.17,
+  "ep_end": 946.02,
+  "corr": 0.9432160159596188,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.16122394409038301,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=875s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7297317430139948294",
+  "ep": "s31fucb5OsU",
+  "ep_start": 1489.66,
+  "ep_end": 1559.3,
+  "corr": 0.8549625946235526,
+  "lag_s": 0.92,
+  "corr_wrong_place": 0.11529522872696464,
+  "link": "https://www.youtube.com/watch?v=s31fucb5OsU&t=1489s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7296786986717744389",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 4428.22,
+  "ep_end": 4504.35,
+  "corr": 0.9427551311517703,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.12713116939204566,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=4428s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@waiepodcast/video/7294564126007758086",
+  "ep": "C4HnRnobgq0",
+  "ep_start": 2528.32,
+  "ep_end": 2588.03,
+  "corr": 0.9855843401484154,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.1285899116038077,
+  "link": "https://www.youtube.com/watch?v=C4HnRnobgq0&t=2528s"
+ },
+ {
+  "clip": "https://www.tiktok.com/@podcastwaey7/video/7514866597572463880",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 1743.87,
+  "ep_end": 1789.5,
+  "corr": 0.07902059528487851,
+  "lag_s": -0.36,
+  "corr_wrong_place": 0.08750005952408181,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=1743s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/DgYLRFzImtk/",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 3764.13,
+  "ep_end": 3804.42,
+  "corr": 0.9364490873909789,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.17341030331579593,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=3764s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/DgViLgXICjr/",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 2533.38,
+  "ep_end": 2616.93,
+  "corr": 0.16704646521550787,
+  "lag_s": 0.056,
+  "corr_wrong_place": 0.09664319088665099,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=2533s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/DgDgK-nIrah/",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 1725.92,
+  "ep_end": 1789.57,
+  "corr": 0.9618085621820187,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.19452459586998955,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=1725s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/Dfh0c8JoBlO/",
+  "ep": "saN93CPUg2A",
+  "ep_start": 3630.94,
+  "ep_end": 3717.86,
+  "corr": 0.9766902444913286,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.10772106147905737,
+  "link": "https://www.youtube.com/watch?v=saN93CPUg2A&t=3630s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/DffgT0JIpN3/",
+  "ep": "saN93CPUg2A",
+  "ep_start": 1018.72,
+  "ep_end": 1080.0,
+  "corr": 0.11885190246530972,
+  "lag_s": 0.76,
+  "corr_wrong_place": 0.06750547409795878,
+  "link": "https://www.youtube.com/watch?v=saN93CPUg2A&t=1018s"
+ },
+ {
+  "clip": "https://www.instagram.com/reel/DfNhLMKIaW9/",
+  "ep": "saN93CPUg2A",
+  "ep_start": 337.98,
+  "ep_end": 398.11,
+  "corr": 0.8960765950387434,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.06529590870829444,
+  "link": "https://www.youtube.com/watch?v=saN93CPUg2A&t=337s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=uL2grlrvSdI",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 3765.38,
+  "ep_end": 3831.14,
+  "corr": 0.17340622712488188,
+  "lag_s": -0.488,
+  "corr_wrong_place": 0.1712194164480623,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=3765s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=iMWngeMr4_Q",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3339.87,
+  "ep_end": 3422.4,
+  "corr": 0.11476019022497438,
+  "lag_s": 0.376,
+  "corr_wrong_place": 0.16367037761373843,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3339s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=uOaCO6v16O0",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3050.05,
+  "ep_end": 3163.9,
+  "corr": 0.9550933929329332,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.0995605454932228,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3050s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=Kt1y7F6BSUo",
+  "ep": "S9QMNG9Lt9I",
+  "ep_start": 3054.4,
+  "ep_end": 3174.78,
+  "corr": 0.9167400735351255,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.11239026645275538,
+  "link": "https://www.youtube.com/watch?v=S9QMNG9Lt9I&t=3054s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=Rf0GuV8sNR0",
+  "ep": "2jGaxdGVtHI",
+  "ep_start": 5303.62,
+  "ep_end": 5383.71,
+  "corr": 0.315365008193377,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.0797404662114815,
+  "link": "https://www.youtube.com/watch?v=2jGaxdGVtHI&t=5303s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=YY-HZeY_GVw",
+  "ep": "FZbf5KM8FiA",
+  "ep_start": 4668.51,
+  "ep_end": 4786.75,
+  "corr": 0.9769744466801978,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.1220806927079791,
+  "link": "https://www.youtube.com/watch?v=FZbf5KM8FiA&t=4668s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=oEaQqs0GSv0",
+  "ep": "yLyb_H7y-Ho",
+  "ep_start": 4941.09,
+  "ep_end": 5106.18,
+  "corr": 0.9214214364679487,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.08940415733420122,
+  "link": "https://www.youtube.com/watch?v=yLyb_H7y-Ho&t=4941s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=oz8jJymPEJQ",
+  "ep": "rIaqApE0aGc",
+  "ep_start": 1255.17,
+  "ep_end": 1302.43,
+  "corr": 0.06003004291727225,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.18858224313239216,
+  "link": "https://www.youtube.com/watch?v=rIaqApE0aGc&t=1255s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=oz8jJymPEJQ",
+  "ep": "rIaqApE0aGc",
+  "ep_start": 1399.71,
+  "ep_end": 1437.82,
+  "corr": 0.9207578233006818,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.1403108761083042,
+  "link": "https://www.youtube.com/watch?v=rIaqApE0aGc&t=1399s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=nPHM3E_DqoY",
+  "ep": "wbPUq5J6mRI",
+  "ep_start": 916.58,
+  "ep_end": 970.3,
+  "corr": 0.9693680792788067,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.14526452670871243,
+  "link": "https://www.youtube.com/watch?v=wbPUq5J6mRI&t=916s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=6dnvX_tnLPc",
+  "ep": "wbPUq5J6mRI",
+  "ep_start": 815.2,
+  "ep_end": 872.06,
+  "corr": 0.9855703154449799,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.12665405006599206,
+  "link": "https://www.youtube.com/watch?v=wbPUq5J6mRI&t=815s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=4VmQiEf0sDE",
+  "ep": "wbPUq5J6mRI",
+  "ep_start": 637.47,
+  "ep_end": 708.99,
+  "corr": 0.9108013498562255,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.10979576239822618,
+  "link": "https://www.youtube.com/watch?v=wbPUq5J6mRI&t=637s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=6HsR_N2iGDU",
+  "ep": "lTwPy-oSZhk",
+  "ep_start": 653.09,
+  "ep_end": 705.12,
+  "corr": 0.9664853806268648,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.10478417122208795,
+  "link": "https://www.youtube.com/watch?v=lTwPy-oSZhk&t=653s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=-UFLh1MmTTQ",
+  "ep": "lTwPy-oSZhk",
+  "ep_start": 350.98,
+  "ep_end": 410.4,
+  "corr": 0.9670746022408309,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.1216761971731761,
+  "link": "https://www.youtube.com/watch?v=lTwPy-oSZhk&t=350s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=a4e26myOYTM",
+  "ep": "rIaqApE0aGc",
+  "ep_start": 1255.17,
+  "ep_end": 1302.43,
+  "corr": 0.06003004291727225,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.18858224313239216,
+  "link": "https://www.youtube.com/watch?v=rIaqApE0aGc&t=1255s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=a4e26myOYTM",
+  "ep": "rIaqApE0aGc",
+  "ep_start": 1399.71,
+  "ep_end": 1437.82,
+  "corr": 0.9207578233006818,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.1403108761083042,
+  "link": "https://www.youtube.com/watch?v=rIaqApE0aGc&t=1399s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=zEZgM03DwiI",
+  "ep": "Vey10b1wWv4",
+  "ep_start": 3478.69,
+  "ep_end": 3520.67,
+  "corr": 0.9001376680870589,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.07419413644062856,
+  "link": "https://www.youtube.com/watch?v=Vey10b1wWv4&t=3478s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=GupET6BybOQ",
+  "ep": "fzo8wK-fFKs",
+  "ep_start": 660.8,
+  "ep_end": 727.46,
+  "corr": 0.06406160943913478,
+  "lag_s": 0.536,
+  "corr_wrong_place": 0.07909092285062327,
+  "link": "https://www.youtube.com/watch?v=fzo8wK-fFKs&t=660s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=pFE9SAsUyQA",
+  "ep": "2Bs2ghPX6Vk",
+  "ep_start": 2545.76,
+  "ep_end": 2601.34,
+  "corr": 0.9966829189170036,
+  "lag_s": 0.024,
+  "corr_wrong_place": 0.10137517271955122,
+  "link": "https://www.youtube.com/watch?v=2Bs2ghPX6Vk&t=2545s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=LjzA_PEr6yc",
+  "ep": "2Bs2ghPX6Vk",
+  "ep_start": 3735.07,
+  "ep_end": 3801.5,
+  "corr": 0.10065078525554265,
+  "lag_s": -0.104,
+  "corr_wrong_place": 0.2505232735404843,
+  "link": "https://www.youtube.com/watch?v=2Bs2ghPX6Vk&t=3735s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=ChMvJtF45vY",
+  "ep": "pc4aUaoq5fc",
+  "ep_start": 3065.79,
+  "ep_end": 3117.41,
+  "corr": 0.9619115052156335,
+  "lag_s": 0.728,
+  "corr_wrong_place": 0.17913967380955795,
+  "link": "https://www.youtube.com/watch?v=pc4aUaoq5fc&t=3065s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=xBPbvjGD0uk",
+  "ep": "SEtCAk3dd5E",
+  "ep_start": 2736.54,
+  "ep_end": 2909.76,
+  "corr": 0.11471843726571787,
+  "lag_s": -0.456,
+  "corr_wrong_place": 0.15408455807988983,
+  "link": "https://www.youtube.com/watch?v=SEtCAk3dd5E&t=2736s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=OKkr0N0t2BQ",
+  "ep": "ejBW7Wtlqb4",
+  "ep_start": 2445.47,
+  "ep_end": 2620.03,
+  "corr": 0.9563303849444235,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.10494650851233397,
+  "link": "https://www.youtube.com/watch?v=ejBW7Wtlqb4&t=2445s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=2OWiDWbY13c",
+  "ep": "yLyb_H7y-Ho",
+  "ep_start": 4977.12,
+  "ep_end": 5106.18,
+  "corr": 0.9406121643370279,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.20779859461806643,
+  "link": "https://www.youtube.com/watch?v=yLyb_H7y-Ho&t=4977s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=oLBGLPOhlls",
+  "ep": "qS_D9AW3TPg",
+  "ep_start": 3501.89,
+  "ep_end": 3590.08,
+  "corr": 0.9886917078912419,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.017199119119835404,
+  "link": "https://www.youtube.com/watch?v=qS_D9AW3TPg&t=3501s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=t9i8fBr9vyA",
+  "ep": "Vey10b1wWv4",
+  "ep_start": 2743.81,
+  "ep_end": 2781.47,
+  "corr": 0.9389176802170762,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.11571694724650067,
+  "link": "https://www.youtube.com/watch?v=Vey10b1wWv4&t=2743s"
+ },
+ {
+  "clip": "https://www.youtube.com/watch?v=lJJZ14mBAzA",
+  "ep": "nSDNA4YRS_8",
+  "ep_start": 828.22,
+  "ep_end": 995.87,
+  "corr": 0.9767586106410482,
+  "lag_s": -0.008,
+  "corr_wrong_place": 0.18698647796570564,
+  "link": "https://www.youtube.com/watch?v=nSDNA4YRS_8&t=828s"
+ }
+]
