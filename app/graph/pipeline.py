@@ -13,16 +13,23 @@ Stage 0 and Stage 1 write them.
   stage3  architecture 1: builder + checker;  architecture 2: direct finder + checker
   edit    Stage 5 edit plan (pieces, captions, title)
   render  Stage 6 9:16 videos
+A stage closed with `python -m app.closed <episode> close <stage>` is not run again: its saved
+output is used as it is (see app/closed.py).
 Then review with: python -m app.review.server <episode> --from <arch>
 (The old Stage 2 -> old Stage 3 graph is still in app/graph/graph.py.)
 """
 
 import argparse
+import json
 import sys
 from pathlib import Path
 from typing import TypedDict
 
 from langgraph.graph import END, START, StateGraph
+
+from app.closed import is_closed
+
+CLIPS_FILES = {"scorer": "stage3/clips.json", "direct": "stage3/direct/clips.json"}
 
 
 class State(TypedDict, total=False):
@@ -33,6 +40,7 @@ class State(TypedDict, total=False):
     plans: int
     rendered: int
     errors: list[str]
+    skipped: list[str]
     stopped: bool
 
 
@@ -80,6 +88,8 @@ def build_graph(steps: dict, option: str = "trained", config: str | None = None,
     def check(state):
         if not (Path(state["episode_dir"]) / "stage1").is_dir():
             return fail(state, f"check: no stage1/ folder in {state['episode_dir']}; run Stage 1 first")
+        if state["architecture"] == "scorer" and closed(state, "stage3"):
+            return {"scores": "(not needed: stage3-scorer is closed)"}
         if state["architecture"] == "scorer":
             path = Path(state["episode_dir"]) / "stage3" / "scorer" / f"{option}_scores.csv"
             return {"scores": str(path) if path.is_file() else None}
@@ -88,24 +98,47 @@ def build_graph(steps: dict, option: str = "trained", config: str | None = None,
     def score(state):
         return {"scores": steps["score"](state["episode_dir"], option, config)}
 
+    def saved(state, stage, rel, key):
+        """A closed stage: use its saved output as it is (count its items)."""
+        path = Path(state["episode_dir"]) / rel.format(arch=state["architecture"])
+        data = json.loads(path.read_text(encoding="utf-8")) if path.is_file() else {}
+        items = data.get(key, [])
+        return {"clips": items, "plans": len(items), "stopped": None,
+                "rendered": sum(1 for r in items if r.get("status") == "ok"),
+                "failed": sum(1 for r in items if r.get("status") == "failed"),
+                "skipped": f"{stage}-{state['architecture']} is closed: saved output reused"}
+
+    def closed(state, stage):
+        return is_closed(state["episode_dir"], f"{stage}-{state['architecture']}")
+
+    def note(state, result):
+        return state.get("skipped", []) + ([result["skipped"]] if result.get("skipped") else [])
+
     def stage3(state):
-        result = steps["stage3"](state["episode_dir"], state["architecture"], state.get("scores"))
+        if closed(state, "stage3"):
+            result = saved(state, "stage3", CLIPS_FILES[state["architecture"]], "clips")
+        else:
+            result = steps["stage3"](state["episode_dir"], state["architecture"], state.get("scores"))
         errors = state.get("errors", []) + ([f"stage3: {result['stopped']}"] if result.get("stopped") else [])
         if not result["clips"]:
-            return {"clips": 0, "errors": errors + ["stage3: no clips were accepted"], "stopped": True}
-        return {"clips": len(result["clips"]), "errors": errors}
+            return {"clips": 0, "errors": errors + ["stage3: no clips were accepted"], "stopped": True,
+                    "skipped": note(state, result)}
+        return {"clips": len(result["clips"]), "errors": errors, "skipped": note(state, result)}
 
     def edit(state):
-        result = steps["edit"](state["episode_dir"], state["architecture"], title)
+        result = (saved(state, "stage5", "stage5/{arch}/index.json", "clips") if closed(state, "stage5")
+                  else steps["edit"](state["episode_dir"], state["architecture"], title))
         errors = state.get("errors", []) + ([f"edit: {result['stopped']}"] if result.get("stopped") else [])
-        return {"plans": result["plans"], "errors": errors, "stopped": result["plans"] == 0}
+        return {"plans": result["plans"], "errors": errors, "stopped": result["plans"] == 0,
+                "skipped": note(state, result)}
 
     def do_render(state):
-        result = steps["render"](state["episode_dir"], state["architecture"])
+        result = (saved(state, "stage6", "stage6/{arch}/index.json", "clips") if closed(state, "stage6")
+                  else steps["render"](state["episode_dir"], state["architecture"]))
         errors = state.get("errors", [])
         if result.get("failed"):
             errors = errors + [f"render: {result['failed']} clips failed (see stage6 index.json)"]
-        return {"rendered": result["rendered"], "errors": errors}
+        return {"rendered": result["rendered"], "errors": errors, "skipped": note(state, result)}
 
     def after(next_node):
         return lambda s: END if s.get("stopped") else next_node
@@ -129,7 +162,7 @@ def run_pipeline(episode_dir, architecture: str = "scorer", option: str = "train
                  steps: dict | None = None) -> State:
     graph = build_graph(steps or default_steps(option, config), option, config, title, render)
     return graph.invoke({"episode_dir": str(Path(episode_dir)), "architecture": architecture,
-                         "errors": [], "stopped": False, "clips": 0, "plans": 0, "rendered": 0})
+                         "errors": [], "skipped": [], "stopped": False, "clips": 0, "plans": 0, "rendered": 0})
 
 
 def main(argv: list[str]) -> int:
@@ -147,6 +180,8 @@ def main(argv: list[str]) -> int:
                          not args.no_render)
     print(f"clips {state.get('clips', 0)}, edit plans {state.get('plans', 0)}, "
           f"videos {state.get('rendered', 0)}")
+    for line in state.get("skipped", []):
+        print(f"  {line}")
     for line in state.get("errors", []):
         print(f"  {line}")
     if state.get("rendered"):

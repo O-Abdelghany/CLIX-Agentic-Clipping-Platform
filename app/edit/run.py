@@ -21,6 +21,7 @@ from app.builder.run import load_episode
 from app.edit.plan import LLMTitler, plan_clip
 from app.llm import LLMRateLimitError, call_model
 from app.records import RecordingAsk, write_json
+from app.closed import ensure_open
 from app.schemas.builder import BuiltClip
 
 CLIPS_FILES = {"scorer": Path("stage3") / "clips.json",
@@ -39,6 +40,7 @@ def read_source(folder: Path) -> tuple[str | None, float]:
 
 def run_edit_plan(folder, architecture: str = "scorer", title: bool = True, ask=None) -> dict:
     folder = Path(folder)
+    ensure_open(folder, f"stage5-{architecture}")
     clips_path = folder / CLIPS_FILES[architecture]
     if not clips_path.is_file():
         raise SystemExit(f"no Stage 3 clips at {clips_path}; run Stage 3 first")

@@ -15,6 +15,7 @@ import csv
 import json
 import os
 
+from app.closed import ensure_open
 from scorer_compare.stage1_windows import EpisodeStage1, windows
 
 OPTIONS = ("trained", "finetuned", "fewshot", "zeroshot")
@@ -81,6 +82,7 @@ def score_new_episode(folder, option, cfg, llm_call=None):
     """Returns the path of the scores CSV written into the episode folder."""
     if option not in OPTIONS:
         raise SystemExit(f"unknown option {option!r}; use one of {OPTIONS}")
+    ensure_open(folder, "scorer")
     ep = episode_id(folder)
     wins = windows(ep, folder)
     if not wins:

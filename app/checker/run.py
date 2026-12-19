@@ -21,6 +21,7 @@ from pathlib import Path
 from app.builder.build import LLMBoundsPicker, LLMColdOpenPicker, make_request, top_windows
 from app.builder.run import load_episode, read_scores
 from app.checker.check import build_and_check, remove_duplicates
+from app.closed import ensure_open
 from app.config import BUILDER_TOP_WINDOWS
 from app.llm import LLMConfig, LLMRateLimitError, call_model
 from app.records import RecordingAsk, write_json
@@ -38,6 +39,7 @@ def run_stage3(folder, scores_csv, top: int = BUILDER_TOP_WINDOWS, cold_open: bo
                episode_id: str | None = None, builder_ask=None, checker_ask=None,
                scorer: str | None = None) -> dict:
     folder = Path(folder)
+    ensure_open(folder, "stage3-scorer")
     out = folder / "stage3"
     data = load_episode(folder)
     if not data.sentences:

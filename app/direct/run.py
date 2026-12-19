@@ -19,6 +19,7 @@ from app.builder.build import Candidate, LLMBoundsPicker, make_request
 from app.builder.run import load_episode
 from app.checker.check import build_and_check, remove_duplicates
 from app.checker.run import checker_model
+from app.closed import ensure_open
 from app.direct.find import SCORER_NAME, find_clips, make_chunks
 from app.llm import LLMRateLimitError, call_model
 from app.records import RecordingAsk, write_json
@@ -26,6 +27,7 @@ from app.records import RecordingAsk, write_json
 
 def run_direct(folder, episode_id: str | None = None, finder_ask=None, checker_ask=None) -> dict:
     folder = Path(folder)
+    ensure_open(folder, "stage3-direct")
     out = folder / "stage3" / "direct"
     data = load_episode(folder)
     if not data.sentences:

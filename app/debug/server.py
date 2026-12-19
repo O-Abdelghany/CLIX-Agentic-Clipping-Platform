@@ -84,6 +84,9 @@ def overview(d: dict) -> str:
         if later["decisions"] is not None:
             rows.append((f"Stage 7 {a}", f"stage7/{a}/decisions.json",
                          f'{len(later["decisions"])} decisions'))
+    if d["closed"]:
+        rows.append(("Closed stages (kept, never re-run)", "closed.json",
+                     e(", ".join(f"{k} ({v.get('closed_at', '')})" for k, v in d["closed"].items()))))
     body = "".join(f"<tr><td>{e(n)}</td><td>{link(f) if f and not Path(f).is_absolute() else e(f or '')}"
                    f"</td><td>{s}</td></tr>" for n, f, s in rows)
     return f"<table><tr><th>Step</th><th>Output file</th><th>Result</th></tr>{body}</table>"

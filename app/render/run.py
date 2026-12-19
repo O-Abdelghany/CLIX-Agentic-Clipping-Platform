@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from app.records import write_json
+from app.closed import ensure_open
 from app.render.render import (download_section, ffmpeg_command, make_ass, resolve_source,
                                run_ffmpeg)
 from app.schemas.edit import EditPlan
@@ -43,6 +44,7 @@ def render_plan(plan: EditPlan, out: Path, runner=run_ffmpeg, downloader=downloa
 def run_render(folder, architecture: str = "scorer", runner=run_ffmpeg,
                downloader=download_section) -> dict:
     folder = Path(folder)
+    ensure_open(folder, f"stage6-{architecture}")
     plans_dir = folder / "stage5" / architecture
     index_path = plans_dir / "index.json"
     if not index_path.is_file():

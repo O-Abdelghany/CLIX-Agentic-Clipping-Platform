@@ -246,4 +246,5 @@ def collect(folder, replay_dir: Path = REPLAY_DIR) -> dict:
             "options": options, "agreement": agreement(options), "archs": archs,
             "pairs": compare_archs(archs["scorer"]["accepted"], archs["direct"]["accepted"]),
             "later": {a: later_stages(folder, a) for a in ARCHS},
-            "replay": replay_heatmap(ep, replay_dir), "files": list_files(folder)}
+            "replay": replay_heatmap(ep, replay_dir), "files": list_files(folder),
+            "closed": read_json(folder / "closed.json", {}) or {}}
