@@ -20,5 +20,14 @@
  "llm_block_s": 300,
  "llm_context_s": 60,
  "fewshot_pos": 3,
- "fewshot_neg": 3
+ "fewshot_neg": 3,
+ "retrain_finetuned": true,
+ "ft_base_model": "Qwen/Qwen3-1.7B",
+ "ft_lora_r": 16,
+ "ft_lora_alpha": 32,
+ "ft_epochs": 2,
+ "ft_lr": 0.0002,
+ "ft_batch_size": 4,
+ "ft_grad_accum": 4,
+ "ft_max_len": 512
 }

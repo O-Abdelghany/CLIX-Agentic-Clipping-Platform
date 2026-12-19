@@ -154,3 +154,99 @@ class TrainedHeadTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FineTunedLLMTest(unittest.TestCase):
+    """Option 4 with a tiny fake 'LLM' (char tokens, a bag-of-characters model): no download, CPU, seconds."""
+
+    def setUp(self):
+        try:
+            import torch
+        except ImportError:
+            self.skipTest("torch not installed")
+        self.torch = torch
+
+        class Tok:
+            pad_id, yes_id, no_id = 0, 1, 2
+
+            def encode(self, text):
+                return [3 + ord(c) % 60 for c in text]
+
+        class Out:
+            def __init__(self, logits):
+                self.logits = logits
+
+        class Tiny(torch.nn.Module):
+            def __init__(self):
+                super().__init__()
+                self.emb = torch.nn.Embedding(64, 16)
+                self.out = torch.nn.Linear(16, 64)
+
+            def forward(self, input_ids, attention_mask):
+                m = attention_mask.unsqueeze(-1).float()
+                h = (self.emb(input_ids) * m).sum(1) / m.sum(1)
+                return Out(self.out(h).unsqueeze(1).expand(-1, input_ids.shape[1], -1))
+
+        self.Tok, self.Tiny = Tok, Tiny
+
+    def rows(self, n=80):
+        return [("SPK1: zzzz zzzz zzzz" if i % 4 == 0 else "SPK1: kalam 3ady", int(i % 4 == 0), 1.0) for i in range(n)]
+
+    def test_prompt_keeps_instruction_and_answer_when_cut(self):
+        from scorer_compare import finetuned_llm as F
+        tok = self.Tok()
+        ids = F.prompt_ids(tok, "كلام " * 500, 300)
+        self.assertEqual(len(ids), 300)
+        self.assertEqual(ids[-len(tok.encode("\n\nAnswer:")):], tok.encode("\n\nAnswer:"))
+        self.assertEqual(ids[:10], tok.encode(F.PROMPT)[:10])
+
+    def test_balance_is_one_to_three(self):
+        from scorer_compare import finetuned_llm as F
+        rows = self.rows()
+        ws = F.balanced_weights(rows)
+        pos = sum(w for (_, y, _), w in zip(rows, ws) if y)
+        neg = sum(w for (_, y, _), w in zip(rows, ws) if not y)
+        self.assertAlmostEqual(pos * 3, neg, places=6)
+
+    def test_training_learns_yes_no_and_scores_are_probabilities(self):
+        from scorer_compare import finetuned_llm as F
+        from scorer_compare.trained import auc
+        self.torch.manual_seed(0)
+        model, tok = self.Tiny(), self.Tok()
+        rows = self.rows()
+        hist = F.train(model, tok, rows, epochs=6, lr=0.05, batch_size=8, grad_accum=1, max_len=400,
+                       val_rows=rows[:20], log=lambda m: None)
+        self.assertEqual(len(hist), 6)
+        s = F.score_texts(model, tok, [t for t, _, _ in rows], 400)
+        self.assertTrue(all(0.0 <= v <= 1.0 for v in s))
+        self.assertGreater(auc([y for _, y, _ in rows], s), 0.95)
+
+    def test_cli_cross_validation_end_to_end(self):
+        import csv as csvmod
+        from scorer_compare import cli
+        d = tempfile.mkdtemp()
+        try:
+            eps = ["a", "b", "c", "d"]
+            os.makedirs(os.path.join(d, "table"))
+            with open(os.path.join(d, "table", "windows.csv"), "w", encoding="utf-8", newline="") as f:
+                w = csvmod.writer(f)
+                w.writerow(["ep", "start", "label", "weight"])
+                for ep in eps:
+                    for i in range(12):
+                        w.writerow([ep, i * 15, int(i % 4 == 0), 1.0])
+            for ep in eps:
+                cli._write_json(os.path.join(d, "windows", f"{ep}.json"),
+                                [{"ep": ep, "start": i * 15.0, "end": i * 15.0 + 60,
+                                  "text": "zzzz zzzz" if i % 4 == 0 else "kalam 3ady"} for i in range(12)])
+            cli._write_json(os.path.join(d, "folds.json"), folds.make_folds({e: 3 for e in eps}, k=2, n_val=1))
+            saved = {}
+            cfg = dict(cli.load_config(), out=d, ft_epochs=2, ft_lr=0.05, ft_batch_size=8, ft_grad_accum=1,
+                       ft_save=lambda m, path, meta: saved.update(path=path, meta=meta))
+            cli.run_finetuned(cfg, backend=lambda adapter=None: (self.Tiny(), self.Tok(), "cpu"), log=lambda m: None)
+            with open(os.path.join(d, "finetuned_scores.csv"), encoding="utf-8") as f:
+                got = list(csvmod.DictReader(f))
+            self.assertEqual(sorted({r["ep"] for r in got}), eps)        # every episode scored once, as a test episode
+            self.assertEqual(len(got), 4 * 12)
+            self.assertEqual(saved["meta"]["episodes"], eps)               # final adapter trained on all episodes
+        finally:
+            shutil.rmtree(d)

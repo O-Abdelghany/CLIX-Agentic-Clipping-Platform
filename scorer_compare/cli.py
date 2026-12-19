@@ -1,4 +1,4 @@
-"""Compare the three scorer options on the same held-out episodes.
+"""Compare the four scorer options on the same held-out episodes.
 
 Run from the CLIX Code folder (the trained steps need torch + sentence-transformers):
 
@@ -9,6 +9,7 @@ Run from the CLIX Code folder (the trained steps need torch + sentence-transform
   The steps on their own:
   python -m scorer_compare prepare   # window table, per-episode windows, folds
   python -m scorer_compare trained   # option 1: cross-validated scores + final model
+  python -m scorer_compare finetuned # option 4: small LLM fine-tuned (LoRA) to answer yes/no
   python -m scorer_compare llm --mode zero      # option 3 (zero-shot)
   python -m scorer_compare llm --mode few       # option 2 (few-shot)
   python -m scorer_compare eval      # scorer_eval report for every scores file that exists
@@ -25,7 +26,8 @@ from scorer_compare import folds as folds_mod
 from scorer_compare.stage1_windows import EpisodeStage1, windows as episode_windows
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OPTIONS = {"trained": "trained_scores.csv", "fewshot": "fewshot_scores.csv", "zeroshot": "zeroshot_scores.csv"}
+OPTIONS = {"trained": "trained_scores.csv", "finetuned": "finetuned_scores.csv", "fewshot": "fewshot_scores.csv",
+           "zeroshot": "zeroshot_scores.csv"}
 
 
 def load_config(path=None):
@@ -160,6 +162,46 @@ def run_trained(cfg, variants=(("trained", True, True), ("trained_numbers_only",
     print("final model ->", _p(cfg, "model", "scorer_trained.pkl"))
 
 
+# ---------------- option 4: small fine-tuned LLM ----------------
+
+def run_finetuned(cfg, backend=None, log=print):
+    """Cross-validated yes/no fine-tuning (one LoRA per fold), then a final LoRA on all episodes.
+    backend(adapter=None) -> (model, tok, device) can be replaced (the tests pass a tiny fake model)."""
+    from scorer_compare import finetuned_llm as F
+    backend = backend or (lambda adapter=None: F.load_model(cfg["ft_base_model"], cfg["ft_lora_r"],
+                                                            cfg["ft_lora_alpha"], adapter=adapter))
+    save = cfg.get("ft_save", F.save_adapter)
+    labels, _ = read_labels(_p(cfg, "table", "windows.csv"))
+    folds = _read_json(_p(cfg, "folds.json"))
+    eps = sorted({e for f in folds for e in f["test"]})
+    wins = load_windows(cfg, eps)
+    kw = dict(epochs=cfg["ft_epochs"], lr=cfg["ft_lr"], batch_size=cfg["ft_batch_size"],
+              grad_accum=cfg["ft_grad_accum"], max_len=cfg["ft_max_len"], seed=cfg["seed"], log=log)
+    rows, report = [], []
+    for f in folds:
+        log(f"finetuned fold {f['fold']}: train {len(f['train'])} episodes, val {f['val']}")
+        model, tok, device = backend()
+        hist = F.train(model, tok, F.examples(wins, labels, f["train"]), device=device,
+                       val_rows=F.examples(wins, labels, f["val"]), **kw)
+        for ep in f["test"]:
+            s = F.score_texts(model, tok, [w["text"] for w in wins[ep]], cfg["ft_max_len"], device=device)
+            rows += [(ep, w["start"], w["end"], float(v)) for w, v in zip(wins[ep], s)]
+        best = max(hist, key=lambda r: r.get("val_auc") or 0)
+        report.append({"fold": f["fold"], "history": hist, "best_epoch": best["epoch"]})
+        del model
+    write_scores(_p(cfg, "finetuned_scores.csv"), rows)
+    _write_json(_p(cfg, "finetuned_folds.json"), report)
+    # final adapter for production: all episodes, epochs = most chosen best epoch across folds
+    picks = [r["best_epoch"] for r in report]
+    model, tok, device = backend()
+    F.train(model, tok, F.examples(wins, labels, eps), device=device,
+            **{**kw, "epochs": max(set(picks), key=picks.count)})
+    out = _p(cfg, "model", "scorer_finetuned_lora")
+    save(model, out, {"base_model": cfg["ft_base_model"], "episodes": eps, "epochs": max(set(picks), key=picks.count),
+                      "prompt": F.PROMPT})
+    log(f"final adapter -> {out}")
+
+
 # ---------------- options 2 and 3: LLM ----------------
 
 def run_llm(cfg, mode, only=None):
@@ -240,7 +282,7 @@ def run_eval(cfg, out_name="eval"):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="scorer_compare", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["retrain", "table", "prepare", "trained", "llm", "eval"])
+    ap.add_argument("cmd", choices=["retrain", "table", "prepare", "trained", "finetuned", "llm", "eval"])
     ap.add_argument("--config")
     ap.add_argument("--mode", choices=["zero", "few"])
     ap.add_argument("--episodes", nargs="*", help="llm: only these episodes (for a quick try)")
@@ -252,6 +294,8 @@ def main(argv=None):
         prepare(cfg)
     if a.cmd in ("retrain", "trained"):
         run_trained(cfg)
+    if a.cmd == "finetuned" or (a.cmd == "retrain" and cfg.get("retrain_finetuned")):
+        run_finetuned(cfg)
     if a.cmd == "llm":
         if not a.mode:
             ap.error("llm needs --mode zero or --mode few")
