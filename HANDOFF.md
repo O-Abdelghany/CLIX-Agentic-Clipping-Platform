@@ -34,12 +34,15 @@ pip install -r requirements.txt
 copy .env.example .env
 ```
 
-1. Put **your own** free keys in `.env` (never in `.env.example`, never commit `.env`):
-   - `GEMINI_API_KEY` from Google AI Studio (builder, architecture 2, titles, LLM scorer).
-   - `GROQ_API_KEY` from console.groq.com (the checker, and Stage 1's Whisper).
-2. Check the keys: `python -m app.llm check`
+1. **Models run free on your own laptop through Ollama** (decided by ammar 2026-12-19, see §7).
+   Install Ollama (ollama.com), then once:
+   `ollama pull gemma4:e4b` (builder, architecture 2, titles, LLM scorer) and
+   `ollama pull qwen3.5:9b` (the checker, a different model). `.env.example` is already set up for this.
+   Gemini / Groq keys are optional, only for small tests (`GEMINI_API_KEY`, `GROQ_API_KEY` in `.env`;
+   never in `.env.example`, never commit `.env`). Stage 1's Whisper still uses a Groq key.
+2. Check the model works: `python -m app.llm check`
 3. Run the tests (no keys or internet needed, all models are faked): `python -m unittest discover tests`
-   → 325 tests, all pass (2026-12-19).
+   → 327 tests, all pass (2026-12-19).
 4. Install FFmpeg for rendering: `winget install Gyan.FFmpeg`.
 5. The trained scorer needs extra packages: `pip install sentence-transformers transformers`
    (ammar used a separate `.venv-scorer` for this). Without them, `--option trained` fails (see §5).
@@ -71,15 +74,20 @@ Stage 1 output ─► scorer (4 options) ─► Stage 3 arch 1: builder ─► c
 The pipeline skips a closed stage and reuses its output, and the stage's own command refuses to
 overwrite it. Stage 1 of both test episodes is closed.
 
-## 4. What is running right now (2026-12-19, ~16:20 Cairo time)
+## 4. What is running right now (2026-12-19)
 
 A real run on the **two test episodes** on ammar's PC (thread "Pick test episodes and build debug page"):
 
 - `mj6zCLkkIiI`: Ma3 Kamel E7tiaty, Walid El-Mogazy, 82 min. **Stage 1 done and closed.**
 - `ZGyswgp9Kc8`: Waie 85 "إيه هو التدين و يعني إيه ملتزم؟", 91 min. **Stage 1 done and closed.**
 - Videos (720p, original audio) are in `data/episodes/_source_video/`.
-- Now: scoring both episodes with every scorer option (`data/episodes/_runs/score_all.ps1`, log
-  `score.log`), then the pipeline with architecture 1 and architecture 2, then a check in the debug page.
+- Status at 17:10 Cairo time:
+  - Scores: only the `trained` option finished (`stage3/scorer/trained_scores.csv` for both). The
+    zero-shot and few-shot runs stopped right away (see `data/episodes/_runs/score.log`).
+  - Architecture 1 (scorer): Kamel finished with **1 clip, 1 edit plan, 1 video**. Waie was running.
+  - Architecture 2 (direct): Waie gave **0 accepted clips** (`direct.log`); worth checking why in the
+    debug page.
+  - Logs and run scripts: `data/episodes/_runs/` (`score_all.ps1`, `arch1_all.ps1`, `direct_all.ps1`).
 - Stage 1 for these was run with the team's Stage 1 code (`clix-data-kit-wt`, branch `data-kit-stage1`)
   by `data/episodes/_runs/test_eps_stage1.py`.
 
@@ -91,7 +99,8 @@ If ammar's run stops halfway, the next person continues from here. Closed stages
    Python. Run it from an environment that has `sentence-transformers` (§2 step 5).
 2. **The saved trained scorer was trained with the old encoder `BAAI/bge-m3`.** The approved encoder is
    now `Qwen/Qwen3-Embedding-0.6B`. Retrain (`python -m scorer_compare retrain`) before comparing.
-3. **Gemini's main model is often busy (HTTP 503).** The code waits and retries; it is slow, not broken.
+3. **Free online tiers are too small for real use** (Gemini ~20, Groq ~100 requests a day; one episode
+   needs ~58). That is why the default is now local Ollama. Online, Gemini is also often busy (HTTP 503).
 4. **Groq refused Python's default user agent (HTTP 403, error 1010).** Fixed: every request now sends
    `User-Agent: clix-pipeline/1.0`.
 5. **Dataset episodes are audio only**, so rendering them fails ("matches no streams"). Only episodes
@@ -111,7 +120,23 @@ If ammar's run stops halfway, the next person continues from here. Closed stages
 3. Write down what is broken, one problem at a time, and fix it (tests first).
 4. Only after that: retrain the scorer with the new encoder and resume Stage 1 on the training data.
 
-## 7. Rules that matter most
+## 7. Models (DECIDED by ammar 2026-12-19: everything runs free on the laptop)
+
+Production runs on the laptop GPU (RTX 4070, 8 GB) through local Ollama. *Why:* free online tiers allow
+only ~20 (Gemini) / ~100 (Groq) requests a day, and one episode needs ~58. All are settings in `.env`.
+
+| Job | Model |
+|---|---|
+| Builder, architecture 2, titles, LLM scorer (zero-shot / few-shot) | Ollama `gemma4:e4b` |
+| Checker (must differ from the builder) | Ollama `qwen3.5:9b`, 8K context (`CLIX_CHECKER_OLLAMA_NUM_CTX=8192`) to fit 8 GB |
+| ML classifier encoder | `Qwen/Qwen3-Embedding-0.6B` |
+| Fine-tuned scorer (LoRA) | `google/gemma-4-E2B-it` (better on Egyptian Arabic than small Qwen; batch 2 x 8) |
+| Optional online, for small tests | Gemini `gemini-4-hydrogen`, Groq `qwen/qwen3.8-27b` |
+
+This replaces the morning's online-first choice (Gemini Hydrogen + Groq checker) that some older notes
+still mention.
+
+## 8. Rules that matter most
 
 - Free and open-source only. Each person uses **their own** free keys.
 - Only `app/llm.py` calls a model. Model names live in `.env` (see `.env.example`).

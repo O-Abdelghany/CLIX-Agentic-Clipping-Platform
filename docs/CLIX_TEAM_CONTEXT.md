@@ -88,18 +88,18 @@ at the root of this repo: how to set up, what runs, known problems and the next 
   checker. Architecture 2 ("direct"): an LLM reads the episode in 20-minute chunks (3-min overlap)
   and returns clips directly, then the **same checker**. Both write the same clip format. *Why:* the
   goal is the strongest result, not a favourite architecture.
-- **Approved models** (all settings in `.env`; see `.env.example`):
+- **Models: everything runs free on the laptop** (RTX 4070, 8 GB) through local Ollama. *Why:* free
+  online tiers allow only ~20 (Gemini) / ~100 (Groq) requests a day, and one episode needs ~58.
+  All settings live in `.env` (see `.env.example`).
 
-  | Job | Model | Backup |
-  |---|---|---|
-  | Builder, architecture 2, titles | `gemini-4-hydrogen` (Gemini API free tier) | `gemini-3.8-flash` |
-  | LLM scorer (zero/few-shot) | `gemini-3.8-flash` | laptop: Ollama `qwen3.5:4b` |
-  | Checker (different company from the builder) | `qwen/qwen3.8-27b` on Groq free tier | – |
-  | ML classifier encoder | `Qwen/Qwen3-Embedding-0.6B` (was bge-m3) | – |
-  | Fine-tuned scorer | `Qwen/Qwen3.5-2B` + LoRA (was Qwen3-1.7B) | – |
-  | General backup | Ollama `gemma4:e4b` | – |
+  | Job | Model |
+  |---|---|
+  | Builder, architecture 2, titles, LLM scorer | Ollama `gemma4:e4b` |
+  | Checker (a different model from the builder) | Ollama `qwen3.5:9b` (8K context) |
+  | ML classifier encoder | `Qwen/Qwen3-Embedding-0.6B` (was bge-m3) |
+  | Fine-tuned scorer | `google/gemma-4-E2B-it` + LoRA (better Egyptian Arabic than small Qwen) |
+  | Optional online, small tests only | Gemini `gemini-4-hydrogen`, Groq `qwen/qwen3.8-27b` |
 
-  Each teammate uses their **own** free keys (`GEMINI_API_KEY`, `GROQ_API_KEY`).
 - **Two test episodes** for the first real end-to-end run (neither is in the dataset or the Stage 1
   training set): Ma3 Kamel E7tiaty `mj6zCLkkIiI` (Walid El-Mogazy, 82 min) and Waie `ZGyswgp9Kc8`
   (Waie 85, 91 min). Both have YouTube "most replayed" graphs to compare against. Stage 1 is done
@@ -194,7 +194,7 @@ for ≥ 3 per podcast.
 ### Status and next steps (updated 2026-12-19; discuss ONE step at a time)
 
 - **2026-12-19:** the whole path after Stage 1 is built as architecture and tested with fake models
-  (325 tests). **Now:** the first real run on the two test episodes (scores for every option →
+  (327 tests). **Now:** the first real run on the two test episodes (scores for every option →
   architecture 1 and 2 → debug page). Exact next step and known problems: `HANDOFF.md`.
 
 - **Stage 1 data processing is PAUSED** (DECIDED 2026-12-18). The Groq free limit (about 8 hours of
@@ -232,7 +232,7 @@ The root `CLAUDE.md` "Build order" (Stage 2 Pass 1 next, then the rubric Stages 
   bonus, so it comes after the core works.
 - **OPEN:** splitting train/val/test by episode is unbalanced (one Kamel episode has 63 of 206
   moments); whether to balance the split by moment count.
-- **DECIDED (2026-12-19):** builder `gemini-4-hydrogen`, checker `qwen/qwen3.8-27b` on Groq (see
+- **DECIDED (2026-12-19):** builder `gemma4:e4b`, checker `qwen3.5:9b`, both local on Ollama (see
   "Decisions of 2026-12-19").
 - **OPEN:** the numbers in the dataset builder and evaluation code (overlap 0.8, weights,
   replay-peak threshold, top-20% peaks) are first guesses.
