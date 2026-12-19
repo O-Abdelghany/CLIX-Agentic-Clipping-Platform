@@ -20,6 +20,26 @@ from app.render.render import (download_section, ffmpeg_command, make_ass, resol
 from app.schemas.edit import EditPlan
 
 
+def render_plan(plan: EditPlan, out: Path, runner=run_ffmpeg, downloader=download_section,
+                name: str | None = None) -> dict:
+    """Render one plan into folder `out` as <name>.mp4 (+ .ass). Returns {"status": "ok", "file"}
+    or {"status": "failed", "error"}; never raises."""
+    name = name or plan.clip_id
+    out = Path(out)
+    out.mkdir(parents=True, exist_ok=True)
+    try:
+        src, base = resolve_source(plan, out / "source", downloader)
+        ass_name, out_name = f"{name}.ass", f"{name}.mp4"
+        (out / ass_name).write_text(make_ass(plan), encoding="utf-8")
+        code, err = runner(ffmpeg_command(plan, str(Path(src).resolve()), base, ass_name,
+                                          out_name), out)
+        if code != 0 or not (out / out_name).is_file():
+            raise RuntimeError(f"FFmpeg failed (exit {code}): {err.strip()}")
+        return {"status": "ok", "file": out_name}
+    except Exception as exc:  # one bad clip must not stop the others
+        return {"status": "failed", "error": f"{type(exc).__name__}: {exc}"}
+
+
 def run_render(folder, architecture: str = "scorer", runner=run_ffmpeg,
                downloader=download_section) -> dict:
     folder = Path(folder)
@@ -33,17 +53,7 @@ def run_render(folder, architecture: str = "scorer", runner=run_ffmpeg,
     for entry in json.loads(index_path.read_text(encoding="utf-8"))["clips"]:
         plan = EditPlan.model_validate_json((plans_dir / entry["file"]).read_text(encoding="utf-8"))
         row = {"clip_id": plan.clip_id, "title": plan.title, "duration": plan.duration}
-        try:
-            src, base = resolve_source(plan, out / "source", downloader)
-            ass_name, out_name = f"{plan.clip_id}.ass", f"{plan.clip_id}.mp4"
-            (out / ass_name).write_text(make_ass(plan), encoding="utf-8")
-            code, err = runner(ffmpeg_command(plan, str(Path(src).resolve()), base, ass_name,
-                                              out_name), out)
-            if code != 0 or not (out / out_name).is_file():
-                raise RuntimeError(f"FFmpeg failed (exit {code}): {err.strip()}")
-            row.update(status="ok", file=out_name)
-        except Exception as exc:  # one bad clip must not stop the others
-            row.update(status="failed", error=f"{type(exc).__name__}: {exc}")
+        row.update(render_plan(plan, out, runner, downloader))
         rows.append(row)
     path = write_json(out / "index.json", {"episode_id": folder.name, "architecture": architecture,
                                            "clips": rows})

@@ -81,3 +81,9 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 ## Connecting the scorer to new episodes
 
 50. **`scorer_compare score` scores a new episode** with what the comparison saved (final trained head, final LoRA adapter, or the LLM with examples from all labelled episodes) and writes `stage3/scorer/<option>_scores.csv` inside the episode folder. Before this, the scorer only scored labelled episodes (cross-validation), so architecture 1 could not run on a new episode. The episode id is the one Stage 3 reads (stage1/episode.json, else the folder name). A saved head made with different window numbers is refused. Checked 2026-12-19: the saved `runs/scorer/model/scorer_trained.pkl` matches the windows of a real dataset episode (the encoder was not run).
+
+## Stage 7 (review)
+
+51. **The review page is a small local web page made with the Python standard library** (no Streamlit or other new package). It listens on 127.0.0.1 only and serves only `.mp4` files under stage6/ and stage7/.
+52. **Adjust = move the main part's start and end by seconds, always measured from the original Stage 5 plan** (no drift when adjusting twice); captions are rebuilt from the Stage 1 words; the cold open and title stay. The new version goes to `stage7/<arch>/adjusted/`; Stages 5 and 6 files are never changed. A failed re-render saves nothing.
+53. **Export copies only approved clips** to `stage7/<arch>/final/` in Stage 3's order, with `list.json` (titles, notes).
