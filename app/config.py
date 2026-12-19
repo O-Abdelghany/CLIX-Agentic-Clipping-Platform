@@ -14,3 +14,12 @@ TRIM_KEEP_SECONDS = 0.3  # how much of a trimmed pause is kept
 MAX_CONTEXT_EXTENSION_SECONDS = 20.0
 CORE_PASS_MARK = 3  # every core criterion must score at least this (1-5)
 REACTIONS_WEIGHT = 2
+
+# Stage 3 builder (team plan, Stage 3 design). First guesses; easy to change.
+BUILDER_CONTEXT_SECONDS = 150.0  # sentences this far before and after the scorer window go to the model
+BUILDER_TOP_WINDOWS = 10  # how many top scorer windows per episode become clips
+CLIP_MIN_SECONDS = 30.0
+CLIP_MAX_SECONDS = 180.0
+COLD_OPEN_MAX_SECONDS = 15.0  # a cold open is one short line
+EDGE_PAD_SECONDS = 0.15  # kept before the first word and after the last word when trimming edges
+BUILDER_SHOW_PAUSE_SECONDS = 1.5  # shorter silence/music events are not shown to the model
