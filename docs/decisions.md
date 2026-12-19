@@ -60,3 +60,12 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 
 25. **LangGraph only connects the stages** (stage 2 → stage 3); all work is in normal functions that can run without it.
 26. **Every pass takes an `ask` function** (default: `app.llm.call_model`), so tests use a fake model and never touch the network.
+
+## Stage 5 (edit plan)
+
+39. **The edit plan is code, plus one optional title call.** Pieces (cold open, then main part), captions and the video offset are numbers, so code makes them; only the title is meaning. Claude's call. The render step only follows the plan.
+40. **Captions: at most 4 words, at most 2.5 s, a new caption at a 0.6 s pause, never across two sentences.** Claude's call (common short-video style). Change: `CAPTION_MAX_WORDS`, `CAPTION_MAX_SECONDS`, `CAPTION_BREAK_PAUSE_SECONDS`.
+41. **A caption takes the reading direction of its whole sentence** (right-to-left when most letters are Arabic). Found on a real episode: "لما parents الـ least" would otherwise flip to left-to-right for one caption inside an Arabic sentence.
+42. **Untimed words share the gap between their timed neighbours by length.** Real Stage 1 output has words with no time; captions must still show them.
+43. **Video time = episode time + Stage 0 window start.** When Stage 0 keeps a test window (for example from 60 s), Stage 1's clock starts at 0 but the video does not. Read from `stage0/source.json`; 0 when it is missing.
+44. **Default 9:16 framing `fit_blur`** (whole picture in the middle, blurred copy behind it), because a center crop cuts one person off in side-by-side podcast shots. Proposed to ammar 2026-12-19; face-following crop later. Change: `EDIT_LAYOUT`.

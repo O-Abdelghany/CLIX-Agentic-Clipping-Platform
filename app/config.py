@@ -33,3 +33,9 @@ CHECKER_DUPLICATE_OVERLAP = 0.5  # two accepted clips sharing more than this of 
 DIRECT_CHUNK_SECONDS = 1200.0  # 20 minutes of Stage 1 sentences per model call
 DIRECT_CHUNK_OVERLAP_SECONDS = 180.0  # chunks overlap so a clip on a chunk edge is not lost
 DIRECT_MAX_CLIPS_PER_CHUNK = 5
+
+# Stage 5 edit plan. First guesses; easy to change.
+CAPTION_MAX_WORDS = 4  # words shown at once (short-video captions are usually 2-4 words)
+CAPTION_MAX_SECONDS = 2.5  # a caption is split when it would stay on screen longer than this
+CAPTION_BREAK_PAUSE_SECONDS = 0.6  # a pause this long between two words starts a new caption
+EDIT_LAYOUT = "fit_blur"  # 9:16 framing: "fit_blur" (whole picture + blurred background) or "center_crop"
