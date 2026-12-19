@@ -7,7 +7,7 @@ Graduation project: team of 6 students, no budget. Use only free or open-source 
 
 - Stage 1 (video analysis) is delivered by the Stage 1 team. Its output format is fixed by `MDs/CLIX What Stage 1 must deliver.md`.
 - We are building Stage 2, then 3, then 4, then the rest, one small step at a time.
-- Current step: Stages 2 and 3 are built (all passes, clip building, LangGraph pipeline) and tested with a fake model and once with the real model on the synthetic episode. Next: a real Stage 1 delivery, the answer key, then Stage 4. Decisions to review: `docs/decisions.md`. Update this line when a step is done.
+- Current step (2026-12-19): the whole path after Stage 1 is built as architecture and tested with fakes: scorer on a new episode, Stage 3 (both architectures), Stage 5 edit plan, Stage 6 render (9:16, Arabic captions), Stage 7 review page, one pipeline command. The team plan (`docs/CLIX_TEAM_CONTEXT.md` in the team repo) is newer than the stage list below. Next: ammar reviews, then real runs. Decisions to review: `docs/decisions.md`. Update this line when a step is done.
 
 ## How decisions change
 
@@ -97,7 +97,8 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Model setup (once per person): make a free key in Google AI Studio, copy `.env.example` to `.env` and put the key in `.env` (git-ignored; never put a key in `.env.example`). Check it works: `python -m app.llm check`
 - Run Stage 2 only: `python -m app.stage2.run data/episodes/<episode_id>`
 - Run Stage 3 only (needs stage2/): `python -m app.stage3.run data/episodes/<episode_id>`
-- Run the whole pipeline (Stage 2 then Stage 3): `python -m app.graph.graph data/episodes/<episode_id>`
+- Run the whole CURRENT pipeline (episode with stage1/ -> [score] -> Stage 3 -> edit plan -> render; then review): `python -m app.graph.pipeline data/episodes/<episode_id> [--arch scorer|direct] [--option trained] [--no-title] [--no-render]`
+- Old pipeline (old Stage 2 -> old Stage 3, kept for reference): `python -m app.graph.graph data/episodes/<episode_id>`
 - Stage 3 builder (top scorer windows -> clips, team plan design of 2026-12-19): `python -m app.builder.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv [--top 10] [--no-cold-open]` -> `stage3/builder/clips.json`
 - Score a NEW episode with a saved scorer (architecture 1 input): `python -m scorer_compare score --episode data/episodes/<episode_id> [--option trained|finetuned|fewshot|zeroshot]` -> `stage3/scorer/<option>_scores.csv`
 - Stage 3 builder + checker (repairs, duplicates; saves every input/output under `stage3/`): `python -m app.checker.run data/episodes/<episode_id> [--scores <csv>]` (default `stage3/scorer/trained_scores.csv`). The checker can use its own model: `CLIX_CHECKER_GEMINI_MODEL` / `CLIX_CHECKER_OLLAMA_MODEL`

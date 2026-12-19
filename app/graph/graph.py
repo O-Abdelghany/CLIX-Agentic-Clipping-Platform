@@ -1,4 +1,6 @@
-"""LangGraph: connects the stages. The real work stays in normal functions.
+"""OLD pipeline (old Stage 2 -> old Stage 3). The current one is app/graph/pipeline.py.
+
+LangGraph: connects the stages. The real work stays in normal functions.
 
     python -m app.graph.graph data/episodes/<episode_id>
 

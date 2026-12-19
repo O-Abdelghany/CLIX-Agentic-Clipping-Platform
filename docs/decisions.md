@@ -87,3 +87,7 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 51. **The review page is a small local web page made with the Python standard library** (no Streamlit or other new package). It listens on 127.0.0.1 only and serves only `.mp4` files under stage6/ and stage7/.
 52. **Adjust = move the main part's start and end by seconds, always measured from the original Stage 5 plan** (no drift when adjusting twice); captions are rebuilt from the Stage 1 words; the cold open and title stay. The new version goes to `stage7/<arch>/adjusted/`; Stages 5 and 6 files are never changed. A failed re-render saves nothing.
 53. **Export copies only approved clips** to `stage7/<arch>/final/` in Stage 3's order, with `list.json` (titles, notes).
+
+## One command
+
+54. **`app/graph/pipeline.py` is the current pipeline** (LangGraph): check -> score (architecture 1, only when the scores file is missing) -> Stage 3 -> edit plan -> render. Any step error stops the run with a message, never a crash. The old `app/graph/graph.py` (old Stage 2 -> old Stage 3) is left as it was. Checked 2026-12-19 end to end on the real `ar_mixed` Stage 1 output with fake models and a test video, for both architectures: one clip accepted, planned and rendered each time.
