@@ -122,8 +122,9 @@ class Bounds:
 class BoundsPicker(Protocol):
     name: str
 
-    def pick(self, request: BuildRequest) -> Bounds | None:
-        """Start and end sentence IDs of the best clip in request.sentences, or None."""
+    def pick(self, request: BuildRequest, feedback: str | None = None) -> Bounds | None:
+        """Start and end sentence IDs of the best clip in request.sentences, or None.
+        `feedback` is the checker's reason why the previous try failed (a picker may ignore it)."""
 
 
 def bounds_problem(request: BuildRequest, start_id: str | None, end_id: str | None) -> str | None:
@@ -146,11 +147,12 @@ class LLMBoundsPicker:
     def __init__(self, ask: Ask = call_model):
         self.ask = ask
 
-    def pick(self, request: BuildRequest) -> Bounds | None:
+    def pick(self, request: BuildRequest, feedback: str | None = None) -> Bounds | None:
         c = request.candidate
         lines = format_lines(request.sentences, request.events, (c.start, c.end))
+        note = prompts.REPAIR.format(feedback=feedback) if feedback else ""
         prompt = prompts.BOUNDS.format(lines=lines, min_s=CLIP_MIN_SECONDS, max_s=CLIP_MAX_SECONDS,
-                                       feedback="")
+                                       feedback=note)
         answer = self.ask(prompt, BoundsAnswer, system=prompts.SYSTEM)
         if answer.start_id is None and answer.end_id is None:
             return None
@@ -158,7 +160,7 @@ class LLMBoundsPicker:
         if problem:
             fix = prompts.BOUNDS.format(lines=lines, min_s=CLIP_MIN_SECONDS,
                                         max_s=CLIP_MAX_SECONDS,
-                                        feedback=prompts.BOUNDS_FIX.format(problem=problem))
+                                        feedback=note + prompts.BOUNDS_FIX.format(problem=problem))
             answer = self.ask(fix, BoundsAnswer, system=prompts.SYSTEM)
             if answer.start_id is None and answer.end_id is None:
                 return None
@@ -235,7 +237,8 @@ def check_rules(kept: list[Sentence], duration: float) -> list[str]:
 # ---------------- the whole builder for one candidate ----------------
 
 def build_clip(request: BuildRequest, picker: BoundsPicker,
-               cold_picker: ColdOpenPicker | None = None, clip_id: str = "CLIP01"):
+               cold_picker: ColdOpenPicker | None = None, clip_id: str = "CLIP01",
+               feedback: str | None = None):
     """Returns (BuiltClip, None), or (None, reason) when no clip can be made.
 
     A clip that breaks a hard rule is still returned, with status "fail" and its problems,
@@ -245,7 +248,7 @@ def build_clip(request: BuildRequest, picker: BoundsPicker,
     if not request.sentences:
         return None, "no sentences near this window"
     try:
-        bounds = picker.pick(request)
+        bounds = picker.pick(request, feedback) if feedback else picker.pick(request)
     except LLMRateLimitError:
         raise
     except LLMError as exc:

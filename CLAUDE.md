@@ -99,6 +99,7 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Run Stage 3 only (needs stage2/): `python -m app.stage3.run data/episodes/<episode_id>`
 - Run the whole pipeline (Stage 2 then Stage 3): `python -m app.graph.graph data/episodes/<episode_id>`
 - Stage 3 builder (top scorer windows -> clips, team plan design of 2026-12-19): `python -m app.builder.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv [--top 10] [--no-cold-open]` -> `stage3/builder/clips.json`
+- Stage 3 builder + checker (repairs, duplicates; saves every input/output under `stage3/`): `python -m app.checker.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv`. The checker can use its own model: `CLIX_CHECKER_GEMINI_MODEL` / `CLIX_CHECKER_OLLAMA_MODEL`
 - Install: `pip install -r requirements.txt`
 
 ## How to work

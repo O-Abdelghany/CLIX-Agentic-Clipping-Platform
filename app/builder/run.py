@@ -5,7 +5,8 @@
 
 Reads Stage 1 (stage1/ of the episode folder) and the scorer's window scores (a CSV with
 ep,start,end,score, as scorer_compare writes), takes the top non-overlapping windows of this
-episode, builds one clip from each, and writes <episode>/stage3/builder/clips.json.
+episode, builds one clip from each, and writes <episode>/stage3/builder/: input.json (the windows used), model_calls.json (every
+prompt and answer) and clips.json (the clips, before the checker).
 """
 
 import argparse
@@ -20,7 +21,8 @@ from pydantic import ValidationError
 from app.builder.build import (BoundsPicker, Candidate, ColdOpenPicker, LLMBoundsPicker,
                                LLMColdOpenPicker, build_clip, make_request, top_windows)
 from app.config import BUILDER_TOP_WINDOWS
-from app.llm import LLMRateLimitError
+from app.llm import LLMRateLimitError, call_model
+from app.records import RecordingAsk, write_json
 from app.schemas.stage1 import Event, Sentence
 
 
@@ -114,14 +116,17 @@ def run_builder(folder: str | Path, scores_csv: str | Path, top: int = BUILDER_T
     candidates = top_windows(read_scores(scores_csv, ep, scorer), top)
     if not candidates:
         raise SystemExit(f"no scorer windows for episode {ep!r} in {scores_csv}")
-    picker = picker or LLMBoundsPicker()
+    write_json(folder / "stage3" / "builder" / "input.json", {
+        "episode_id": ep, "scores_file": str(scores_csv), "top": top,
+        "windows": [vars(c) for c in candidates], "skipped_stage1": data.skipped})
+    recorder = RecordingAsk(call_model, "builder")
+    picker = picker or LLMBoundsPicker(recorder)
     if cold_open and cold_picker is None:
-        cold_picker = LLMColdOpenPicker()
+        cold_picker = LLMColdOpenPicker(recorder)
     result = {"episode_id": ep, "scores_file": str(scores_csv), "skipped_stage1": data.skipped,
               **build_episode(data, candidates, picker, cold_picker if cold_open else None)}
-    out = folder / "stage3" / "builder" / "clips.json"
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_json(folder / "stage3" / "builder" / "model_calls.json", recorder.calls)
+    out = write_json(folder / "stage3" / "builder" / "clips.json", result)
     result["path"] = str(out)
     return result
 

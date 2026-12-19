@@ -31,6 +31,11 @@ If no part of these lines makes a good clip, use null for both IDs.
 Return JSON:
 {{"start_id": "S0101", "end_id": "S0134", "reason": "one short sentence on why"}}"""
 
+REPAIR = """
+A reviewer who saw only your previous clip from these lines rejected it:
+{feedback}
+Pick new start and end sentences that fix this (or null for both if it cannot be fixed)."""
+
 BOUNDS_FIX = """
 Your previous answer had a problem: {problem}
 Answer again with sentence IDs from the lines above."""

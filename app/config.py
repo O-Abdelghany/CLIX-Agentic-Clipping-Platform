@@ -23,3 +23,8 @@ CLIP_MAX_SECONDS = 180.0
 COLD_OPEN_MAX_SECONDS = 15.0  # a cold open is one short line
 EDGE_PAD_SECONDS = 0.15  # kept before the first word and after the last word when trimming edges
 BUILDER_SHOW_PAUSE_SECONDS = 1.5  # shorter silence/music events are not shown to the model
+
+# Stage 3 checker (team plan, Stage 3 design). First guesses; easy to change.
+CHECKER_MAX_REPAIR_ROUNDS = 2  # a failed clip goes back to the builder at most this many times
+CHECKER_PAYOFF_EARLIEST = 0.3  # a payoff in the first 30% of the clip means the rest is after the point
+CHECKER_DUPLICATE_OVERLAP = 0.5  # two accepted clips sharing more than this of the shorter one = same moment

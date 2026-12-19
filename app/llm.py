@@ -119,8 +119,12 @@ class LLMConfig:
     timeout: float = 300.0
 
     @classmethod
-    def from_env(cls, env_file: Path | None = None) -> "LLMConfig":
-        """Settings from the environment, then from the .env file (ENV_FILE by default)."""
+    def from_env(cls, env_file: Path | None = None, role: str | None = None) -> "LLMConfig":
+        """Settings from the environment, then from the .env file (ENV_FILE by default).
+
+        `role` (e.g. "checker") lets one part of the pipeline use its own model:
+        CLIX_<ROLE>_GEMINI_MODEL and CLIX_<ROLE>_OLLAMA_MODEL replace the usual model names
+        when they are set. Everything else (key, provider, retries) is shared."""
         path = env_file if env_file is not None else ENV_FILE
         merged = {**(read_env_file(path) if path else {}), **os.environ}
         env = merged.get
@@ -134,6 +138,7 @@ class LLMConfig:
             except ValueError:
                 raise LLMError(f"{name} must be a number, got {raw!r}") from None
 
+        prefix = f"CLIX_{role.upper()}_" if role else None
         cfg = cls(
             provider=env("CLIX_LLM_PROVIDER", "gemini").strip().lower(),
             gemini_api_key=env("GEMINI_API_KEY") or None,
@@ -148,6 +153,9 @@ class LLMConfig:
             max_waits=number("CLIX_LLM_MAX_WAITS", int, cls.max_waits),
             timeout=number("CLIX_LLM_TIMEOUT", float, cls.timeout),
         )
+        if prefix:
+            cfg.gemini_model = env(prefix + "GEMINI_MODEL") or cfg.gemini_model
+            cfg.ollama_model = env(prefix + "OLLAMA_MODEL") or cfg.ollama_model
         if cfg.provider not in PROVIDERS:
             raise LLMError(f"CLIX_LLM_PROVIDER must be one of {PROVIDERS}, got {cfg.provider!r}")
         if cfg.fallback not in ("ollama", "none"):
