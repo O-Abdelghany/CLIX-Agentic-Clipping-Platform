@@ -8,7 +8,7 @@ already decided (and why), where the work stands, and how to work with us. ammar
 - Don't re-open a decision marked **DECIDED** unless the teammate asks. Ideas that would change one go
   to ammar as a short proposal (see "How decisions change").
 
-Last updated: 2026-12-18.
+Last updated: 2026-12-19.
 
 ---
 
@@ -53,8 +53,21 @@ The old Stage 4 ("evaluation and ranking") is folded into the checker inside Sta
    variants; the comparison shows what training and examples add, which is the project's main result.
    *Why Stage 1 only:* it is the one input every option and every new episode has.
    A per-second scorer (U-Net-like) is a possible later experiment, not the first build.
-2. **Builder.** The strongest available LLM with the build rubric (full sentences, complete Q&A,
-   no ads, needed context, trims, optional cold open). Reads ±2–3 min around a candidate. Not trained.
+2. **Builder (DECIDED 2026-12-19).** Turns one top window from the scorer into one clip:
+   - **Input:** the window (and its score) + the Stage 1 sentences from about 2–3 min before to
+     2–3 min after it, numbered (`S0101`...). **No Stage 2** in the first version (compared later).
+   - **Step 1, one model call:** returns the **start and end sentence IDs together** for the best
+     clip in that range (or none). The rubric rules are in the prompt: full sentences, complete Q&A,
+     no ads, needed context, trims, optional cold open.
+   - **Step 2, optional separate model call:** a hook / cold-open line (a stronger sentence to put
+     first), or none.
+   - **Step 3, code:** trim edge silences/fillers, then hard-rule checks (IDs exist and are in range,
+     starts/ends on full sentences, length 30 s – 3 min, no question cut off). *Kept for now; can be
+     removed later if they cause trouble.*
+   - **Output:** a clip record: start, end, cold-open sentence or null, source window + score.
+   - **Swappable:** the "pick start and end" step sits behind one small interface, so a trained
+     start/end model (one model, a start head + an end head) can replace the LLM later without
+     changing the rest.
 3. **Checker.** Independent pass/fail checks: code for measurable rules, a *different* model for
    meaning ("does this make sense to a stranger who sees only the clip?"). Max 2 repair rounds, then
    remove duplicates. *Why a different model:* a model tends to approve its own work, and research
@@ -165,12 +178,11 @@ The root `CLAUDE.md` "Build order" (Stage 2 Pass 1 next, then the rubric Stages 
   (Laughter, Giggle, Snicker, Belly laugh, Chuckle) with threshold **0.15**. ammar checked it by ear
   and approved it. *Why:* real Stage 1 output was missing laughs, and most clipped moments have
   laughter. Seif decides how to apply it.
-- **UNDER DISCUSSION (Stage 3 builder):** a small **trained start/end model** that picks the first
-  and last sentence of a clip, learned from where real clippers cut (matched clip times + Stage 1
-  sentences). The LLM would only do yes/no understanding checks ("does this make sense alone?"), and
-  code checks the hard rules. A hook / cold-open line model may come later (optional). *Why:* the
-  boundaries clippers choose are real labels we already collect, and a trained model is easier to
-  measure than an LLM's guess. Not decided.
+- **LATER OPTION (Stage 3 builder):** a small **trained start/end model** (one model, start head +
+  end head) that picks the first and last sentence of a clip, learned from where real clippers cut
+  (matched clip times + Stage 1 sentences). It would replace only the builder's Step 1; the builder
+  is built so this swap changes nothing else. *Why:* clippers' boundaries are real labels we already
+  collect, and a trained model is easier to measure than an LLM's guess.
 - **PARKED (for the end): Stage 4 "virality judge".** A model trained on general Arabic clips (any
   type, not only podcasts), labelled by views compared with the account's usual views. Whole accounts
   are collected so flops are included, not only hits. It would also rank Stage 3's candidates, and
