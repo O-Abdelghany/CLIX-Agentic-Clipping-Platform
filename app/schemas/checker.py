@@ -44,7 +44,8 @@ class ClipReport(_M):
     """Everything that happened to one scorer window."""
     window_start: float
     window_end: float
-    window_score: float
+    window_score: float | None = None  # null for architecture 2 (no scorer)
+    rank: int | None = None  # order of preference when no score exists (lower = better)
     rounds: list[Round] = []
     outcome: str  # "accepted", "dropped", "duplicate", "no clip"
     reason: str | None = None

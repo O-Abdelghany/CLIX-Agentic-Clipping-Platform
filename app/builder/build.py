@@ -45,11 +45,11 @@ Ask = Callable  # same signature as app.llm.call_model(prompt, schema, system=..
 
 @dataclass
 class Candidate:
-    """One top window from the scorer."""
+    """One top window from the scorer (or, for repairs in architecture 2, a found clip's span)."""
     episode_id: str
     start: float
     end: float
-    score: float
+    score: float | None
     scorer: str | None = None
 
 
@@ -262,42 +262,56 @@ def build_clip(request: BuildRequest, picker: BoundsPicker,
 
     index = request.index()
     clip = request.sentences[index[bounds.start_id]:index[bounds.end_id] + 1]
+    return finish_clip(clip, clip_id=clip_id, episode_id=c.episode_id,
+                       source=SourceWindow(start=c.start, end=c.end, score=c.score, scorer=c.scorer),
+                       reason=bounds.reason, picked_by=picker.name, model=model,
+                       cold_picker=cold_picker), None
+
+
+def apply_cold_open(kept: list[Sentence], duration: float, cold_id: str | None):
+    """Code rules for a cold open. Returns (ColdOpen or None, new duration, notes).
+    A bad cold open is dropped with a note; it never fails the clip."""
+    if cold_id is None:
+        return None, duration, []
+    s = {x.sentence_id: x for x in kept}.get(cold_id)
+    if s is None:
+        why = "not a sentence of the clip"
+    elif s.sentence_id == kept[0].sentence_id:
+        why = "it is already the first sentence"
+    elif s.end - s.start > COLD_OPEN_MAX_SECONDS:
+        why = f"longer than {COLD_OPEN_MAX_SECONDS:.0f} s"
+    elif duration + (s.end - s.start) > CLIP_MAX_SECONDS:
+        why = f"the clip would pass {CLIP_MAX_SECONDS:.0f} s"
+    else:
+        return (ColdOpen(sentence_id=s.sentence_id, start=s.start, end=s.end),
+                duration + (s.end - s.start), [])
+    return None, duration, [f"cold open {cold_id} ignored: {why}"]
+
+
+def finish_clip(clip: list[Sentence], *, clip_id: str, episode_id: str, source: SourceWindow,
+                reason: str | None, picked_by: str, model: str | None,
+                cold_picker: ColdOpenPicker | None = None, cold_id: str | None = None) -> BuiltClip:
+    """Step 3 for any picker: trim the edges, add the cold open (from cold_picker, or an ID
+    the picker already gave), run the hard-rule checks, and make the record."""
     kept, start, end, trims = trim_edges(clip)
     duration = end - start
     notes: list[str] = []
-
-    cold = None
-    if cold_picker is not None and len(kept) > 1:
+    if cold_picker is not None and cold_id is None and len(kept) > 1:
         try:
             cold_id = cold_picker.pick(kept)
         except LLMRateLimitError:
             raise
         except LLMError as exc:
-            cold_id = None
             notes.append(f"cold open skipped: model call failed: {exc}")
-        if cold_id is not None:
-            by_id = {s.sentence_id: s for s in kept}
-            s = by_id.get(cold_id)
-            if s is None:
-                notes.append(f"cold open {cold_id} ignored: not a sentence of the clip")
-            elif s.sentence_id == kept[0].sentence_id:
-                notes.append(f"cold open {cold_id} ignored: it is already the first sentence")
-            elif s.end - s.start > COLD_OPEN_MAX_SECONDS:
-                notes.append(f"cold open {cold_id} ignored: longer than {COLD_OPEN_MAX_SECONDS:.0f} s")
-            elif duration + (s.end - s.start) > CLIP_MAX_SECONDS:
-                notes.append(f"cold open {cold_id} ignored: the clip would pass {CLIP_MAX_SECONDS:.0f} s")
-            else:
-                cold = ColdOpen(sentence_id=s.sentence_id, start=s.start, end=s.end)
-                duration += s.end - s.start
-
+    cold, duration, cold_notes = apply_cold_open(kept, duration, cold_id)
+    notes += cold_notes
     problems = check_rules(kept, duration)
     return BuiltClip(
-        clip_id=clip_id, episode_id=c.episode_id,
+        clip_id=clip_id, episode_id=episode_id,
         start_id=kept[0].sentence_id, end_id=kept[-1].sentence_id, start=start, end=end,
-        duration=round(duration, 3), cold_open=cold,
-        source_window=SourceWindow(start=c.start, end=c.end, score=c.score, scorer=c.scorer),
-        reason=bounds.reason, trims=trims, problems=problems, notes=notes,
-        picked_by=picker.name, model=model, status="fail" if problems else "pass"), None
+        duration=round(duration, 3), cold_open=cold, source_window=source,
+        reason=reason, trims=trims, problems=problems, notes=notes,
+        picked_by=picked_by, model=model, status="fail" if problems else "pass")
 
 
 # ---------------- choosing the top windows ----------------

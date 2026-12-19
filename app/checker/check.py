@@ -115,15 +115,23 @@ def feedback_for(clip: BuiltClip, result: CheckResult) -> str:
 
 def build_and_check(request: BuildRequest, sentences: list[Sentence], picker: BoundsPicker,
                     cold_picker: ColdOpenPicker | None, check_ask, clip_id: str,
-                    max_repairs: int = CHECKER_MAX_REPAIR_ROUNDS) -> ClipReport:
+                    max_repairs: int = CHECKER_MAX_REPAIR_ROUNDS,
+                    first_clip: BuiltClip | None = None, rank: int | None = None) -> ClipReport:
     """Build a clip, check it, and repair it up to `max_repairs` times. Never raises on a model
-    problem except LLMRateLimitError (the caller stops the run)."""
+    problem except LLMRateLimitError (the caller stops the run).
+
+    `first_clip`: a clip made elsewhere (architecture 2 finds clips directly); it is checked as
+    round 1, and repairs go through `picker` with the checker's reasons, as in architecture 1."""
     c = request.candidate
     report = ClipReport(window_start=c.start, window_end=c.end, window_score=c.score,
-                        outcome="no clip")
+                        outcome="no clip", rank=rank)
     feedback = None
     for round_no in range(1, max_repairs + 2):
-        clip, why = build_clip(request, picker, cold_picker, clip_id=clip_id, feedback=feedback)
+        if round_no == 1 and first_clip is not None:
+            clip, why = first_clip, None
+        else:
+            clip, why = build_clip(request, picker, cold_picker, clip_id=clip_id,
+                                   feedback=feedback)
         if clip is None:
             report.outcome = "no clip" if round_no == 1 else "dropped"
             report.reason = why if round_no == 1 else f"repair round {round_no - 1}: {why}"
@@ -148,16 +156,22 @@ def overlap_share(a: BuiltClip, b: BuiltClip) -> float:
 
 def remove_duplicates(reports: list[ClipReport],
                       limit: float = CHECKER_DUPLICATE_OVERLAP) -> list[ClipReport]:
-    """Among accepted clips, keep the one from the higher-scoring window when two share more than
-    `limit` of the shorter clip. The others become outcome "duplicate". Changes the reports."""
+    """Among accepted clips, keep the preferred one when two share more than `limit` of the
+    shorter clip: the higher window score, or (no scores) the lower rank, then the earlier report.
+    The others become outcome "duplicate". Changes the reports."""
+    def preference(item):
+        n, r = item
+        return (-(r.window_score if r.window_score is not None else float("-inf")),
+                r.rank if r.rank is not None else n, n)
+
     kept: list[ClipReport] = []
-    for r in sorted((r for r in reports if r.outcome == "accepted"),
-                    key=lambda r: -r.window_score):
+    for _, r in sorted(((n, r) for n, r in enumerate(reports) if r.outcome == "accepted"),
+                       key=preference):
         clip = r.rounds[-1].clip
         twin = next((k for k in kept if overlap_share(clip, k.rounds[-1].clip) > limit), None)
         if twin is None:
             kept.append(r)
         else:
             r.outcome = "duplicate"
-            r.reason = f"same moment as {twin.rounds[-1].clip.clip_id} (from a higher-scoring window)"
+            r.reason = f"same moment as {twin.rounds[-1].clip.clip_id}, which is preferred"
     return reports

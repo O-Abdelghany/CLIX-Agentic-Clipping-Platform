@@ -28,3 +28,8 @@ BUILDER_SHOW_PAUSE_SECONDS = 1.5  # shorter silence/music events are not shown t
 CHECKER_MAX_REPAIR_ROUNDS = 2  # a failed clip goes back to the builder at most this many times
 CHECKER_PAYOFF_EARLIEST = 0.3  # a payoff in the first 30% of the clip means the rest is after the point
 CHECKER_DUPLICATE_OVERLAP = 0.5  # two accepted clips sharing more than this of the shorter one = same moment
+
+# Stage 3 architecture 2 ("direct"): the LLM reads big chunks and returns clips itself. First guesses.
+DIRECT_CHUNK_SECONDS = 1200.0  # 20 minutes of Stage 1 sentences per model call
+DIRECT_CHUNK_OVERLAP_SECONDS = 180.0  # chunks overlap so a clip on a chunk edge is not lost
+DIRECT_MAX_CLIPS_PER_CHUNK = 5

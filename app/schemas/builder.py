@@ -31,11 +31,12 @@ class ColdOpenAnswer(_M):
 # ---------------- stored record ----------------
 
 class SourceWindow(_M):
-    """The scorer window this clip was built from."""
+    """Where the clip came from: the scorer window (architecture 1) or the episode chunk the
+    LLM read (architecture 2, "direct"; score is null there)."""
     start: float
     end: float
-    score: float
-    scorer: str | None = None  # e.g. "trained", "fewshot"; None when unknown
+    score: float | None = None
+    scorer: str | None = None  # e.g. "trained", "fewshot", "direct"; None when unknown
 
 
 class ColdOpen(_M):
@@ -61,3 +62,17 @@ class BuiltClip(_M):
     picked_by: str  # which bounds picker made the clip: "llm" now, "trained" later
     model: str | None = None  # the model that answered, from app.llm.last_model()
     status: Literal["pass", "fail"]
+
+
+# ---------------- architecture 2 ("direct") model answer ----------------
+
+class FoundClip(_M):
+    start_id: str
+    end_id: str
+    cold_open_id: str | None = None
+    reason: str | None = None
+
+
+class DirectAnswer(_M):
+    """One call per big chunk: the best clips in it, best first. An empty list is allowed."""
+    clips: list[FoundClip] = []
