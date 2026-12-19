@@ -22,12 +22,12 @@
  "fewshot_pos": 3,
  "fewshot_neg": 3,
  "retrain_finetuned": true,
- "ft_base_model": "Qwen/Qwen3.5-2B",
+ "ft_base_model": "google/gemma-4-E2B-it",
  "ft_lora_r": 16,
  "ft_lora_alpha": 32,
  "ft_epochs": 2,
  "ft_lr": 0.0002,
- "ft_batch_size": 4,
- "ft_grad_accum": 4,
+ "ft_batch_size": 2,
+ "ft_grad_accum": 8,
  "ft_max_len": 512
 }

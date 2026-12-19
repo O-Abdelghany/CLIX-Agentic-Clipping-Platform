@@ -10,13 +10,14 @@ Same windows, same labels and same weights as the classifier (option 1); only th
 Fits an 8 GB GPU: the base model stays frozen (bf16) and LoRA adds small trainable matrices
 (rank 16 on the attention projections, a few million weights). Short prompts (<= 512 tokens), batch 4.
 
-Default base model (approved Dec 2026): Qwen/Qwen3.5-2B (Apache 2.0, 201 languages, ~5 GB for bf16 LoRA
-per Unsloth's guide). Qwen3.5 checkpoints are multimodal, so load_model falls back to the image-text class
-when the plain text class does not accept them, and puts LoRA on whichever attention projections exist.
-Unsloth advises against 4-bit training for Qwen3.5; Qwen3.5-4B (~10 GB) does not fit 8 GB.
-Previous default Qwen/Qwen3-1.7B (119 languages) and Gemma 4 E2B (backup pick, can also hear audio) are
-one setting away (`ft_base_model`). Llama-3.2-1B-Instruct is what Rhapsody used, but it does not list
-Arabic among its languages.
+Default base model (decided 2026-12-19): google/gemma-4-E2B-it. On the Egyptian part of Dialectal Arabic
+MMLU (arXiv 2510.27543) small Gemma models did far better than small Qwen models (Gemma-3-4B 41.0 vs
+Qwen3-4B 28.7, where 25 = guessing). Unsloth's guide says Gemma 4 E2B LoRA fits 8-10 GB, so the config uses
+batch 2 x 8 accumulation steps (same effective batch of 16 as before, less memory). Gemma 4 checkpoints are
+multimodal, so load_model falls back to the image-text class when the plain text class does not accept
+them, and puts LoRA on whichever attention projections exist.
+Other choices, one setting away (`ft_base_model`): Qwen/Qwen3-1.7B (the earlier default), Qwen/Qwen3.5-2B.
+Llama-3.2-1B-Instruct is what Rhapsody used, but it does not list Arabic among its languages.
 
 The training loop is plain torch (no Trainer), written against two small things a test can fake:
 - tok.encode(text) -> list of token ids, tok.pad_id, tok.yes_id, tok.no_id

@@ -163,7 +163,8 @@ class ConfigTests(unittest.TestCase):
     def test_defaults(self):
         with mock.patch.dict("os.environ", {}, clear=True):
             cfg = LLMConfig.from_env()
-        self.assertEqual(cfg.provider, "gemini")
+        # Decided 2026-12-19: production runs free on the laptop (Ollama), no daily limits.
+        self.assertEqual((cfg.provider, cfg.ollama_model), ("ollama", "gemma4:e4b"))
         self.assertIsNone(cfg.gemini_api_key)
         self.assertEqual(cfg.fallback, "none")
 
@@ -180,11 +181,13 @@ class ConfigTests(unittest.TestCase):
 class CheckCommandTests(unittest.TestCase):
     def test_check_command_ok(self):
         with mock.patch.object(llm, "_post_json", return_value=gemini_reply('{"ok": true}')), \
-                mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k"}, clear=True):
+                mock.patch.dict("os.environ", {"GEMINI_API_KEY": "k", "CLIX_LLM_PROVIDER": "gemini",
+                                               "CLIX_CHECKER_PROVIDER": "gemini"}, clear=True):
             self.assertEqual(llm.main(["check"]), 0)
 
     def test_check_command_reports_error(self):
-        with mock.patch.dict("os.environ", {}, clear=True):
+        # Gemini without a key: fails before any network call (Ollama may be running on this PC).
+        with mock.patch.dict("os.environ", {"CLIX_LLM_PROVIDER": "gemini"}, clear=True):
             self.assertEqual(llm.main(["check"]), 1)
 
 
@@ -219,11 +222,14 @@ class RobustnessTests(unittest.TestCase):
                 with self.assertRaisesRegex(LLMError, name):
                     LLMConfig.from_env()
 
-    def test_fallback_without_ollama_model(self):
-        env = {"CLIX_LLM_FALLBACK": "ollama"}
+    def test_fallback_without_ollama_model_uses_the_default(self):
+        env = {"CLIX_LLM_PROVIDER": "gemini", "CLIX_LLM_FALLBACK": "ollama"}
         with mock.patch.dict("os.environ", env, clear=True):
-            with self.assertRaisesRegex(LLMError, "CLIX_OLLAMA_MODEL"):
-                LLMConfig.from_env()
+            self.assertEqual(LLMConfig.from_env().ollama_model, "gemma4:e4b")
+
+    def test_fallback_with_no_ollama_model_at_all(self):
+        with self.assertRaisesRegex(LLMError, "CLIX_OLLAMA_MODEL"):
+            call_model("p", Answer, config=LLMConfig(provider="ollama", ollama_model=None))
 
     def test_check_command_bad_env_no_traceback(self):
         with mock.patch.dict("os.environ", {"CLIX_LLM_TIMEOUT": "soon"}, clear=True):

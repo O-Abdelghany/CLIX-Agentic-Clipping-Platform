@@ -61,7 +61,8 @@ class GroqTests(unittest.TestCase):
 
 
 class RoleTests(unittest.TestCase):
-    ENV = {"GEMINI_API_KEY": "k", "GROQ_API_KEY": "g", "CLIX_GEMINI_MODEL": "gemini-4-hydrogen",
+    ENV = {"GEMINI_API_KEY": "k", "GROQ_API_KEY": "g", "CLIX_LLM_PROVIDER": "gemini",
+           "CLIX_GEMINI_MODEL": "gemini-4-hydrogen",
            "CLIX_SCORER_GEMINI_MODEL": "gemini-3.8-flash", "CLIX_SCORER_OLLAMA_MODEL": "qwen3.5:4b",
            "CLIX_CHECKER_PROVIDER": "groq", "CLIX_CHECKER_GROQ_MODEL": "qwen/qwen3.8-27b",
            "CLIX_OLLAMA_MODEL": "gemma4:e4b"}
@@ -83,6 +84,17 @@ class RoleTests(unittest.TestCase):
     def test_role_thinking(self):
         self.assertEqual(self.cfg("scorer", CLIX_SCORER_GEMINI_THINKING="low").gemini_thinking, "low")
         self.assertEqual(self.cfg("scorer", CLIX_GEMINI_THINKING="medium").gemini_thinking, "medium")
+
+    def test_laptop_setup(self):
+        # The default production setup (2026-12-19): everything on Ollama, checker on another model.
+        env = {"CLIX_CHECKER_OLLAMA_MODEL": "qwen3.5:9b", "CLIX_CHECKER_OLLAMA_NUM_CTX": "8192"}
+        with mock.patch.dict("os.environ", env, clear=True):
+            main = LLMConfig.from_env(env_file=None)
+            checker = LLMConfig.from_env(env_file=None, role="checker")
+        self.assertEqual(llm.label(main), "ollama/gemma4:e4b")
+        self.assertEqual(llm.label(checker), "ollama/qwen3.5:9b")
+        self.assertEqual(checker.ollama_num_ctx, 8192)
+        self.assertEqual(main.ollama_num_ctx, LLMConfig.ollama_num_ctx)
 
     def test_bad_role_provider(self):
         with self.assertRaises(LLMError):

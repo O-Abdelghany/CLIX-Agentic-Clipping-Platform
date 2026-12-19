@@ -6,8 +6,8 @@ all fed **only Stage 1 output**, all scored on the **same held-out episodes** wi
 | option | what it is |
 |---|---|
 | `trained` | frozen pretrained text encoder (`Qwen/Qwen3-Embedding-0.6B`; `BAAI/bge-m3` before Dec 2026, a setting) + Stage 1 numbers -> small logistic-regression head trained on clipper labels |
-| `finetuned` | small LLM (`Qwen/Qwen3.5-2B`, a setting; `Qwen/Qwen3-1.7B` before Dec 2026) fine-tuned with LoRA to answer "yes"/"no" per window; score = P(yes). The Rhapsody recipe (arXiv 2505.19429), same windows and labels as `trained`, fits 8 GB |
-| `fewshot` | prompted LLM (the `app/llm.py` "scorer" model, `gemini-3.8-flash` by default: `CLIX_SCORER_GEMINI_MODEL`) with 3 clipped + 3 not-clipped example windows from **training episodes only** |
+| `finetuned` | small LLM (`google/gemma-4-E2B-it`, a setting; `Qwen/Qwen3-1.7B` before Dec 2026) fine-tuned with LoRA to answer "yes"/"no" per window; score = P(yes). The Rhapsody recipe (arXiv 2505.19429), same windows and labels as `trained`, fits 8 GB |
+| `fewshot` | prompted LLM (the `app/llm.py` "scorer" model: by default `gemma4:e4b` on the laptop through Ollama; `CLIX_SCORER_OLLAMA_MODEL` to change) with 3 clipped + 3 not-clipped example windows from **training episodes only** |
 | `zeroshot` | the same LLM and prompt, no examples |
 
 Extra rows in the report (`trained_numbers_only`, `trained_text_only`) show what each half of the trained model adds.

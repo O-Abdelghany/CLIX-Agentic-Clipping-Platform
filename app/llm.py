@@ -3,11 +3,12 @@
 Provider and model come from environment variables, or from a `.env` file in the
 project folder (git-ignored; copy .env.example). Real environment variables win.
 See LLMConfig.from_env.
-Providers: the Google Gemini API free tier (default), Groq's free tier (the checker's
-default, so it is a different model from the builder), and local Ollama as the backup.
-Approved model choices (Dec 2026): builder / architecture 2 / titles = gemini-4-hydrogen,
-scorer = gemini-3.8-flash, checker = qwen/qwen3.8-27b on Groq. Each part picks its own
-model with a role, e.g. LLMConfig.from_env(role="checker").
+Providers: local Ollama on the laptop (default, decided by ammar 2026-12-19: production
+runs free on the laptop, no daily limits), the Google Gemini API and Groq (optional, their
+free tiers allow only ~20 / ~100 requests a day, less than one episode needs).
+Default models: gemma4:e4b for the builder, architecture 2, titles and the scorer LLM;
+the checker uses a different model, qwen3.5:9b (CLIX_CHECKER_OLLAMA_MODEL in .env).
+Each part picks its own model with a role, e.g. LLMConfig.from_env(role="checker").
 
     from app.llm import call_model
     skeleton = call_model(prompt, Pass1Output, system=INSTRUCTIONS)
@@ -108,7 +109,7 @@ def _flag(value: str | None) -> bool:
 
 @dataclass
 class LLMConfig:
-    provider: str = "gemini"
+    provider: str = "ollama"
     gemini_api_key: str | None = field(default=None, repr=False)  # never printed
     gemini_model: str = "gemini-4-hydrogen"
     gemini_json_mode: bool = False  # Gemma on the Gemini API may not support JSON mode
@@ -123,7 +124,7 @@ class LLMConfig:
     # (needed for Groq models that do not take this setting, e.g. gpt-oss).
     groq_reasoning_format: str = "hidden"
     ollama_url: str = "http://localhost:11434"
-    ollama_model: str | None = None  # the tag depends on what each person pulled
+    ollama_model: str | None = "gemma4:e4b"  # pull it first: ollama pull gemma4:e4b
     ollama_num_ctx: int = 16384
     fallback: str = "none"  # "ollama" or "none"
     max_waits: int = 5
@@ -135,7 +136,7 @@ class LLMConfig:
 
         `role` (e.g. "checker", "scorer") lets one part of the pipeline use its own model:
         CLIX_<ROLE>_PROVIDER, CLIX_<ROLE>_GEMINI_MODEL, CLIX_<ROLE>_GEMINI_THINKING,
-        CLIX_<ROLE>_GROQ_MODEL and CLIX_<ROLE>_OLLAMA_MODEL replace the usual settings
+        CLIX_<ROLE>_GROQ_MODEL, CLIX_<ROLE>_OLLAMA_MODEL and CLIX_<ROLE>_OLLAMA_NUM_CTX replace the usual settings
         when they are set. Everything else (keys, fallback, retries) is shared."""
         path = env_file if env_file is not None else ENV_FILE
         merged = {**(read_env_file(path) if path else {}), **os.environ}
@@ -152,7 +153,7 @@ class LLMConfig:
 
         prefix = f"CLIX_{role.upper()}_" if role else None
         cfg = cls(
-            provider=env("CLIX_LLM_PROVIDER", "gemini").strip().lower(),
+            provider=env("CLIX_LLM_PROVIDER", cls.provider).strip().lower(),
             gemini_api_key=env("GEMINI_API_KEY") or None,
             gemini_model=env("CLIX_GEMINI_MODEL", cls.gemini_model),
             gemini_json_mode=_flag(env("CLIX_GEMINI_JSON_MODE")),
@@ -162,7 +163,7 @@ class LLMConfig:
             groq_model=env("CLIX_GROQ_MODEL", cls.groq_model),
             groq_reasoning_format=env("CLIX_GROQ_REASONING_FORMAT", cls.groq_reasoning_format).strip(),
             ollama_url=env("CLIX_OLLAMA_URL", cls.ollama_url).rstrip("/"),
-            ollama_model=env("CLIX_OLLAMA_MODEL") or None,
+            ollama_model=env("CLIX_OLLAMA_MODEL") or cls.ollama_model,
             ollama_num_ctx=number("CLIX_OLLAMA_NUM_CTX", int, cls.ollama_num_ctx),
             fallback=env("CLIX_LLM_FALLBACK", "none").strip().lower(),
             max_waits=number("CLIX_LLM_MAX_WAITS", int, cls.max_waits),
@@ -175,6 +176,7 @@ class LLMConfig:
             cfg.gemini_thinking = cfg.gemini_thinking if thinking is None else thinking.strip()
             cfg.groq_model = env(prefix + "GROQ_MODEL") or cfg.groq_model
             cfg.ollama_model = env(prefix + "OLLAMA_MODEL") or cfg.ollama_model
+            cfg.ollama_num_ctx = number(prefix + "OLLAMA_NUM_CTX", int, cfg.ollama_num_ctx)
         if cfg.provider not in PROVIDERS:
             raise LLMError(f"CLIX_LLM_PROVIDER must be one of {PROVIDERS}, got {cfg.provider!r}")
         if cfg.fallback not in ("ollama", "none"):
