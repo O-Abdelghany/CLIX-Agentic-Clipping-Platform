@@ -77,3 +77,7 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 47. **A YouTube source downloads only the clip span + 2 s** with yt-dlp, cut at exact times, ORIGINAL audio track first (same rule as the data kit). Stage 0 code is unchanged. Not tested against YouTube yet (offline tests use a fake downloader). Change: `RENDER_DOWNLOAD_MARGIN_SECONDS`, `RENDER_VIDEO_FORMAT`.
 48. **Font Arial** (ships with Windows, has Arabic). Free alternative: Noto Sans Arabic. Change: `RENDER_FONT`.
 49. **A clip that fails to render is recorded in index.json; the others go on.**
+
+## Connecting the scorer to new episodes
+
+50. **`scorer_compare score` scores a new episode** with what the comparison saved (final trained head, final LoRA adapter, or the LLM with examples from all labelled episodes) and writes `stage3/scorer/<option>_scores.csv` inside the episode folder. Before this, the scorer only scored labelled episodes (cross-validation), so architecture 1 could not run on a new episode. The episode id is the one Stage 3 reads (stage1/episode.json, else the folder name). A saved head made with different window numbers is refused. Checked 2026-12-19: the saved `runs/scorer/model/scorer_trained.pkl` matches the windows of a real dataset episode (the encoder was not run).

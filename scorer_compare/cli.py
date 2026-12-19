@@ -13,6 +13,10 @@ Run from the CLIX Code folder (the trained steps need torch + sentence-transform
   python -m scorer_compare llm --mode zero      # option 3 (zero-shot)
   python -m scorer_compare llm --mode few       # option 2 (few-shot)
   python -m scorer_compare eval      # scorer_eval report for every scores file that exists
+
+  Using a scorer on a NEW episode (no labels), for Stage 3 architecture 1:
+  python -m scorer_compare score --episode data/episodes/<id> [--option trained]
+        -> <episode>/stage3/scorer/<option>_scores.csv
 """
 import argparse
 import csv
@@ -282,12 +286,20 @@ def run_eval(cfg, out_name="eval"):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="scorer_compare", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["retrain", "table", "prepare", "trained", "finetuned", "llm", "eval"])
+    ap.add_argument("cmd", choices=["retrain", "table", "prepare", "trained", "finetuned", "llm", "eval", "score"])
+    ap.add_argument("--episode", help="score: the new episode's folder (with stage1/)")
+    ap.add_argument("--option", default="trained", help="score: trained, finetuned, fewshot or zeroshot")
     ap.add_argument("--config")
     ap.add_argument("--mode", choices=["zero", "few"])
     ap.add_argument("--episodes", nargs="*", help="llm: only these episodes (for a quick try)")
     a = ap.parse_args(argv)
     cfg = load_config(a.config)
+    if a.cmd == "score":
+        from scorer_compare.score_new import score_new_episode
+        if not a.episode:
+            ap.error("score needs --episode")
+        print("scores ->", score_new_episode(a.episode, a.option, cfg))
+        return
     if a.cmd in ("retrain", "table"):
         build_table(cfg)
     if a.cmd in ("retrain", "prepare"):

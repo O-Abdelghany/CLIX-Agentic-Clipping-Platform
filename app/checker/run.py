@@ -1,7 +1,10 @@
 """Run Stage 3 (builder + checker) on one episode.
 
-    python -m app.checker.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv
+    python -m app.checker.run data/episodes/<episode_id> [--scores <csv>]
         [--top 10] [--no-cold-open] [--episode-id ID]
+
+Without --scores it reads <episode>/stage3/scorer/trained_scores.csv, which
+`python -m scorer_compare score --episode <episode>` writes for a new episode.
 
 Every step saves what went in and what came out, as readable UTF-8 JSON, under <episode>/stage3/:
   input/windows.json         the scorer windows used (the builder's input) + skipped Stage 1 records
@@ -21,6 +24,9 @@ from app.checker.check import build_and_check, remove_duplicates
 from app.config import BUILDER_TOP_WINDOWS
 from app.llm import LLMConfig, LLMRateLimitError, call_model
 from app.records import RecordingAsk, write_json
+
+
+DEFAULT_SCORES = Path("stage3") / "scorer" / "trained_scores.csv"
 
 
 def checker_model(prompt, schema, system=None):
@@ -79,12 +85,14 @@ def run_stage3(folder, scores_csv, top: int = BUILDER_TOP_WINDOWS, cold_open: bo
 def main(argv: list[str]) -> int:
     parser = argparse.ArgumentParser(description="Stage 3: builder + checker")
     parser.add_argument("episode")
-    parser.add_argument("--scores", required=True, help="scorer CSV (ep,start,end,score)")
+    parser.add_argument("--scores", default=None,
+                        help="scorer CSV (ep,start,end,score); default <episode>/stage3/scorer/trained_scores.csv")
     parser.add_argument("--top", type=int, default=BUILDER_TOP_WINDOWS)
     parser.add_argument("--no-cold-open", action="store_true")
     parser.add_argument("--episode-id", default=None)
     args = parser.parse_args(argv)
-    result = run_stage3(args.episode, args.scores, args.top, not args.no_cold_open,
+    scores = args.scores or str(Path(args.episode) / DEFAULT_SCORES)
+    result = run_stage3(args.episode, scores, args.top, not args.no_cold_open,
                         args.episode_id)
     print(f"{len(result['clips'])} clips accepted; outcomes {result['counts']} -> {result['path']}")
     if result["stopped"]:
