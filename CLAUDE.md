@@ -102,6 +102,7 @@ data/episodes/sample_001/stage1/   one real Stage 1 delivery for manual runs
 - Stage 3 builder + checker (repairs, duplicates; saves every input/output under `stage3/`): `python -m app.checker.run data/episodes/<episode_id> --scores runs/scorer/trained_scores.csv`. The checker can use its own model: `CLIX_CHECKER_GEMINI_MODEL` / `CLIX_CHECKER_OLLAMA_MODEL`
 - Stage 3 architecture 2 (an LLM reads 20-minute chunks and returns clips directly, then the same checker; no scorer): `python -m app.direct.run data/episodes/<episode_id>` -> `stage3/direct/` (same clip format as architecture 1, for comparing final clips)
 - Stage 5 edit plan (play order, captions from Stage 1 word times, optional title; reads the accepted Stage 3 clips of one architecture): `python -m app.edit.run data/episodes/<episode_id> [--from scorer|direct] [--no-title]` -> `stage5/<architecture>/CLIP01.json ...`
+- Stage 6 render (FFmpeg: cut pieces, 9:16, burned captions; a YouTube source downloads only the clip span, original audio): `python -m app.render.run data/episodes/<episode_id> [--from scorer|direct]` -> `stage6/<architecture>/CLIP01.mp4 ...`
 - Install: `pip install -r requirements.txt`
 
 ## How to work

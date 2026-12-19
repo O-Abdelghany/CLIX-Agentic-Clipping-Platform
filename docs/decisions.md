@@ -69,3 +69,11 @@ Status: **Decided by ammar** or **Claude's call (to review)**.
 42. **Untimed words share the gap between their timed neighbours by length.** Real Stage 1 output has words with no time; captions must still show them.
 43. **Video time = episode time + Stage 0 window start.** When Stage 0 keeps a test window (for example from 60 s), Stage 1's clock starts at 0 but the video does not. Read from `stage0/source.json`; 0 when it is missing.
 44. **Default 9:16 framing `fit_blur`** (whole picture in the middle, blurred copy behind it), because a center crop cuts one person off in side-by-side podcast shots. Proposed to ammar 2026-12-19; face-following crop later. Change: `EDIT_LAYOUT`.
+
+## Stage 6 (render)
+
+45. **One FFmpeg call per clip** that cuts each piece, joins them, frames to 9:16 and burns in captions (ASS subtitles drawn by libass, which shapes Arabic and lays it out right to left). Checked on 2026-12-19 with real `ar_mixed` captions on a test video: letters joined, word order correct, times matched the plan.
+46. **Each caption starts with an invisible direction mark** (right-to-left or left-to-right, from Stage 5), so a mixed line keeps its sentence's direction.
+47. **A YouTube source downloads only the clip span + 2 s** with yt-dlp, cut at exact times, ORIGINAL audio track first (same rule as the data kit). Stage 0 code is unchanged. Not tested against YouTube yet (offline tests use a fake downloader). Change: `RENDER_DOWNLOAD_MARGIN_SECONDS`, `RENDER_VIDEO_FORMAT`.
+48. **Font Arial** (ships with Windows, has Arabic). Free alternative: Noto Sans Arabic. Change: `RENDER_FONT`.
+49. **A clip that fails to render is recorded in index.json; the others go on.**

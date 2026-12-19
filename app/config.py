@@ -39,3 +39,17 @@ CAPTION_MAX_WORDS = 4  # words shown at once (short-video captions are usually 2
 CAPTION_MAX_SECONDS = 2.5  # a caption is split when it would stay on screen longer than this
 CAPTION_BREAK_PAUSE_SECONDS = 0.6  # a pause this long between two words starts a new caption
 EDIT_LAYOUT = "fit_blur"  # 9:16 framing: "fit_blur" (whole picture + blurred background) or "center_crop"
+
+# Stage 6 render. First guesses; easy to change.
+RENDER_WIDTH = 1080
+RENDER_HEIGHT = 1920
+RENDER_FPS = 30
+RENDER_CRF = 20  # x264 quality (lower = better and bigger)
+RENDER_FONT = "Arial"  # must have Arabic letters; Arial ships with Windows. Free option: "Noto Sans Arabic"
+RENDER_CAPTION_SIZE = 72
+RENDER_TITLE_SIZE = 64
+RENDER_CAPTION_MARGIN = 420  # px from the bottom, above the app buttons of TikTok/Reels
+RENDER_DOWNLOAD_MARGIN_SECONDS = 2.0  # extra seconds downloaded around a clip from a URL
+# yt-dlp format: video up to 1080p + the ORIGINAL audio track (YouTube may serve AI-dubbed audio)
+RENDER_VIDEO_FORMAT = ("bv*[height<=1080]+ba[format_note*=original]/"
+                       "bv*[height<=1080]+ba[format_note*=Default]/bv*[height<=1080]+ba/b")
