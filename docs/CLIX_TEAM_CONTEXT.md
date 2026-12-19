@@ -32,12 +32,16 @@ existing clips. Those exist only for *past* episodes, so they are used for train
 ```
 Stage 1  Video analysis   transcript, speakers, voice curve, sound events   (built: app/stage1)
 Stage 2  Episode memory   topic map + moments + links (3 model passes)      (built, now OPTIONAL)
-Stage 3  Clip finding     candidate finder -> builder -> checker            (being redesigned)
-Stage 5  Editing planning
-Stage 6  Rendering        FFmpeg cut, 9:16, captions
-Stage 7  Human review     approve, adjust, download
+Stage 3  Clip finding     2 architectures, same checker (see below)         (built, fakes only)
+Stage 5  Editing planning play order, captions from word times, title      (built, fakes only)
+Stage 6  Rendering        FFmpeg cut, 9:16 blurred background, captions     (built)
+Stage 7  Human review     local page: approve, reject, move start/end       (built)
 ```
 The old Stage 4 ("evaluation and ranking") is folded into the checker inside Stage 3.
+
+**Where the code is (2026-12-19):** everything after Stage 1 lives on the branch
+`ammar/handoff-2026-12-19` (its own git history, separate from `main`). Start with `HANDOFF.md`
+at the root of this repo: how to set up, what runs, known problems and the next step.
 
 ### Stage 3 design (DECIDED 2026-12-16)
 
@@ -73,6 +77,40 @@ The old Stage 4 ("evaluation and ranking") is folded into the checker inside Sta
    remove duplicates. *Why a different model:* a model tends to approve its own work, and research
    shows LLMs can't reliably fix themselves without outside feedback.
 
+### Decisions of 2026-12-19 (DECIDED)
+
+- **Four scorer options, plus random as the floor** (replaces the three above): zero-shot LLM,
+  few-shot LLM (examples only from training episodes), an ML classifier (frozen text encoder +
+  Stage 1 numbers + a small trained head), and a **small LLM fine-tuned with LoRA** to answer yes/no
+  per window (the Rhapsody recipe, arXiv 2505.19429). *Why:* four clearly different ways, from no
+  training to full fine-tuning, show what each step of training adds.
+- **Two Stage 3 architectures, compared on the final clips.** Architecture 1: scorer → builder →
+  checker. Architecture 2 ("direct"): an LLM reads the episode in 20-minute chunks (3-min overlap)
+  and returns clips directly, then the **same checker**. Both write the same clip format. *Why:* the
+  goal is the strongest result, not a favourite architecture.
+- **Approved models** (all settings in `.env`; see `.env.example`):
+
+  | Job | Model | Backup |
+  |---|---|---|
+  | Builder, architecture 2, titles | `gemini-4-hydrogen` (Gemini API free tier) | `gemini-3.8-flash` |
+  | LLM scorer (zero/few-shot) | `gemini-3.8-flash` | laptop: Ollama `qwen3.5:4b` |
+  | Checker (different company from the builder) | `qwen/qwen3.8-27b` on Groq free tier | – |
+  | ML classifier encoder | `Qwen/Qwen3-Embedding-0.6B` (was bge-m3) | – |
+  | Fine-tuned scorer | `Qwen/Qwen3.5-2B` + LoRA (was Qwen3-1.7B) | – |
+  | General backup | Ollama `gemma4:e4b` | – |
+
+  Each teammate uses their **own** free keys (`GEMINI_API_KEY`, `GROQ_API_KEY`).
+- **Two test episodes** for the first real end-to-end run (neither is in the dataset or the Stage 1
+  training set): Ma3 Kamel E7tiaty `mj6zCLkkIiI` (Walid El-Mogazy, 82 min) and Waie `ZGyswgp9Kc8`
+  (Waie 85, 91 min). Both have YouTube "most replayed" graphs to compare against. Stage 1 is done
+  for both (2026-12-19).
+- **Closed stages are cached and reused.** When a stage finishes, its output is recorded in
+  `closed.json`; the pipeline skips it and reuses the files, and the stage's command refuses to
+  overwrite it. *Why:* later changes to one stage must not re-run (and re-pay for) finished stages.
+- **Debug page** (`python -m app.debug.server <episode>`): read-only local page that shows every
+  stage's input and output, the scorer options and both architectures side by side, and every prompt
+  and model answer. Use it to check results before changing code.
+
 **Stage 2's role (DECIDED):** optional "episode memory" for the builder. The **first experiment runs
 without Stage 2**; later we compare with vs without. *Why:* Stage 2 is slow and the scorer does not
 need it, so we first prove the core idea, then measure whether Stage 2 helps.
@@ -89,7 +127,7 @@ this redesign. Ignore older docs that describe it as the plan.
 - **Second:** clipper metrics: did our top picks match moments real clippers chose (hit@1,
   precision@k, recall@k)?
 - **Craft:** pass rate of the code checks.
-- The evaluation code is written (`scorer_eval/`, in ammar's folder, not in the repo yet). Its
+- The evaluation code is written (`scorer_eval/`, on the branch `ammar/handoff-2026-12-19`). Its
   thresholds are first guesses, not yet discussed.
 
 ---
@@ -153,7 +191,11 @@ for ≥ 3 per podcast.
   them with `merge.py`.
 - Coming next into the same kit: running Stage 1 on the episodes and building the window table.
 
-### Status and next steps (updated 2026-12-18; discuss ONE step at a time)
+### Status and next steps (updated 2026-12-19; discuss ONE step at a time)
+
+- **2026-12-19:** the whole path after Stage 1 is built as architecture and tested with fake models
+  (325 tests). **Now:** the first real run on the two test episodes (scores for every option →
+  architecture 1 and 2 → debug page). Exact next step and known problems: `HANDOFF.md`.
 
 - **Stage 1 data processing is PAUSED** (DECIDED 2026-12-18). The Groq free limit (about 8 hours of
   audio per day per key) stalled ammar's run at 16 of 40 episodes (all Ma3 Kamel, 0 failures). Don't add extra keys to push it
@@ -190,7 +232,8 @@ The root `CLAUDE.md` "Build order" (Stage 2 Pass 1 next, then the rubric Stages 
   bonus, so it comes after the core works.
 - **OPEN:** splitting train/val/test by episode is unbalanced (one Kamel episode has 63 of 206
   moments); whether to balance the split by moment count.
-- **OPEN:** which LLM for the builder and which different model for the checker.
+- **DECIDED (2026-12-19):** builder `gemini-4-hydrogen`, checker `qwen/qwen3.8-27b` on Groq (see
+  "Decisions of 2026-12-19").
 - **OPEN:** the numbers in the dataset builder and evaluation code (overlap 0.8, weights,
   replay-peak threshold, top-20% peaks) are first guesses.
 
